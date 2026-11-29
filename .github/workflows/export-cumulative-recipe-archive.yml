@@ -1,0 +1,29 @@
+name: Export cumulative recipe archive
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'tool/build_cumulative_recipe_archive.py'
+      - '.github/workflows/export-cumulative-recipe-archive.yml'
+      - 'assets/catalog/**'
+      - 'authoring/f3k_it_hardening_51_162.json'
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Validate existing source and compile master file
+        run: |
+          python3 tool/build_cumulative_recipe_archive.py
+      - name: Upload single cumulative archive
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cooking-anime-162-recipes-six-locales-single-archive
+          path: build/fast_track/cooking_anime_master_recipes_162.json
+          if-no-files-found: error
+          retention-days: 30
