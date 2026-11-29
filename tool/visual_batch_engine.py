@@ -135,6 +135,7 @@ def plan_items(adapter: dict, profile: dict, items: list[dict]) -> dict:
             "prompt": prompt,
             "requestedVariants": adapter.get("variantsPerRecipe", 2),
             "targetFileStem": rid,
+            "domainReview": item.get("domainReview", "REQUIRES_DOMAIN_REVIEW"),
             "workflowStatus": "PLANNED_NOT_GENERATED",
             "visionReviewStatus": "NOT_PERFORMED",
             "providerStatus": "UNCONNECTED",

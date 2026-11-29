@@ -16,6 +16,7 @@ import shutil
 import sys
 
 from visual_batch_engine import review_candidate
+from cooking_visual_adapter import build as current_cooking_plan
 
 ROOT = Path(__file__).resolve().parents[1]
 ID = re.compile(r"recipe_\d{6}\Z")
@@ -46,6 +47,21 @@ def safe_review_evidence(raw: dict, sha: str, request: dict, references: set[str
             and raw.get("foodIdentityPass") is True
             and raw.get("stylePass") is True
             and raw.get("criticalMismatch") is False)
+
+
+def current_request_matches(saved: dict, latest: dict | None) -> bool:
+    """Reject stale recipe versions and style references before approval."""
+    return (
+        isinstance(latest, dict)
+        and isinstance(saved.get("contentVersion"), int)
+        and saved.get("contentVersion") == latest.get("contentVersion")
+        and bool(saved.get("itemFingerprint"))
+        and saved.get("itemFingerprint") == latest.get("itemFingerprint")
+        and saved.get("requestFingerprint") == latest.get("requestFingerprint")
+        and saved.get("styleReferenceFingerprint") == latest.get("styleReferenceFingerprint")
+        and saved.get("domainReview") in ("SOURCE_GROUNDED_PILOT", "SOURCE_GROUNDED_REWORK")
+        and latest.get("domainReview") in ("SOURCE_GROUNDED_PILOT", "SOURCE_GROUNDED_REWORK")
+    )
 
 
 def make_contact_sheets(rows: list[dict], images: Path, target: Path,
@@ -90,6 +106,7 @@ def run(plan: dict, candidate_dir: Path, evidence: dict, root: Path,
     if not isinstance(visual_decisions, dict):
         raise ValueError("reviews must be object by canonical ID")
     decisions, images_to_preview, imported, edits = [], [], [], []
+    live_requests = None  # resolved once per batch, only if an approved candidate exists
     for req in requests:
         rid = req["id"]
         if not ID.fullmatch(rid):
@@ -103,12 +120,20 @@ def run(plan: dict, candidate_dir: Path, evidence: dict, root: Path,
         decision = {"id": rid, "status": status, "candidateExists": p.is_file()}
         if do_import and status == "VISUAL_CANDIDATE_PASS_NOT_APPROVED":
             approved = safe_review_evidence(provided, state["sha256"], req, reference_ids)
-            if not approved or rid in by_recipe or req.get("domainReview") == "REQUIRES_DOMAIN_REVIEW":
-                decision["import"] = "HOLD_EXPLICIT_APPROVAL_OR_DOMAIN_OR_DUPLICATE"
+            if live_requests is None:
+                live = current_cooking_plan(root, pilot_only=False)
+                live_requests = {v["id"]: v for v in live["requests"]}
+            current = live_requests.get(rid)
+            if not current_request_matches(req, current):
+                decision["import"] = "HOLD_STALE_SOURCE_PLAN_OR_DOMAIN_REVIEW"
+            elif not approved or rid in by_recipe:
+                decision["import"] = "HOLD_EXPLICIT_APPROVAL_OR_DUPLICATE"
             else:
                 recipe_path = root / ("authoring/recipes/" + rid + ".json")
                 recipe = json.loads(recipe_path.read_text(encoding="utf-8"))
-                if recipe.get("id") != rid or recipe.get("imageAssetId") is not None:
+                if (recipe.get("id") != rid
+                        or recipe.get("contentVersion") != req.get("contentVersion")
+                        or recipe.get("imageAssetId") is not None):
                     decision["import"] = "HOLD_RECIPE_OR_EXISTING_IMAGE"
                 else:
                     asset_id = rid + "_artwork"

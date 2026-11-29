@@ -12,6 +12,16 @@ import visual_batch_review as r
 
 
 class BatchImageTests(unittest.TestCase):
+    def test_stale_content_version_or_missing_domain_gate_rejected(self):
+        old = {"contentVersion": 6, "itemFingerprint": "item-6",
+               "requestFingerprint": "request-6", "styleReferenceFingerprint": "style",
+               "domainReview": "SOURCE_GROUNDED_PILOT"}
+        latest = dict(old, contentVersion=7, itemFingerprint="item-7",
+                      requestFingerprint="request-7")
+        self.assertFalse(r.current_request_matches(old, latest))
+        self.assertFalse(r.current_request_matches(dict(old, domainReview=None), old))
+        self.assertTrue(r.current_request_matches(old, old))
+
     def test_no_candidate_is_not_generated(self):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
