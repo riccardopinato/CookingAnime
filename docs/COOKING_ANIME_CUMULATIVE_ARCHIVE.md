@@ -2,7 +2,7 @@
 
 Esporta **le 162 ricette canoniche già presenti**, con i relativi testi
 IT/EN/ES/FR/DE/PT, in un unico file JSON. Le ricette 51–162 includono
-anche il sorgente italiano F3K già salvato.
+anche il sorgente italiano F3K già salvato e le definizioni complete delle preparazioni riutilizzabili (ingredienti e procedimenti), con riferimenti validati.
 
 Comando: `python3 tool/build_cumulative_recipe_archive.py`.
 
