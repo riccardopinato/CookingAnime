@@ -21,11 +21,26 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+
+
+      - name: Scope the exact changed tree (fail closed to FULL)
+        id: scope
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          python3 tool/ci_fasttrack_scope.py \
+            --base "$BASE_SHA" \
+            --github-output "$GITHUB_OUTPUT" \
+            ${{ github.event_name == 'workflow_dispatch' && '--force-full' || '' }}
 
       - name: Install pinned artwork optimizer
+        if: steps.scope.outputs.image == 'true'
         run: python3 -m pip install --disable-pip-version-check "Pillow==11.3.0"
 
       - name: Optimize canonical recipe artwork
+        if: steps.scope.outputs.image == 'true'
         run: python3 tool/optimize_recipe_artwork.py --write
 
       - name: Materialize runtime catalog
@@ -53,8 +68,22 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+
+
+      - name: Scope the exact changed tree (fail closed to FULL)
+        id: scope
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          python3 tool/ci_fasttrack_scope.py \
+            --base "$BASE_SHA" \
+            --github-output "$GITHUB_OUTPUT" \
+            ${{ github.event_name == 'workflow_dispatch' && '--force-full' || '' }}
 
       - name: Setup Flutter
+        if: steps.scope.outputs.full == 'true'
         uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
         with:
           flutter-version: "3.47.3"
@@ -62,9 +91,11 @@ jobs:
           cache: true
 
       - name: Generate platform scaffold
+        if: steps.scope.outputs.full == 'true'
         run: ./tool/bootstrap_platforms.sh
 
       - name: Configure persistent Android signing when available
+        if: steps.scope.outputs.full == 'true'
         id: android_signing
         shell: bash
         env:
@@ -114,9 +145,11 @@ jobs:
           echo "Persistent Android signing configured."
 
       - name: Resolve dependencies
+        if: steps.scope.outputs.full == 'true'
         run: flutter pub get
 
       - name: Validate repository structure
+        if: steps.scope.outputs.full == 'true'
         run: python3 tool/validate_structure.py
 
       - name: Validate artwork style evidence (new JPEG assets)
@@ -135,29 +168,37 @@ jobs:
         run: python3 tool/validate_recipe_catalog.py
 
       - name: Generate localization
+        if: steps.scope.outputs.full == 'true'
         run: flutter gen-l10n
 
       - name: Generate launcher icons
+        if: steps.scope.outputs.full == 'true'
         run: dart run launcher_icons
 
       - name: Analyze
+        if: steps.scope.outputs.full == 'true'
         run: flutter analyze
 
       - name: Test Flutter
+        if: steps.scope.outputs.full == 'true'
         run: flutter test
 
       - name: Build synthetic recipe Web preview
+        if: steps.scope.outputs.full == 'true'
         run: python3 tool/build_recipe_preview.py
 
       - name: Build production Web release
+        if: steps.scope.outputs.full == 'true'
         run: flutter build web --release --base-href "/In-Cucina-con-gli-Anime/"
 
       # Gradle cache is an incremental dependency/task cache, not a reusable
       # signed APK; each job still builds and verifies its own output.
       - name: Cache Gradle for Android build
+        if: steps.scope.outputs.full == 'true'
         uses: gradle/actions/setup-gradle@3f5f9adaf7d9fecd50b5935e54106014257a94e6
 
       - name: Build Android ARM64 internal gate
+        if: steps.scope.outputs.full == 'true'
         run: |
           flutter build apk \
             --release \
@@ -167,6 +208,7 @@ jobs:
           test -s build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
 
       - name: Record Android APK identity
+        if: steps.scope.outputs.full == 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -182,6 +224,7 @@ jobs:
           } | tee build/android-identity/identity.txt
 
       - name: Upload Android ARM64 internal APK
+        if: steps.scope.outputs.full == 'true'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: in-cucina-con-gli-anime-arm64-${{ steps.android_signing.outputs.mode }}
@@ -190,6 +233,7 @@ jobs:
           retention-days: 14
 
       - name: Upload Android identity report
+        if: steps.scope.outputs.full == 'true'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: in-cucina-con-gli-anime-android-identity
