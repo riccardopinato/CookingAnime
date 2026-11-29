@@ -23,7 +23,7 @@ ID = re.compile(r"recipe_\d{6}\Z")
 
 def write(path: Path, obj: object) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, ensure_ascii=False, sort_keys=True, indent=2) + "\n",
+    path.write_text(json.dumps(obj, ensure_ascii=False, sort_keys=False, indent=2) + "\n",
                     encoding="utf-8")
 
 
@@ -37,7 +37,8 @@ def safe_review_evidence(raw: dict, sha: str, request: dict, references: set[str
     if not isinstance(raw.get("note"), str) or len(raw["note"].strip()) < 40:
         return False
     refs = raw.get("referenceIds")
-    if not isinstance(refs, list) or len(set(refs)) < 3 or not set(refs) <= references:
+    if (not isinstance(refs, list) or not all(isinstance(x, str) for x in refs)
+            or len(set(refs)) < 3 or not set(refs) <= references):
         return False
     return (raw.get("candidateSha256") == sha
             and raw.get("requestFingerprint") == request["requestFingerprint"]
@@ -142,6 +143,9 @@ def run(plan: dict, candidate_dir: Path, evidence: dict, root: Path,
             dest = root / asset["path"]
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(src, dest)
+            if hashlib.sha256(dest.read_bytes()).hexdigest() != asset["styleReview"]["imageSha256"]:
+                dest.unlink(missing_ok=True)
+                raise ValueError("candidate bytes changed during import: " + rid)
             write(recipe_path, recipe)
             manifest["assets"].append(asset)
             imported.append(rid)
