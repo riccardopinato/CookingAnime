@@ -44,6 +44,14 @@ def create_archive(root: Path = ROOT):
     if len(source_rows) != 112 or {r["id"] for r in source_rows} != {f"recipe_{i:06d}" for i in range(51, 163)}:
         raise ValueError("Italian source baseline 51-162 identity mismatch")
     source = {r["id"]: r for r in source_rows}
+    components = originals.get("reusableComponents", {})
+    if not isinstance(components, dict) or not components:
+        raise ValueError("Italian source reusable component definitions missing")
+    for row in source_rows:
+        for ingredient in row["ingredients"]:
+            ref = ingredient.get("componentRef")
+            if ref is not None and ref not in components:
+                raise ValueError(f"unresolved recipe component {row['id']}: {ref}")
     records = []
     for recipe in canonical:
         rid = recipe["id"]
@@ -65,7 +73,7 @@ def create_archive(root: Path = ROOT):
             "translationReviewState": "EXISTING_RUNTIME_TEXT_NOT_NEWLY_CERTIFIED",
             "origin": f"authoring/recipes/{rid}.json",
         })
-    fingerprint = hashlib.sha256(json.dumps(records, ensure_ascii=False, sort_keys=True,
+    fingerprint = hashlib.sha256(json.dumps({"recipes": records, "reusableComponents": components}, ensure_ascii=False, sort_keys=True,
         separators=(",", ":")).encode("utf-8")).hexdigest()
     return {
         "schemaVersion": 1,
@@ -75,6 +83,8 @@ def create_archive(root: Path = ROOT):
         "localeCount": len(LANGS),
         "localeRecords": len(records) * len(LANGS),
         "sourceItalianF3kCount": len(source),
+        "reusableComponentCount": len(components),
+        "reusableComponents": components,
         "source": "Existing committed canonical recipe and six runtime locale files",
         "semanticReviewCertifiedByThisExport": False,
         "runtimeModifiedByThisExport": False,
@@ -95,6 +105,7 @@ def main():
         "locales": archive["localeCount"],
         "localeRecords": archive["localeRecords"],
         "sourceItalianF3k": archive["sourceItalianF3kCount"],
+        "components": archive["reusableComponentCount"],
         "output": str(args.output),
     }))
 
