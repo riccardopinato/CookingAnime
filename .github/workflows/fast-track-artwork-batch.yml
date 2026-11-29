@@ -1,0 +1,32 @@
+name: Fast Track 2.0 artwork batch visual staging
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "tool/visual_batch_review.py"
+      - "tool/tests/test_visual_batch_review.py"
+      - "tool/cooking_visual_adapter.py"
+      - ".github/workflows/fast-track-artwork-batch.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  visual-staging:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 -m pip install --disable-pip-version-check "Pillow==11.3.0"
+      - name: Test real JPEG staging and source identity
+        run: python3 -m unittest discover -s tool/tests -p 'test_visual_batch_review.py' -v
+      - name: Produce only missing artwork plans, not fabricated images
+        run: |
+          mkdir -p build/visual_batch
+          python3 tool/cooking_visual_adapter.py --all --output build/visual_batch/plan.json
+          python3 tool/visual_batch_review.py --plan build/visual_batch/plan.json --candidate-dir authoring/artwork/candidates --report build/visual_batch/review.json --contact-dir build/visual_batch/sheets
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cooking-visual-source-staging
+          path: build/visual_batch/
+          if-no-files-found: error
+          retention-days: 10
