@@ -42,7 +42,10 @@ class BatchImageTests(unittest.TestCase):
         self.assertFalse(r.safe_review_evidence(row, "correct", req, {"a", "b", "c"}))
 
     def test_photo_requires_real_review_and_preserves_no_auto_approval(self):
-        from PIL import Image
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest('Pillow available in the dedicated visual-staging job')
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
             p = root / "recipe_000153.jpg"
