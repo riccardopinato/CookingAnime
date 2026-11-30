@@ -4,7 +4,7 @@
 
 | Repository | Uso | Branch | Commit | Ultimo commit (UTC) |
 |---|---|---|---|---|
-| [riccardopinato/App-Factory-Core](https://github.com/riccardopinato/App-Factory-Core) | Master, Golden e policy | `main` | [`faefbd1df440`](https://github.com/riccardopinato/App-Factory-Core/commit/faefbd1df4408835d687340f24cce49dedb252a8) | 2026-11-29T16:29:51Z |
+| [riccardopinato/App-Factory-Core](https://github.com/riccardopinato/App-Factory-Core) | Master, Golden e policy | `main` | [`7e76d6eb8cbe`](https://github.com/riccardopinato/App-Factory-Core/commit/7e76d6eb8cbe65273387f6e1e73d872253bb91aa) | 2026-11-30T23:15:21Z |
 | [riccardopinato/Idee-app-Archivi-riferimenti](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti) | Idee, capability e donor | `main` | [`11f15cc7cf3c`](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/commit/11f15cc7cf3c2997dda6dcfd53ae038e4703cf6c) | 2026-11-29T17:02:59Z |
 
 ## Limiti
