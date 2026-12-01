@@ -4,6 +4,7 @@ on:
     paths:
       - "tool/fasttrack4_recipe_delta_adapter.py"
       - "tool/tests/test_fasttrack4_recipe_delta_adapter.py"
+      - "authoring/recipes/**"
       - ".github/workflows/fasttrack4-cooking-source-only.yml"
   workflow_dispatch:
 permissions:
