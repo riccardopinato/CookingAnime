@@ -39,7 +39,10 @@ jobs:
           assert not r["existingCulinaryGatesBypassed"]
           assert not r["existingSimilarityGateBypassed"]
           assert not r["plan"]["automaticPublicationAllowed"]
+          from collections import Counter
+          reasons=Counter(issue for row in inv["held"] for issue in row["issues"])
           print("FASTTRACK4_COOKING_SOURCE_ONLY_PASS",inv["valid"],inv["heldCount"])
+          print("FASTTRACK4_COOKING_HOLD_REASONS",dict(sorted(reasons.items())))
           PY
       - name: Archive source-only QA and delta inventory, not recipes
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
