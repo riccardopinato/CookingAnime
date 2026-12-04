@@ -223,6 +223,79 @@ jobs:
             "$APKSIGNER" verify --print-certs "$APK" 2>&1
           } | tee build/android-identity/identity.txt
 
+      # Play internal testing consumes an AAB, never the ARM64 APK artifact.
+      # This lane executes only on merged main with the existing persistent key.
+      # The key is a candidate Play upload key; Google Play App Signing remains
+      # a separate Console decision. Do not upload to Play automatically.
+      - name: Require existing persistent signer for Play internal AAB
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.scope.outputs.full == 'true'
+        shell: bash
+        env:
+          SIGNING_MODE: ${{ steps.android_signing.outputs.mode }}
+        run: |
+          set -euo pipefail
+          if [ "$SIGNING_MODE" != "persistent" ]; then
+            echo "::error::Signed AAB blocked: persistent signing secrets are unavailable."
+            exit 1
+          fi
+          test -s .signing/animekitchen-release.jks
+          test -s android/key.properties
+
+      - name: Build signed Play internal AAB
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.scope.outputs.full == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          flutter build appbundle \
+            --release \
+            --tree-shake-icons \
+            --build-number="$GITHUB_RUN_NUMBER"
+          AAB=build/app/outputs/bundle/release/app-release.aab
+          test -s "$AAB"
+          unzip -t "$AAB" >/dev/null
+
+      - name: Verify AAB JAR signature and upload-key identity
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.scope.outputs.full == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          AAB=build/app/outputs/bundle/release/app-release.aab
+          EXPECTED="DE:E1:CC:45:2B:F6:08:9D:67:98:D9:23:1F:21:DD:A5:C8:88:81:16:8B:07:B3:58:9B:F6:4B:E1:99:A1:22:5A"
+          jarsigner -verify "$AAB" | tee /tmp/anime-aab-jarsigner.txt
+          grep -q '^jar verified\.' /tmp/anime-aab-jarsigner.txt
+          keytool -printcert -jarfile "$AAB" > /tmp/anime-aab-cert.txt
+          ACTUAL="$(sed -n 's/.*SHA256: *//p' /tmp/anime-aab-cert.txt | head -n 1 | tr '[:lower:]' '[:upper:]' | tr -d '[:space:]')"
+          test -n "$ACTUAL"
+          if [ "$ACTUAL" != "$EXPECTED" ]; then
+            echo "::error::AAB signing fingerprint mismatch."
+            exit 1
+          fi
+          mkdir -p build/play-internal
+          cp "$AAB" build/play-internal/CookingAnime-Play-Internal-SIGNED.aab
+          {
+            echo "purpose=GOOGLE_PLAY_INTERNAL_TEST_ONLY"
+            echo "distribution=NOT_UPLOADED"
+            echo "source_sha=$GITHUB_SHA"
+            echo "workflow_run=$GITHUB_RUN_ID"
+            echo "workflow_run_number=$GITHUB_RUN_NUMBER"
+            echo "application_id=com.riccardopinato.animekitchen"
+            echo "signing_mode=persistent"
+            echo "upload_certificate_sha256=$ACTUAL"
+            echo "aab_file=CookingAnime-Play-Internal-SIGNED.aab"
+            echo "aab_size_bytes=$(stat -c %s "$AAB")"
+            echo "aab_sha256=$(sha256sum "$AAB" | awk '{print $1}')"
+          } > build/play-internal/BUILD_EVIDENCE.txt
+          cat build/play-internal/BUILD_EVIDENCE.txt
+
+      - name: Upload signed Play internal AAB and provenance
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.scope.outputs.full == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cooking-anime-play-internal-signed-aab
+          path: build/play-internal/
+          if-no-files-found: error
+          retention-days: 30
+
       - name: Upload Android ARM64 internal APK
         if: steps.scope.outputs.full == 'true'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
