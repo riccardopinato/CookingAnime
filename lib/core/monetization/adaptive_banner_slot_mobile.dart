@@ -67,7 +67,9 @@ class _BannerState extends ConsumerState<AdaptiveBannerSlot>
 
   Future<void> _load(int width) async {
     if (!_eligible || width <= 0 || _loading ||
-        _attemptedWidth == width) return;
+        _attemptedWidth == width) {
+      return;
+    }
     _clear();
     _attemptedWidth = width;
     _loading = true;
@@ -89,7 +91,9 @@ class _BannerState extends ConsumerState<AdaptiveBannerSlot>
           },
           onAdFailedToLoad: (ad, error) {
             if (!_epoch.isCurrent(generation) || !mounted ||
-                !identical(ad, _ad)) return;
+                !identical(ad, _ad)) {
+              return;
+            }
             setState(() {
               _ad = null;
               _loaded = false;

@@ -80,7 +80,9 @@ class AdsConsentController extends Notifier<bool> {
 
   Future<bool> initializeForRequest() async {
     if (!ref.read(adsQaEnabledProvider) ||
-        !ref.read(productLimitsProvider).canRequestAds) return false;
+        !ref.read(productLimitsProvider).canRequestAds) {
+      return false;
+    }
     final platform = ref.read(adsPlatformProvider);
     if (!platform.supported) return false;
     try {
