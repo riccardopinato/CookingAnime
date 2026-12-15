@@ -26,6 +26,7 @@ class _FakePurchaseGateway implements PurchaseGateway {
   int completions = 0;
   bool emitRestore = true;
   bool validReceipt = true;
+  bool cancelWithoutProduct = false;
   bool failCompletionOnce = false;
   Completer<StoreOffer?>? delayedOffer;
   final List<String> completionKeys = [];
@@ -49,6 +50,17 @@ class _FakePurchaseGateway implements PurchaseGateway {
 
   @override
   Future<bool> buyNonConsumable() async {
+    if (cancelWithoutProduct) {
+      _events.add(const StorePurchaseEvent(
+        transactionKey: 'cancel-1',
+        productId: '',
+        status: StorePurchaseStatus.canceled,
+        verificationData: '',
+        verificationSource: '',
+        needsCompletion: false,
+      ));
+      return true;
+    }
     _events.add(
       StorePurchaseEvent(
         transactionKey: 'purchase-1',
@@ -282,6 +294,29 @@ void main() {
     expect(container.read(entitlementProvider).plan, AppPlan.lifetime);
     await container.read(purchaseControllerProvider.notifier).restore();
     expect(gateway.completions, 2);
+  });
+
+  test('productless cancellation releases active purchase flow', () async {
+    final prefs = await SharedPreferences.getInstance();
+    final gateway = _FakePurchaseGateway()..cancelWithoutProduct = true;
+    final container = _container(
+      prefs: prefs,
+      gateway: gateway,
+      sandboxVerification: true,
+    );
+    addTearDown(container.dispose);
+    container.read(purchaseControllerProvider);
+    await _flushAsyncWork();
+    await container.read(purchaseControllerProvider.notifier).buyLifetime();
+    await _flushAsyncWork();
+    expect(container.read(purchaseControllerProvider).flowStatus,
+        PurchaseFlowStatus.canceled);
+    expect(container.read(entitlementProvider).plan, AppPlan.free);
+    expect(gateway.completions, 0);
+    gateway.cancelWithoutProduct = false;
+    await container.read(purchaseControllerProvider.notifier).buyLifetime();
+    await _flushAsyncWork();
+    expect(container.read(entitlementProvider).plan, AppPlan.lifetime);
   });
 
   test('invalid sandbox receipt cannot grant entitlement', () async {

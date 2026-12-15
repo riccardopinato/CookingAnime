@@ -235,7 +235,14 @@ class PurchaseController extends Notifier<PurchaseState> {
     final gateway = _gateway;
     if (config == null ||
         gateway == null ||
-        event.productId != config.lifetimeProductId) {
+        !config.billingEnabled || !config.sandboxVerification) {
+      return;
+    }
+    final productlessTerminal = event.productId.isEmpty &&
+        state.flowStatus == PurchaseFlowStatus.pending &&
+        (event.status == StorePurchaseStatus.canceled ||
+            event.status == StorePurchaseStatus.error);
+    if (event.productId != config.lifetimeProductId && !productlessTerminal) {
       return;
     }
 

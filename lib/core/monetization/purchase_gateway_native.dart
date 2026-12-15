@@ -1,6 +1,10 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:in_app_purchase_android/in_app_purchase_android.dart';
+import 'package:in_app_purchase_android/billing_client_wrappers.dart';
+import 'package:in_app_purchase_platform_interface/in_app_purchase_platform_interface.dart';
 
 import 'purchase_gateway.dart';
 
@@ -79,7 +83,18 @@ class NativePurchaseGateway implements PurchaseGateway {
   Future<void> completePurchase(String transactionKey) async {
     final purchase = _pendingCompletion[transactionKey];
     if (purchase != null && purchase.pendingCompletePurchase) {
-      await _iap.completePurchase(purchase);
+      if (defaultTargetPlatform == TargetPlatform.android) {
+        final platform = InAppPurchasePlatform.instance;
+        if (platform is! InAppPurchaseAndroidPlatform) {
+          throw StateError('Android billing adapter unavailable');
+        }
+        final result = await platform.completePurchase(purchase);
+        if (result.responseCode != BillingResponse.ok) {
+          throw StateError('Android acknowledgement unsuccessful');
+        }
+      } else {
+        await _iap.completePurchase(purchase);
+      }
       _pendingCompletion.remove(transactionKey);
     }
   }
