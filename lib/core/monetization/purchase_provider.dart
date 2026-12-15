@@ -88,6 +88,8 @@ class PurchaseController extends Notifier<PurchaseState> {
   StreamSubscription<StorePurchaseEvent>? _subscription;
   PurchaseGateway? _gateway;
   PurchaseRuntimeConfig? _config;
+  final Set<String> _deliveredAwaitingCompletion = {};
+  bool _completionRetryRunning = false;
 
   @override
   PurchaseState build() {
@@ -140,18 +142,17 @@ class PurchaseController extends Notifier<PurchaseState> {
   ) async {
     try {
       final offer = await gateway.loadOffer(config.lifetimeProductId);
-      state = PurchaseState(
+      state = state.copyWith(
         availability: offer == null
             ? PurchaseAvailability.unavailable
             : PurchaseAvailability.ready,
-        flowStatus: PurchaseFlowStatus.idle,
         offer: offer,
+        clearOffer: offer == null,
       );
-    } catch (error) {
-      state = PurchaseState(
+    } catch (_) {
+      state = state.copyWith(
         availability: PurchaseAvailability.unavailable,
-        flowStatus: PurchaseFlowStatus.error,
-        message: error.toString(),
+        clearOffer: true,
       );
     }
   }
@@ -201,6 +202,7 @@ class PurchaseController extends Notifier<PurchaseState> {
     );
 
     try {
+      await _retryDeliveredCompletions(gateway);
       await gateway.restorePurchases();
       if (state.flowStatus == PurchaseFlowStatus.pending) {
         state = state.copyWith(flowStatus: PurchaseFlowStatus.idle);
@@ -210,6 +212,21 @@ class PurchaseController extends Notifier<PurchaseState> {
         flowStatus: PurchaseFlowStatus.error,
         message: error.toString(),
       );
+    }
+  }
+
+  // Retry only transactions whose entitlement delivery already succeeded.
+  // Never acknowledge a rejected receipt or a failed persistence operation.
+  Future<void> _retryDeliveredCompletions(PurchaseGateway gateway) async {
+    if (_completionRetryRunning) return;
+    _completionRetryRunning = true;
+    try {
+      for (final key in _deliveredAwaitingCompletion.toList()) {
+        await gateway.completePurchase(key);
+        _deliveredAwaitingCompletion.remove(key);
+      }
+    } finally {
+      _completionRetryRunning = false;
     }
   }
 
@@ -257,7 +274,9 @@ class PurchaseController extends Notifier<PurchaseState> {
               );
           // Google Play: acknowledge only after successful fulfillment.
           if (event.needsCompletion) {
+            _deliveredAwaitingCompletion.add(event.transactionKey);
             await gateway.completePurchase(event.transactionKey);
+            _deliveredAwaitingCompletion.remove(event.transactionKey);
           }
           state = state.copyWith(
             flowStatus: event.status == StorePurchaseStatus.restored

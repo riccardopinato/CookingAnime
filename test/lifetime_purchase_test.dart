@@ -26,6 +26,9 @@ class _FakePurchaseGateway implements PurchaseGateway {
   int completions = 0;
   bool emitRestore = true;
   bool validReceipt = true;
+  bool failCompletionOnce = false;
+  Completer<StoreOffer?>? delayedOffer;
+  final List<String> completionKeys = [];
 
   @override
   bool get isSupported => true;
@@ -35,6 +38,7 @@ class _FakePurchaseGateway implements PurchaseGateway {
 
   @override
   Future<StoreOffer?> loadOffer(String productId) async {
+    if (delayedOffer != null) return delayedOffer!.future;
     return const StoreOffer(
       productId: _productId,
       title: 'Lifetime',
@@ -77,6 +81,11 @@ class _FakePurchaseGateway implements PurchaseGateway {
   @override
   Future<void> completePurchase(String transactionKey) async {
     completions++;
+    completionKeys.add(transactionKey);
+    if (failCompletionOnce) {
+      failCompletionOnce = false;
+      throw StateError('simulated acknowledgement failure');
+    }
   }
 
   @override
@@ -217,6 +226,62 @@ void main() {
 
     expect(container.read(entitlementProvider).plan, AppPlan.free);
     expect(gateway.completions, 0);
+  });
+
+  test('late offer does not erase restore result', () async {
+    final prefs = await SharedPreferences.getInstance();
+    final gateway = _FakePurchaseGateway()
+      ..delayedOffer = Completer<StoreOffer?>();
+    final container = _container(
+      prefs: prefs,
+      gateway: gateway,
+      sandboxVerification: true,
+    );
+    addTearDown(container.dispose);
+    container.read(purchaseControllerProvider);
+    await container.read(purchaseControllerProvider.notifier).restore();
+    await _flushAsyncWork();
+    expect(container.read(purchaseControllerProvider).flowStatus,
+        PurchaseFlowStatus.restored);
+    gateway.delayedOffer!.complete(const StoreOffer(
+      productId: _productId,
+      title: 'Lifetime',
+      description: 'Remove ads forever',
+      price: 'test',
+    ));
+    await _flushAsyncWork();
+    expect(container.read(purchaseControllerProvider).availability,
+        PurchaseAvailability.ready);
+    expect(container.read(purchaseControllerProvider).flowStatus,
+        PurchaseFlowStatus.restored);
+  });
+
+  test('restore retries failed acknowledgement after durable delivery',
+      () async {
+    final prefs = await SharedPreferences.getInstance();
+    final gateway = _FakePurchaseGateway()
+      ..failCompletionOnce = true
+      ..emitRestore = false;
+    final container = _container(
+      prefs: prefs,
+      gateway: gateway,
+      sandboxVerification: true,
+    );
+    addTearDown(container.dispose);
+    container.read(purchaseControllerProvider);
+    await _flushAsyncWork();
+    await container.read(purchaseControllerProvider.notifier).buyLifetime();
+    await _flushAsyncWork();
+    expect(container.read(entitlementProvider).plan, AppPlan.lifetime);
+    expect(container.read(purchaseControllerProvider).flowStatus,
+        PurchaseFlowStatus.error);
+    expect(gateway.completionKeys, ['purchase-1']);
+    await container.read(purchaseControllerProvider.notifier).restore();
+    await _flushAsyncWork();
+    expect(gateway.completionKeys, ['purchase-1', 'purchase-1']);
+    expect(container.read(entitlementProvider).plan, AppPlan.lifetime);
+    await container.read(purchaseControllerProvider.notifier).restore();
+    expect(gateway.completions, 2);
   });
 
   test('invalid sandbox receipt cannot grant entitlement', () async {

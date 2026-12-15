@@ -261,19 +261,22 @@ class SettingsScreen extends ConsumerWidget {
                     '${l10n.lifetimeBuy} · ${offer.price}',
                   ),
                 ),
-              const SizedBox(height: AppSpacing.small),
-              TextButton.icon(
-                onPressed: purchaseBusy ||
-                        purchase.availability ==
-                            PurchaseAvailability.verificationUnavailable
-                    ? null
-                    : () => ref
-                        .read(purchaseControllerProvider.notifier)
-                        .restore(),
-                icon: const Icon(Icons.restore),
-                label: Text(l10n.lifetimeRestore),
-              ),
             ],
+            // Restore remains accessible after delivery, including an
+            // acknowledgement failure. It never initiates a new purchase.
+            const SizedBox(height: AppSpacing.small),
+            TextButton.icon(
+              onPressed: purchaseBusy ||
+                      purchase.availability == PurchaseAvailability.disabled ||
+                      purchase.availability ==
+                          PurchaseAvailability.verificationUnavailable
+                  ? null
+                  : () => ref
+                      .read(purchaseControllerProvider.notifier)
+                      .restore(),
+              icon: const Icon(Icons.restore),
+              label: Text(l10n.lifetimeRestore),
+            ),
             if (purchaseStatus != null) ...[
               const SizedBox(height: AppSpacing.small),
               Text(

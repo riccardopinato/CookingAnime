@@ -49,6 +49,8 @@ On an Android device with Google Play:
 
 Expected safety checks:
 - cancel does not grant Lifetime;
+- delayed offer loading does not erase a purchase/restore result;
+- failed acknowledgement after durable sandbox delivery preserves entitlement and exposes Restore to retry completion; verify recovery also after process restart through real store redelivery;
 - failed/unverified purchase does not grant Lifetime or acknowledge the transaction;
 - sandbox cache is ignored outside sandbox;
 - record exact APK SHA-256, source commit, package, version and tester result; no tokens or personal identifiers in evidence;
