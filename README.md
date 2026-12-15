@@ -4,9 +4,9 @@ Flutter app for original/adapted editorial recipes inspired by food seen in anim
 
 ## Current state
 
-**v0.9 — F3F complete: twenty audited recipes with one optimized original artwork per recipe; F4A remains complete and monetization wiring is unchanged.**
+**Current source: v0.10.0+10 (15 December 2026 source reconciliation).** Product Bible records 162 runtime recipes across six languages, with 160 version-bound original artworks and two deterministic fallbacks (153, 155). Editorial/translation approval remains separate from catalog presence.
 
-F1 remains the runtime contract and F2 remains the authoring/build layer. F3D/F3E established the artwork system; F3F expands the catalog to twenty recipes, fills every recipe artwork slot, audits culinary semantics and hardens batch CI. F4A consent/privacy remains complete, but this editorial batch does not add ad or billing SDKs.
+F1/F2 remain the runtime/authoring contracts. The historical F3F twenty-recipe milestone is superseded by later catalog work. F4A is a consent/privacy seam, not live advertising: current main has neither AdMob nor billing SDK. F4B purchase/restore is in [PR #11](https://github.com/riccardopinato/CookingAnime/pull/11), not merged or provider-certified. [PR #99](https://github.com/riccardopinato/CookingAnime/pull/99) is source-only editorial QA, not culinary or Store approval. See the Quick Launch checkpoint in ROADMAP.md.
 
 ## Stack
 
@@ -66,7 +66,7 @@ flutter build web --release
 - Agent contract: `AGENTS.md`
 - Golden reuse: `docs/GOLDEN_REUSE_MANIFEST.txt`
 
-Factory baseline: App-Factory-Core Master 26.6 / Golden Index 19 @ `4cc0b94467b94ab6fabe2c927fcc58afff49e39a`.
+Factory baseline: `App-Factory-Core@d6b081c3ba374a580bd25248e6e9efe72f5a318f` (v27 ACTIVE / Golden Index v32). Historical original baseline: Master 26.6 / Index 19.
 
 
 ## Recipe artwork pipeline
