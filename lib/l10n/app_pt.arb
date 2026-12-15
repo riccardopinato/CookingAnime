@@ -94,5 +94,19 @@
   "shoppingCategoryPantry": "Despensa",
   "shoppingCategoryOther": "Por classificar",
   "shoppingChangeCategory": "Mudar categoria",
-  "cookingScreenOnNotice": "O ecrã permanece ligado enquanto cozinhas e volta ao modo normal ao sair."
+  "cookingScreenOnNotice": "O ecrã permanece ligado enquanto cozinhas e volta ao modo normal ao sair.",
+  "settingsLifetime": "Remover anúncios para sempre",
+  "lifetimeDescription": "Compra Lifetime única. O preço é mostrado pela loja quando a faturação está disponível.",
+  "lifetimeActive": "Lifetime ativo",
+  "lifetimeActiveDescription": "Os pedidos de anúncios ficam permanentemente suprimidos neste dispositivo e após um restauro válido.",
+  "lifetimeStoreUnavailable": "A oferta da loja não está disponível neste momento.",
+  "lifetimeBuy": "Comprar Lifetime",
+  "lifetimeRestore": "Restaurar compra",
+  "lifetimePurchasePending": "A aguardar que a loja conclua a compra.",
+  "lifetimePurchaseComplete": "Compra Lifetime verificada.",
+  "lifetimeRestoreComplete": "Compra Lifetime restaurada.",
+  "lifetimePurchaseCanceled": "Compra cancelada.",
+  "lifetimeVerificationFailed": "A compra foi recebida mas não verificada. Nenhum direito foi concedido.",
+  "lifetimePurchaseError": "A operação da loja falhou. Tente novamente mais tarde.",
+  "lifetimeVerificationUnavailable": "A verificação de compras não está configurada. A faturação está bloqueada."
 }
