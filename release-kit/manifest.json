@@ -9,8 +9,8 @@
   },
   "capabilities": {
     "accounts": false,
-    "ads": false,
-    "in_app_purchases": false,
+    "ads": true,
+    "in_app_purchases": true,
     "cloud_sync": false,
     "foreground_service": false,
     "sensitive_permissions": false
@@ -72,11 +72,11 @@
       "evidence": []
     },
     "ads_consent": {
-      "status": "NOT_APPLICABLE",
+      "status": "NOT_VERIFIED",
       "evidence": []
     },
     "billing_verification": {
-      "status": "NOT_APPLICABLE",
+      "status": "NOT_VERIFIED",
       "evidence": []
     },
     "fgs_declaration": {

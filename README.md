@@ -4,9 +4,9 @@ Flutter app for original/adapted editorial recipes inspired by food seen in anim
 
 ## Current state
 
-**Current source: v0.10.0+10 (15 December 2026 source reconciliation).** Product Bible records 162 runtime recipes across six languages, with 160 version-bound original artworks and two deterministic fallbacks (153, 155). Editorial/translation approval remains separate from catalog presence.
+**Combined F4B/F4C QA candidate: v0.11.0+12 (15 December 2026).** Product Bible records 162 runtime recipes across six languages, with 160 version-bound original artworks and two deterministic fallbacks (153, 155). Editorial/translation approval remains separate from catalog presence.
 
-F1/F2 remain the runtime/authoring contracts. The historical F3F twenty-recipe milestone is superseded by later catalog work. F4A is a consent/privacy seam, not live advertising: current main has neither AdMob nor billing SDK. F4B purchase/restore is in [PR #11](https://github.com/riccardopinato/CookingAnime/pull/11), not merged or provider-certified. [PR #99](https://github.com/riccardopinato/CookingAnime/pull/99) is source-only editorial QA, not culinary or Store approval. See the Quick Launch checkpoint in ROADMAP.md.
+F1/F2 remain the runtime/authoring contracts. The historical F3F twenty-recipe milestone is superseded by later catalog work. F4A is a consent/privacy seam, not live advertising. This QA candidate ports [PR #11](https://github.com/riccardopinato/CookingAnime/pull/11) onto the current source, with debug-Android-only Billing and isolated sandbox entitlement. F4C adds Google Mobile Ads 9.1.0/UMP behind the shared consent and ProductLimits boundary. Both providers are debug Android opt-in only, using sample ad identities; production and Web requests remain disabled. Source integration of #105 and #106 does not transfer CI or provider certification to this candidate. Actual sandbox purchase/restore and physical consent/placement/no-request proof remain required before merge. [PR #99](https://github.com/riccardopinato/CookingAnime/pull/99) is source-only editorial QA, not culinary or Store approval. See the Quick Launch checkpoint in ROADMAP.md.
 
 ## Stack
 
