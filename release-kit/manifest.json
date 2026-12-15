@@ -9,7 +9,7 @@
   },
   "capabilities": {
     "accounts": false,
-    "ads": false,
+    "ads": true,
     "in_app_purchases": false,
     "cloud_sync": false,
     "foreground_service": false,
@@ -72,7 +72,7 @@
       "evidence": []
     },
     "ads_consent": {
-      "status": "NOT_APPLICABLE",
+      "status": "NOT_VERIFIED",
       "evidence": []
     },
     "billing_verification": {

@@ -333,6 +333,8 @@ Exit:
 
 ### F4C — Safe adaptive browsing ads
 
+2026-12-15 QA candidate: Android debug opt-in `ANIME_KITCHEN_ADS_QA=true`, official sample IDs only, UMP per-launch refresh/form, privacy options, local consent + ProductLimits gate, one large anchored adaptive slot above Explore, not on covered routes, shopping, favorites, or background. No production config or provider verification. Independent of PR #105; reconcile both branches and test combined Lifetime zero-request behavior before release. See `docs/ADMOB_QA_CHECKLIST.md`.
+
 Delivers:
 - adaptive banner placement only on low-interruption browsing surfaces;
 - no ads on active recipe-following/timer flows;

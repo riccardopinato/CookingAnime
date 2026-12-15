@@ -103,7 +103,7 @@ Initial preferred model:
 - no ads while actively following a recipe/timer;
 - one-time Remove Ads/Lifetime before considering a subscription.
 
-Exact pricing/provider/store integration is out of scope until F4.
+F4C QA candidate: opt-in debug Android test-only adaptive banner above Explore; no overlay, no cooking or background ads, UMP privacy options and ProductLimits entitlement gate. Physical placement, combined Billing suppression and production configuration remain release gates. Exact commercial price and audience treatment remain owner decisions.
 
 ## Out of scope now
 
