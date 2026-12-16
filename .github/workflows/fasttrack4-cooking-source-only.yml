@@ -1,0 +1,53 @@
+name: Cooking Anime Fast Track 4.1 source-only consumer
+on:
+  pull_request:
+    paths:
+      - "tool/fasttrack4_recipe_delta_adapter.py"
+      - "tool/tests/test_fasttrack4_recipe_delta_adapter.py"
+      - "authoring/recipes/**"
+      - ".github/workflows/fasttrack4-cooking-source-only.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout Cooking Anime
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Checkout pinned reusable Core engine (candidate, no runtime dependency)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: riccardopinato/App-Factory-Core
+          ref: b1a7131ad26ffc5773de717fd693be10d872d13e
+          path: build/fasttrack4_core
+          persist-credentials: false
+      - name: Test real recipe adapter and source-only delta
+        run: |
+          python3 -m py_compile tool/fasttrack4_recipe_delta_adapter.py
+          python3 -m unittest discover -s tool/tests -p test_fasttrack4_recipe_delta_adapter.py -v
+      - name: Stage read-only cohort manifest for all existing recipe IDs
+        run: |
+          python3 tool/fasttrack4_recipe_delta_adapter.py
+          python3 - <<'PY'
+          import json
+          r=json.load(open("build/fasttrack4_recipes/report.json"))
+          inv=r["inventory"]
+          assert inv["valid"] + inv["heldCount"] == 162
+          assert not r["recipeRuntimeModified"]
+          assert not r["existingCulinaryGatesBypassed"]
+          assert not r["existingSimilarityGateBypassed"]
+          assert not r["plan"]["automaticPublicationAllowed"]
+          from collections import Counter
+          reasons=Counter(issue for row in inv["held"] for issue in row["issues"])
+          print("FASTTRACK4_COOKING_SOURCE_ONLY_PASS",inv["valid"],inv["heldCount"])
+          print("FASTTRACK4_COOKING_HOLD_REASONS",dict(sorted(reasons.items())))
+          PY
+      - name: Archive source-only QA and delta inventory, not recipes
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cooking-fasttrack4-source-only
+          path: build/fasttrack4_recipes/report.json
+          if-no-files-found: error
+          retention-days: 10
