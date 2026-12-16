@@ -1,0 +1,766 @@
+{
+  "schemaVersion": 1,
+  "revision": 2,
+  "predecessorRevision": 1,
+  "scope": "CookingAnime.Final49",
+  "authority": "repository-owner:c04:2026-12-16",
+  "sourceCommit": "bcaccd12a0d09912f33cef60248098646db3949a",
+  "sourceTree": "10d3961b65b72fa850528f3fa5f8b263371c0bf3",
+  "factoryBaseline": "d6b081c3ba374a580bd25248e6e9efe72f5a318f",
+  "predecessorFixturesSha256": {
+    "review_group_01.json": "1ce23dad4173c12a8ec82696c5767b237b8dcd6d1e52b2ddf02ab3a2652967f5",
+    "review_group_02.json": "18a77d3f03e37526eba395092e67eb14b37f3ef9f6bda8cf1cc264bcabb5da0f",
+    "review_group_03.json": "f04c2772c8e4cc768aa4ba734a7e7cba8c841e5a6e08a6b85deb8c4f57f07850",
+    "review_group_04.json": "fb43bdb1f65ebba2aea37e6db767c0d79aed221136b97f96eb46d4fcfa53310d",
+    "review_group_05.json": "c5c3ba6176e89029bf0681ca962a0adb7f6d1a7aa01cccf2aa22a7fd7f69f4f1"
+  },
+  "wave77Sha256": "9cd571ccfd94229de06ff716810678d7e9636055a83fe7be24255c708963c8c9",
+  "reusedProposalSha256": "b31108fbb5b2f2b08f81f2845c70a4497c322defb8977cc42dc6ec95a9ba6efa",
+  "predecessorPacks": {
+    "it": {
+      "path": "assets/catalog/locales/it.json",
+      "blob": "0235a7dfafc5b3c272f87354814f9d2dbc751e06",
+      "sha256": "504bb0f98496921695e7cfacbd041209eb474acb4d54dc7ec225812b5f3894ca"
+    },
+    "en": {
+      "path": "assets/catalog/locales/en.json",
+      "blob": "b9404b5096bdf8e7b9c7a67cdf9ba30d925b0e7f",
+      "sha256": "312c62b62015635f2b2d32832b45a8a5cc10fe08ee50dfda138e76665b86d02a"
+    },
+    "es": {
+      "path": "assets/catalog/locales/es.json",
+      "blob": "cad483c70ace6477369e15d8926752ce41db89f8",
+      "sha256": "1e622aba80e064ea8609845171c5c1cdc966db9d7a53ef487b3feb5e2f704e0b"
+    },
+    "fr": {
+      "path": "assets/catalog/locales/fr.json",
+      "blob": "013db4f14e1d89574f6df0552d02d171b77c9a61",
+      "sha256": "6445ad23ea45323b523045cf9f1371b61b897f9099c9981a6785ed369ea13b78"
+    },
+    "de": {
+      "path": "assets/catalog/locales/de.json",
+      "blob": "8c3051836db0987940101e9e23e69a0e1317418b",
+      "sha256": "2e43e7da8069ae6fe5bb5135b85c9116bb81dd6065fb40a23ba6a08480f78d3c"
+    },
+    "pt": {
+      "path": "assets/catalog/locales/pt.json",
+      "blob": "a18eb437d883a6061ed3ea36f24f5837b839ee68",
+      "sha256": "545c35669959ef30c63885e024a75b65a8678e5312cf7a3c1b7e3610ef2820db"
+    }
+  },
+  "recipeProvenance": {
+    "recipe_000065": {
+      "path": "authoring/recipes/recipe_000065.json",
+      "blob": "18bf6e43abb744805682bb47a35d65ae3d716fb2",
+      "sha256": "a3319a2011386a83d0b98f3b97d61e7107b9fe7e90ea6c775c19f64ef78ea608",
+      "fromVersion": 7,
+      "toVersion": 8
+    },
+    "recipe_000068": {
+      "path": "authoring/recipes/recipe_000068.json",
+      "blob": "c2f8738297d46c081e6ecddabd07083e6522a1a3",
+      "sha256": "31a9bd3c72ac8729a68f2e4453db18cb443df9e59cd53361d8d56ebeb7566c34",
+      "fromVersion": 8,
+      "toVersion": 9
+    },
+    "recipe_000069": {
+      "path": "authoring/recipes/recipe_000069.json",
+      "blob": "d67b9be5319c95ec173a40ba26862496d2cb3e1b",
+      "sha256": "b863e61981a4cb8aeb8cc6a148ee0af0c2e20b12eaadc86d0f449cca5d8d08e8",
+      "fromVersion": 7,
+      "toVersion": 8
+    },
+    "recipe_000077": {
+      "path": "authoring/recipes/recipe_000077.json",
+      "blob": "57ae4c75a39db14c16c554c50a979476c1b21855",
+      "sha256": "04a6871ced9a8b528e3d80fa5bc2e737e9733d2ff0224038147da306cb9c96f3",
+      "fromVersion": 8,
+      "toVersion": 9
+    },
+    "recipe_000084": {
+      "path": "authoring/recipes/recipe_000084.json",
+      "blob": "a3d7cde1012d929dbae727e8c31e9b5b4079b5b4",
+      "sha256": "8d8d78a3b49606af5939248ac8a7f4885b99af90fa4ce58ef443bd4d4770079b",
+      "fromVersion": 7,
+      "toVersion": 8
+    },
+    "recipe_000087": {
+      "path": "authoring/recipes/recipe_000087.json",
+      "blob": "7f9caf8f820a420b81b51971a5e981edd65d515c",
+      "sha256": "0f9c9d40d27c995b9d198c7c3a726fbebc3cc68be4124fb3076cec91fb81662b",
+      "fromVersion": 7,
+      "toVersion": 8
+    },
+    "recipe_000091": {
+      "path": "authoring/recipes/recipe_000091.json",
+      "blob": "73646b301abf676fc8f1ec73d69f1957b039a3fd",
+      "sha256": "2bef7e1985574e65171b34d88ea59ca3c5bc9db537fe4c56a3268f448e47e244",
+      "fromVersion": 8,
+      "toVersion": 9
+    },
+    "recipe_000093": {
+      "path": "authoring/recipes/recipe_000093.json",
+      "blob": "e936acc545d1cce2a190e03b023c51ecdfcca127",
+      "sha256": "5d12cefdffdb151ac95a1a621e884d1137da6c61160ecbb01e59b170ef5b3615",
+      "fromVersion": 8,
+      "toVersion": 9
+    },
+    "recipe_000094": {
+      "path": "authoring/recipes/recipe_000094.json",
+      "blob": "2de756015def496d2678e7fa2a06f4eef5b8f70e",
+      "sha256": "b3f48321a265a99cae3cb6b6bf61805993fe8755a51b37b679e36290175f76ba",
+      "fromVersion": 7,
+      "toVersion": 8
+    },
+    "recipe_000095": {
+      "path": "authoring/recipes/recipe_000095.json",
+      "blob": "2a03412c69daa355a75e59d99e4c9bf56d1b8493",
+      "sha256": "b389827f13cb3073cce4b80259a3a0faf56be9da4cfb9e10e8ed941bd4aa4848",
+      "fromVersion": 8,
+      "toVersion": 9
+    },
+    "recipe_000104": {
+      "path": "authoring/recipes/recipe_000104.json",
+      "blob": "a21ff74745d42aecd34227c49507aea3ba5dbbdb",
+      "sha256": "90deaa854c2d9e80822b92d5bfb8c3a24059f6bcaf67dfe54e6d35796515b1c6",
+      "fromVersion": 8,
+      "toVersion": 9
+    },
+    "recipe_000111": {
+      "path": "authoring/recipes/recipe_000111.json",
+      "blob": "97ce12bb28c0d35140ed159b140b7107024860bc",
+      "sha256": "ef95baae4a768335c2329acbace27aae9479421590821777927d1e8301aaa422",
+      "fromVersion": 10,
+      "toVersion": 11
+    },
+    "recipe_000148": {
+      "path": "authoring/recipes/recipe_000148.json",
+      "blob": "8446aea145fe2008971223f60a2299e2e0ae02c5",
+      "sha256": "4437fade763e5a8190f11e41c43f21b6837edfa36b919f775b24f0e4c5a96663",
+      "fromVersion": 8,
+      "toVersion": 9
+    },
+    "recipe_000155": {
+      "path": "authoring/recipes/recipe_000155.json",
+      "blob": "90426173be40aa778e7a58a5eafc73af45a0601b",
+      "sha256": "ac9e4c3c9252ca1f8009e6802a49e1b2a05b99d595f4a7d7f73bbcdb6a4979cd",
+      "fromVersion": 7,
+      "toVersion": 8
+    }
+  },
+  "corrections": [
+    {
+      "id": "recipe_000065",
+      "locale": "de",
+      "field": "steps/step_6",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_01.json",
+      "before": "Die Sauce unter leichtem Schwenken der Pfanne etwa 1 Minute köcheln lassen, bis sie zu einer glänzenden, aromatischen Glasur eindickt.",
+      "beforeSha256": "5cb14fe2f07e7ba94f08c6c93828a8b0e32aa9e6dd42b18ba52c79f475ef16f5",
+      "after": "Die Sauce unter leichtem Schwenken der Pfanne etwa 1 Minute köcheln lassen, bis sie zu einer glänzenden, aromatischen Glasur eindickt. Vor dem Servieren mit einem Küchenthermometer mindestens 63 °C im Kern der dicksten ganzen Schweinefleischscheibe prüfen und das Fleisch mindestens 3 Minuten ruhen lassen.",
+      "afterSha256": "aa1448c27c38b96b4bb5ba3cd28e2ef82bc19980c4838b9bf37f66086dbc86a1",
+      "severity": "P1",
+      "reason": "Carne suina in fettine intere: doratura e tempo breve non attestano temperatura/durata di riposo.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000065.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "id": "recipe_000065",
+      "locale": "en",
+      "field": "steps/step_6",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_01.json",
+      "before": "Simmer for 1 minute, gently shaking the pan, until the sauce reduces to a glossy, fragrant glaze.",
+      "beforeSha256": "f66f85de0a7094f34c95d380886c973300c5d40d5ff307dcdfda071ffb9c67db",
+      "after": "Simmer for 1 minute, gently shaking the pan, until the sauce reduces to a glossy, fragrant glaze. Before serving, check that the thickest intact pork slice has reached at least 63°C (145°F) in the centre using a food thermometer, then let the pork rest for at least 3 minutes.",
+      "afterSha256": "ae5d0e5b905f1e874c38e120461f61db69dfe4496be027439a32273560e304c1",
+      "severity": "P1",
+      "reason": "Carne suina in fettine intere: doratura e tempo breve non attestano temperatura/durata di riposo.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000065.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "id": "recipe_000065",
+      "locale": "es",
+      "field": "steps/step_6",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_01.json",
+      "before": "Deja que la salsa hierva suavemente durante 1 minuto mientras mueves la sartén, hasta obtener un glaseado brillante y aromático.",
+      "beforeSha256": "cdb755b25a4d66ce03485f3addb9bef9b9e53044f71b27b499e42e5907ad04cf",
+      "after": "Deja que la salsa hierva suavemente durante 1 minuto mientras mueves la sartén, hasta obtener un glaseado brillante y aromático. Antes de servir, comprueba con un termómetro que el centro de la loncha entera de cerdo más gruesa llegue al menos a 63 °C y deja reposar la carne al menos 3 minutos.",
+      "afterSha256": "76ee75c7131f97d3e8e2c1f3bfb0d9aa29386e7002c96c66084170b83c1e4b16",
+      "severity": "P1",
+      "reason": "Carne suina in fettine intere: doratura e tempo breve non attestano temperatura/durata di riposo.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000065.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "id": "recipe_000068",
+      "locale": "de",
+      "field": "steps/step_3",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_01.json",
+      "before": "Die Mischung wieder auf den Herd stellen und bei niedriger Hitze unter ständigem Rühren eindicken lassen.",
+      "beforeSha256": "03cddf8de70f105736269f26bb86ce138697f6366df6600643194816094412f7",
+      "after": "Die Mischung bei schwacher Hitze unter ständigem Rühren andicken und mit einem Küchenthermometer mindestens 71,1 °C prüfen.",
+      "afterSha256": "30757e556230c5dd407415dc2d5654c76403fb0e3746de8d81ac874d9bf72bf1",
+      "severity": "P1",
+      "reason": "Lo spessore della crema non è prova di cottura sicura dei tuorli; soglia domestica FDA per preparazioni a base di uova.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000068.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+      ]
+    },
+    {
+      "id": "recipe_000068",
+      "locale": "es",
+      "field": "steps/step_3",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_01.json",
+      "before": "Devuelve la mezcla al fuego y remueve constantemente a fuego bajo hasta que espese.",
+      "beforeSha256": "959ce014f71ad11772cd3401a2f8613f5232039b2cc7d6fe9eea01edf713604e",
+      "after": "Devuelve la mezcla al fuego bajo y remueve sin parar hasta que la crema espese y alcance al menos 71,1 °C, comprobados con un termómetro.",
+      "afterSha256": "05449cdd414d3c57407265aa17db4a358ccba88b67e9957eadbd3c26afd81110",
+      "severity": "P1",
+      "reason": "Lo spessore della crema non è prova di cottura sicura dei tuorli; soglia domestica FDA per preparazioni a base di uova.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000068.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+      ]
+    },
+    {
+      "id": "recipe_000068",
+      "locale": "fr",
+      "field": "steps/step_3",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_01.json",
+      "before": "Remettez la préparation sur feu doux et remuez sans arrêt jusqu'à ce qu'elle épaississe.",
+      "beforeSha256": "94e67767352f62ac01678d3b9e33f57a8ccb2f8b7ea214781ed47a3f07083822",
+      "after": "Remettez sur feu doux et remuez sans arrêt jusqu’à ce que la crème épaississe et atteigne au moins 71,1 °C au thermomètre.",
+      "afterSha256": "e7f41a0ec130ea48b76011623987d4f39ccb73435af948458828563fba8d7022",
+      "severity": "P1",
+      "reason": "Lo spessore della crema non è prova di cottura sicura dei tuorli; soglia domestica FDA per preparazioni a base di uova.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000068.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+      ]
+    },
+    {
+      "id": "recipe_000068",
+      "locale": "pt",
+      "field": "steps/step_4",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_01.json",
+      "before": "Deixe arrefecer com película aderente encostada diretamente à superfície do creme.",
+      "beforeSha256": "8c7813d41ac9f7edcfc5e7ff5e0c6db1b311f61cc6300af91b334ef636484aaf",
+      "after": "Passe o creme para um recipiente raso, cubra a superfície com película aderente própria para alimentos e arrefeça-o rapidamente. Guarde no frigorífico até rechear.",
+      "afterSha256": "434fecd5906b93f8f19fb09d400a2e17e2ab8a490915a1b95ae27a0d34246915",
+      "severity": "P1",
+      "reason": "Usare recipiente basso e freddo tempestivo; pellicola da cucina a contatto, non materiale tecnico.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000068.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+      ]
+    },
+    {
+      "id": "recipe_000069",
+      "locale": "de",
+      "field": "steps/step_4",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_01.json",
+      "before": "Das Ei zugeben und gründlich unterrühren.",
+      "beforeSha256": "6159e785406cd0c594d141a3248cce48bfab6dda07ca9d6edf686e9603443df7",
+      "after": "Die in der Zutatenliste für die gewählte Portionszahl angegebene Menge Eier zugeben und gründlich unterrühren.",
+      "afterSha256": "cfaafb3e30d4089614d8a8482edb2df4a2b09b2bb803c9c38ceeb70028d32ea1",
+      "severity": "P1",
+      "reason": "Authoring lists 2 eggs at base servings. Correct the singular historical instruction without hard-coding the amount for differently scaled servings.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000069.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+      ]
+    },
+    {
+      "id": "recipe_000069",
+      "locale": "en",
+      "field": "steps/step_4",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_01.json",
+      "before": "Add the egg and mix thoroughly.",
+      "beforeSha256": "a6f304fa57f45a71eb8636f437b4244d566407e2b435dde5340f046cf4008e8a",
+      "after": "Add the full quantity of eggs listed for the selected number of servings and mix thoroughly.",
+      "afterSha256": "ed21a157a592ab743a04dd835d7b93a30a5c82fbb639c7308260d855f1195712",
+      "severity": "P1",
+      "reason": "Authoring lists 2 eggs at base servings. Correct the singular historical instruction without hard-coding the amount for differently scaled servings.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000069.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+      ]
+    },
+    {
+      "id": "recipe_000069",
+      "locale": "es",
+      "field": "steps/step_4",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_01.json",
+      "before": "Añade el huevo y mezcla bien.",
+      "beforeSha256": "12bd6a346544c52f85132ba7b28ffb6916917cf8446ba194cfdc25edc34eba11",
+      "after": "Añade la cantidad de huevos indicada para las porciones seleccionadas y mezcla bien.",
+      "afterSha256": "6b42c8706ddb5cc234898a45ec83ea29709924430c2a87998674372db7eb73d9",
+      "severity": "P1",
+      "reason": "Authoring lists 2 eggs at base servings. Correct the singular historical instruction without hard-coding the amount for differently scaled servings.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000069.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+      ]
+    },
+    {
+      "id": "recipe_000069",
+      "locale": "fr",
+      "field": "steps/step_4",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_01.json",
+      "before": "Ajoutez l'œuf et mélangez soigneusement.",
+      "beforeSha256": "777289d7012c4206e275b4252a0301d8aa83e4868b1fba1cb22f65082ad00a2c",
+      "after": "Ajoutez la quantité d’œufs indiquée pour le nombre de portions choisi et mélangez soigneusement.",
+      "afterSha256": "39ba374a79ad9bb7a94594a4405a7f24f464797cd88fb466b22b0a4440bd4148",
+      "severity": "P1",
+      "reason": "Authoring lists 2 eggs at base servings. Correct the singular historical instruction without hard-coding the amount for differently scaled servings.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000069.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+      ]
+    },
+    {
+      "id": "recipe_000069",
+      "locale": "it",
+      "field": "steps/step_4",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_01.json",
+      "before": "Unisci l'uovo e amalgama bene.",
+      "beforeSha256": "94152ebb15e6e0db073b976fcce062743ce1782c15dd8aa42f089a0f223551a9",
+      "after": "Unisci tutte le uova indicate nell’elenco per le porzioni selezionate e amalgama bene.",
+      "afterSha256": "f0a6b871f79e0c04fb0ca61ea7a36683457ade9fd021eca235d948980c51f12d",
+      "severity": "P1",
+      "reason": "Authoring lists 2 eggs at base servings. Correct the singular historical instruction without hard-coding the amount for differently scaled servings.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000069.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+      ]
+    },
+    {
+      "id": "recipe_000069",
+      "locale": "pt",
+      "field": "steps/step_4",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_01.json",
+      "before": "Junte o ovo e misture bem.",
+      "beforeSha256": "5e863bda9f9367e2587f15d5e4557f7dada771b493b85331c715841368bf90cd",
+      "after": "Junte a quantidade de ovos indicada para o número de porções selecionado e misture bem.",
+      "afterSha256": "c5d4030476159ee96e303f040284fedb005a6a2f3cb7c05864a2d5030049d0d9",
+      "severity": "P1",
+      "reason": "Authoring lists 2 eggs at base servings. Correct the singular historical instruction without hard-coding the amount for differently scaled servings.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000069.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+      ]
+    },
+    {
+      "id": "recipe_000069",
+      "locale": "pt",
+      "field": "steps/step_7",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_01.json",
+      "before": "Leve ao forno estático pré-aquecido a 160 °C durante cerca de 45–50 minutos; o centro deve manter-se ligeiramente trémulo.",
+      "beforeSha256": "1177bafd33d74a0ca901582c699811ef6d6ac276a2191a03c4e2ab0f8f159ebf",
+      "after": "Leve ao forno estático pré-aquecido a 160 °C durante cerca de 45–50 minutos; o centro deve manter-se ligeiramente trémulo. O tempo é indicativo: confirme com um termómetro que o centro do recheio atingiu pelo menos 71,1 °C.",
+      "afterSha256": "f0be965a68773f5b302fce8d9b3dcbf6117ad9edd6ca2f3782ef446224dfb9a8",
+      "severity": "P1",
+      "reason": "La consistenza tremolante non sostituisce il termometro per il composto di uova; 45–50 minuto invariato e non garantisce esito.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000069.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "id": "recipe_000077",
+      "locale": "de",
+      "field": "steps/step_2",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_01.json",
+      "before": "Die Sauce bei niedriger Hitze etwa 5 Minuten sanft einkochen lassen, bis sie sirupartig und glänzend ist. Tiefgefrorenen Aal vollständig im Kühlschrank auftauen.",
+      "beforeSha256": "59117920e04beaf59e20ce9a8ee6340cbcbb5c6bbc976dadbd22fd3b3bfdd9c0",
+      "after": "Die Sauce bei niedriger Hitze etwa 5 Minuten sanft einkochen lassen, bis sie sirupartig und glänzend ist. Bereits gegarten Kabayaki-Aal verwenden. Bei Tiefkühlware die Auftauhinweise auf der Verpackung beachten; das Entfernen eines Vakuumbeutels muss gegebenenfalls vor dem Auftauen erfolgen.",
+      "afterSha256": "e508f77384747ad6f8e19e2c05a8892ef1329882026a91b0122d1949bd788bdc",
+      "severity": "P1",
+      "reason": "Chiarire che serve kabayaki già cotto e istruzioni di scongelamento dell’etichetta; no regola universale a prodotto sottovuoto.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000077.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
+        "https://www.fda.gov/media/164194/download?lang=en#page=397"
+      ]
+    },
+    {
+      "id": "recipe_000077",
+      "locale": "es",
+      "field": "steps/step_2",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_01.json",
+      "before": "Deja que la salsa hierva suavemente durante 5 minutos, hasta que espese y quede brillante y almibarada. Si la anguila está congelada, descongélala por completo en el frigorífico.",
+      "beforeSha256": "e369c3ce76e68ae41312a6979df052092935537fe98426550ce2850b811c89b0",
+      "after": "Deja que la salsa hierva suavemente durante 5 minutos mientras espesa hasta quedar brillante y almibarada. Usa anguila kabayaki ya cocinada. Si está congelada, sigue las instrucciones del envase y sácala de la bolsa al vacío antes de descongelar cuando así se indique.",
+      "afterSha256": "4c3c935f9595e8a59215cb1dc6c4bb11be9be2acb5f59a1681feedcdca2a275c",
+      "severity": "P1",
+      "reason": "Chiarire che serve kabayaki già cotto e istruzioni di scongelamento dell’etichetta; no regola universale a prodotto sottovuoto.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000077.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
+        "https://www.fda.gov/media/164194/download?lang=en#page=397"
+      ]
+    },
+    {
+      "id": "recipe_000077",
+      "locale": "fr",
+      "field": "steps/step_2",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_01.json",
+      "before": "Laissez mijoter la sauce 5 minutes à feu doux, jusqu'à ce qu'elle soit brillante et sirupeuse. Si l'anguille est surgelée, décongelez-la entièrement au réfrigérateur.",
+      "beforeSha256": "5b02f4a646c275b91d39f7b230d7afe564aad058ca43126d08e1b7c420988cc4",
+      "after": "Laissez mijoter la sauce 5 minutes à feu doux, jusqu’à ce qu’elle soit brillante et sirupeuse. Utilisez de l’anguille kabayaki déjà cuite. Si elle est surgelée, suivez les consignes sur l’emballage ; retirez-la du sachet sous vide avant la décongélation si cela est indiqué.",
+      "afterSha256": "5004a82d35a12a285a7fa52bec55d20a016e0d4c7096def88153705603a4c2c4",
+      "severity": "P1",
+      "reason": "Chiarire che serve kabayaki già cotto e istruzioni di scongelamento dell’etichetta; no regola universale a prodotto sottovuoto.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000077.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
+        "https://www.fda.gov/media/164194/download?lang=en#page=397"
+      ]
+    },
+    {
+      "id": "recipe_000084",
+      "locale": "de",
+      "field": "steps/step_5",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_02.json",
+      "before": "Das Hähnchen in gleichmäßig große Stücke schneiden.",
+      "beforeSha256": "ceb8a471c763b48eddeb012b6447b0cfb3f4d0eef58e9a6b93f9533405140ebb",
+      "after": "Das Hähnchen in größere, gleichmäßige Stücke schneiden.",
+      "afterSha256": "823ce32e252777c1b5e11b3d1fa1041b6e46c43cdf3c8676654e093004adb103",
+      "severity": "P1",
+      "reason": "Corregge falsi amici e dimensione FR invertita; non modifica quantità e cottura al cuore.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000084.json"
+      ]
+    },
+    {
+      "id": "recipe_000087",
+      "locale": "de",
+      "field": "steps/step_5",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_02.json",
+      "before": "Über jeder Kastanie mit einem Spatel eine hohe Kuppel aus Schlagsahne formen.",
+      "beforeSha256": "86e9befaf9a533c3fdbcf2a5b2b27f3bb7bd907e279cca23611488c2bbe8808d",
+      "after": "Die Sahne mit dem für die Füllung vorgesehenen Puderzucker steif schlagen. Über jeder Kastanie mit einem Spatel eine hohe Sahnekuppel formen.",
+      "afterSha256": "7d08757408bcd00a622de9bf721de32a03cc2378978c27e5e8a13230696077c6",
+      "severity": "P1",
+      "reason": "La nota sullo zucchero a velo lo assegna alla panna da montare, non soltanto decorazione finale.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000087.json"
+      ]
+    },
+    {
+      "id": "recipe_000091",
+      "locale": "de",
+      "field": "steps/step_7",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_02.json",
+      "before": "Den Reis mit einem Reisspatel vorsichtig von unten nach oben auflockern, die Zutaten untermischen und warm servieren.",
+      "beforeSha256": "505058ae9d0011a3e36314f414ae58f18a6ddb8f767806e4b89a73ced0d034ed",
+      "after": "Mit einem Küchenthermometer mindestens 74 °C im Kern der größten Hähnchenstücke prüfen. Falls nötig, weitergaren und erneut messen. Den Reis dann vorsichtig mit einem Spatel auflockern, die Zutaten unterheben und heiß servieren.",
+      "afterSha256": "3e188ab3a6a960cbcb59755906488c6b3a084d647c8f9dce7f4e4281a6e241d0",
+      "severity": "P1",
+      "reason": "Controllo al cuore del pollo prima di rimestare/servire; allunga cottura se necessario. EN sostituisce verbo deformato e “servitori caldi”.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000091.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "id": "recipe_000091",
+      "locale": "pt",
+      "field": "steps/step_7",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_02.json",
+      "before": "Solte o arroz suavemente com uma espátula, misturando os ingredientes sem esmagar os grãos, e sirva quente.",
+      "beforeSha256": "6b5d98fee0cd1ef98bb78f4d5fec4d63119168dbda95742b0d43a58a541dec8d",
+      "after": "Confirme com um termómetro pelo menos 74 °C no centro dos pedaços maiores de frango. Se necessário, cozinhe mais e volte a medir. Solte o arroz com uma espátula, envolva os ingredientes e sirva quente.",
+      "afterSha256": "d0c4afc5110e9b46d5f17dc9a5ad2dd33db283f086cc9ffbdf5861d6d6065fc9",
+      "severity": "P1",
+      "reason": "Controllo al cuore del pollo prima di rimestare/servire; allunga cottura se necessario. EN sostituisce verbo deformato e “servitori caldi”.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000091.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "id": "recipe_000093",
+      "locale": "de",
+      "field": "steps/step_5",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_02.json",
+      "before": "Die Hälfte des Käses darübergeben, abdecken und 60–90 Sekunden garen; das restliche Ei hinzufügen und bei gewünschtem Gargrad die Hitze ausschalten.",
+      "beforeSha256": "902940943c007987c083e32d721f47662dd1caf749e4a6d3e7e8d08ae845fd68",
+      "after": "Die Hälfte des Käses darübergeben, abdecken und 60–90 Sekunden garen. Den Rest desselben Eis zugeben und weitergaren: Bei gewöhnlichem Ei mit einem Küchenthermometer mindestens 71,1 °C im Kern prüfen. Für ein bewusst weiches Ergebnis nur pasteurisierte Eier verwenden, die laut Packung ohne Garen geeignet sind, und die Hinweise beachten.",
+      "afterSha256": "e29ee84152f92e860da8176896605d7466a90b43bdc2f21123840a33872b0a62",
+      "severity": "P0",
+      "reason": "Uovo comune: misurare almeno 71,1 °C alla fine; solo pastorizzato dichiarato adatto senza cottura per finitura volutamente morbida. 60–90 s resta il passo col formaggio.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000093.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "id": "recipe_000093",
+      "locale": "es",
+      "field": "steps/step_5",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_02.json",
+      "before": "Reparte la mitad del queso, tapa y cocina 60–90 segundos; añade el resto del huevo y apaga cuando esté cuajado al punto deseado.",
+      "beforeSha256": "1955963fb979b193555c0e04e8eee22b201436faaa4dc3ad5d5df0fc7b6fed8d",
+      "after": "Reparte la mitad del queso, tapa y cocina 60–90 segundos. Añade el resto del mismo huevo y continúa la cocción: con huevo común, verifica al menos 71,1 °C en el centro con un termómetro. Para un acabado intencionadamente cremoso, usa solo huevo pasteurizado etiquetado como apto sin cocción y sigue las instrucciones.",
+      "afterSha256": "b66fbb5fe687f06974e195924f119c76604ed39f519d401fd98647a66a391b17",
+      "severity": "P0",
+      "reason": "Uovo comune: misurare almeno 71,1 °C alla fine; solo pastorizzato dichiarato adatto senza cottura per finitura volutamente morbida. 60–90 s resta il passo col formaggio.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000093.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "id": "recipe_000094",
+      "locale": "de",
+      "field": "steps/step_5",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_02.json",
+      "before": "Lachs vorsichtig auf das Gemüse legen und weitere 6–8 Minuten sanft garen, ohne ihn durch heftiges Kochen zu zerfallen.",
+      "beforeSha256": "451974c3a1163b41afcab4a5dc8cbc9cfd40027c5a7f9bf65177647a9d99c2d2",
+      "after": "Lachs vorsichtig auf das Gemüse legen und weitere 6–8 Minuten sanft garen; nicht stark kochen, damit er nicht zerfällt. Vor dem Servieren mindestens 63 °C im Kern des dicksten Lachsstücks messen. Enoki, falls verwendet, vollständig durchgaren und nicht roh als Garnitur zugeben.",
+      "afterSha256": "68380903a31654a273fcb4ee4363d54d9e9c01b21c60b5378d0b9d00cddec8c8",
+      "severity": "P1",
+      "reason": "Il salmone deve essere cotto al cuore (63 °C); l’enoki, se usato, va cotto completamente e non come guarnizione cruda.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000094.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+        "https://www.cdc.gov/listeria/outbreaks/enoki-11-22/",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely"
+      ]
+    },
+    {
+      "id": "recipe_000095",
+      "locale": "de",
+      "field": "steps/step_3",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_02.json",
+      "before": "Den Herd ausschalten und Yuzu-Saft und Sesamöl erst ganz zum Schluss einrühren, damit die Zitrusaromen erhalten bleiben.",
+      "beforeSha256": "c48d754237891c4e6f4610d9c75331cadcec33c7913fd8a4cac1b28b91d7aa5e",
+      "after": "Den Herd ausschalten und Yuzu-Saft und Sesamöl erst ganz zum Schluss einrühren, damit die Zitrusaromen erhalten bleiben. Auch die für die Brühe vorgesehene abgeriebene Schale einrühren; die Schale zum Garnieren getrennt halten.",
+      "afterSha256": "5eb3d8ba27dac6f30056ee92fcd1a186c4caf1dc598244c57271b15687ad04ca",
+      "severity": "P1",
+      "reason": "Lo 0,5 cucchiaino di scorza in lista è assegnato al brodo per nota; l’altra scorza resta guarnizione al passo 7.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000095.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+      ]
+    },
+    {
+      "id": "recipe_000095",
+      "locale": "es",
+      "field": "steps/step_1",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_02.json",
+      "before": "Prepara con antelación el pollo, el menma, el huevo de yema ligeramente cremosa y la ralladura de yuzu; pon a hervir una olla aparte para los fideos.",
+      "beforeSha256": "f07c0e534510a78b3d936100eed89e33b51cafa0f3f7e142978a58c1fb5f1cbd",
+      "after": "Ten listos el pollo ya completamente cocinado, el menma, la ralladura y un huevo con clara y yema firmes. Para una yema cremosa, usa solo un huevo pasteurizado etiquetado como apto sin cocción. Hierve agua en una olla aparte para los fideos.",
+      "afterSha256": "da62d66e2fa0eb36359af145fd5e551f1e7c4ffa3e0d8db960df4cc097f08e9d",
+      "severity": "P0",
+      "reason": "Separare pollo cotto, uovo comune con tuorlo/albume sodi e opzione barzotto solo con pastorizzato idoneo.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000095.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "id": "recipe_000095",
+      "locale": "pt",
+      "field": "steps/step_1",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_02.json",
+      "before": "Prepare antecipadamente o frango, o menma, o ovo mal cozido e a raspa de yuzu; leve à ebulição uma panela de água separada para os noodles.",
+      "beforeSha256": "b7867e2c21f7cdaa357aa2f275831be6b41a0147519e922d76bb0352c8e253f1",
+      "after": "Tenha à mão o frango já completamente cozinhado, o menma, a raspa e um ovo com clara e gema firmes. Para uma gema cremosa, use apenas um ovo pasteurizado indicado para utilização sem cozedura. Ferva água num tacho separado para a massa.",
+      "afterSha256": "bc525b856cac1b76bc887eb5209a268f865102e4a9833f702b07ad25751a8c85",
+      "severity": "P0",
+      "reason": "Separare pollo cotto, uovo comune con tuorlo/albume sodi e opzione barzotto solo con pastorizzato idoneo.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000095.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "id": "recipe_000104",
+      "locale": "de",
+      "field": "steps/step_3",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_03.json",
+      "before": "Zwiebel und Hackfleisch in Butter anbraten, bis das Fleisch vollständig gegart ist; mit Salz und Pfeffer würzen.",
+      "beforeSha256": "29585a1964a1370fb1edb8ef0d07d135a1e82a8d00639268f19f2aa712b90460",
+      "after": "Zwiebel und Hackfleisch in Butter anbraten. Mit dem Küchenthermometer mindestens 71,1 °C im Hackfleisch prüfen, dann mit Salz und Pfeffer würzen.",
+      "afterSha256": "349b3f026bdd01460a81d6a020d04602ec09de0ae96b16520551ca1b4b75f46d",
+      "severity": "P1",
+      "reason": "Rosolare e verificare la cottura del macinato prima del ripieno: non bruciare e non affidarsi unicamente all’aspetto.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000104.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "id": "recipe_000104",
+      "locale": "es",
+      "field": "steps/step_3",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_03.json",
+      "before": "Dora la cebolla y la carne picada en mantequilla hasta que estén bien cocidas; sazona con sal y pimienta.",
+      "beforeSha256": "245bffa242aa9c068349d05d7261b9b1d91698e66381f834a8f521c8406fee1a",
+      "after": "Sofríe la cebolla y la carne picada en mantequilla. Comprueba con un termómetro al menos 71,1 °C en la carne y sazona con sal y pimienta.",
+      "afterSha256": "7c584ce10854c7b4850e73aae899cf9fd57bb15cb33bb92affe5d112465b592b",
+      "severity": "P1",
+      "reason": "Rosolare e verificare la cottura del macinato prima del ripieno: non bruciare e non affidarsi unicamente all’aspetto.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000104.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "id": "recipe_000104",
+      "locale": "pt",
+      "field": "steps/step_3",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_03.json",
+      "before": "Refogue a cebola e a carne picada na manteiga até a carne ficar bem cozinhada; tempere com sal e pimenta.",
+      "beforeSha256": "52afadcc7865af8f1e4b679dba79dc6d627d07b2e820881d0d10d1fadb8569a3",
+      "after": "Refogue a cebola e a carne picada na manteiga. Confirme com um termómetro pelo menos 71,1 °C na carne e tempere com sal e pimenta.",
+      "afterSha256": "20f27d5a3a17813537b37bb9521a4ea3221ecc71b67c54869cc6f1f271edfd8d",
+      "severity": "P1",
+      "reason": "Rosolare e verificare la cottura del macinato prima del ripieno: non bruciare e non affidarsi unicamente all’aspetto.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000104.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "id": "recipe_000111",
+      "locale": "de",
+      "field": "steps/step_6",
+      "introducedContentVersion": 11,
+      "historicalFixture": "review_group_03.json",
+      "before": "Die Makrelenfilets weitere 3–5 Minuten wiederholt mit dem Sud übergießen, bis die Sauce glänzend und leicht eingedickt ist.",
+      "beforeSha256": "8af544d2dbdfad1c3b1fba6f7e65f06870f39412010e72d6e350a18dca613467",
+      "after": "Die Makrelenfilets weitere 3–5 Minuten wiederholt mit dem Sud übergießen, bis die Sauce glänzend und leicht eingedickt ist. Vor dem Servieren mindestens 63 °C im Kern des dicksten Filets mit einem Fisch- oder Küchenthermometer prüfen.",
+      "afterSha256": "b2ebc04d4cb2458ebf26013237a11369e37ec6af57f47b0c4614171997f75f48",
+      "severity": "P1",
+      "reason": "Verifica al cuore di cottura del pesce, senza dipendere da spessore non definito o si restringe salsa.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000111.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely"
+      ]
+    },
+    {
+      "id": "recipe_000111",
+      "locale": "es",
+      "field": "steps/step_6",
+      "introducedContentVersion": 11,
+      "historicalFixture": "review_group_03.json",
+      "before": "Rocía los filetes con su salsa durante 3–5 minutos, hasta que quede brillante y algo espesa.",
+      "beforeSha256": "703d3f15208cf30bb5b2e77216e336481f320f3cd9b3f24cfe96779c71592972",
+      "after": "Rocía los filetes con su salsa durante 3–5 minutos, hasta que quede brillante y algo espesa. Antes de servir, comprueba con un termómetro que el filete más grueso alcance 63 °C en el centro.",
+      "afterSha256": "7b10b8a34f5858c250fd4ea119dfd4a55ed8105da07d7a259297cbc4aeba857c",
+      "severity": "P1",
+      "reason": "Verifica al cuore di cottura del pesce, senza dipendere da spessore non definito o si restringe salsa.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000111.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely"
+      ]
+    },
+    {
+      "id": "recipe_000111",
+      "locale": "pt",
+      "field": "steps/step_6",
+      "introducedContentVersion": 11,
+      "historicalFixture": "review_group_03.json",
+      "before": "Regue repetidamente os filetes com o molho durante 3–5 minutos, até ficar brilhante e ligeiramente espesso.",
+      "beforeSha256": "72cb70f9d3649bce784bcdaddf146e894e85eb16595d8ae50218c61dab4c77e0",
+      "after": "Regue repetidamente os filetes com o molho durante 3–5 minutos, até ficar brilhante e ligeiramente espesso. Antes de servir, confirme com um termómetro que o centro do filete mais grosso alcançou 63 °C.",
+      "afterSha256": "8afec58bb365580f74845fc8591328a3216f11840d28720d3d6a11ae7efac5e3",
+      "severity": "P1",
+      "reason": "Verifica al cuore di cottura del pesce, senza dipendere da spessore non definito o si restringe salsa.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000111.json",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely"
+      ]
+    },
+    {
+      "id": "recipe_000148",
+      "locale": "es",
+      "field": "steps/step_7",
+      "introducedContentVersion": 9,
+      "historicalFixture": "review_group_05.json",
+      "before": "Pincela generosamente el calamar con salsa teriyaki durante los últimos 2 minutos de cocción, dándole la vuelta hasta que quede brillante y caramelizado.",
+      "beforeSha256": "b59a0e13cf4ed810158104f9b4d328f36af463ecdc014c5d3c072a6fa037147d",
+      "after": "Pincela los calamares con teriyaki durante los últimos 2 minutos, dándoles la vuelta hasta que queden brillantes y caramelizados. Asegúrate de que estén completamente cocinados antes de cortarlos y servir. Si quieres servir salsa aparte, resérvala antes de pincelar y utiliza un utensilio limpio.",
+      "afterSha256": "34de6c39027b74a111578759ad1a57d8b1cf840b4401261abdc6dcfeab59d211",
+      "severity": "P1",
+      "reason": "Use clean utensil and reserve unused sauce for serving, rather than reapplying contaminated brush or judging doneness by glaze alone.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000148.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely"
+      ]
+    },
+    {
+      "id": "recipe_000155",
+      "locale": "de",
+      "field": "steps/step_7",
+      "introducedContentVersion": 8,
+      "historicalFixture": "review_group_05.json",
+      "before": "Fisch und Daikon mit der dunklen, aromatischen Schmorflüssigkeit überziehen und servieren.",
+      "beforeSha256": "65fbf22807a32caec0e326143d1c323379db2f08947c5a2de482b061257de2d6",
+      "after": "Den Fisch auf vollständige Garung prüfen. Fisch und Daikon mit dem dunklen, eingekochten Sud servieren.",
+      "afterSha256": "28a90914b413ab4552ff425b508919da792e641048a9ca54f377283711ab3c63",
+      "severity": "P1",
+      "reason": "Confirm fish cooked through beyond 10-second blanch; no timer or ingredient change.",
+      "sources": [
+        "https://github.com/riccardopinato/CookingAnime/blob/bcaccd12a0d09912f33cef60248098646db3949a/authoring/recipes/recipe_000155.json",
+        "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely"
+      ]
+    }
+  ]
+}

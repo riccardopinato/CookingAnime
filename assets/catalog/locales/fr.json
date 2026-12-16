@@ -3595,7 +3595,7 @@
       "stepTexts": {
         "step_1": "Travaille les jaunes d'œufs avec du sucre et de l'amidon de maïs.",
         "step_2": "Faites chauffer le lait avec la vanille sans le faire bouillir, puis versez-le en filet sur les jaunes tout en fouettant.",
-        "step_3": "Remettez la préparation sur feu doux et remuez sans arrêt jusqu'à ce qu'elle épaississe.",
+        "step_3": "Remettez sur feu doux et remuez sans arrêt jusqu’à ce que la crème épaississe et atteigne au moins 71,1 °C au thermomètre.",
         "step_4": "Avant de servir, vérifiez à l’aide d’un thermomètre de cuisine que la préparation aux œufs atteint au moins 71,1 °C à cœur ; prolongez la cuisson si nécessaire. Versez la crème dans un récipient peu profond, posez un film alimentaire directement à sa surface et refroidissez-la rapidement. Gardez-la au réfrigérateur jusqu’au montage.",
         "step_5": "Travaillez vos œufs avec du sucre et du miel jusqu'à ce qu'ils soient clairs.",
         "step_6": "Mélangez la levure chimique à l’eau, puis ajoutez-la aux œufs.",
@@ -3653,7 +3653,7 @@
         "step_1": "Coupez finement les biscuits et joignez-les au beurre fondu.",
         "step_2": "Tassez le mélange au fond d’un moule chemisé de papier cuisson, puis réfrigérez 15 minutes.",
         "step_3": "Dans un bol, le fromage à la crème est enduit de sucre.",
-        "step_4": "Ajoutez l'œuf et mélangez soigneusement.",
+        "step_4": "Ajoutez la quantité d’œufs indiquée pour le nombre de portions choisi et mélangez soigneusement.",
         "step_5": "Combinez la crème fraîche, le jus et l'écorce de Yuzu et enfin la farine tamisée jusqu'à ce que le mélange soit lisse et velouté.",
         "step_6": "Ajoutez la crème sur la base de biscuit.",
         "step_7": "Faites cuire au four statique préchauffé à 160°C pendant environ 45-50 minutes (le centre doit rester légèrement tremblant). Le temps est indicatif : vérifiez au thermomètre que le centre de la garniture atteint au moins 71,1 °C.",
@@ -4104,7 +4104,7 @@
       },
       "stepTexts": {
         "step_1": "Utilisez de l’anguille kabayaki déjà cuite et suivez les consignes de décongélation. Si elle est emballée sous vide avec la mention de la conserver surgelée jusqu’à son utilisation, retirez-la du sachet avant de la décongeler au réfrigérateur. Mélangez la sauce soja, le mirin, le saké et le sucre dans une casserole.",
-        "step_2": "Laissez mijoter la sauce 5 minutes à feu doux, jusqu'à ce qu'elle soit brillante et sirupeuse. Si l'anguille est surgelée, décongelez-la entièrement au réfrigérateur.",
+        "step_2": "Laissez mijoter la sauce 5 minutes à feu doux, jusqu’à ce qu’elle soit brillante et sirupeuse. Utilisez de l’anguille kabayaki déjà cuite. Si elle est surgelée, suivez les consignes sur l’emballage ; retirez-la du sachet sous vide avant la décongélation si cela est indiqué.",
         "step_3": "Adapte les filets sur une plaque recouverte de papier four.",
         "step_4": "Badigeonnez les filets de sauce tare et réchauffez-les au four ventilé ou sous le gril à 200 °C pendant 6 à 8 minutes, jusqu'à ce que la surface bouillonne et caramélise.",
         "step_5": "Remplissez les bols (Donburi) avec du riz blanc chaud.",
@@ -5574,7 +5574,7 @@
     },
     "recipe_000108": {
       "title": "Tonkotsu ramen — ramen au bouillon riche d’os de porc",
-      "description": "Le ramen tonkotsu se prépare avec un bouillon d’os de porc dense et laiteux. Pour un bouillon maison, comptez au moins 5 à 6 heures à ébullition avant le dressage. Cuisez les nouilles à part et préparez à l’avance le chashu et l’ajitama s’ils ne sont pas prêts. Mettez le tare dans les bols et ajoutez le bouillon chaud, les nouilles et les garnitures.",
+      "description": "Le ramen tonkotsu se prépare avec un bouillon d’os de porc dense et laiteux. Pour un bouillon maison, comptez au moins 5 à 6 heures à ébullition avant le dressage. Cuisez les nouilles à part et préparez à l’avance le chashu et l’ajitama s’ils ne sont pas prêts. Mettez le tare dans les bols et ajoutez le bouillon chaud, les nouilles et les garnitures. L’estimation de cuisson du bouillon maison ne compte que les phases chauffées qui ont un minuteur : 10 minutes pour blanchir les os, environ 6 heures à ébullition et environ 2 minutes pour les nouilles. Le trempage, les autres opérations et la préparation des garnitures prennent du temps en plus ; utilisez les minuteurs de chaque étape.",
       "animeContext": "Cette recette s'inspire librement de Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredientTexts": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {

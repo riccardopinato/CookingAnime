@@ -7,9 +7,13 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tool"))
+from final49_successors import load_final49
+
 LOCALES = ("it", "en", "es", "fr", "de", "pt")
 EXPECTED_COUNTS = {"it": 5, "en": 19, "es": 118, "fr": 21, "de": 185, "pt": 123}
 
@@ -21,10 +25,9 @@ def load(path: str) -> dict:
 class Final49FastTrackTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.groups = [
-            load(f"tool/final49/review_group_0{n}.json") for n in range(1, 6)
-        ]
-        cls.previous = load("tool/fast_track_wave77_corrections.json")
+        cls.contract = load_final49(ROOT)
+        cls.groups = cls.contract.groups
+        cls.previous = cls.contract.wave77
         cls.canonical = {x["id"]: x for x in load("assets/catalog/recipes.json")["recipes"]}
         cls.packs = {
             locale: load(f"assets/catalog/locales/{locale}.json")["recipes"]
@@ -69,8 +72,11 @@ class Final49FastTrackTests(unittest.TestCase):
                     with self.subTest(recipe=rid, locale=locale, step=step_id):
                         self.assertTrue(corrected.strip())
                         self.assertIn(step_id, source["locales"]["it"]["steps"])
-                        self.assertEqual(source["locales"][locale]["steps"][step_id], corrected)
-                        self.assertEqual(self.packs[locale][rid]["stepTexts"][step_id], corrected)
+                        path = f"steps/{step_id}"
+                        self.assertEqual(self.contract.historical[(rid, locale, path)][1], corrected)
+                        expected = self.contract.expected(rid, locale, path)
+                        self.assertEqual(source["locales"][locale]["steps"][step_id], expected)
+                        self.assertEqual(self.packs[locale][rid]["stepTexts"][step_id], expected)
                         locale_counts[locale] += 1
         self.assertEqual(locale_counts, EXPECTED_COUNTS)
         self.assertEqual(sum(locale_counts.values()), 471)
@@ -79,13 +85,16 @@ class Final49FastTrackTests(unittest.TestCase):
             for locale, names in changes.items():
                 for ingredient_id, replacement in names.items():
                     self.assertIn(ingredient_id, source["locales"]["it"]["ingredients"])
+                    path = f"ingredients/{ingredient_id}/name"
+                    self.assertEqual(self.contract.historical[(rid, locale, path)][1], replacement["name"])
+                    expected = self.contract.expected(rid, locale, path)
                     self.assertEqual(
                         source["locales"][locale]["ingredients"][ingredient_id]["name"],
-                        replacement["name"],
+                        expected,
                     )
                     self.assertEqual(
                         self.packs[locale][rid]["ingredientTexts"][ingredient_id]["name"],
-                        replacement["name"],
+                        expected,
                     )
 
     def test_every_reviewed_recipe_six_packs_and_metadata_parity(self):
@@ -106,6 +115,7 @@ class Final49FastTrackTests(unittest.TestCase):
                 self.assertEqual(record["imageAsset"], expected_asset)
                 self.assertEqual(record["id"], rid)
                 self.assertEqual(record["contentVersion"], source["contentVersion"])
+                self.contract.require_current_version(rid, source["contentVersion"])
                 for field in (
                     "status", "inspirationTitle", "animeReferences", "servings",
                     "difficulty", "prepMinutes", "cookMinutes", "ingredients", "steps",
