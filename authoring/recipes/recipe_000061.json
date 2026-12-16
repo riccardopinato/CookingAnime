@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000061",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Food Wars! - Shokugeki no Soma",
   "animeReferences": [
@@ -209,7 +209,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "marinated eggs Ajitsuke Tamago",
-          "note": null
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "mais_dolce": {
           "name": "sweet corn",
@@ -293,7 +293,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "uova marinate Ajitsuke Tamago",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "mais_dolce": {
           "name": "mais dolce",
@@ -377,7 +377,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "huevos marinados Ajitsuke Tamago",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "mais_dolce": {
           "name": "maíz dulce",
@@ -461,7 +461,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "oeufs marinés Ajitsuke Tamago",
-          "note": null
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "mais_dolce": {
           "name": "Maïs doux",
@@ -545,7 +545,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "Marinierte Eier Ajitsuke Tamago",
-          "note": null
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "mais_dolce": {
           "name": "Zuckermais",
@@ -629,7 +629,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "ovos marinados Ajitsuke Tamago",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação nem a marinada dos ovos."
         },
         "mais_dolce": {
           "name": "milho doce",

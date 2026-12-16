@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000135",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Emiya-san Chi no Kyou no Gohan",
   "animeReferences": [
@@ -116,7 +116,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia": {
           "name": "Soy sauce",
@@ -160,7 +160,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia": {
           "name": "salsa di soia",
@@ -204,7 +204,7 @@
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia": {
           "name": "Salsa de soja",
@@ -228,7 +228,7 @@
         "step_2": "Seca bien y lleva el aceite a unos 170 °C.",
         "step_3": "Freír las berenjenas durante 3-4 minutos, girarlas una vez, hasta que la pulpa sea suave y la piel brillante.",
         "step_4": "Escúrrelas sobre una rejilla o papel absorbente sin aplastarlas.",
-        "step_5": "Lleva a bucear dashi, salsa de soja y mirin durante 1-2 minutos.",
+        "step_5": "Calienta el dashi, la salsa de soja y el mirin y deja que hiervan suavemente durante 1–2 minutos.",
         "step_6": "Pon las berenjenas calientes en un recipiente y vierte sobre él el caldo, dejándolas sazonar al menos 10 minutos.",
         "step_7": "Servir tibio o a temperatura ambiente con daikon rallado y jengibre fresco."
       }
@@ -247,8 +247,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia": {
           "name": "Sauce de soja",
@@ -292,7 +292,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia": {
           "name": "Sojasoße",
@@ -316,7 +316,7 @@
         "step_2": "Trocknet sie gut und bringt Öl bei ca. 170 °C.",
         "step_3": "Frittieren Sie die Auberginen für 3-4 Minuten, drehen Sie sie einmal, bis das Fruchtfleisch weich und die Schale glänzend ist.",
         "step_4": "Schläf sie auf Gitter oder absorbierendes Papier, ohne sie zu zerquetschen.",
-        "step_5": "Bringt dashi, Sojasauce und Mirin für 1-2 Minuten.",
+        "step_5": "Dashi, Sojasauce und Mirin 1–2 Minuten sanft köcheln lassen.",
         "step_6": "Setzen Sie die noch warmen Auberginen in einen Behälter und gießen Sie sie über die Brühe und lassen Sie sie mindestens 10 Minuten schmecken.",
         "step_7": "Lauwarm oder bei Zimmertemperatur mit geriebenem Daikon und frischem Ingwer servieren."
       }
@@ -335,8 +335,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Coberto de Dashi",
-          "note": null
+          "name": "caldo de dashi",
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "salsa_di_soia": {
           "name": "Molho de soja",

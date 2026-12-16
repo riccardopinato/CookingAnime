@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000053",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Food Wars! (Shokugeki no Soma)",
   "animeReferences": [
@@ -169,7 +169,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia": {
           "name": "Soy sauce",
@@ -235,7 +235,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia": {
           "name": "salsa di soia",
@@ -301,7 +301,7 @@
         },
         "dashi": {
           "name": "Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia": {
           "name": "Salsa de soja",
@@ -367,7 +367,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia": {
           "name": "Sauce de soja",
@@ -387,7 +387,7 @@
         }
       },
       "steps": {
-        "step_1": "Dans une casserole, ajoutez le bouillon dashi, la sauce soja, la mirin et le sucre.",
+        "step_1": "Dans une casserole, mélangez le dashi, la sauce soja, le mirin et le sucre.",
         "step_2": "Portez à léger frémissement pendant 2 minutes pour dissoudre le sucre et laisser une partie de l'alcool du mirin s'évaporer.",
         "step_3": "Coupez le feu et réservez la sauce.",
         "step_4": "Pratiquez 3 à 4 petites incisions diagonales sous chaque crevette et redressez-la délicatement pour limiter sa courbure pendant la friture.",
@@ -433,7 +433,7 @@
         },
         "dashi": {
           "name": "Dashi",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia": {
           "name": "Sojasoße",
@@ -453,7 +453,7 @@
         }
       },
       "steps": {
-        "step_1": "In einem Topf, fügen Sie die Dashi-Brühe, Soja-Sauce, Mirin und Zucker.",
+        "step_1": "Dashi-Brühe, Sojasauce, Mirin und Zucker in einem kleinen Topf mischen.",
         "step_2": "Die Sauce 2 Minuten sanft köcheln lassen, damit sich der Zucker löst und ein Teil des Alkohols aus dem Mirin verdampft.",
         "step_3": "Den Herd ausschalten und die Sauce beiseitestellen.",
         "step_4": "An der Bauchseite jeder Garnele 3–4 kleine diagonale Schnitte setzen und sie vorsichtig geradeziehen, damit sie sich beim Frittieren weniger krümmt.",
@@ -499,7 +499,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "salsa_di_soia": {
           "name": "Molho de soja",

@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000147",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Ramen Daisuki Koizumi-san",
   "animeReferences": [
@@ -182,7 +182,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "marinated eggs Ajitsuke Tamago",
-          "note": null
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "germogli_di_soia_e_cipollotto_fresco_1_germogli_di_soia": {
           "name": "soy sprouts",
@@ -251,7 +251,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "uova marinate Ajitsuke Tamago",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "germogli_di_soia_e_cipollotto_fresco_1_germogli_di_soia": {
           "name": "germogli di soia",
@@ -320,7 +320,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "huevos marinados Ajitsuke Tamago",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "germogli_di_soia_e_cipollotto_fresco_1_germogli_di_soia": {
           "name": "brotes de soja",
@@ -339,7 +339,7 @@
         "step_5": "Calienta el resto del caldo de pollo y une la base con el sésamo negro, mezclando vigorosamente con unas varillas para distribuir el sésamo de manera uniforme.",
         "step_6": "Cocine los fideos para ramen en abundante agua hirviendo sin salar durante 2 minutos, luego deslice cuidadosamente.",
         "step_7": "Añade el caldo negro y perfumado en los cuencos, coloca los fideos en el centro.",
-        "step_8": "Pon sobre la carne de cerdo rosolada, los huevos marinados divididos por la mitad, brotes de soja y abundante cebolleta."
+        "step_8": "Coloca encima el cerdo dorado, los huevos marinados cortados por la mitad, los brotes de soja y abundante cebolleta."
       }
     },
     "fr": {
@@ -389,7 +389,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "oeufs marinés Ajitsuke Tamago",
-          "note": null
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "germogli_di_soia_e_cipollotto_fresco_1_germogli_di_soia": {
           "name": "pousses de soja",
@@ -408,7 +408,7 @@
         "step_5": "Chauffez le reste du bouillon de poulet et joignez la base au sésame noir, en mélangeant vigoureusement avec un fouet pour distribuer le sésame de manière uniforme.",
         "step_6": "Faites cuire les nouilles pour ramen dans de l'eau bouillante non salée pendant 2 minutes, puis égouttez soigneusement.",
         "step_7": "Ajoutez le bouillon noir et parfumé dans les bols, adagie les nouilles au centre.",
-        "step_8": "Disposez au-dessus de la viande de porc roulée, les œufs marinés divisés en deux, pousses de soja et abondant cébette."
+        "step_8": "Garnissez de porc doré, d’œufs marinés coupés en deux, de pousses de soja et d’une généreuse quantité de cébette."
       }
     },
     "de": {
@@ -458,7 +458,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "Marinierte Eier Ajitsuke Tamago",
-          "note": null
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "germogli_di_soia_e_cipollotto_fresco_1_germogli_di_soia": {
           "name": "Sojasprossen",
@@ -477,7 +477,7 @@
         "step_5": "Die restliche Hühnerbrühe erhitzen und die schwarze Sesambasis mit einem Schneebesen kräftig einrühren, bis sich der Sesam gleichmäßig verteilt.",
         "step_6": "Kochen Sie die Ramen-Nudeln in reichlich kochendem Wasser nicht salzig für 2 Minuten, dann spülen Sie sorgfältig.",
         "step_7": "Fügen Sie die schwarze und duftende Brühe in die Schüssel, adagia i nodels in der Mitte.",
-        "step_8": "Du hängst über das geröstete Schweinefleisch, die in der Mitte zerstreuten Marinier, Sojasprossen und reichlich Frühlingszwiebeln."
+        "step_8": "Das angebratene Schweinefleisch, die halbierten marinierten Eier, Sojasprossen und reichlich Frühlingszwiebeln darauf anrichten."
       }
     },
     "pt": {
@@ -527,7 +527,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "ovos marinados Ajitsuke Tamago",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação nem a marinada dos ovos."
         },
         "germogli_di_soia_e_cipollotto_fresco_1_germogli_di_soia": {
           "name": "brotos de soja",
@@ -546,7 +546,7 @@
         "step_5": "Aqueça o caldo de frango restante e combine a base com sésamo preto, misturando- se vigorosamente com um batido para distribuir o sésamo uniformemente.",
         "step_6": "Cozinhe os macarrão para ramen em muita água fervente não salgada por 2 minutos, em seguida, escorra bem.",
         "step_7": "Adicione o caldo preto e perfumado nas tigelas, coloque os macarrão no centro.",
-        "step_8": "Coloque o porco dourado no topo, os ovos marinados se dividirem ao meio, brotos de soja e cebola de rama abundante."
+        "step_8": "Disponha por cima a carne de porco alourada, os ovos marinados cortados ao meio, os rebentos de soja e bastante cebola de rama."
       }
     }
   }

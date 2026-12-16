@@ -322,7 +322,7 @@
         "heat_pan": "Faites bien chauffer la plaque à takoyaki et huilez généreusement chaque cavité. Chauffez jusqu’à grésillement immédiat et huilez aussi les zones entre les cavités.",
         "fill_moulds": "Versez la pâte presque jusqu’au bord des cavités. Remplissez complètement et laissez déborder un peu de pâte; elle sera incorporée lors du retournement.",
         "add_fillings": "Ajoutez dans chaque cavité un morceau de poulpe avec un peu de beni shoga, de tenkasu et de ciboule. Utilisez de petits dés de poulpe; trop de garniture gêne la rotation et peut laisser le cœur froid.",
-        "turn_balls": "Lorsque la base prend, faites tourner progressivement les pièces avec des piques en bois en rabattant la pâte débordante jusqu’à obtenir des boules dorées. Commencez par un quart de tour dès que le bord prend, rentrez la pâte libre dessous puis poursuivez les rotations.",
+        "turn_balls": "Lorsque la base prend, faites tourner progressivement les pièces avec des piques en bois en rabattant la pâte débordante jusqu’à obtenir des boules dorées. Commencez par un quart de tour dès que le bord prend, rentrez la pâte libre dessous puis poursuivez les rotations. N’attendez pas qu’un côté durcisse avant le premier tour.",
         "finish": "Servez chaud avec sauce takoyaki, mayonnaise japonaise et katsuobushi. Vérifiez poulpe chaud et surface dorée; n’ajoutez les sauces qu’au service."
       }
     },
@@ -387,7 +387,7 @@
         },
         "eggs": {
           "name": "Gros œufs",
-          "note": null
+          "note": "Pour un résultat crémeux, utilisez uniquement des œufs pasteurisés adaptés à une consommation sans cuisson ; cuisez complètement les œufs ordinaires."
         },
         "steamed_rice": {
           "name": "Riz japonais cuit à la vapeur",
@@ -416,9 +416,9 @@
       },
       "stepTexts": {
         "season_broth": "Portez doucement à ébullition le dashi, la sauce soja, le mirin et le sucre dans une petite poêle. Utilisez une petite poêle et peu de liquide afin de concentrer le goût autour du poulet.",
-        "cook_chicken": "Ajoutez l’oignon et le poulet, couvrez et faites cuire à feu moyen jusqu’à cuisson complète du poulet et tendreté de l’oignon. Coupez le poulet régulièrement et mijotez 6–8 minutes jusqu’à cuisson sûre et oignon translucide.",
+        "cook_chicken": "Coupez la cuisse de poulet en morceaux réguliers. Ajoutez l’oignon et le poulet, couvrez et faites cuire à feu moyen en retournant une fois. Comptez environ 6 à 8 minutes, jusqu’à ce que l’oignon soit translucide. Avant d’ajouter les œufs, vérifiez au thermomètre que le centre du morceau de poulet le plus épais atteint au moins 74 °C (165 °F).",
         "first_egg": "Battez légèrement les œufs et versez-en environ les trois quarts sur le poulet. Couvrez et cuisez brièvement. Versez la première partie en spirale, couvrez et laissez prendre sans remuer.",
-        "finish_egg": "Ajoutez le reste d’œuf, coupez le feu et laissez reposer couvert quelques instants pour conserver une texture crémeuse. Après le reste d’œuf, utilisez la chaleur résiduelle pour un résultat très tendre ou un bref feu doux jusqu’au degré souhaité.",
+        "finish_egg": "Ajoutez le reste d’œuf. Avec des œufs ordinaires, poursuivez à feu doux jusqu’à ce que l’œuf soit bien pris et atteigne au moins 71,1 °C (160 °F) au point le plus froid, vérifié au thermomètre. Le minuteur de 30 secondes est un rappel, pas une preuve de cuisson. Pour conserver le résultat crémeux traditionnel, utilisez uniquement des œufs pasteurisés adaptés à une consommation sans cuisson et suivez les indications de l’emballage.",
         "assemble": "Répartissez poulet, œuf et jus de cuisson sur le riz chaud et terminez avec mitsuba ou ciboulette. Faites glisser aussitôt sur le riz avec le jus restant; attendre dessèche l’œuf."
       }
     },
@@ -972,7 +972,7 @@
           "note": null
         },
         "eggs": {
-          "name": "Œufs très frais, facultatifs",
+          "name": "Œufs pasteurisés adaptés à une consommation sans cuisson (facultatifs pour la sauce)",
           "note": null
         },
         "soy_sauce": {
@@ -1002,7 +1002,7 @@
         "sear_beef": "Chauffez une cocotte basse et large à feu moyen-vif avec un film d’huile ou de graisse de bœuf. Saisissez une partie de la viande 20–30 secondes par face, juste jusqu’au changement de couleur.",
         "arrange_pot": "Repoussez le bœuf sur le côté et rangez tofu, champignons, chou, ciboules et shirataki en zones distinctes afin que la chaleur circule régulièrement.",
         "simmer": "Versez la warishita jusqu’à mi-hauteur environ. Couvrez partiellement et laissez frémir 8–10 minutes à feu moyen-doux; ajoutez le reste du bœuf vers la fin et cuisez-le juste à point.",
-        "serve": "Servez directement dans la cocotte. Si vous utilisez l’œuf cru traditionnel, choisissez des œufs pasteurisés ou très frais et respectez les consignes locales de sécurité alimentaire."
+        "serve": "Servez directement dans la cocotte encore frémissante. Pour la sauce traditionnelle sans cuisson, utilisez uniquement des œufs pasteurisés adaptés à cet usage et suivez les indications de l’emballage. À défaut, servez le sukiyaki sans œuf."
       }
     },
     "recipe_000022": {
@@ -1838,8 +1838,8 @@
         "make_tare": "Faites réduire soja, mirin, saké, sucre et ail 10–12 minutes jusqu’à texture brillante. Réservez une portion propre avant tout contact avec le poulet cru.",
         "prep_skewers": "Trempez les brochettes en bois 20 minutes. Coupez poulet et ciboule en morceaux réguliers d’environ 2,5 cm.",
         "assemble": "Alternez poulet et ciboule sans trop serrer.",
-        "grill_first": "Grillez à feu moyen-vif 4–5 minutes par face jusqu’à coloration et cuisson sûre.",
-        "glaze_finish": "Quand le poulet est presque cuit, badigeonnez de tare propre et caramélisez 30–60 secondes par face; badigeonnez encore hors feu."
+        "grill_first": "Faites griller les brochettes à feu moyen-vif environ 4 à 5 minutes par face. Avant de les laquer, vérifiez au thermomètre de cuisine que le morceau de poulet le plus épais atteint au moins 74 °C à cœur. Prolongez la cuisson si nécessaire : la coloration et le temps ne suffisent pas.",
+        "glaze_finish": "Une fois le poulet à 74 °C à cœur, badigeonnez-le de tare réservé avec un pinceau propre qui n’a pas touché le poulet cru. Faites caraméliser environ 30 à 60 secondes par face, puis badigeonnez à nouveau hors du feu avec du tare propre et servez aussitôt."
       }
     },
     "recipe_000037": {
@@ -2429,7 +2429,7 @@
         "mix_eggs": "Mélangez doucement les œufs sans air. Environ 100 ml d’œuf pour 250 ml de dashi.",
         "strain_fill": "Mélangez, filtrez, répartissez les garnitures et versez la crème en éliminant les bulles.",
         "steam": "Couvrez, vapeur forte 2 minutes puis très douce 10–12 minutes.",
-        "check_finish": "La crème doit être lisse, prise et légèrement tremblante; un pic doit faire sortir du bouillon clair."
+        "check_finish": "La crème doit être lisse, prise et légèrement tremblante au centre. Un pic fin doit laisser remonter du bouillon clair, pas de l’œuf liquide : c’est un repère de texture, pas de sécurité. Avant de servir, vérifiez au thermomètre que le morceau de poulet le plus épais et le centre de la crème atteignent chacun au moins 74 °C. Sinon, poursuivez la cuisson à la vapeur douce et contrôlez à nouveau."
       }
     },
     "recipe_000049": {
@@ -2557,11 +2557,11 @@
         },
         "maiale_chashu": {
           "name": "porc chashu",
-          "note": null
+          "note": "Les temps indiqués supposent que le chashu est déjà braisé."
         },
         "uovo_marinate": {
           "name": "œufs marinés (ajitsuke tamago)",
-          "note": null
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "germogli_di_bambu": {
           "name": "pousses de bambou assaisonnées (menma)",
@@ -2598,7 +2598,7 @@
           "note": null
         },
         "lievito_di_birra_secco": {
-          "name": "levure de bière sèche",
+          "name": "levure de boulanger sèche",
           "note": null
         },
         "zucchero": {
@@ -2685,7 +2685,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia": {
           "name": "Sauce de soja",
@@ -2705,7 +2705,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "Dans une casserole, ajoutez le bouillon dashi, la sauce soja, la mirin et le sucre.",
+        "step_1": "Dans une casserole, mélangez le dashi, la sauce soja, le mirin et le sucre.",
         "step_2": "Portez à léger frémissement pendant 2 minutes pour dissoudre le sucre et laisser une partie de l'alcool du mirin s'évaporer.",
         "step_3": "Coupez le feu et réservez la sauce.",
         "step_4": "Pratiquez 3 à 4 petites incisions diagonales sous chaque crevette et redressez-la délicatement pour limiter sa courbure pendant la friture.",
@@ -2718,7 +2718,7 @@
     },
     "recipe_000054": {
       "title": "Hambagu — steak haché japonais, sauce demi-glace",
-      "description": "Les Hambagu sont des boulettes ovales de viande hachée mélangée, d'oignon et de panko adouci dans le lait. Après la rosaille, elles sont finies dans une poêle avec couvercle, tandis que les jus de cuisson deviennent la base d'une sauce savoureuse à verser sur les portions. La sauce se construit dans la même poêle que celle utilisée pour la viande, récupérant le fond de rosaille et le laissant épaissir brièvement.",
+      "description": "Les hambagu sont des galettes ovales de viande hachée, d’oignon et de panko ramolli dans du lait. Faites-les dorer à la poêle et terminez la cuisson à couvert. Préparez la sauce dans la même poêle, avec les sucs de cuisson, puis laissez-la épaissir brièvement avant de napper les galettes.",
       "animeContext": "Cette recette s'inspire librement de Spy x Family, Food Wars!. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredientTexts": {
         "carne_macinata_mista": {
@@ -2746,7 +2746,7 @@
           "note": null
         },
         "noce_moscata_q_b": {
-          "name": "noyer muscade",
+          "name": "noix de muscade",
           "note": null
         },
         "ketchup": {
@@ -2772,7 +2772,7 @@
       },
       "stepTexts": {
         "step_1": "Dans une poêle, l'oignon haché avec un fil d'huile jusqu'à ce qu'il soit doré et doux, laissez-la refroidir complètement.",
-        "step_2": "Dans un grand bol, ajoutez la viande hachée, l'oignon refroidi, le panko adouci dans le lait, l'œuf, le sel, le poivre et une bouillie de noix de muscade.",
+        "step_2": "Dans un grand bol, mélangez la viande hachée, l’oignon refroidi, le panko ramolli dans le lait, l’œuf, le sel, le poivre et un peu de noix de muscade.",
         "step_3": "Pétrir fermement à la main pendant 3-4 minutes jusqu'à ce que le composé soit compact et légèrement collant.",
         "step_4": "Diviser la pâte en deux grosses boulettes ovales.",
         "step_5": "Passe la pâte d'une main à l'autre pour éliminer les bulles d'air internes.",
@@ -2797,7 +2797,7 @@
         },
         "brodo_dashi_intenso": {
           "name": "bouillon dashi intense",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "pasta_di_miso_rosso_o_misto": {
           "name": "pâte de miso rouge ou mélangée (Aka Miso)",
@@ -2833,7 +2833,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "Dans une casserole, en terre cuite (Donabe) ou dans une casserole au fond épaisse, ajoutez le bouillon dashi et le mirin.",
+        "step_1": "Versez le dashi et le mirin dans un donabe (marmite en terre cuite) ou une casserole à fond épais.",
         "step_2": "Portez le bouillon à léger frémissement.",
         "step_3": "Prenez une louche de bouillon chaud, détachez la pâte de miso à l'intérieur avec un smoothie ou des baguettes, puis ajoutez le tout dans la casserole en mélangeant bien.",
         "step_4": "Ajoutez les morceaux de poulet, les shiitakés et les dés de tofu au bouillon.",
@@ -3136,7 +3136,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "oeufs marinés Ajitsuke Tamago",
-          "note": null
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "mais_dolce": {
           "name": "Maïs doux",
@@ -3199,8 +3199,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "pasta_di_sesamo_nero": {
           "name": "pâte de sésame noir (Kuro Neri Goma)",
@@ -3330,7 +3330,7 @@
           "note": null
         },
         "noce_moscata": {
-          "name": "noyer muscade",
+          "name": "noix de muscade",
           "note": null
         },
         "sale_e_pepe_1_sale": {
@@ -3374,8 +3374,8 @@
         "step_5": "La viande passe d'une main à l'autre en la tapant doucement pour éliminer les bulles d'air internes qui casseraient la côtelette pendant la cuisson.",
         "step_6": "Il passe chaque côtelette d'abord dans la farine, puis dans l'œuf claqué et enfin il recouvre généreusement de Panko en poussant légèrement avec les doigts pour faire bien adhérer les miettes.",
         "step_7": "Chauffage abondant d'huile pour frire à 170°C.",
-        "step_8": "Frottez les Menchi Katsu pendant 5-6 minutes par côté à feu moyen-bas jusqu'à ce que la croûte soit foncée et dorée et l'intérieur bien cuit et juteux.",
-        "step_9": "Scola sur papier absorbant et porte à table chaude accompagnée de chou capuche fraîche et de sauce Tonkatsu."
+        "step_8": "Faites frire les menchi katsu de 5 à 6 minutes par face à feu moyen-doux, jusqu’à ce que la panure soit bien dorée et la viande cuite à cœur et encore juteuse.",
+        "step_9": "Égouttez les menchi katsu sur du papier absorbant et servez-les chauds avec du chou frais et de la sauce tonkatsu."
       }
     },
     "recipe_000065": {
@@ -3519,7 +3519,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "bouillon dashi froid",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "farina": {
           "name": "farine",
@@ -3974,7 +3974,7 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
+          "name": "bouillon dashi",
           "note": null
         },
         "curry_giapponese": {
@@ -4024,8 +4024,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia": {
           "name": "Sauce de soja",
@@ -4283,7 +4283,7 @@
         "step_3": "Il pulvérise généreusement de gros sel et laisse reposer 10 minutes.",
         "step_4": "Sèche l'humidité libérée par le sel avec du papier absorbant.",
         "step_5": "Faites cuire les poissons sur une grille brûlante ou sur la plaque du four à 220°C pendant environ 6 à 7 minutes par côté.",
-        "step_6": "Aussi longtemps que la peau devient dorée, croustillante et que de légères brûlures se forment.",
+        "step_6": "Poursuivez la cuisson jusqu’à ce que la peau soit dorée et croustillante, avec quelques marques légèrement grillées.",
         "step_7": "Installez les poissons entiers sur des plats rectangulaires allongés.",
         "step_8": "Sers avec une généreuse portion de daikon frais râpé, légèrement arrosé de sauce soja, et un quartier de citron."
       }
@@ -4411,11 +4411,11 @@
         },
         "fettine_di_carne_chashu_di_maiale": {
           "name": "tranches de chashu de porc",
-          "note": null
+          "note": "Les temps indiqués supposent que le chashu est déjà braisé."
         },
         "uovo_ajitsuke_tamago": {
           "name": "oeufs marinés Ajitsuke Tamago",
-          "note": null
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "brodo_di_maiale_pollo_concentrato": {
           "name": "bouillon de porc/poulet concentré",
@@ -4785,12 +4785,12 @@
           "note": null
         },
         "fettine_di_chashu": {
-          "name": "Coquilles de Chashu (cochons de porc)",
-          "note": null
+          "name": "tranches de chashu (poitrine de porc)",
+          "note": "Les temps indiqués supposent que le chashu est déjà braisé."
         },
         "uovo_marinato_ajitsuke_tamago_a_meta": {
-          "name": "œuf mariné Ajitsuke Tamago à moitié",
-          "note": null
+          "name": "œuf mariné (ajitsuke tamago) coupé en deux",
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "naruto": {
           "name": "naruto (pâte de poisson en spirale)",
@@ -4807,7 +4807,7 @@
       },
       "stepTexts": {
         "step_1": "Prépare le tare : chauffe doucement la sauce soja, le mirin, le gingembre et l’ail dans une petite casserole pendant 3 minutes, puis filtre.",
-        "step_2": "Réchauffez le bouillon de poulet ou de dashi jusqu'à ce qu'il soit léger et tenez-le prêt sans le faire trop réduire.",
+        "step_2": "Portez le bouillon de poulet ou le dashi à léger frémissement et gardez-le au chaud sans le laisser trop réduire.",
         "step_3": "Préparez les garnitures avant les nouilles : tranchez le chashu, coupez l’œuf ajitama en deux, émincez la cébette et répartissez le narutomaki et le nori.",
         "step_4": "Verse le tare au fond de deux bols à ramen préchauffés, ajoute le bouillon brûlant et mélange pour répartir l’assaisonnement.",
         "step_5": "Faites cuire les nouilles fraîches dans beaucoup d'eau bouillante pendant environ 2 minutes ou pendant le temps indiqué par le fabricant; faites-les cuire avec soin sans les rincer.",
@@ -4907,7 +4907,7 @@
       },
       "stepTexts": {
         "step_1": "Il lave les germes de soja dans l'eau froide, les égouttez très bien et sèchez-les: ils doivent entrer dans une poêle presque sèche pour rester croustillants.",
-        "step_2": "Coupez la poitrine de porc, la carotte et la cébette en fines lamelles. Préparez la sauce soja, le dashi, le poivre et l'huile de sésame à côté du wok.",
+        "step_2": "Coupez la poitrine de porc, la carotte et la cébette en fines lamelles. Préparez la sauce soja, le dashi en granulés, le poivre et l’huile de sésame à côté du wok.",
         "step_3": "Chauffez le wok à feu haut et roulez le bacon sans autre graisse jusqu'à ce qu'il libère une partie de sa graisse et prend de la couleur.",
         "step_4": "Ajoutez la carotte et sautez-la pendant environ 1 minute, en maintenant le feu haut.",
         "step_5": "Combinez des bourgeons et des cébettes et sautez vigoureusement pendant environ 2 minutes: les bourgeons doivent s'adoucir à peine mais conserver mordent.",
@@ -4942,7 +4942,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia": {
           "name": "Sauce de soja",
@@ -5273,7 +5273,7 @@
         },
         "brodo_dashi": {
           "name": "bouillon dashi",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "fettine_sottili_di_maiale_o_manzo": {
           "name": "Coquillages fins de porc ou de bœuf",
@@ -5353,7 +5353,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "bouillon dashi froid",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "mirin": {
           "name": "mirin",
@@ -5377,7 +5377,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "Dans un bol, claquez doucement les œufs avec le dashi, la mirin, la sauce soja et le sel sans les monter.",
+        "step_1": "Dans un bol, battez délicatement les œufs avec le dashi, le mirin, la sauce soja et le sel, sans les faire mousser.",
         "step_2": "Filtrer le composé avec une passoire pour le rendre parfaitement homogène.",
         "step_3": "Ajoutez une poêle rectangulaire (makiyakinabe) avec du papier absorbant imbibé d'huile à feu moyen à bas.",
         "step_4": "Ajoutez une fine couche d'oeuf, faites-le rapatrier légèrement et roulez-le vers vous.",
@@ -5522,7 +5522,7 @@
     },
     "recipe_000106": {
       "title": "Yaki-imo — patates douces rôties à la japonaise",
-      "description": "Le Yaki-Imo est obtenu en faisant cuire lentement les patates douces japonaises avec la peau. La cuisson prolongée concentre la douceur et laisse la pulpe douce, à consommer chaude sans avoir besoin de farce. Le cartoon conserve la vapeur pendant le repos, complétant la douceur de la patate douce avant de l'ouvrir et de la diviser.",
+      "description": "Les yaki-imo sont des patates douces japonaises cuites lentement au four avec leur peau. La cuisson concentre leur douceur et donne une chair tendre, à servir chaude, sans garniture. Comptez environ 60 à 75 minutes au four, puis 5 à 10 minutes de repos dans les papillotes fermées (voir la préparation).",
       "animeContext": "Cette recette s'inspire librement de My Neighbor Totoro, Yuru Camp△. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredientTexts": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
@@ -5534,7 +5534,7 @@
         "step_1": "Choisissez des tailles similaires, lavez-les avec soin sans les peler et sèchez-les bien.",
         "step_2": "Elle percute la peau à certains endroits avec une tige pour favoriser une cuisson uniforme.",
         "step_3": "Pour une pulpe plus crémeuse, enveloppez chaque pomme de terre dans du papier de cuisine humide puis en aluminium; pour une peau plus sèche, utilisez seulement de l'aluminium.",
-        "step_4": "Faites cuire au four statique à 180-190°C pendant environ 60-75 minutes, en tournant les porte-papiers à mi-cuisine.",
+        "step_4": "Enfournez à 180–190 °C en chaleur statique pour environ 60 à 75 minutes, en retournant les papillotes à mi-cuisson.",
         "step_5": "Vérifiez en enfonçant une tige au point le plus souvent: elle doit entrer sans résistance et la pulpe doit être souple jusqu'au centre.",
         "step_6": "Laissez reposer enfermé dans le papier pendant 5-10 minutes, de sorte que la vapeur complète la cuisson.",
         "step_7": "Ouvrir, diviser en deux et servir au chaud; le sel est facultatif et ne doit être ajouté qu'au service."
@@ -5574,7 +5574,7 @@
     },
     "recipe_000108": {
       "title": "Tonkotsu ramen — ramen au bouillon riche d’os de porc",
-      "description": "Le tonkotsu ramen se caractérise par un bouillon d'os de porc longuement mijoté jusqu'à obtenir une texture dense et laiteuse. Les nouilles sont cuites à part et servies aussitôt dans les bols chauds. Versez d'abord le tare, puis le bouillon très chaud; ajoutez les nouilles, le chashu, l'ajitama, les germes, le nori et quelques gouttes de mayu.",
+      "description": "Le ramen tonkotsu se prépare avec un bouillon d’os de porc dense et laiteux. Pour un bouillon maison, comptez au moins 5 à 6 heures à ébullition avant le dressage. Cuisez les nouilles à part et préparez à l’avance le chashu et l’ajitama s’ils ne sont pas prêts. Mettez le tare dans les bols et ajoutez le bouillon chaud, les nouilles et les garnitures.",
       "animeContext": "Cette recette s'inspire librement de Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredientTexts": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {
@@ -5630,7 +5630,7 @@
         "step_1": "Rincer les os de porc et les laisser dans l'eau froide pendant 15-30 minutes, en changeant l'eau plusieurs fois pour éliminer le sang et les impuretés.",
         "step_2": "Débolitez les os 10 minutes, écoliez-les et rincez-les soigneusement; nettoyez également la casserole avant de commencer le bouillon proprement dit.",
         "step_3": "Couvrez les os avec de l'eau fraîche, ajoutez de l'ail et du gingembre et éblouissez vigoureusement; moussez les caillots foncés au début.",
-        "step_4": "Gardez une bulle ferme pendant au moins 5-6 heures, en bloquant avec de l'eau bouillante quand elle est nécessaire: graisse et collagène doivent s'émulsionr jusqu'à rendre le bouillon opaque et corsé.",
+        "step_4": "Maintenez une forte ébullition pendant au moins 5 à 6 heures en rajoutant de l’eau bouillante au besoin. La graisse et le collagène doivent s’émulsionner jusqu’à ce que le bouillon soit opaque et corsé.",
         "step_5": "Filtrez le bouillon, remettez-le à chauffer et ajustez sa concentration. Préparez séparément le tare, le chashu, les œufs, les pousses, la cébette émincée, le nori et le mayu (huile à l'ail noir).",
         "step_6": "Porte une casserole d’eau séparée à ébullition et fais cuire les nouilles fraîches pendant le temps indiqué, généralement 1 à 2 minutes. Égoutte-les soigneusement.",
         "step_7": "Dépose le tare au fond des bols préchauffés, verse le bouillon tonkotsu brûlant et mélange.",
@@ -5748,7 +5748,7 @@
         },
         "acqua_o_dashi": {
           "name": "Eau ou dashi",
-          "note": null
+          "note": "Si vous utilisez du dashi, son temps de préparation n’est pas inclus."
         }
       },
       "stepTexts": {
@@ -5763,15 +5763,15 @@
     },
     "recipe_000112": {
       "title": "Chashu don — bol de riz au porc braisé et à l’œuf",
-      "description": "Le Chashu Don met sur le riz japonais chaud tranches de porc chashu braisé et chauffé dans son propre fond. Une partie de la sauce de cuisson est versée sur la viande; œuf et garnitures complètent le plat à servir immédiatement. Le chashu est servi sur le riz encore chaud avec l'ajitama et l'oignon, en évitant que la graisse du brasé ne refroidisse.",
+      "description": "Le chashu don associe du riz japonais bien chaud à des tranches de porc braisé réchauffées dans leur jus. Nappez la viande d’un peu de jus de cuisson et garnissez le bol d’un œuf mariné ajitama et de cébette émincée. Servez aussitôt, avant que la graisse du porc ne fige.",
       "animeContext": "Cette recette s'inspire librement de Naruto, Food Wars!. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredientTexts": {
         "chashu_chashu_brasato_1": {
-          "name": "chashu brasé",
-          "note": null
+          "name": "chashu de porc braisé",
+          "note": "Les temps indiqués supposent que le chashu est déjà braisé."
         },
         "chashu_salsa_di_brasatura_del_chashu_2": {
-          "name": "Sauce de brassage du chashu",
+          "name": "jus de braisage du chashu",
           "note": null
         },
         "ciotola_riso_giapponese_cotto_e_ben_caldo_3": {
@@ -5780,7 +5780,7 @@
         },
         "ciotola_ajitama_4": {
           "name": "ajitama",
-          "note": null
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "finitura_cipollotto_fresco_affettato_5": {
           "name": "cébette fraîche émincée",
@@ -5792,13 +5792,13 @@
         }
       },
       "stepTexts": {
-        "step_1": "Réchauffez le chashu dans la poêle avec une cuillère à soupe de sa sauce de brassage jusqu'à ce que la graisse revienne douce et que les bords commencent à caraméliser.",
-        "step_2": "Si vous utilisez des tranches au lieu de cubes, dorale rapidement des deux côtés ou passez-les avec le cannelle pour obtenir une surface plus aromatique.",
-        "step_3": "Distribuez le riz très chaud dans les bols et assaisonnez-le avec une partie de la sauce de brassage.",
-        "step_4": "Disposez le chashu sur le riz sans le taper, de sorte que chaque bouchée reçoive de la viande et de la sauce.",
+        "step_1": "Réchauffez le chashu à la poêle avec une cuillère à soupe de son jus de braisage, jusqu’à ce que la graisse ramollisse et que les bords commencent à caraméliser.",
+        "step_2": "Si vous utilisez des tranches plutôt que des dés, faites-les dorer rapidement sur les deux faces ou passez-les au chalumeau de cuisine pour leur donner un arôme grillé.",
+        "step_3": "Répartissez le riz bien chaud dans les bols et arrosez-le d’un peu de jus de braisage.",
+        "step_4": "Répartissez le chashu sur le riz sans l’entasser, pour que chaque bouchée contienne de la viande et de la sauce.",
         "step_5": "Coupez l'ajitama en deux et ajoutez-le au bol.",
-        "step_6": "Complétez avec la cébette coupé et, le cas échéant, une petite quantité de mayonnaise Kewpie.",
-        "step_7": "Servez-vous immédiatement avant que la graisse du chashu ne refroidisse et ne se représente."
+        "step_6": "Garnissez de cébette émincée et, si vous le souhaitez, d’un peu de mayonnaise Kewpie.",
+        "step_7": "Servez aussitôt, avant que la graisse du chashu ne refroidisse et ne fige."
       }
     },
     "recipe_000113": {
@@ -6050,9 +6050,9 @@
       "stepTexts": {
         "step_1": "Coupe les hauts de cuisse de poulet en morceaux réguliers et assaisonne-les avec la sauce soja, le saké, le gingembre et l’ail. Laisse mariner au moins 20 minutes.",
         "step_2": "Porte doucement à frémissement la sauce soja, le vinaigre de riz, le mirin et le sucre pour préparer la sauce nanban, puis laisse tiédir.",
-        "step_3": "Préparez la tartare en mélangeant œuf dur haché, oignon et cornichon bien écolés, mayonnaise japonaise, peu de vinaigre, sel et poivre; gardez-la au réfrigérateur.",
+        "step_3": "Préparez la sauce tartare avec de l’œuf dur haché, de l’oignon et du cornichon bien égouttés, de la mayonnaise japonaise, un peu de vinaigre, du sel et du poivre. Gardez-la au réfrigérateur.",
         "step_4": "Essuyez le poulet de la marinade, passez-le dans l'amidon de pommes de terre ou de maïs et secouez l'excès.",
-        "step_5": "Fritez à 170-175°C en petits lots jusqu'à ce que les bouchées soient dorées et que le poulet soit complètement cuit; égouttez sur le grill. Vérifiez les morceaux de poulet avec un thermomètre alimentaire : ils doivent atteindre au moins 74 °C à cœur. La couleur dorée et le temps de friture ne suffisent pas à garantir la cuisson.",
+        "step_5": "Faites frire en petites quantités à 170–175 °C jusqu’à ce que le poulet soit doré et cuit à cœur, puis laissez-le égoutter sur une grille. Vérifiez au thermomètre alimentaire qu’il atteint au moins 74 °C à cœur. La couleur et le temps de friture ne suffisent pas à garantir la cuisson.",
         "step_6": "Plongez le karaage encore chaud dans la sauce namban pendant quelques secondes, puis absorbez l'assaisonnement sans perdre complètement le croquant.",
         "step_7": "Distribuez du riz chaud et du chou julienne dans les bols, ajoutez le poulet namban et complètez avec la sauce tartare froide.",
         "step_8": "Servez immédiatement, en maintenant le contraste entre riz chaud, poulet croustillant et tartare fraîche."
@@ -6104,11 +6104,11 @@
     },
     "recipe_000119": {
       "title": "Kenchinjiru — soupe bouddhique végétarienne au tofu et aux légumes-racines",
-      "description": "Le Kenchinjiru est une soupe végétale de racines japonaises, de champignons et de tofus déchiqueté. Les ingrédients sont d'abord savourés dans la casserole et ensuite fait bouillir dans le bouillon, qui se complète avec de la sauce de soja et du saké. Le kombu dashi accompagne racines et tofu sans katsuobushi, pour maintenir végétarienne cette version de la soupe.",
+      "description": "Le kenchinjiru est une soupe japonaise de légumes-racines, de champignons et de tofu émietté. Faites revenir les ingrédients avant de les laisser mijoter dans le bouillon, puis assaisonnez de sauce soja et de saké. Pour garder cette version végétarienne, utilisez du dashi de kombu sans katsuobushi.",
       "animeContext": "Cette recette s'inspire librement de Demon Slayer, Emiya-san Chi no Kyou no Gohan. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredientTexts": {
         "tofu_fermo_sbriciolato": {
-          "name": "tofu à l'arrêt ébrouillé",
+          "name": "tofu ferme émietté",
           "note": null
         },
         "daikon": {
@@ -6132,8 +6132,8 @@
           "note": null
         },
         "kombu_dashi": {
-          "name": "kombu dashi (boue d'algue)",
-          "note": null
+          "name": "dashi de kombu (bouillon d’algue kombu)",
+          "note": "La préparation du dashi de kombu n’est pas incluse dans le temps indiqué. Pour la version végétarienne, utilisez un dashi sans poisson."
         },
         "salsa_di_soia_e_1_di_sake_1_salsa_di_soia": {
           "name": "Sauce de soja",
@@ -6145,12 +6145,12 @@
         }
       },
       "stepTexts": {
-        "step_1": "Découpe le tofu et écrase-le grossièrement; coupe daikon, carotte, gobo et shiitake en petits morceaux et uniformes.",
+        "step_1": "Égouttez le tofu et émiettez-le grossièrement. Coupez le daikon, la carotte, le gobo et les shiitakés en petits morceaux de taille égale.",
         "step_2": "Si vous utilisez du gobo frais, mettez-le brièvement dans l'eau après la coupe et puis égouttez-le bien.",
-        "step_3": "Chauffez l'huile de sésame en casserole et roulez d'abord les racines et les champignons pendant 3-4 minutes.",
+        "step_3": "Faites chauffer l’huile de sésame dans une casserole et faites d’abord revenir les légumes-racines et les champignons pendant 3 à 4 minutes.",
         "step_4": "Ajouter le tofu et mélanger doucement pour le revêtir d'huile sans le réduire en crème.",
-        "step_5": "Versez le kombu dashi, apportez à la légère bulle et retirez la mousse qui affleure.",
-        "step_6": "Faites cuire à faible feu pendant environ 15 minutes, jusqu'à ce que les racines soient tenues mais pas défaites.",
+        "step_5": "Versez le dashi de kombu, portez à léger frémissement et écumez la surface.",
+        "step_6": "Laissez mijoter à feu doux environ 15 minutes, jusqu’à ce que les légumes-racines soient tendres sans se défaire.",
         "step_7": "Assaisonnez avec du saké et de la sauce soja, goûtez et servez chaud; évitez le katsuobushi si vous voulez maintenir la préparation strictement végétarienne."
       }
     },
@@ -6291,7 +6291,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "bouillon dashi assaisonné de sauce soja",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",
@@ -6322,7 +6322,7 @@
       "animeContext": "Cette recette s'inspire librement de Food Wars!, Golden Kamuy. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredientTexts": {
         "polpa_di_ricci_di_mare": {
-          "name": "pulpe de bouclés de mer (Unis) très fraîche",
+          "name": "gonades d’oursin frais (uni)",
           "note": null
         },
         "riso_sushi_tiepido": {
@@ -6343,12 +6343,12 @@
         }
       },
       "stepTexts": {
-        "step_1": "Utilisez un liquide très frais et maintenez-le réfrigéré jusqu'à l'assemblage; éliminez délicatement l'excès de liquide éventuel sans écraser les gonades.",
+        "step_1": "Utilisez de l’uni (gonades d’oursin) bien frais et gardez-le au réfrigérateur jusqu’au dressage. Retirez délicatement l’excès de liquide sans écraser les gonades.",
         "step_2": "Préparez le riz japonais, assaisonnez-le comme indiqué si vous utilisez du riz sushi et laissez-le tiède couvert: il doit être tiède, pas bouillant.",
         "step_3": "Vérifiez que l'uni est explicitement adapté à une consommation crue et qu'il a été conservé selon les indications du fournisseur. Ne le goûtez pas pour évaluer sa sécurité: l'odeur et la saveur ne suffisent pas.",
         "step_4": "Distribuez le riz dans les bols sans le compresser et ajoutez de fines bandes de nori.",
-        "step_5": "Disposez les langues d'une seule couche en les manipulant le moins possible pour les garder intactes.",
-        "step_6": "Ajouter une petite quantité de wasabi sur le côté, pas directement sur tout le hérisson.",
+        "step_5": "Disposez les lobes d’uni en une seule couche, en les manipulant le moins possible pour les garder intacts.",
+        "step_6": "Ajoutez un peu de wasabi à côté, plutôt que d’en recouvrir l’uni.",
         "step_7": "Servez la sauce de soja séparément ou versez très peu de fil seulement au moment de manger, de sorte que la saveur délicate de l'un reste protagoniste."
       }
     },
@@ -6429,7 +6429,7 @@
         "step_3": "Préparez une pâte fluide avec de la farine, de l'œuf et de l'eau froide, sans en faire trop.",
         "step_4": "Il passe chaque brochette dans la pâte, puis dans le panko, en appuyant juste pour créer une couche uniforme.",
         "step_5": "Apporte de l'huile à 170-175°C et frire quelques brochettes à la fois, en réglant les temps en fonction de l'ingrédient.",
-        "step_6": "Essayez sur le grill et laissez reposer une minute; vérifiez que la viande et les crevettes sont cuites au centre.",
+        "step_6": "Égouttez les brochettes sur une grille et laissez-les reposer une minute. Vérifiez que la viande et les crevettes sont cuites à cœur.",
         "step_7": "Servir chaud avec la sauce kushikatsu ou tonkatsu à part, en évitant de laisser les brochettes immergées dans la sauce."
       }
     },
@@ -6540,8 +6540,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia": {
           "name": "Sauce de soja",
@@ -6591,8 +6591,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia_chiara": {
           "name": "Sauce de soja claire (Usukuchi)",
@@ -6741,7 +6741,7 @@
         },
         "uovo_marinato_1_uovo_marinato_ajitsuke_tamago": {
           "name": "œuf mariné (Ajitsuke Tamago)",
-          "note": null
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "uovo_marinato_2_cipollotto_per_servire": {
           "name": "cébette pour servir",
@@ -6750,12 +6750,12 @@
       },
       "stepTexts": {
         "step_1": "Enroule la surpoussière de poulet avec la peau à l'extérieur et attache-la étroitement avec du spaghetti de cuisine.",
-        "step_2": "Mets dans une casserole, roule le rouleau de poulet de tous les côtés.",
+        "step_2": "Faites dorer le roulé de poulet sur toutes ses faces dans une casserole.",
         "step_3": "Joignez de la sauce soja, du saké, de la mirin, du sucre, du gingembre et de l'ail.",
-        "step_4": "Couvrez et laissez cuire à faible feu pendant 15-20 minutes en tournant le poulet de temps en temps jusqu'à ce que la sauce épaisse et glaçage de la viande. Avant de trancher le poulet roulé, vérifiez au thermomètre que le centre a atteint au moins 74 °C ; prolongez la cuisson si nécessaire. Ficelez avec de la ficelle de cuisine.",
+        "step_4": "Couvrez et faites cuire à feu doux 15 à 20 minutes en retournant le poulet de temps en temps, jusqu’à ce que la sauce épaississe et nappe la viande. Avant de trancher le poulet roulé, vérifiez au thermomètre qu’il a atteint au moins 74 °C à cœur et prolongez la cuisson si nécessaire. Utilisez de la ficelle de cuisine, pas des spaghettis.",
         "step_5": "Laissez le poulet refroidir et tranchez-le avec des disques d'or.",
         "step_6": "Chauffez le bouillon de poulet et régulez-le avec 2 cuillères à soupe de glaçage de poulet.",
-        "step_7": "Faites cuire les nouilles pour ramen, écollez-les dans le bol, ajoutez le bouillon et garnissez avec les tranches de Tori Chashu, œuf mariné au milieu et cébettes."
+        "step_7": "Faites cuire les nouilles pour ramen, égouttez-les et mettez-les dans le bol. Versez le bouillon et garnissez de tranches de tori chashu, d’un œuf mariné coupé en deux et de cébette."
       }
     },
     "recipe_000134": {
@@ -6816,8 +6816,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia": {
           "name": "Sauce de soja",
@@ -6956,8 +6956,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "miso_rosso_o_misto": {
           "name": "miso rouge ou mélange de miso",
@@ -6976,10 +6976,10 @@
         "step_1": "Coupe la poitrine de porc, le daikon et la carotte en morceaux fins, puis taille le tofu en cubes.",
         "step_2": "Chauffez l'huile de sésame en casserole et roulez le porc jusqu'à ce qu'il change de couleur et libère une partie de la graisse.",
         "step_3": "Ajoutez daikon et carotte et sautez-les pendant environ 2 minutes pour les assaisonner au fond.",
-        "step_4": "Versez le dashi, portez à légère bulle et retirez l'éventuelle mousse.",
+        "step_4": "Versez le dashi, portez à léger frémissement et écumez si nécessaire.",
         "step_5": "Couvrez et faites cuire à feu moyen-bas pendant environ 10 minutes, jusqu'à ce que les racines deviennent tendres.",
         "step_6": "Ajoutez le tofu et réchauffez-le pendant 2-3 minutes sans mélanger vigoureusement.",
-        "step_7": "Éteignez le feu, détachez le miso dans une louche de bouillon et ajoutez-le à la soupe sans la faire bouillir.",
+        "step_7": "Coupez le feu. Délayez le miso dans une louche de bouillon et incorporez-le à la soupe sans la porter de nouveau à ébullition.",
         "step_8": "Complétez avec la cébette et servez très chaud."
       }
     },
@@ -6993,8 +6993,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "zucchero": {
           "name": "sucre",
@@ -7115,7 +7115,7 @@
         "step_3": "Chauffage bas en mélangeant avec le fouet jusqu'à ce que le composé soit uniforme et que le sucre soit dissous, sans parvenir à ébullition.",
         "step_4": "Enlevez le feu, pressez bien la gélatine et mettez-la jusqu'à ce qu'elle soit complètement dissoute.",
         "step_5": "Filtrer le composé à travers une passoire fine pour éliminer tout résidu et obtenir une texture plus lisse.",
-        "step_6": "Versez dans les verres, laissez tièder et emménagez au réfrigérateur pendant au moins 3 heures.",
+        "step_6": "Versez dans de petits verres, laissez tiédir et placez-les au réfrigérateur au moins 3 heures.",
         "step_7": "Garnissez avec peu de crème fouettée et de sésame noir grillé seulement au moment du service."
       }
     },
@@ -7394,7 +7394,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "oeufs marinés Ajitsuke Tamago",
-          "note": null
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "germogli_di_soia_e_cipollotto_fresco_1_germogli_di_soia": {
           "name": "pousses de soja",
@@ -7413,7 +7413,7 @@
         "step_5": "Chauffez le reste du bouillon de poulet et joignez la base au sésame noir, en mélangeant vigoureusement avec un fouet pour distribuer le sésame de manière uniforme.",
         "step_6": "Faites cuire les nouilles pour ramen dans de l'eau bouillante non salée pendant 2 minutes, puis égouttez soigneusement.",
         "step_7": "Ajoutez le bouillon noir et parfumé dans les bols, adagie les nouilles au centre.",
-        "step_8": "Disposez au-dessus de la viande de porc roulée, les œufs marinés divisés en deux, pousses de soja et abondant cébette."
+        "step_8": "Garnissez de porc doré, d’œufs marinés coupés en deux, de pousses de soja et d’une généreuse quantité de cébette."
       }
     },
     "recipe_000148": {
@@ -7539,7 +7539,7 @@
         },
         "brodo_dashi_concentrato": {
           "name": "bouillon dashi concentré",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia_scura": {
           "name": "Sauce de soja foncée",
@@ -7569,7 +7569,7 @@
         "step_4": "Laissez reposer la viande quelques minutes, puis coupez-la en tranches fines.",
         "step_5": "Dans la même poêle, en utilisant une partie de la graisse du canard, il grille les touchets de poireau jusqu'à ce qu'ils soient bien dorés et légèrement caramélisés.",
         "step_6": "Dans une casserole, ajoutez des dashi, de la sauce soja, de la mirin et du sucre.",
-        "step_7": "Apportez le bouillon à ébullition, ajoutez les poireaux grillés et les tranches de canard et laissez bouillir pendant 2 minutes. Pour une préparation domestique prudente, vérifiez avec un thermomètre que le magret de canard atteint au moins 74 °C à cœur avant de servir. Les durées sont indicatives ; le bref passage dans le bouillon ne remplace pas ce contrôle.",
+        "step_7": "Portez le bouillon à ébullition, ajoutez les poireaux grillés et le canard en tranches, puis laissez frémir 2 minutes. Vérifiez au thermomètre que le magret atteint au moins 74 °C à cœur avant de servir. La durée est indicative : un bref passage dans le bouillon ne remplace pas ce contrôle.",
         "step_8": "Faites cuire les nouilles soba dans l'eau bouillante pendant environ 4 minutes; égouttez-les, rincez-les sous l'eau froide pour éliminer l'amidon superficiel et réchauffez-les brièvement dans l'eau chaude avant le service.",
         "step_9": "Distribuez le soba dans les bols et couvrez-le avec le bouillon chaud, les tranches de canard et les poireaux.",
         "step_10": "Complétez avec de l'écorce de yuzu râpée et servez-vous tout de suite."
@@ -7577,7 +7577,7 @@
     },
     "recipe_000151": {
       "title": "Chashu bun — brioches vapeur farcies de porc braisé",
-      "description": "Les Chashu Bun sont des sandwichs moelleux de pâte levain, façonnés en coquille et cuits à la vapeur. Après la cuisson, ils sont ouverts et farcis avec des tranches de porc chashu glacé, concombre et oignon. Les sandwiches à vapeur se reposent avant la cuisson, puis sont ouverts et remplis de chashu glacé, concombre et oignon.",
+      "description": "Les chashu buns sont de petits pains moelleux en pâte levée, cuits à la vapeur. Pliez les disques de pâte en forme de coquille et laissez-les reposer avant la cuisson. Ouvrez les pains encore chauds et garnissez-les de tranches de porc chashu laqué, de concombre et de cébette.",
       "animeContext": "Cette recette s'inspire librement de Dragon Ball, Food Wars!. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredientTexts": {
         "farina_tipo_00": {
@@ -7585,7 +7585,7 @@
           "note": null
         },
         "lievito_di_birra_secco": {
-          "name": "levure de bière sèche",
+          "name": "levure de boulanger sèche",
           "note": null
         },
         "zucchero": {
@@ -7605,11 +7605,11 @@
           "note": null
         },
         "maiale_chashu": {
-          "name": "Cochon Chashu (panxon de porc brasé) remis en poêle",
-          "note": null
+          "name": "chashu (poitrine de porc braisée) réchauffé à la poêle",
+          "note": "Les temps indiqués supposent que le chashu est déjà braisé."
         },
         "salsa_della_brasatura_del_chashu_ridotta": {
-          "name": "Sauce de brassage du Chashu réduite",
+          "name": "jus de braisage du chashu réduit",
           "note": null
         },
         "cetriolo_a_fettine_sottili": {
@@ -7628,12 +7628,12 @@
       "stepTexts": {
         "step_1": "Dissoudre la levure et le sucre dans l'eau tiède.",
         "step_2": "Dans un bol, ajoutez de la farine, du sel, de l'huile et du liquide.",
-        "step_3": "Pétrissez pendant environ 10 minutes jusqu'à ce que vous obteniez un petit pain lisse et élastique.",
+        "step_3": "Pétrissez environ 10 minutes, jusqu’à obtenir une pâte lisse et élastique.",
         "step_4": "Laissez lever couvert pendant 1 heure jusqu'au doublement.",
-        "step_5": "Allongez la pâte à environ 1 cm d'épaisseur et tirez 4 disques ovales.",
-        "step_6": "Spennelle la surface avec peu d'huile et plie chaque disque en moitié, en forme de coquille, en insérant un morceau de papier four à l'intérieur pour éviter qu'il ne se solde.",
-        "step_7": "Laissez reposer les sandwichs pendant 15 minutes, puis faites cuire dans le panier à vapeur pendant environ 12 minutes à feu moyen.",
-        "step_8": "Ouvrez doucement les sandwichs chauds, éliminez le papier four intérieur.",
+        "step_5": "Abaissez la pâte sur environ 1 cm d’épaisseur et découpez 4 disques ovales.",
+        "step_6": "Badigeonnez la surface d’un peu d’huile et pliez chaque disque en deux pour former une coquille. Glissez un morceau de papier cuisson entre les deux faces pour éviter qu’elles ne collent.",
+        "step_7": "Laissez reposer les petits pains 15 minutes, puis faites-les cuire dans un panier vapeur à feu moyen pendant environ 12 minutes.",
+        "step_8": "Ouvrez délicatement les petits pains encore chauds et retirez le papier cuisson.",
         "step_9": "Garnissez les pains vapeur de tranches de chashu nappées de sauce, de rondelles de concombre frais, de cébette et d’un filet de mayonnaise."
       }
     },
@@ -7737,12 +7737,12 @@
         "step_3": "Faites réduire la sauce soja, le mirin, le saké et le sucre dans une petite casserole jusqu'à obtenir une sauce tare sirupeuse.",
         "step_4": "Faites griller les brochettes dans une poêle légèrement huilée à feu moyen pendant environ 3 à 4 minutes par face ; vérifiez la cuisson au lieu de vous fier au seul temps.",
         "step_5": "Badigeonnez les brochettes de tare en fin de cuisson, en les retournant souvent pour les glacer uniformément.",
-        "step_6": "Servez les brochettes laquées avec un jaune d'œuf pasteurisé adapté à la consommation sans cuisson, dans un bol séparé. Faites cuire les boulettes de poulet à au moins 74 °C à cœur, mesurés au thermomètre. Pour tremper les brochettes, utilisez uniquement du jaune d'œuf pasteurisé adapté à la consommation sans cuisson, jamais un jaune cru non pasteurisé."
+        "step_6": "Faites cuire les boulettes de poulet à au moins 74 °C à cœur, mesurés au thermomètre. Pour tremper les brochettes, utilisez uniquement du jaune d'œuf pasteurisé adapté à la consommation sans cuisson, jamais un jaune cru non pasteurisé. Servez les brochettes laquées avec un jaune d'œuf pasteurisé adapté à la consommation sans cuisson, dans un bol séparé."
       }
     },
     "recipe_000154": {
       "title": "Kenchin udon — soupe d’udon bouddhique au tofu et légumes-racines",
-      "description": "Le Kenchin Udon est une soupe d'oudon avec du tofu débridé et des racines comme daikon et carotte en bouillon de kombu. Les légumes sont cuits dans la base, tandis que les nouilles sont lissées séparément et unies dans les bols au service. Les udons sont lissés séparément et recouverts de soupe avec du tofu et des racines, complétée par de la ciboulette et des chichimi.",
+      "description": "Le kenchin udon associe des nouilles udon à du tofu émietté et à des légumes-racines, comme le daikon et la carotte, dans un bouillon de kombu. Les légumes cuisent dans le bouillon et les nouilles dans une autre casserole. Versez la soupe sur les udon et garnissez de ciboulette et de shichimi.",
       "animeContext": "Cette recette s'inspire librement de Demon Slayer, Yuru Camp△. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredientTexts": {
         "confezioni_di_udon_freschi_o_congelati": {
@@ -7750,7 +7750,7 @@
           "note": null
         },
         "tofu_fermo_sbriciolato_a_mano": {
-          "name": "tofu serré à la main",
+          "name": "tofu ferme émietté à la main",
           "note": null
         },
         "radice_di_daikon_a_fettine": {
@@ -7766,8 +7766,8 @@
           "note": null
         },
         "brodo_kombu_dashi": {
-          "name": "brodo Kombu dashi (végétarien)",
-          "note": null
+          "name": "dashi de kombu (bouillon végétarien)",
+          "note": "La préparation du dashi de kombu n’est pas incluse dans le temps indiqué. Pour la version végétarienne, utilisez un dashi sans poisson."
         },
         "salsa_di_soia": {
           "name": "Sauce de soja",
@@ -7791,14 +7791,14 @@
         }
       },
       "stepTexts": {
-        "step_1": "Découpe le tofu et déchire grossièrement; coupe daikon, carotte et shiitake en morceaux de taille similaire.",
-        "step_2": "Chauffez l'huile de sésame dans la casserole et roulez le tofu jusqu'à ce que certaines parties prennent la couleur.",
+        "step_1": "Égouttez le tofu et émiettez-le grossièrement. Coupez le daikon, la carotte et les shiitakés en morceaux de taille semblable.",
+        "step_2": "Faites chauffer l’huile de sésame dans une casserole et faites revenir le tofu jusqu’à ce qu’il soit doré par endroits.",
         "step_3": "Ajouter daikon, carotte et shiitake et sauter pendant environ 3 minutes.",
-        "step_4": "Versez le kombu dashi, apportez à la légère bulle et cuire couvert pendant environ 8-10 minutes, jusqu'à ce que les racines sont tendres.",
+        "step_4": "Versez le dashi de kombu, portez à léger frémissement et laissez cuire à couvert environ 8 à 10 minutes, jusqu’à ce que les légumes-racines soient tendres.",
         "step_5": "Assaisonne avec la sauce soja et le mirin ; goûte le bouillon avant d’ajouter davantage de sel.",
         "step_6": "Fais cuire les nouilles udon dans une casserole séparée pendant le temps indiqué, égoutte-les et répartis-les dans les bols.",
-        "step_7": "Versez sur la soupe avec du tofu et des légumes.",
-        "step_8": "Complétez avec ciboulette et chichimi togarashi et servez très chaud."
+        "step_7": "Versez la soupe au tofu et aux légumes sur les udon.",
+        "step_8": "Garnissez de ciboulette et de shichimi togarashi et servez bien chaud."
       }
     },
     "recipe_000155": {
@@ -7864,7 +7864,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "bouillon dashi léger",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "sake_giapponese": {
           "name": "saké japonais",

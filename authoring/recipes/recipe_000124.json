@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000124",
-  "contentVersion": 4,
+  "contentVersion": 5,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -118,12 +118,12 @@
         }
       },
       "steps": {
-        "step_1": "Use very fresh and keep it refrigerated until assembly; gently remove any excess liquid without crushing the gonads.",
+        "step_1": "Use very fresh uni (sea urchin roe) and keep it refrigerated until assembly. Gently drain excess liquid, taking care not to crush the roe.",
         "step_2": "Prepare the Japanese rice, season it as indicated if you use sushi rice and let it warm up covered: it must be warm, not boiling.",
         "step_3": "Check that the uni is expressly suitable for raw consumption and has been stored according to the supplier's instructions. Do not taste it to assess safety: neither smell nor flavour is sufficient evidence.",
         "step_4": "Distribute rice into bowls without compressing it and add thin strips of nori.",
-        "step_5": "Arrange the languages of one in one layer, handling them as little as possible to keep them intact.",
-        "step_6": "Add a small amount of wasabi to the side, not directly on the whole hedgehog.",
+        "step_5": "Arrange the sea urchin roe in a single layer, handling it as little as possible to keep it intact.",
+        "step_6": "Add a little wasabi on the side rather than spreading it over the sea urchin.",
         "step_7": "Serve the soy sauce separately or pour very little by thread only at the time of eating, so the delicate flavor of the uni remains the protagonist."
       }
     },
@@ -190,12 +190,12 @@
         }
       },
       "steps": {
-        "step_1": "Utiliza unos muy fresco y manténlo refrigerado hasta el montaje; elimina suavemente cualquier exceso de líquido sin aplastar las gónadas.",
+        "step_1": "Utiliza uni fresco (gónadas de erizo de mar) y mantenlo refrigerado hasta el montaje. Retira con cuidado el exceso de líquido, sin aplastar las gónadas.",
         "step_2": "Prepara el arroz japonés, sazonalo como se indica si usas arroz sushi y deja que repose tapado y se temple: debe ser tibio, no hirviendo.",
         "step_3": "Comprueba que el uni sea expresamente apto para comer crudo y que se haya conservado según las indicaciones del proveedor. No lo pruebes para evaluar su seguridad: el olor y el sabor no son pruebas suficientes.",
         "step_4": "Distribuye el arroz en los cuencos sin comprimirlo y añade tiras finas de nori.",
-        "step_5": "Dispone de las lenguas de uno en una sola capa, manipulándolas lo menos posible para mantenerlas intactas.",
-        "step_6": "Añadir una pequeña cantidad de wasabi al lado, no directamente en todo el erizo.",
+        "step_5": "Coloca las piezas de uni en una sola capa y manipúlalas lo menos posible para que se mantengan intactas.",
+        "step_6": "Sirve un poco de wasabi a un lado, sin extenderlo sobre todo el uni.",
         "step_7": "Servir la salsa de soja por separado o verter muy poco en el momento de comer, por lo que el sabor delicado de la salsa de soja sigue siendo protagonista."
       }
     },
@@ -205,7 +205,7 @@
       "animeContext": "Cette recette s'inspire librement de Food Wars!, Golden Kamuy. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "polpa_di_ricci_di_mare": {
-          "name": "pulpe de bouclés de mer (Unis) très fraîche",
+          "name": "gonades d’oursin frais (uni)",
           "note": null
         },
         "riso_sushi_tiepido": {
@@ -226,12 +226,12 @@
         }
       },
       "steps": {
-        "step_1": "Utilisez un liquide très frais et maintenez-le réfrigéré jusqu'à l'assemblage; éliminez délicatement l'excès de liquide éventuel sans écraser les gonades.",
+        "step_1": "Utilisez de l’uni (gonades d’oursin) bien frais et gardez-le au réfrigérateur jusqu’au dressage. Retirez délicatement l’excès de liquide sans écraser les gonades.",
         "step_2": "Préparez le riz japonais, assaisonnez-le comme indiqué si vous utilisez du riz sushi et laissez-le tiède couvert: il doit être tiède, pas bouillant.",
         "step_3": "Vérifiez que l'uni est explicitement adapté à une consommation crue et qu'il a été conservé selon les indications du fournisseur. Ne le goûtez pas pour évaluer sa sécurité: l'odeur et la saveur ne suffisent pas.",
         "step_4": "Distribuez le riz dans les bols sans le compresser et ajoutez de fines bandes de nori.",
-        "step_5": "Disposez les langues d'une seule couche en les manipulant le moins possible pour les garder intactes.",
-        "step_6": "Ajouter une petite quantité de wasabi sur le côté, pas directement sur tout le hérisson.",
+        "step_5": "Disposez les lobes d’uni en une seule couche, en les manipulant le moins possible pour les garder intacts.",
+        "step_6": "Ajoutez un peu de wasabi à côté, plutôt que d’en recouvrir l’uni.",
         "step_7": "Servez la sauce de soja séparément ou versez très peu de fil seulement au moment de manger, de sorte que la saveur délicate de l'un reste protagoniste."
       }
     },
@@ -262,12 +262,12 @@
         }
       },
       "steps": {
-        "step_1": "Verwenden Sie eine sehr frisch und gekühlt bis zur Montage; entfernen Sie vorsichtig jede überschüssige Flüssigkeit, ohne die Gonaden zu zerdrücken.",
+        "step_1": "Frischen Uni (Seeigelrogen) verwenden und bis zum Anrichten im Kühlschrank aufbewahren. Überschüssige Flüssigkeit vorsichtig entfernen, ohne den Rogen zu zerdrücken.",
         "step_2": "Den japanischen Reis zubereiten, bei Verwendung von Sushi-Reis entsprechend würzen und zugedeckt etwas abkühlen lassen: Er soll lauwarm, nicht heiß sein.",
         "step_3": "Prüfen Sie, ob der Uni ausdrücklich für den Rohverzehr geeignet ist und gemäß den Vorgaben des Lieferanten gelagert wurde. Probieren Sie ihn nicht zur Sicherheitsprüfung: Geruch und Geschmack reichen dafür nicht aus.",
         "step_4": "Geben Sie den Reis in die Schüssel, ohne ihn zu komprimieren und fügen Sie dünne Streifen von Nori hinzu.",
-        "step_5": "Legen Sie die Zungen in einer einzigen Schicht zusammen, um sie so wenig wie möglich zu behandeln, um sie intakt zu halten.",
-        "step_6": "Fügen Sie eine kleine Menge von Wasabi auf der Seite, nicht direkt auf den gesamten Igel.",
+        "step_5": "Den Uni in einer einzigen Lage anrichten und möglichst wenig anfassen, damit die Stücke ganz bleiben.",
+        "step_6": "Etwas Wasabi daneben geben, nicht über den gesamten Uni verteilen.",
         "step_7": "Servieren Sie die Soja-Sauce separat oder schütten Sie nur sehr wenig mit Draht, wenn Sie essen, so bleibt der zarte Geschmack der Sauce Hauptdarsteller."
       }
     },
@@ -277,7 +277,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Food Wars!, Golden Kamuy. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "polpa_di_ricci_di_mare": {
-          "name": "polpa fresca de eriço do mar (Uni)",
+          "name": "gónadas de ouriço-do-mar frescas (uni)",
           "note": null
         },
         "riso_sushi_tiepido": {
@@ -298,12 +298,12 @@
         }
       },
       "steps": {
-        "step_1": "Use muito fresco e mantenha- o refrigerado até a montagem; remova suavemente qualquer excesso de líquido sem esmagar as gônadas.",
+        "step_1": "Utilize uni (gónadas de ouriço-do-mar) bem fresco e mantenha-o no frigorífico até montar o prato. Retire o excesso de líquido com cuidado, sem esmagar as gónadas.",
         "step_2": "Prepare o arroz japonês, sazona- o como indicado se você usar arroz sushi e deixá- lo aquecer coberto: ele deve estar quente, não fervendo.",
         "step_3": "Confirme que o uni é expressamente indicado para consumo cru e que foi conservado segundo as instruções do fornecedor. Não o prove para avaliar a segurança: nem o cheiro nem o sabor são critérios suficientes.",
         "step_4": "Distribuir arroz em tigelas sem comprimi- lo e adicionar tiras finas de nori.",
-        "step_5": "Arranje as línguas de uma em uma camada, manipulando- as o mínimo possível para mantê- las intactas.",
-        "step_6": "Adicione uma pequena quantidade de wasabi para o lado, não diretamente no ouriço inteiro.",
+        "step_5": "Disponha os pedaços de uni numa só camada, mexendo-lhes o mínimo possível para se manterem inteiros.",
+        "step_6": "Sirva um pouco de wasabi à parte, sem o espalhar por cima de todo o uni.",
         "step_7": "Servir o molho de soja separadamente ou derramar muito pouco por fio apenas no momento de comer, de modo que o sabor delicado da uni continua sendo o protagonista."
       }
     }

@@ -387,7 +387,7 @@
         },
         "eggs": {
           "name": "Uova grandi",
-          "note": null
+          "note": "Per una finitura morbida, usa solo uova pastorizzate idonee al consumo senza cottura; con uova comuni cuoci del tutto."
         },
         "steamed_rice": {
           "name": "Riso giapponese cotto al vapore",
@@ -416,9 +416,9 @@
       },
       "stepTexts": {
         "season_broth": "Porta a leggero bollore dashi, salsa di soia, mirin e zucchero in una padella piccola. Mantieni il fondo poco profondo in una padella piccola, così si concentra attorno al pollo invece di trasformare il piatto in una zuppa.",
-        "cook_chicken": "Aggiungi cipolla e pollo, copri e cuoci a fuoco medio finché il pollo è ben cotto e la cipolla morbida. Taglia la coscia in bocconi regolari e lascia sobbollire circa 6–8 minuti, girando una volta, finché il pezzo più spesso è cotto in sicurezza e la cipolla traslucida.",
+        "cook_chicken": "Taglia la coscia a bocconi regolari. Aggiungi cipolla e pollo, copri e cuoci a fuoco medio, girando una volta. Calcola circa 6–8 minuti, finché la cipolla è traslucida. Prima di aggiungere le uova, verifica con un termometro che il pollo abbia raggiunto almeno 74 °C (165 °F) al cuore del boccone più spesso.",
         "first_egg": "Sbatti appena le uova e versane circa tre quarti sul pollo. Copri e cuoci brevemente in modo che inizino a rapprendersi. Versa la prima parte a spirale, copri e lascia che formi grumi teneri senza mescolare: così resta il classico aspetto a strati.",
-        "finish_egg": "Aggiungi l’uovo rimasto, spegni il fuoco e lascia coperto per poco: la superficie deve restare morbida e cremosa. Dopo l’ultima aggiunta usa solo il calore residuo se preferisci una finitura molto morbida; altrimenti tieni ancora brevemente a fuoco basso fino al grado di cottura che consideri sicuro e gradevole.",
+        "finish_egg": "Aggiungi l’uovo rimasto. Con uova comuni, mantieni il fuoco basso finché l’uovo è ben rappreso e raggiunge almeno 71,1 °C (160 °F) nella parte più fredda, verificando con un termometro. Il timer di 30 secondi è solo un promemoria: non basta a dimostrare la cottura. Se desideri la finitura morbida tradizionale, usa solo uova pastorizzate idonee al consumo senza cottura e segui le indicazioni in etichetta.",
         "assemble": "Distribuisci pollo, uovo e fondo di cottura sul riso caldo e completa con mitsuba o erba cipollina. Fai scivolare subito il condimento sul riso e aggiungi il fondo rimasto: aspettare in padella asciuga rapidamente l’uovo."
       }
     },
@@ -972,7 +972,7 @@
           "note": null
         },
         "eggs": {
-          "name": "Uova freschissime, facoltative per l’intingolo",
+          "name": "Uova pastorizzate, idonee al consumo senza cottura (facoltative per l’intingolo)",
           "note": null
         },
         "soy_sauce": {
@@ -1002,7 +1002,7 @@
         "sear_beef": "Scalda una pentola bassa e larga a fuoco medio-alto con un velo d’olio neutro o grasso di manzo. Scottane una parte per soli 20–30 secondi per lato, fermandoti appena cambia colore per non indurirla.",
         "arrange_pot": "Sposta il manzo da un lato e disponi tofu, funghi, cavolo, cipollotti e shirataki in settori separati. Evita di ammucchiare gli shirataki contro molta carne cruda, così il calore resta uniforme.",
         "simmer": "Versa warishita fino a raggiungere circa metà altezza degli ingredienti. Copri parzialmente e lascia sobbollire a fuoco medio-basso 8–10 minuti; aggiungi il manzo rimasto verso la fine e cuocilo solo finché non è più crudo.",
-        "serve": "Porta la pentola in tavola ancora in leggero fremito. Se scegli l’uovo crudo tradizionale usa uova pastorizzate o freschissime e segui le indicazioni di sicurezza alimentare locali; il sukiyaki è completo anche senza uovo."
+        "serve": "Porta la pentola in tavola ancora in leggero fremito. Se vuoi l’intingolo tradizionale senza cottura, usa solo uova pastorizzate idonee a questo uso e segui le indicazioni in etichetta. Se non le trovi, servi il sukiyaki senza uovo."
       }
     },
     "recipe_000022": {
@@ -1838,8 +1838,8 @@
         "make_tare": "Riunisci salsa di soia, mirin, sake, zucchero e aglio leggermente schiacciato in un pentolino. Fai sobbollire 10–12 minuti finché la salsa si riduce e diventa lucida. Dividi subito una parte pulita per la glassatura finale, prima che qualunque utensile tocchi il pollo crudo.",
         "prep_skewers": "Se usi spiedini di legno, lasciali in ammollo almeno 20 minuti. Taglia il pollo in bocconi regolari da circa 2,5 cm e i cipollotti in pezzi della stessa lunghezza; lascia la pelle attaccata, perché protegge la carne e diventa croccante.",
         "assemble": "Infilza alternando pollo e cipollotto, con i pezzi vicini ma non compressi. Mantieni pulita l’estremità libera degli spiedini per poterli girare facilmente.",
-        "grill_first": "Scalda griglia o piastra rigata a fuoco medio-alto e ungila appena. Cuoci 4–5 minuti per lato, girando quando serve, finché il pollo è ben dorato e cotto in sicurezza nel punto più spesso.",
-        "glaze_finish": "Solo quando il pollo è quasi completamente cotto spennella con la tare pulita. Griglia 30–60 secondi per lato finché la glassa fa bolle e caramella, poi spennella ancora una volta fuori dal fuoco e servi subito."
+        "grill_first": "Scalda una griglia o una piastra rigata a fuoco medio-alto e ungila appena. Griglia gli spiedini circa 4–5 minuti per lato, girandoli quando serve. Prima di glassarli, verifica con un termometro da cucina che il pezzo di pollo più spesso raggiunga almeno 74 °C al cuore. Prosegui la cottura se necessario: il tempo e la doratura, da soli, non bastano.",
+        "glaze_finish": "Quando il pollo ha raggiunto 74 °C al cuore, spennellalo con la tare tenuta da parte usando un pennello pulito che non abbia toccato il pollo crudo. Griglia per circa 30–60 secondi per lato, finché la glassa fa bolle e caramella, poi spennella ancora con tare pulita fuori dal fuoco e servi subito."
       }
     },
     "recipe_000037": {
@@ -2429,7 +2429,7 @@
         "mix_eggs": "Rompi le uova e mescolale delicatamente con bacchette o frusta senza incorporare aria. Due uova grandi danno circa 100 ml: usa circa 250 ml di dashi per una consistenza morbida classica.",
         "strain_fill": "Unisci lentamente uova e dashi condito, poi filtra con colino fine. Distribuisci pollo, gamberi, shiitake e kamaboko in due tazze resistenti al calore e versa la crema fino a circa tre quarti; elimina le bolle in superficie.",
         "steam": "Copri le tazze. Cuoci a vapore forte circa 2 minuti per scaldarle, poi riduci a vapore dolcissimo per 10–12 minuti. L’acqua non deve bollire violentemente attorno alle tazze, altrimenti la crema diventa porosa.",
-        "check_finish": "La superficie deve essere liscia e rappresa, mentre il centro oscilla delicatamente. Inserendo uno stecchino deve affiorare brodo limpido, non uovo crudo. Completa con mitsuba e servi caldo."
+        "check_finish": "La crema deve essere liscia e rappresa, con il centro appena tremolante. Attorno a uno stecchino sottile deve affiorare brodo limpido, non uovo liquido: è un indizio di consistenza, non una verifica di sicurezza. Prima di servire misura con un termometro da cucina: servono almeno 74 °C sia al cuore del pezzo di pollo più spesso sia al centro della crema. Se uno dei due non raggiunge la temperatura, continua a cuocere a vapore dolce e controlla di nuovo. Completa con mitsuba e servi caldo."
       }
     },
     "recipe_000049": {
@@ -2557,11 +2557,11 @@
         },
         "maiale_chashu": {
           "name": "maiale Chashu",
-          "note": null
+          "note": "I tempi presuppongono che il chashu sia già brasato."
         },
         "uovo_marinate": {
           "name": "uova marinate (Ajitsuke Tamago)",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "germogli_di_bambu": {
           "name": "germogli di bambù (menma)",
@@ -2685,7 +2685,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia": {
           "name": "salsa di soia",
@@ -2797,7 +2797,7 @@
         },
         "brodo_dashi_intenso": {
           "name": "brodo dashi intenso",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "pasta_di_miso_rosso_o_misto": {
           "name": "pasta di miso rosso o misto (Aka Miso)",
@@ -3136,7 +3136,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "uova marinate Ajitsuke Tamago",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "mais_dolce": {
           "name": "mais dolce",
@@ -3200,7 +3200,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "pasta_di_sesamo_nero": {
           "name": "pasta di sesamo nero (Kuro Neri Goma)",
@@ -3519,7 +3519,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "brodo Dashi freddo",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "farina": {
           "name": "farina",
@@ -4025,7 +4025,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia": {
           "name": "salsa di soia",
@@ -4411,11 +4411,11 @@
         },
         "fettine_di_carne_chashu_di_maiale": {
           "name": "fettine di carne Chashu di maiale",
-          "note": null
+          "note": "I tempi presuppongono che il chashu sia già brasato."
         },
         "uovo_ajitsuke_tamago": {
           "name": "uova marinate Ajitsuke Tamago",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "brodo_di_maiale_pollo_concentrato": {
           "name": "brodo di maiale/pollo concentrato",
@@ -4786,11 +4786,11 @@
         },
         "fettine_di_chashu": {
           "name": "fettine di Chashu (pancia di maiale)",
-          "note": null
+          "note": "I tempi presuppongono che il chashu sia già brasato."
         },
         "uovo_marinato_ajitsuke_tamago_a_meta": {
           "name": "uovo marinato Ajitsuke Tamago a metà",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "naruto": {
           "name": "naruto (pasta di pesce a spirale)",
@@ -4942,7 +4942,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia": {
           "name": "salsa di soia",
@@ -5273,7 +5273,7 @@
         },
         "brodo_dashi": {
           "name": "brodo dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "fettine_sottili_di_maiale_o_manzo": {
           "name": "fettine sottili di maiale o manzo",
@@ -5353,7 +5353,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "brodo dashi freddo",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "mirin": {
           "name": "mirin",
@@ -5522,7 +5522,7 @@
     },
     "recipe_000106": {
       "title": "Sweet Potato Yaki-Imo",
-      "description": "Lo Yaki-Imo si ottiene cuocendo lentamente le patate dolci giapponesi satsumaimo con la buccia. La cottura prolungata concentra la dolcezza e lascia la polpa morbida, da consumare calda senza necessità di ripieno. Il cartoccio conserva il vapore durante il riposo, completando la morbidezza della patata dolce prima di aprirla e dividerla.",
+      "description": "Lo Yaki-Imo si ottiene cuocendo lentamente le patate dolci giapponesi satsumaimo con la buccia. La cottura prolungata concentra la dolcezza e lascia la polpa morbida, da consumare calda senza necessità di ripieno. Il cartoccio conserva il vapore durante il riposo, completando la morbidezza della patata dolce prima di aprirla e dividerla. Prevedi circa 60–75 minuti di cottura in forno, poi 5–10 minuti di riposo nel cartoccio chiuso (vedi i passaggi).",
       "animeContext": "Questa ricetta è ispirata tematicamente a My Neighbor Totoro, Yuru Camp△. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
@@ -5574,7 +5574,7 @@
     },
     "recipe_000108": {
       "title": "Tonkotsu Ramen (Ramen in Brodo Denso di Maiale)",
-      "description": "Il Tonkotsu Ramen richiede un brodo di ossa di maiale cotto a lungo fino a diventare denso e lattiginoso. I noodles si lessano separatamente e vengono completati con chashu, ajitama e guarnizioni; la lunga estrazione del brodo precede l’assemblaggio finale. Il tare viene distribuito nelle ciotole prima del brodo molto caldo, poi arrivano noodles, chashu, ajitama e poche gocce di mayu.",
+      "description": "Il tonkotsu ramen ha un brodo denso e lattiginoso di ossa di maiale. Per il brodo da zero, il passaggio di bollitura richiede almeno 5–6 ore, prima dell’assemblaggio. Cuoci i noodles a parte e prepara chashu e ajitama in anticipo se non li hai già pronti. Metti il tare nelle ciotole, aggiungi il brodo caldo, i noodles e le guarnizioni.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {
@@ -5748,7 +5748,7 @@
         },
         "acqua_o_dashi": {
           "name": "acqua o dashi",
-          "note": null
+          "note": "Se scegli il dashi, il tempo per prepararlo non è incluso."
         }
       },
       "stepTexts": {
@@ -5768,7 +5768,7 @@
       "ingredientTexts": {
         "chashu_chashu_brasato_1": {
           "name": "chashu brasato",
-          "note": null
+          "note": "I tempi presuppongono che il chashu sia già brasato."
         },
         "chashu_salsa_di_brasatura_del_chashu_2": {
           "name": "salsa di brasatura del chashu",
@@ -5780,7 +5780,7 @@
         },
         "ciotola_ajitama_4": {
           "name": "ajitama",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "finitura_cipollotto_fresco_affettato_5": {
           "name": "cipollotto fresco affettato",
@@ -6133,7 +6133,7 @@
         },
         "kombu_dashi": {
           "name": "kombu Dashi (brodo di alga)",
-          "note": null
+          "note": "Il tempo per preparare il dashi di kombu non è incluso. Per la versione vegetariana usa solo dashi senza pesce."
         },
         "salsa_di_soia_e_1_di_sake_1_salsa_di_soia": {
           "name": "salsa di soia",
@@ -6291,7 +6291,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "brodo dashi insaporito con salsa di soia",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",
@@ -6541,7 +6541,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia": {
           "name": "salsa di soia",
@@ -6592,7 +6592,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia_chiara": {
           "name": "salsa di soia chiara (Usukuchi)",
@@ -6741,7 +6741,7 @@
         },
         "uovo_marinato_1_uovo_marinato_ajitsuke_tamago": {
           "name": "uovo marinato (Ajitsuke Tamago)",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "uovo_marinato_2_cipollotto_per_servire": {
           "name": "cipollotto per servire",
@@ -6817,7 +6817,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia": {
           "name": "salsa di soia",
@@ -6957,7 +6957,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "miso_rosso_o_misto": {
           "name": "Miso rosso o misto",
@@ -6994,7 +6994,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "zucchero": {
           "name": "zucchero",
@@ -7394,7 +7394,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "uova marinate Ajitsuke Tamago",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "germogli_di_soia_e_cipollotto_fresco_1_germogli_di_soia": {
           "name": "germogli di soia",
@@ -7539,7 +7539,7 @@
         },
         "brodo_dashi_concentrato": {
           "name": "brodo Dashi concentrato",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia_scura": {
           "name": "salsa di soia scura",
@@ -7606,7 +7606,7 @@
         },
         "maiale_chashu": {
           "name": "maiale Chashu (pancia di maiale brasata) ripassato in padella",
-          "note": null
+          "note": "I tempi presuppongono che il chashu sia già brasato."
         },
         "salsa_della_brasatura_del_chashu_ridotta": {
           "name": "salsa della brasatura del Chashu ridotta",
@@ -7737,7 +7737,7 @@
         "step_3": "In un pentolino, riduci i componenti della salsa Tare fino a consistenza sciropposa.",
         "step_4": "Griglia gli spiedini su una padella con un filo d'olio a fuoco medio per 3-4 minuti per lato.",
         "step_5": "Spennella generosamente con la salsa Tare negli ultimi minuti rigirandoli spesso.",
-        "step_6": "Servi gli spiedini glassati con il tuorlo pastorizzato idoneo al consumo senza cottura, per intingerli. Cuoci le polpette di pollo fino ad almeno 74 °C al cuore, misurati con un termometro. Per la salsa da intingere usa esclusivamente tuorlo pastorizzato idoneo al consumo senza cottura; non usare un tuorlo fresco crudo non pastorizzato."
+        "step_6": "Cuoci le polpette di pollo fino ad almeno 74 °C al cuore, misurati con un termometro. Per la salsa da intingere usa esclusivamente tuorlo pastorizzato idoneo al consumo senza cottura; non usare un tuorlo fresco crudo non pastorizzato. Servi gli spiedini glassati con il tuorlo pastorizzato idoneo al consumo senza cottura, per intingerli."
       }
     },
     "recipe_000154": {
@@ -7767,7 +7767,7 @@
         },
         "brodo_kombu_dashi": {
           "name": "brodo Kombu Dashi (vegetariano)",
-          "note": null
+          "note": "Il tempo per preparare il dashi di kombu non è incluso. Per la versione vegetariana usa solo dashi senza pesce."
         },
         "salsa_di_soia": {
           "name": "salsa di soia",
@@ -7864,7 +7864,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "brodo Dashi leggero",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "sake_giapponese": {
           "name": "sake giapponese",

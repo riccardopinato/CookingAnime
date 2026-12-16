@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000064",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Isekai Shokudo - Restaurant to Another World",
   "animeReferences": [
@@ -150,7 +150,7 @@
       "animeContext": "This recipe is thematically inspired by Isekai Shokudo - Restaurant to Another World, Persona 5. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "carne_macinata_mista": {
-          "name": "mixed minced meat (manzo and pork)",
+          "name": "mixed ground beef and pork",
           "note": null
         },
         "cipolla_bionda_media_tritata_finemente": {
@@ -298,7 +298,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Isekai Shokudo - Restaurant to Another World, Persona 5. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "carne_macinata_mista": {
-          "name": "Carne picada mezclada (carne y cerdo)",
+          "name": "mezcla de carne picada de vacuno y cerdo",
           "note": null
         },
         "cipolla_bionda_media_tritata_finemente": {
@@ -363,7 +363,7 @@
         "step_6": "Pasa cada chuleta primero en la harina, luego en el huevo batido y finalmente cubre generosamente de Panko presionando ligeramente con los dedos para que las migajas se adhieran bien.",
         "step_7": "Caliente abundante aceite para freír a 170°C.",
         "step_8": "Fríe los Menchi Katsu durante 5-6 minutos por lado a fuego medio-bajo hasta que la corteza sea oscura y dorada y el interior esté bien cocido y jugoso.",
-        "step_9": "Escurrir sobre papel absorbente y puerta en la mesa caliente acompañada de col capucha fresca y salsa Tonkatsu."
+        "step_9": "Escurre los menchi katsu sobre papel absorbente y sírvelos calientes con col fresca y salsa tonkatsu."
       }
     },
     "fr": {
@@ -392,7 +392,7 @@
           "note": null
         },
         "noce_moscata": {
-          "name": "noyer muscade",
+          "name": "noix de muscade",
           "note": null
         },
         "sale_e_pepe_1_sale": {
@@ -436,8 +436,8 @@
         "step_5": "La viande passe d'une main à l'autre en la tapant doucement pour éliminer les bulles d'air internes qui casseraient la côtelette pendant la cuisson.",
         "step_6": "Il passe chaque côtelette d'abord dans la farine, puis dans l'œuf claqué et enfin il recouvre généreusement de Panko en poussant légèrement avec les doigts pour faire bien adhérer les miettes.",
         "step_7": "Chauffage abondant d'huile pour frire à 170°C.",
-        "step_8": "Frottez les Menchi Katsu pendant 5-6 minutes par côté à feu moyen-bas jusqu'à ce que la croûte soit foncée et dorée et l'intérieur bien cuit et juteux.",
-        "step_9": "Scola sur papier absorbant et porte à table chaude accompagnée de chou capuche fraîche et de sauce Tonkatsu."
+        "step_8": "Faites frire les menchi katsu de 5 à 6 minutes par face à feu moyen-doux, jusqu’à ce que la panure soit bien dorée et la viande cuite à cœur et encore juteuse.",
+        "step_9": "Égouttez les menchi katsu sur du papier absorbant et servez-les chauds avec du chou frais et de la sauce tonkatsu."
       }
     },
     "de": {
@@ -511,7 +511,7 @@
         "step_6": "Gehen Sie jede Schüssel zuerst in Mehl, dann in das zerstoßene Ei, und dann füllen Sie großzügig mit Panko, indem Sie leicht mit den Fingern drücken, um die Krümel gut zu haften.",
         "step_7": "Erhitzt reichlich Öl, um bei 170 °C zu braten.",
         "step_8": "Frittieren Sie die Menchi Katsu für 5-6 Minuten pro Seite bei mittlerer bis niedriger Hitze, bis die Kruste dunkel und goldig ist und das Innere gut gekocht und saftig.",
-        "step_9": "Schütten Sie es auf absorbierendes Papier und bringen Sie es in den heißen Tisch begleitet von frischem Kohl und Tonkatsu-Sauce."
+        "step_9": "Die Menchi Katsu auf Küchenpapier abtropfen lassen und heiß mit frischem Kohl und Tonkatsu-Sauce servieren."
       }
     },
     "pt": {
@@ -520,7 +520,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Isekai Shokudo - Restaurant to Another World, Persona 5. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "carne_macinata_mista": {
-          "name": "carne picada mista (manzo e porco)",
+          "name": "mistura de carne picada de vaca e porco",
           "note": null
         },
         "cipolla_bionda_media_tritata_finemente": {
@@ -585,7 +585,7 @@
         "step_6": "Passe cada schnitzel primeiro para a farinha, depois para o ovo batido e finalmente cubra- o generosamente com o Panko pressionando levemente com os dedos para que as migalhas fiquem bem.",
         "step_7": "Aquece muito óleo para fritar a 170°C.",
         "step_8": "Frite o Menchi Katsu por 5-6 minutos por lado em fogo médio- baixo até que a crosta esteja escura e dourada e o interior esteja bem cozido e suculento.",
-        "step_9": "Esgote no papel absorvente e traga para a mesa quente acompanhado de repolho fresco e molho Tonkatsu."
+        "step_9": "Escorra os menchi katsu em papel absorvente e sirva-os quentes com couve fresca e molho tonkatsu."
       }
     }
   }

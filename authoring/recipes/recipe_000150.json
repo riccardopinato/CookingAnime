@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000150",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Demon Slayer",
   "animeReferences": [
@@ -142,7 +142,7 @@
         },
         "brodo_dashi_concentrato": {
           "name": "concentrated Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia_scura": {
           "name": "Dark soy sauce",
@@ -197,7 +197,7 @@
         },
         "brodo_dashi_concentrato": {
           "name": "brodo Dashi concentrato",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia_scura": {
           "name": "salsa di soia scura",
@@ -252,7 +252,7 @@
         },
         "brodo_dashi_concentrato": {
           "name": "caldo Dashi concentrado",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia_scura": {
           "name": "Salsa de soja oscura",
@@ -307,7 +307,7 @@
         },
         "brodo_dashi_concentrato": {
           "name": "bouillon dashi concentré",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia_scura": {
           "name": "Sauce de soja foncée",
@@ -337,7 +337,7 @@
         "step_4": "Laissez reposer la viande quelques minutes, puis coupez-la en tranches fines.",
         "step_5": "Dans la même poêle, en utilisant une partie de la graisse du canard, il grille les touchets de poireau jusqu'à ce qu'ils soient bien dorés et légèrement caramélisés.",
         "step_6": "Dans une casserole, ajoutez des dashi, de la sauce soja, de la mirin et du sucre.",
-        "step_7": "Apportez le bouillon à ébullition, ajoutez les poireaux grillés et les tranches de canard et laissez bouillir pendant 2 minutes. Pour une préparation domestique prudente, vérifiez avec un thermomètre que le magret de canard atteint au moins 74 °C à cœur avant de servir. Les durées sont indicatives ; le bref passage dans le bouillon ne remplace pas ce contrôle.",
+        "step_7": "Portez le bouillon à ébullition, ajoutez les poireaux grillés et le canard en tranches, puis laissez frémir 2 minutes. Vérifiez au thermomètre que le magret atteint au moins 74 °C à cœur avant de servir. La durée est indicative : un bref passage dans le bouillon ne remplace pas ce contrôle.",
         "step_8": "Faites cuire les nouilles soba dans l'eau bouillante pendant environ 4 minutes; égouttez-les, rincez-les sous l'eau froide pour éliminer l'amidon superficiel et réchauffez-les brièvement dans l'eau chaude avant le service.",
         "step_9": "Distribuez le soba dans les bols et couvrez-le avec le bouillon chaud, les tranches de canard et les poireaux.",
         "step_10": "Complétez avec de l'écorce de yuzu râpée et servez-vous tout de suite."
@@ -362,7 +362,7 @@
         },
         "brodo_dashi_concentrato": {
           "name": "Dashi-Brühe konzentriert",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia_scura": {
           "name": "Dunkle Sojasoße",
@@ -392,7 +392,7 @@
         "step_4": "Lassen Sie das Fleisch für ein paar Minuten ruhen, dann schneiden Sie es in dünne Scheiben.",
         "step_5": "In derselben Pfanne einige Lauchstücke im ausgelassenen Entenfett anbraten, bis sie goldbraun und leicht karamellisiert sind.",
         "step_6": "In einem Topf, vereinen Sie Dashi, Soja-Sauce, Mirin und Zucker.",
-        "step_7": "Bring die Brühe zum Kochen, misch die gerösteten Lauch und die Entenscheiben zusammen und lass sie 2 Minuten lang weich werden. Für eine vorsichtige Zubereitung zu Hause die Entenbrust vor dem Servieren mit einem Thermometer auf mindestens 74 °C Kerntemperatur prüfen. Zeitangaben sind Richtwerte; kurzes Ziehen in Brühe ersetzt diese Kontrolle nicht.",
+        "step_7": "Die Brühe aufkochen, gerösteten Lauch und Entenscheiben hinzugeben und 2 Minuten köcheln lassen. Vor dem Servieren die Entenbrust mit einem Lebensmittelthermometer auf mindestens 74 °C Kerntemperatur prüfen. Die Zeitangabe ist ein Richtwert; kurzes Köcheln ersetzt die Kontrolle nicht.",
         "step_8": "Kochen Sie die Soba Nudeln in kochendem Wasser für ungefähr 4 Minuten; spülen Sie sie unter kaltem Wasser ab, um die Oberflächenstärke zu entfernen und erwärmen Sie sie kurz in heißem Wasser vor dem Service.",
         "step_9": "Geben Sie die Soba in die Schüssel und bedecken Sie sie mit heißer Brühe, Entenscheiben und Lauch.",
         "step_10": "Mit frisch geriebener Yuzu-Schale garnieren und sofort servieren."
@@ -417,7 +417,7 @@
         },
         "brodo_dashi_concentrato": {
           "name": "caldo de Dashi concentrado",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "salsa_di_soia_scura": {
           "name": "Molho de soja escuro",

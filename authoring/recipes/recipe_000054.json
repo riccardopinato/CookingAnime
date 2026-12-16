@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000054",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Spy x Family",
   "animeReferences": [
@@ -152,11 +152,11 @@
   "locales": {
     "en": {
       "title": "Hambagu — Japanese hamburger steak with demi-glace sauce",
-      "description": "Hambagu are oval meatballs of mixed minced meat, onion and panko softened in milk. After the roasting they are finished in a pan with lid, while the cooking juices become the base of a tasty sauce to be poured on the portions. The sauce is built in the same pan used for meat, recovering the browning bottom and allowing it to thicken briefly.",
+      "description": "Hambagu are oval patties made from mixed minced meat, onion and panko softened in milk. Brown the patties in a pan, finish cooking them with the lid on, then use the pan juices as the base of a sauce. Let the sauce thicken briefly before spooning it over the patties.",
       "animeContext": "This recipe is thematically inspired by Spy x Family, Food Wars!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "carne_macinata_mista": {
-          "name": "mixed minced meat (manzo and pork)",
+          "name": "mixed ground beef and pork",
           "note": null
         },
         "cipolla_dorata_tritata_finemente": {
@@ -292,11 +292,11 @@
     },
     "es": {
       "title": "Hambagu — hamburguesa japonesa al plato con salsa demi-glace",
-      "description": "Los Hambagu son albóndigas ovaladas de carne picada mezclada, cebolla y panko suavizado en la leche. Después de la rosolación se terminan en sartén con tapa, mientras que los jugos de cocción se convierten en la base de una salsa sabrosa que se derrama en las porciones. La salsa se construye en la misma sartén que la que se usa para la carne, recuperando el fondo de rociado y dejándolo espesar brevemente.",
+      "description": "Los hambagu son medallones ovalados de carne picada, cebolla y panko remojado en leche. Dóralos en una sartén y termina la cocción con la tapa puesta. Aprovecha en la misma sartén los jugos de la carne para la salsa y deja que espese un poco antes de servir.",
       "animeContext": "Esta receta está inspirada temáticamente en Spy x Family, Food Wars!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "carne_macinata_mista": {
-          "name": "Carne picada mezclada (carne y cerdo)",
+          "name": "mezcla de carne picada de vacuno y cerdo",
           "note": null
         },
         "cipolla_dorata_tritata_finemente": {
@@ -362,7 +362,7 @@
     },
     "fr": {
       "title": "Hambagu — steak haché japonais, sauce demi-glace",
-      "description": "Les Hambagu sont des boulettes ovales de viande hachée mélangée, d'oignon et de panko adouci dans le lait. Après la rosaille, elles sont finies dans une poêle avec couvercle, tandis que les jus de cuisson deviennent la base d'une sauce savoureuse à verser sur les portions. La sauce se construit dans la même poêle que celle utilisée pour la viande, récupérant le fond de rosaille et le laissant épaissir brièvement.",
+      "description": "Les hambagu sont des galettes ovales de viande hachée, d’oignon et de panko ramolli dans du lait. Faites-les dorer à la poêle et terminez la cuisson à couvert. Préparez la sauce dans la même poêle, avec les sucs de cuisson, puis laissez-la épaissir brièvement avant de napper les galettes.",
       "animeContext": "Cette recette s'inspire librement de Spy x Family, Food Wars!. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "carne_macinata_mista": {
@@ -390,7 +390,7 @@
           "note": null
         },
         "noce_moscata_q_b": {
-          "name": "noyer muscade",
+          "name": "noix de muscade",
           "note": null
         },
         "ketchup": {
@@ -416,7 +416,7 @@
       },
       "steps": {
         "step_1": "Dans une poêle, l'oignon haché avec un fil d'huile jusqu'à ce qu'il soit doré et doux, laissez-la refroidir complètement.",
-        "step_2": "Dans un grand bol, ajoutez la viande hachée, l'oignon refroidi, le panko adouci dans le lait, l'œuf, le sel, le poivre et une bouillie de noix de muscade.",
+        "step_2": "Dans un grand bol, mélangez la viande hachée, l’oignon refroidi, le panko ramolli dans le lait, l’œuf, le sel, le poivre et un peu de noix de muscade.",
         "step_3": "Pétrir fermement à la main pendant 3-4 minutes jusqu'à ce que le composé soit compact et légèrement collant.",
         "step_4": "Diviser la pâte en deux grosses boulettes ovales.",
         "step_5": "Passe la pâte d'une main à l'autre pour éliminer les bulles d'air internes.",
@@ -432,7 +432,7 @@
     },
     "de": {
       "title": "Hambagu – japanisches Hacksteak mit Demi-Glace-Sauce",
-      "description": "Die Hambagus sind ovale Fleischbällchen aus gemischtem Hackfleisch, Zwiebeln und weichgemachtem Panko in der Milch. Nach dem Rost werden sie in einer Pfanne mit Deckel beendet, während die Kochsäfte zur Basis einer geschmackvollen Soße werden, die auf die Portionen zu gießen ist. Die Soße wird in der gleichen Pfanne gebaut, die für das Fleisch verwendet wird, indem der Rostboden wieder herausgenommen und es kurz verdichtet wird.",
+      "description": "Hambagu sind ovale Frikadellen aus gemischtem Hackfleisch, Zwiebeln und in Milch eingeweichtem Panko. In der Pfanne anbraten und zugedeckt fertig garen. Aus dem Bratensatz in derselben Pfanne eine Sauce zubereiten und kurz eindicken lassen, bevor sie über die Frikadellen gegeben wird.",
       "animeContext": "Dieses Rezept ist thematisch von Spy x Family, Food Wars! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "carne_macinata_mista": {
@@ -502,11 +502,11 @@
     },
     "pt": {
       "title": "Hambagu — hambúrguer japonês no prato com molho demi-glace",
-      "description": "Hambagu são almôndegas ovais de carne picada mista, cebola e panko amaciadas no leite. Após o assado, elas são terminadas em uma panela com tampa, enquanto os sucos de cozimento se tornam a base de um molho saboroso a ser derramado nas porções. O molho é construído na mesma panela usada para a carne, recuperando o fundo dourado e permitindo- o espessá- lo brevemente.",
+      "description": "Os hambagu são hambúrgueres ovais de carne picada, cebola e panko amolecido em leite. Aloure-os numa frigideira e termine a cozedura com a tampa posta. Aproveite o suco da carne para preparar o molho na mesma frigideira e deixe-o engrossar um pouco antes de servir.",
       "animeContext": "Esta receita inspira-se tematicamente em Spy x Family, Food Wars!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "carne_macinata_mista": {
-          "name": "carne picada mista (manzo e porco)",
+          "name": "mistura de carne picada de vaca e porco",
           "note": null
         },
         "cipolla_dorata_tritata_finemente": {
@@ -556,7 +556,7 @@
       },
       "steps": {
         "step_1": "Numa frigideira, refogue a cebola picada num fio de óleo até ficar dourada e macia; deixe arrefecer completamente.",
-        "step_2": "Em uma tigela grande, misturar a carne picada, a cebola refrigerada, o panko amolecido no leite, o ovo, o sal, a pimenta e um copo de noz- moscada.",
+        "step_2": "Numa tigela grande, misture a carne picada, a cebola arrefecida, o panko amolecido no leite, o ovo, o sal, a pimenta e uma pitada de noz-moscada.",
         "step_3": "Ele amassa vigorosamente à mão por 3-4 minutos até que a mistura se torne compacta e ligeiramente pegajosa.",
         "step_4": "Divida a massa em duas almôndegas ovais grandes.",
         "step_5": "Mude a massa de uma mão para outra para eliminar bolhas de ar internas.",

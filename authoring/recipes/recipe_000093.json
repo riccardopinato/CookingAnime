@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000093",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -138,7 +138,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia": {
           "name": "Soy sauce",
@@ -155,7 +155,7 @@
       },
       "steps": {
         "step_1": "Prepare two bowls with the rice warm and keep the tonkatsu cutlets already cooked and cut into strips about 2 cm wide.",
-        "step_2": "In a donburi sauce it simmers dashi, soy sauce, mirin and sugar; add the onion and cook 3-4 minutes until it becomes translucent.",
+        "step_2": "In a small donburi pan, bring the dashi, soy sauce, mirin and sugar to a simmer. Add the onion and cook for 3–4 minutes, until translucent.",
         "step_3": "Arrange over the onion a sliced cutlet without submerging it completely, so the breading absorbs flavor but does not dissolve.",
         "step_4": "Just beat an egg leaving visible egg white and yolk and pour about two thirds around and over the cutlet.",
         "step_5": "Distribute half of the cheese, cover and cook 60-90 seconds; add the remaining egg and turn off when it is still soft and shiny.",
@@ -190,7 +190,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia": {
           "name": "salsa di soia",
@@ -242,7 +242,7 @@
         },
         "dashi": {
           "name": "Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia": {
           "name": "Salsa de soja",
@@ -294,7 +294,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia": {
           "name": "Sauce de soja",
@@ -346,7 +346,7 @@
         },
         "dashi": {
           "name": "Dashi",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia": {
           "name": "Sojasoße",
@@ -398,7 +398,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "salsa_di_soia": {
           "name": "Molho de soja",

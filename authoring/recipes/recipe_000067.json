@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000067",
-  "contentVersion": 4,
+  "contentVersion": 5,
   "status": "published",
   "inspirationTitle": "K-On!",
   "animeReferences": [
@@ -132,7 +132,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "cold Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "farina": {
           "name": "flour",
@@ -178,7 +178,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "brodo Dashi freddo",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "farina": {
           "name": "farina",
@@ -224,7 +224,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "Caldo Dashi frío",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "farina": {
           "name": "harina",
@@ -236,7 +236,7 @@
         }
       },
       "steps": {
-        "step_1": "En una jarra une el caldo Dashi, la harina y la salsa Worcestershire golpeando bien con unas varillas.",
+        "step_1": "En una jarra, bate bien el caldo dashi, la harina y la salsa Worcestershire con unas varillas.",
         "step_2": "La masa será mucho más líquida que la de Okonomiyaki.",
         "step_3": "Pon la col, la carne o el marisco y el tenkasu en una plancha eléctrica o sartén grande bien caliente.",
         "step_4": "Saltea los ingredientes durante 3 minutos.",
@@ -270,7 +270,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "bouillon dashi froid",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "farina": {
           "name": "farine",
@@ -316,7 +316,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "Dashi Brühe kalt",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "farina": {
           "name": "Mehl",
@@ -362,7 +362,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "caldo de Dashi frio",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "farina": {
           "name": "farinha",

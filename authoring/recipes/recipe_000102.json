@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000102",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -112,7 +112,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "cold dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "mirin": {
           "name": "mirin",
@@ -156,7 +156,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "brodo dashi freddo",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "mirin": {
           "name": "mirin",
@@ -200,7 +200,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "Caldo dashi frío",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "mirin": {
           "name": "mirin",
@@ -224,7 +224,7 @@
         }
       },
       "steps": {
-        "step_1": "En un tazón, golpeas suavemente los huevos con el dashi, el mirin, la salsa de soja y la sal sin montarlos.",
+        "step_1": "En un cuenco, bate suavemente los huevos con el dashi, el mirin, la salsa de soja y la sal, sin hacer espuma.",
         "step_2": "Cuela la mezcla con un colador fino para que quede perfectamente homogénea.",
         "step_3": "Unge una sartén rectangular (makiyakinabe) con papel absorbente empapado en aceite de fuego medio-bajo.",
         "step_4": "Añade una fina capa de huevo, haz raptar ligeramente y enrollalo hacia ti.",
@@ -244,7 +244,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "bouillon dashi froid",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "mirin": {
           "name": "mirin",
@@ -268,7 +268,7 @@
         }
       },
       "steps": {
-        "step_1": "Dans un bol, claquez doucement les œufs avec le dashi, la mirin, la sauce soja et le sel sans les monter.",
+        "step_1": "Dans un bol, battez délicatement les œufs avec le dashi, le mirin, la sauce soja et le sel, sans les faire mousser.",
         "step_2": "Filtrer le composé avec une passoire pour le rendre parfaitement homogène.",
         "step_3": "Ajoutez une poêle rectangulaire (makiyakinabe) avec du papier absorbant imbibé d'huile à feu moyen à bas.",
         "step_4": "Ajoutez une fine couche d'oeuf, faites-le rapatrier légèrement et roulez-le vers vous.",
@@ -288,7 +288,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "Dashi Brühe kalt",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "mirin": {
           "name": "Mirin",
@@ -312,7 +312,7 @@
         }
       },
       "steps": {
-        "step_1": "In einer Schüssel knallen Sie vorsichtig die Eier mit dem Dashi, Mirin, Sojasoße und Salz, ohne sie zu montieren.",
+        "step_1": "Die Eier in einer Schüssel vorsichtig mit Dashi, Mirin, Sojasauce und Salz verquirlen, ohne sie schaumig zu schlagen.",
         "step_2": "Die Eimischung durch ein feines Sieb gießen, damit sie gleichmäßig und glatt wird.",
         "step_3": "Fügen Sie eine rechteckige Pfanne (makiyakinabe) mit Öltupfer bei mittlerer bis niedriger Hitze.",
         "step_4": "Fügen Sie eine dünne Schicht Ei hinzu, lassen Sie es leicht packen und rollen Sie es zu sich.",
@@ -332,7 +332,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "caldo de dashi frio",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "mirin": {
           "name": "mirin",

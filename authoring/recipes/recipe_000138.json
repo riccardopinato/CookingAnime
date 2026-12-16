@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000138",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "My Hero Academia",
   "animeReferences": [
@@ -133,7 +133,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "miso_rosso_o_misto": {
           "name": "Red or mixed miso",
@@ -155,7 +155,7 @@
         "step_4": "Pour the dashi, bring to light boil and remove any foam.",
         "step_5": "Cover and cook over medium to low heat for about 10 minutes until the roots become tender.",
         "step_6": "Add the tofu and heat it for 2-3 minutes without stirring vigorously.",
-        "step_7": "Turn off the heat, melt the miso in a ladle of broth and incorporate it to the soup without bringing it back to the boil.",
+        "step_7": "Turn off the heat, dissolve the miso in a ladleful of broth and stir it into the soup. Do not bring the soup back to a boil.",
         "step_8": "Complete with spring onion and serve very hot."
       }
     },
@@ -182,7 +182,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "miso_rosso_o_misto": {
           "name": "Miso rosso o misto",
@@ -231,7 +231,7 @@
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "miso_rosso_o_misto": {
           "name": "Miso rojo o mixto",
@@ -250,10 +250,10 @@
         "step_1": "Corta la barriga de cerdo, daikon y zanahoria en trozos finos y prepara el tofu de cubos.",
         "step_2": "Calienta el aceite de sésamo en cacerola y frota el cerdo hasta que cambia de color y libera parte de la grasa.",
         "step_3": "Añadir daikon y zanahoria y saltarlos durante unos 2 minutos para saborearlos en el fondo.",
-        "step_4": "Vierta el dashi, llévatelo a la ligera y quítale la espuma.",
+        "step_4": "Vierte el dashi, llévalo a un hervor suave y retira la espuma que se forme.",
         "step_5": "Cubre y cocina a fuego medio-bajo durante unos 10 minutos, hasta que las raíces se aferren.",
         "step_6": "Añadir el tofu y calentarlo durante 2-3 minutos sin mezclar enérgicamente.",
-        "step_7": "Apaga el fuego, suelta el miso en un cucharón de caldo e incorpóralo a la sopa sin volverla a marcar.",
+        "step_7": "Apaga el fuego, disuelve el miso en un cucharón de caldo e incorpóralo a la sopa sin que vuelva a hervir.",
         "step_8": "Completa con cebolleta y sirves muy caliente."
       }
     },
@@ -279,8 +279,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "miso_rosso_o_misto": {
           "name": "miso rouge ou mélange de miso",
@@ -299,10 +299,10 @@
         "step_1": "Coupe la poitrine de porc, le daikon et la carotte en morceaux fins, puis taille le tofu en cubes.",
         "step_2": "Chauffez l'huile de sésame en casserole et roulez le porc jusqu'à ce qu'il change de couleur et libère une partie de la graisse.",
         "step_3": "Ajoutez daikon et carotte et sautez-les pendant environ 2 minutes pour les assaisonner au fond.",
-        "step_4": "Versez le dashi, portez à légère bulle et retirez l'éventuelle mousse.",
+        "step_4": "Versez le dashi, portez à léger frémissement et écumez si nécessaire.",
         "step_5": "Couvrez et faites cuire à feu moyen-bas pendant environ 10 minutes, jusqu'à ce que les racines deviennent tendres.",
         "step_6": "Ajoutez le tofu et réchauffez-le pendant 2-3 minutes sans mélanger vigoureusement.",
-        "step_7": "Éteignez le feu, détachez le miso dans une louche de bouillon et ajoutez-le à la soupe sans la faire bouillir.",
+        "step_7": "Coupez le feu. Délayez le miso dans une louche de bouillon et incorporez-le à la soupe sans la porter de nouveau à ébullition.",
         "step_8": "Complétez avec la cébette et servez très chaud."
       }
     },
@@ -329,7 +329,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "miso_rosso_o_misto": {
           "name": "rotes oder gemischtes Miso",
@@ -377,8 +377,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Coberto de Dashi",
-          "note": null
+          "name": "caldo de dashi",
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "miso_rosso_o_misto": {
           "name": "Miso vermelho ou misto",
@@ -397,10 +397,10 @@
         "step_1": "Corte a barriga de porco, o daikon e a cenoura em pedaços finos e prepare o tofu cubo.",
         "step_2": "Aqueça o óleo de sésamo em uma panela e marrom o porco até que ele mude de cor e liberte parte da gordura.",
         "step_3": "Adicione daikon e cenoura e salga- as por cerca de 2 minutos para saboreá- las no fundo.",
-        "step_4": "Verter o dashi, trazer à luz ebullição e remover qualquer espuma.",
+        "step_4": "Junte o dashi, deixe levantar fervura suavemente e retire a espuma que se formar.",
         "step_5": "Cubra e cozinhe em fogo médio a baixo por cerca de 10 minutos até que as raízes se tornem tenras.",
         "step_6": "Adicione o tofu e aqueça- o por 2-3 minutos sem mexer vigorosamente.",
-        "step_7": "Desligue o fogo, derreta o miso em um cofre de caldo e incorpore- o à sopa sem trazê- lo de volta ao ebullição.",
+        "step_7": "Desligue o lume, dissolva o miso numa concha de caldo e misture na sopa sem a deixar voltar a ferver.",
         "step_8": "Completar com cebola de rama e servir muito quente."
       }
     }

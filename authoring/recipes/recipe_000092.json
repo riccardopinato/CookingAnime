@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000092",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Gintama",
   "animeReferences": [
@@ -290,7 +290,7 @@
       },
       "steps": {
         "step_1": "Il lave les germes de soja dans l'eau froide, les égouttez très bien et sèchez-les: ils doivent entrer dans une poêle presque sèche pour rester croustillants.",
-        "step_2": "Coupez la poitrine de porc, la carotte et la cébette en fines lamelles. Préparez la sauce soja, le dashi, le poivre et l'huile de sésame à côté du wok.",
+        "step_2": "Coupez la poitrine de porc, la carotte et la cébette en fines lamelles. Préparez la sauce soja, le dashi en granulés, le poivre et l’huile de sésame à côté du wok.",
         "step_3": "Chauffez le wok à feu haut et roulez le bacon sans autre graisse jusqu'à ce qu'il libère une partie de sa graisse et prend de la couleur.",
         "step_4": "Ajoutez la carotte et sautez-la pendant environ 1 minute, en maintenant le feu haut.",
         "step_5": "Combinez des bourgeons et des cébettes et sautez vigoureusement pendant environ 2 minutes: les bourgeons doivent s'adoucir à peine mais conserver mordent.",
@@ -324,7 +324,7 @@
           "note": null
         },
         "brodo_granulare_dashi_o_pollo": {
-          "name": "Granatbrühe Dashi oder Huhn",
+          "name": "Dashi-Granulat oder Hühnerbrühe in Granulatform",
           "note": null
         },
         "pepe_nero_macinato_fresco_e_1_cucchiaino_di_olio_d_1_pepe_nero_macinato_fresco": {
@@ -338,7 +338,7 @@
       },
       "steps": {
         "step_1": "Wasche die Sojasprossen in kaltem Wasser, streue sie sehr gut und trockne sie ab: sie müssen in die Pfanne fast trocken gehen, um knusprig zu bleiben.",
-        "step_2": "Schneide Speck, Karotte und Frühlingszwiebel in dünne Stücke und backe Sojasoße, Dashi-Granulat, Pfeffer und Sesamöl neben dem Wok.",
+        "step_2": "Speck, Karotte und Frühlingszwiebel in dünne Stücke schneiden. Sojasauce, Dashi-Granulat, Pfeffer und Sesamöl neben dem Wok bereitstellen.",
         "step_3": "Erhitzt den Wok mit hohem Fokus und rostet den Speck ohne andere Fette, bis er einen Teil seines Fetts freisetzt und Farbe annimmt.",
         "step_4": "Fügen Sie die Karotte hinzu und springen Sie für ca. 1 Minute, halten Sie das Feuer hoch.",
         "step_5": "Kombinieren Sie Knospen und Frühlingszwiebeln und springen Sie kräftig für ungefähr 2 Minuten: die Knospen müssen gerade erweichen, aber beißen.",
@@ -372,7 +372,7 @@
           "note": null
         },
         "brodo_granulare_dashi_o_pollo": {
-          "name": "Dashi ou caldo granular de frango",
+          "name": "caldo granulado de dashi ou de frango",
           "note": null
         },
         "pepe_nero_macinato_fresco_e_1_cucchiaino_di_olio_d_1_pepe_nero_macinato_fresco": {
@@ -390,7 +390,7 @@
         "step_3": "Aqueça o wok a fogo alto e dobre o bacon sem outras gorduras até que ele liberte parte da sua gordura e obtenha cor.",
         "step_4": "Adicione a cenoura e sal por cerca de 1 minuto, mantendo o fogo alto.",
         "step_5": "Combinar botões e cebola de rama e saltar vigorosamente por cerca de 2 minutos: os botões devem suavizar apenas, mas continuar mordendo.",
-        "step_6": "Sazonar com molho de soja e dashi, misturar por alguns segundos e desligar antes que a água se forme no fundo.",
+        "step_6": "Tempere com molho de soja e dashi, mexa durante alguns segundos e desligue o lume antes que se acumule água no fundo do wok.",
         "step_7": "Completar com pimenta preta e óleo de sésamo e servir imediatamente."
       }
     }

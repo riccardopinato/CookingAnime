@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000083",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Ramen Daisuki Koizumi-san",
   "animeReferences": [
@@ -137,11 +137,11 @@
         },
         "fettine_di_carne_chashu_di_maiale": {
           "name": "pork chashu slices",
-          "note": null
+          "note": "The times assume the chashu is already braised."
         },
         "uovo_ajitsuke_tamago": {
           "name": "marinated eggs (ajitsuke tamago)",
-          "note": null
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "brodo_di_maiale_pollo_concentrato": {
           "name": "concentrated pork-and-chicken broth",
@@ -201,11 +201,11 @@
         },
         "fettine_di_carne_chashu_di_maiale": {
           "name": "fettine di carne Chashu di maiale",
-          "note": null
+          "note": "I tempi presuppongono che il chashu sia già brasato."
         },
         "uovo_ajitsuke_tamago": {
           "name": "uova marinate Ajitsuke Tamago",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "brodo_di_maiale_pollo_concentrato": {
           "name": "brodo di maiale/pollo concentrato",
@@ -265,11 +265,11 @@
         },
         "fettine_di_carne_chashu_di_maiale": {
           "name": "rodajas de carne Chashu de cerdo",
-          "note": null
+          "note": "Los tiempos indicados presuponen que el chashu ya está braseado."
         },
         "uovo_ajitsuke_tamago": {
           "name": "huevos marinados Ajitsuke Tamago",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "brodo_di_maiale_pollo_concentrato": {
           "name": "caldo concentrado de cerdo y pollo",
@@ -329,11 +329,11 @@
         },
         "fettine_di_carne_chashu_di_maiale": {
           "name": "tranches de chashu de porc",
-          "note": null
+          "note": "Les temps indiqués supposent que le chashu est déjà braisé."
         },
         "uovo_ajitsuke_tamago": {
           "name": "oeufs marinés Ajitsuke Tamago",
-          "note": null
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "brodo_di_maiale_pollo_concentrato": {
           "name": "bouillon de porc/poulet concentré",
@@ -393,11 +393,11 @@
         },
         "fettine_di_carne_chashu_di_maiale": {
           "name": "Schweine-Chashu in Scheiben",
-          "note": null
+          "note": "Die Zeitangaben setzen bereits geschmortes Chashu voraus."
         },
         "uovo_ajitsuke_tamago": {
           "name": "Marinierte Eier Ajitsuke Tamago",
-          "note": null
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "brodo_di_maiale_pollo_concentrato": {
           "name": "konzentrierte Schweine- und Hühnerbrühe",
@@ -457,11 +457,11 @@
         },
         "fettine_di_carne_chashu_di_maiale": {
           "name": "Fatias de carne de porco Chashu",
-          "note": null
+          "note": "Os tempos indicados pressupõem que o chashu já está estufado."
         },
         "uovo_ajitsuke_tamago": {
           "name": "ovos marinados Ajitsuke Tamago",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação nem a marinada dos ovos."
         },
         "brodo_di_maiale_pollo_concentrato": {
           "name": "caldo concentrado de porco e frango",

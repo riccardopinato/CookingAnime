@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000036",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "status": "published",
   "inspirationTitle": "Gintama",
   "animeReferences": [
@@ -124,8 +124,8 @@
         "make_tare": "Combine soy sauce, mirin, sake, sugar and lightly crushed garlic in a small saucepan. Simmer gently 10–12 minutes until reduced and glossy. Divide the finished tare into a clean serving/glazing portion before it ever touches raw chicken.",
         "prep_skewers": "If using wooden skewers, soak them at least 20 minutes. Cut chicken into even 2.5 cm pieces and scallions into matching lengths; keep the skin attached because it bastes the meat and crisps on the grill.",
         "assemble": "Thread chicken and scallion alternately, packing pieces close but not compressed. Keep the exposed skewer ends clean so they are easy to turn.",
-        "grill_first": "Heat a grill or ridged pan to medium-high and oil lightly. Cook the skewers 4–5 minutes per side, turning as needed, until the chicken is browned and safely cooked through at the thickest piece.",
-        "glaze_finish": "Only after the chicken is essentially cooked, brush with the clean tare. Grill about 30–60 seconds per side until the glaze bubbles and caramelizes, then brush once more off the heat and serve immediately."
+        "grill_first": "Heat a grill or ridged pan to medium-high and oil lightly. Grill the skewers for about 4–5 minutes per side, turning as needed. Before glazing, use a food thermometer to check that the thickest piece of chicken reaches at least 74°C (165°F) at the centre. Continue cooking if needed; browning and time alone are not enough.",
+        "glaze_finish": "Once the chicken has reached 74°C (165°F) at the centre, brush it with the reserved tare using a clean brush that has not touched raw chicken. Grill for about 30–60 seconds per side so the glaze bubbles and caramelises, then brush once more off the heat with clean tare and serve at once."
       }
     },
     "it": {
@@ -166,8 +166,8 @@
         "make_tare": "Riunisci salsa di soia, mirin, sake, zucchero e aglio leggermente schiacciato in un pentolino. Fai sobbollire 10–12 minuti finché la salsa si riduce e diventa lucida. Dividi subito una parte pulita per la glassatura finale, prima che qualunque utensile tocchi il pollo crudo.",
         "prep_skewers": "Se usi spiedini di legno, lasciali in ammollo almeno 20 minuti. Taglia il pollo in bocconi regolari da circa 2,5 cm e i cipollotti in pezzi della stessa lunghezza; lascia la pelle attaccata, perché protegge la carne e diventa croccante.",
         "assemble": "Infilza alternando pollo e cipollotto, con i pezzi vicini ma non compressi. Mantieni pulita l’estremità libera degli spiedini per poterli girare facilmente.",
-        "grill_first": "Scalda griglia o piastra rigata a fuoco medio-alto e ungila appena. Cuoci 4–5 minuti per lato, girando quando serve, finché il pollo è ben dorato e cotto in sicurezza nel punto più spesso.",
-        "glaze_finish": "Solo quando il pollo è quasi completamente cotto spennella con la tare pulita. Griglia 30–60 secondi per lato finché la glassa fa bolle e caramella, poi spennella ancora una volta fuori dal fuoco e servi subito."
+        "grill_first": "Scalda una griglia o una piastra rigata a fuoco medio-alto e ungila appena. Griglia gli spiedini circa 4–5 minuti per lato, girandoli quando serve. Prima di glassarli, verifica con un termometro da cucina che il pezzo di pollo più spesso raggiunga almeno 74 °C al cuore. Prosegui la cottura se necessario: il tempo e la doratura, da soli, non bastano.",
+        "glaze_finish": "Quando il pollo ha raggiunto 74 °C al cuore, spennellalo con la tare tenuta da parte usando un pennello pulito che non abbia toccato il pollo crudo. Griglia per circa 30–60 secondi per lato, finché la glassa fa bolle e caramella, poi spennella ancora con tare pulita fuori dal fuoco e servi subito."
       }
     },
     "es": {
@@ -208,8 +208,8 @@
         "make_tare": "Cuece soja, mirin, sake, azúcar y ajo 10–12 minutos hasta reducir y brillar. Separa una porción limpia antes de tocar pollo crudo.",
         "prep_skewers": "Remoja brochetas de madera 20 minutos. Corta pollo y cebolleta en piezas de unos 2,5 cm.",
         "assemble": "Ensarta alternando pollo y cebolleta sin comprimir demasiado.",
-        "grill_first": "Asa a fuego medio-alto 4–5 minutos por lado hasta dorar y lograr cocción segura.",
-        "glaze_finish": "Cuando el pollo esté casi hecho, pinta con tare limpia y carameliza 30–60 segundos por lado; vuelve a pintar fuera del fuego."
+        "grill_first": "Asa las brochetas a fuego medio-alto unos 4–5 minutos por lado. Antes de glasearlas, comprueba con un termómetro de cocina que el trozo de pollo más grueso alcance al menos 74 °C en el centro. Prolonga la cocción si hace falta: el color y el tiempo no bastan.",
+        "glaze_finish": "Cuando el pollo alcance 74 °C en el centro, pincélalo con el tare reservado y un pincel limpio que no haya tocado pollo crudo. Asa unos 30–60 segundos por lado para caramelizar el glaseado. Fuera del fuego, vuelve a pincelar con tare limpio y sirve de inmediato."
       }
     },
     "fr": {
@@ -250,8 +250,8 @@
         "make_tare": "Faites réduire soja, mirin, saké, sucre et ail 10–12 minutes jusqu’à texture brillante. Réservez une portion propre avant tout contact avec le poulet cru.",
         "prep_skewers": "Trempez les brochettes en bois 20 minutes. Coupez poulet et ciboule en morceaux réguliers d’environ 2,5 cm.",
         "assemble": "Alternez poulet et ciboule sans trop serrer.",
-        "grill_first": "Grillez à feu moyen-vif 4–5 minutes par face jusqu’à coloration et cuisson sûre.",
-        "glaze_finish": "Quand le poulet est presque cuit, badigeonnez de tare propre et caramélisez 30–60 secondes par face; badigeonnez encore hors feu."
+        "grill_first": "Faites griller les brochettes à feu moyen-vif environ 4 à 5 minutes par face. Avant de les laquer, vérifiez au thermomètre de cuisine que le morceau de poulet le plus épais atteint au moins 74 °C à cœur. Prolongez la cuisson si nécessaire : la coloration et le temps ne suffisent pas.",
+        "glaze_finish": "Une fois le poulet à 74 °C à cœur, badigeonnez-le de tare réservé avec un pinceau propre qui n’a pas touché le poulet cru. Faites caraméliser environ 30 à 60 secondes par face, puis badigeonnez à nouveau hors du feu avec du tare propre et servez aussitôt."
       }
     },
     "de": {
@@ -292,8 +292,8 @@
         "make_tare": "Sojasauce, Mirin, Sake, Zucker und Knoblauch 10–12 Minuten glänzend einkochen. Eine saubere Portion abteilen, bevor etwas rohes Huhn berührt.",
         "prep_skewers": "Holzspieße 20 Minuten wässern. Huhn und Frühlingszwiebel in etwa 2,5-cm-Stücke schneiden.",
         "assemble": "Huhn und Zwiebel abwechselnd aufspießen, ohne zu stark zu pressen.",
-        "grill_first": "Bei mittelhoher Hitze 4–5 Minuten je Seite grillen, bis das Huhn gebräunt und sicher durchgegart ist.",
-        "glaze_finish": "Erst kurz vor Ende mit sauberer Tare bestreichen und 30–60 Sekunden je Seite karamellisieren; außerhalb der Hitze nochmals glasieren."
+        "grill_first": "Die Spieße bei mittelhoher Hitze etwa 4–5 Minuten pro Seite grillen. Vor dem Glasieren mit einem Küchenthermometer prüfen, dass das dickste Hähnchenstück mindestens 74 °C Kerntemperatur erreicht. Bei Bedarf länger grillen; Bräunung und Zeit allein reichen nicht aus.",
+        "glaze_finish": "Wenn das Hähnchen 74 °C Kerntemperatur erreicht hat, mit der beiseitegestellten Tare und einem sauberen Pinsel bestreichen, der kein rohes Fleisch berührt hat. Etwa 30–60 Sekunden pro Seite karamellisieren lassen. Abseits der Hitze nochmals mit sauberer Tare bestreichen und sofort servieren."
       }
     },
     "pt": {
@@ -334,8 +334,8 @@
         "make_tare": "Reduza soja, mirin, saquê, açúcar e alho por 10–12 minutos até ficar brilhante. Separe uma porção limpa antes de qualquer contato com frango cru.",
         "prep_skewers": "Deixe espetos de madeira de molho 20 minutos. Corte frango e cebolinha em pedaços de cerca de 2,5 cm.",
         "assemble": "Alterne frango e cebolinha sem comprimir demais.",
-        "grill_first": "Grelhe em fogo médio-alto por 4–5 minutos de cada lado até dourar e atingir cocção segura.",
-        "glaze_finish": "Quando o frango estiver quase pronto, pincele com tare limpa e caramelize 30–60 segundos de cada lado; pincele novamente fora do fogo."
+        "grill_first": "Grelhe os espetos em lume médio-alto cerca de 4–5 minutos de cada lado. Antes de pincelar, confirme com um termómetro de cozinha que o centro do pedaço mais espesso de frango atinge pelo menos 74 °C. Prolongue a cozedura se for preciso: a cor e o tempo não bastam.",
+        "glaze_finish": "Quando o centro do frango atingir 74 °C, pincele com o tare reservado, usando um pincel limpo que não tenha tocado em frango cru. Grelhe cerca de 30–60 segundos de cada lado para caramelizar. Fora do lume, pincele outra vez com tare limpo e sirva de imediato."
       }
     }
   }

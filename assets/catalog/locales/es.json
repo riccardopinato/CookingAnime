@@ -322,7 +322,7 @@
         "heat_pan": "Calienta bien la plancha para takoyaki y engrasa cada cavidad. Calienta hasta que una gota chisporrotee y engrasa también la superficie entre cavidades.",
         "fill_moulds": "Llena las cavidades casi hasta el borde con la masa. Llena por completo y deja algo de masa sobre la superficie; ese exceso se incorpora al girar.",
         "add_fillings": "Añade a cada cavidad un trozo de pulpo junto con un poco de beni shoga, tenkasu y cebolleta. Usa cubos pequeños de pulpo; demasiado relleno dificulta el giro y puede dejar el centro frío.",
-        "turn_balls": "Cuando la base se firme, gira poco a poco las piezas con palillos, metiendo la masa sobrante hacia dentro hasta formar bolas doradas. Empieza con un giro de 90° cuando el borde esté firme, mete la masa suelta debajo y sigue girando poco a poco.",
+        "turn_balls": "Cuando la base se firme, gira poco a poco las piezas con palillos, metiendo la masa sobrante hacia dentro hasta formar bolas doradas. Empieza con un giro de 90° cuando el borde esté firme, mete la masa suelta debajo y sigue girando poco a poco. No esperes a que un lado se endurezca antes del primer giro.",
         "finish": "Sirve calientes con salsa takoyaki, mayonesa japonesa y katsuobushi. Comprueba que el pulpo esté caliente y la superficie dorada; añade las salsas solo al servir."
       }
     },
@@ -387,7 +387,7 @@
         },
         "eggs": {
           "name": "Huevos grandes",
-          "note": null
+          "note": "Para un acabado cremoso, usa solo huevos pasteurizados aptos para consumo sin cocción; cocina por completo los huevos normales."
         },
         "steamed_rice": {
           "name": "Arroz japonés al vapor",
@@ -416,9 +416,9 @@
       },
       "stepTexts": {
         "season_broth": "Lleva a un hervor suave el dashi, la salsa de soja, el mirin y el azúcar en una sartén pequeña. Usa una sartén pequeña y poco líquido para concentrar el sabor alrededor del pollo.",
-        "cook_chicken": "Añade la cebolla y el pollo, tapa y cocina a fuego medio hasta que el pollo esté hecho y la cebolla tierna. Corta el pollo en piezas iguales y cocina 6–8 minutos hasta cocción segura y cebolla translúcida.",
+        "cook_chicken": "Corta el muslo en trozos del mismo tamaño. Añade la cebolla y el pollo, tapa y cocina a fuego medio, dando la vuelta una vez. Calcula unos 6–8 minutos, hasta que la cebolla esté translúcida. Antes de añadir los huevos, comprueba con un termómetro que el centro del trozo de pollo más grueso alcance al menos 74 °C (165 °F).",
         "first_egg": "Bate los huevos ligeramente y vierte unas tres cuartas partes sobre el pollo. Tapa y cocina brevemente. Vierte la primera parte en espiral, tapa y deja cuajar sin remover para conservar capas.",
-        "finish_egg": "Añade el huevo restante, apaga el fuego y deja reposar tapado unos instantes para conservar una textura cremosa. Tras añadir el resto usa calor residual para un acabado muy suave o fuego bajo breve hasta el punto de cocción deseado.",
+        "finish_egg": "Añade el huevo restante. Si usas huevos normales, cocina a fuego bajo hasta que el huevo cuaje y alcance al menos 71,1 °C (160 °F) en el punto más frío, comprobado con un termómetro. El temporizador de 30 segundos es solo un recordatorio, no una prueba de cocción. Para el acabado cremoso tradicional, usa solo huevos pasteurizados aptos para consumo sin cocción y sigue las instrucciones de la etiqueta.",
         "assemble": "Sirve el pollo, el huevo y su caldo sobre cuencos de arroz caliente y termina con mitsuba o cebollino. Desliza enseguida sobre el arroz y añade los jugos; esperar seca el huevo."
       }
     },
@@ -972,7 +972,7 @@
           "note": null
         },
         "eggs": {
-          "name": "Huevos muy frescos, opcionales",
+          "name": "Huevos pasteurizados aptos para consumo sin cocción (opcionales para mojar)",
           "note": null
         },
         "soy_sauce": {
@@ -1002,7 +1002,7 @@
         "sear_beef": "Calienta una cazuela baja y ancha a fuego medio-alto con una película de aceite o grasa de ternera. Marca parte de la carne 20–30 segundos por lado, solo hasta que cambie de color.",
         "arrange_pot": "Aparta la carne y coloca tofu, setas, col, cebolletas y shirataki en secciones. Distribúyelos sin amontonarlos para que el calor llegue de forma uniforme.",
         "simmer": "Vierte warishita hasta cubrir aproximadamente la mitad de los ingredientes. Tapa parcialmente y cocina 8–10 minutos a fuego medio-bajo; añade el resto de la carne al final y cocínala solo hasta el punto deseado.",
-        "serve": "Sirve directamente de la cazuela. Si utilizas huevo crudo como salsa tradicional, emplea huevos pasteurizados o muy frescos y sigue las recomendaciones locales de seguridad alimentaria."
+        "serve": "Sirve directamente de la cazuela mientras hierve suavemente. Para el acompañamiento tradicional sin cocción, usa solo huevos pasteurizados aptos para ese uso y sigue las instrucciones de la etiqueta. Si no los encuentras, sirve el sukiyaki sin huevo."
       }
     },
     "recipe_000022": {
@@ -1838,8 +1838,8 @@
         "make_tare": "Cuece soja, mirin, sake, azúcar y ajo 10–12 minutos hasta reducir y brillar. Separa una porción limpia antes de tocar pollo crudo.",
         "prep_skewers": "Remoja brochetas de madera 20 minutos. Corta pollo y cebolleta en piezas de unos 2,5 cm.",
         "assemble": "Ensarta alternando pollo y cebolleta sin comprimir demasiado.",
-        "grill_first": "Asa a fuego medio-alto 4–5 minutos por lado hasta dorar y lograr cocción segura.",
-        "glaze_finish": "Cuando el pollo esté casi hecho, pinta con tare limpia y carameliza 30–60 segundos por lado; vuelve a pintar fuera del fuego."
+        "grill_first": "Asa las brochetas a fuego medio-alto unos 4–5 minutos por lado. Antes de glasearlas, comprueba con un termómetro de cocina que el trozo de pollo más grueso alcance al menos 74 °C en el centro. Prolonga la cocción si hace falta: el color y el tiempo no bastan.",
+        "glaze_finish": "Cuando el pollo alcance 74 °C en el centro, pincélalo con el tare reservado y un pincel limpio que no haya tocado pollo crudo. Asa unos 30–60 segundos por lado para caramelizar el glaseado. Fuera del fuego, vuelve a pincelar con tare limpio y sirve de inmediato."
       }
     },
     "recipe_000037": {
@@ -2429,7 +2429,7 @@
         "mix_eggs": "Mezcla huevos suavemente sin aire. Para unos 100 ml de huevo usa aproximadamente 250 ml de dashi.",
         "strain_fill": "Combina y cuela. Reparte rellenos, vierte la crema y elimina burbujas.",
         "steam": "Tapa, cocina 2 minutos con vapor fuerte y luego 10–12 minutos con vapor muy suave.",
-        "check_finish": "Debe cuajar liso y temblar en el centro; un pincho debe liberar caldo claro, no huevo crudo."
+        "check_finish": "La crema debe quedar lisa, cuajada y ligeramente temblorosa en el centro. Si introduces un palillo fino, debe salir caldo claro, no huevo líquido: esto solo indica la textura. Antes de servir, comprueba con un termómetro que el trozo de pollo más grueso y el centro de la crema alcancen al menos 74 °C. Si alguno no llega, sigue cocinando al vapor suave y vuelve a medir."
       }
     },
     "recipe_000049": {
@@ -2557,11 +2557,11 @@
         },
         "maiale_chashu": {
           "name": "cerdo chashu",
-          "note": null
+          "note": "Los tiempos indicados presuponen que el chashu ya está braseado."
         },
         "uovo_marinate": {
           "name": "huevos marinados (ajitsuke tamago)",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "germogli_di_bambu": {
           "name": "brotes de bambú condimentados (menma)",
@@ -2598,7 +2598,7 @@
           "note": null
         },
         "lievito_di_birra_secco": {
-          "name": "levadura de cerveza seca",
+          "name": "levadura seca de panadería",
           "note": null
         },
         "zucchero": {
@@ -2685,7 +2685,7 @@
         },
         "dashi": {
           "name": "Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia": {
           "name": "Salsa de soja",
@@ -2718,11 +2718,11 @@
     },
     "recipe_000054": {
       "title": "Hambagu — hamburguesa japonesa al plato con salsa demi-glace",
-      "description": "Los Hambagu son albóndigas ovaladas de carne picada mezclada, cebolla y panko suavizado en la leche. Después de la rosolación se terminan en sartén con tapa, mientras que los jugos de cocción se convierten en la base de una salsa sabrosa que se derrama en las porciones. La salsa se construye en la misma sartén que la que se usa para la carne, recuperando el fondo de rociado y dejándolo espesar brevemente.",
+      "description": "Los hambagu son medallones ovalados de carne picada, cebolla y panko remojado en leche. Dóralos en una sartén y termina la cocción con la tapa puesta. Aprovecha en la misma sartén los jugos de la carne para la salsa y deja que espese un poco antes de servir.",
       "animeContext": "Esta receta está inspirada temáticamente en Spy x Family, Food Wars!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "carne_macinata_mista": {
-          "name": "Carne picada mezclada (carne y cerdo)",
+          "name": "mezcla de carne picada de vacuno y cerdo",
           "note": null
         },
         "cipolla_dorata_tritata_finemente": {
@@ -2797,7 +2797,7 @@
         },
         "brodo_dashi_intenso": {
           "name": "caldo dashi intenso",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "pasta_di_miso_rosso_o_misto": {
           "name": "pasta de miso roja o mixta (Aka Miso)",
@@ -2833,7 +2833,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "En una olla, en terracota (Donabe) o en una olla de fondo grueso, añade el caldo dashi y el mirin.",
+        "step_1": "Vierte el dashi y el mirin en una olla de barro (donabe) o de fondo grueso.",
         "step_2": "Lleva el caldo a un hervor suave.",
         "step_3": "Saca un cucharón de caldo caliente, disuelve en él la pasta de miso con unas varillas o palillos y vuelve a incorporarlo a la olla.",
         "step_4": "Añade al caldo los trozos de pollo, las setas shiitake y los dados de tofu.",
@@ -3136,7 +3136,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "huevos marinados Ajitsuke Tamago",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "mais_dolce": {
           "name": "maíz dulce",
@@ -3200,7 +3200,7 @@
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "pasta_di_sesamo_nero": {
           "name": "pasta de sésamo negra (Kuro Neri Goma)",
@@ -3310,7 +3310,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Isekai Shokudo - Restaurant to Another World, Persona 5. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "carne_macinata_mista": {
-          "name": "Carne picada mezclada (carne y cerdo)",
+          "name": "mezcla de carne picada de vacuno y cerdo",
           "note": null
         },
         "cipolla_bionda_media_tritata_finemente": {
@@ -3375,7 +3375,7 @@
         "step_6": "Pasa cada chuleta primero en la harina, luego en el huevo batido y finalmente cubre generosamente de Panko presionando ligeramente con los dedos para que las migajas se adhieran bien.",
         "step_7": "Caliente abundante aceite para freír a 170°C.",
         "step_8": "Fríe los Menchi Katsu durante 5-6 minutos por lado a fuego medio-bajo hasta que la corteza sea oscura y dorada y el interior esté bien cocido y jugoso.",
-        "step_9": "Escurrir sobre papel absorbente y puerta en la mesa caliente acompañada de col capucha fresca y salsa Tonkatsu."
+        "step_9": "Escurre los menchi katsu sobre papel absorbente y sírvelos calientes con col fresca y salsa tonkatsu."
       }
     },
     "recipe_000065": {
@@ -3519,7 +3519,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "Caldo Dashi frío",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "farina": {
           "name": "harina",
@@ -3531,7 +3531,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "En una jarra une el caldo Dashi, la harina y la salsa Worcestershire golpeando bien con unas varillas.",
+        "step_1": "En una jarra, bate bien el caldo dashi, la harina y la salsa Worcestershire con unas varillas.",
         "step_2": "La masa será mucho más líquida que la de Okonomiyaki.",
         "step_3": "Pon la col, la carne o el marisco y el tenkasu en una plancha eléctrica o sartén grande bien caliente.",
         "step_4": "Saltea los ingredientes durante 3 minutos.",
@@ -4025,7 +4025,7 @@
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia": {
           "name": "Salsa de soja",
@@ -4411,11 +4411,11 @@
         },
         "fettine_di_carne_chashu_di_maiale": {
           "name": "rodajas de carne Chashu de cerdo",
-          "note": null
+          "note": "Los tiempos indicados presuponen que el chashu ya está braseado."
         },
         "uovo_ajitsuke_tamago": {
           "name": "huevos marinados Ajitsuke Tamago",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "brodo_di_maiale_pollo_concentrato": {
           "name": "caldo concentrado de cerdo y pollo",
@@ -4786,11 +4786,11 @@
         },
         "fettine_di_chashu": {
           "name": "rodajas de Chashu (panza de cerdo)",
-          "note": null
+          "note": "Los tiempos indicados presuponen que el chashu ya está braseado."
         },
         "uovo_marinato_ajitsuke_tamago_a_meta": {
           "name": "huevo marinado Ajitsuke Tamago por la mitad",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "naruto": {
           "name": "naruto (pasta de pescado en espiral)",
@@ -4807,7 +4807,7 @@
       },
       "stepTexts": {
         "step_1": "Prepara el tatar: en una olla calienta salsa de soja, mirin, jengibre y ajo durante 3 minutos a fuego bajo, luego filtra.",
-        "step_2": "Calienta el caldo de pollo o dashi hasta que se marque ligeramente y mantenlo listo sin que se reduzca excesivamente.",
+        "step_2": "Calienta el caldo de pollo o el dashi hasta que hierva suavemente. Mantenlo caliente sin que se reduzca demasiado.",
         "step_3": "Prepara los acompañamientos antes de cocer los fideos: corta el chashu en lonchas, parte por la mitad el huevo ajitama, pica la cebolleta y prepara las porciones de narutomaki y nori.",
         "step_4": "Derrama el tarro sobre el fondo de dos cuencos de ramen precalentados y añade el caldo caliente, mezclando para distribuir uniformemente el condimento.",
         "step_5": "Cocine los fideos frescos en abundante agua hirviendo durante unos 2 minutos o por el tiempo indicado por el fabricante; escúrrelos con cuidado sin enjuagarlos.",
@@ -4942,7 +4942,7 @@
         },
         "dashi": {
           "name": "Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia": {
           "name": "Salsa de soja",
@@ -5273,7 +5273,7 @@
         },
         "brodo_dashi": {
           "name": "caldo dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "fettine_sottili_di_maiale_o_manzo": {
           "name": "rodajas finas de cerdo o de ternera",
@@ -5353,7 +5353,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "Caldo dashi frío",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "mirin": {
           "name": "mirin",
@@ -5377,7 +5377,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "En un tazón, golpeas suavemente los huevos con el dashi, el mirin, la salsa de soja y la sal sin montarlos.",
+        "step_1": "En un cuenco, bate suavemente los huevos con el dashi, el mirin, la salsa de soja y la sal, sin hacer espuma.",
         "step_2": "Cuela la mezcla con un colador fino para que quede perfectamente homogénea.",
         "step_3": "Unge una sartén rectangular (makiyakinabe) con papel absorbente empapado en aceite de fuego medio-bajo.",
         "step_4": "Añade una fina capa de huevo, haz raptar ligeramente y enrollalo hacia ti.",
@@ -5522,7 +5522,7 @@
     },
     "recipe_000106": {
       "title": "Yaki-imo — boniatos asados japoneses",
-      "description": "El Yaki-Imo se obtiene cocinando lentamente las batatas japonesas aceitadas con la piel. La cocción prolongada concentra la dulzura y deja la pulpa suave, para consumir caliente sin necesidad de relleno. El cartujo conserva el vapor durante el descanso, completando la suavidad de la patata dulce antes de abrirla y dividirla.",
+      "description": "El yaki-imo se prepara asando lentamente boniatos japoneses con piel. La cocción prolongada concentra el dulzor y ablanda la pulpa. Se sirven calientes, sin relleno. Cuenta con unos 60–75 minutos de horno y otros 5–10 minutos de reposo en los paquetes cerrados (consulta los pasos).",
       "animeContext": "Esta receta está inspirada temáticamente en My Neighbor Totoro, Yuru Camp△. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
@@ -5574,7 +5574,7 @@
     },
     "recipe_000108": {
       "title": "Tonkotsu ramen — ramen con caldo espeso de huesos de cerdo",
-      "description": "El Tonkotsu Ramen requiere un caldo de huesos de cerdo cocinado durante mucho tiempo hasta convertirse en denso y lechoso. Los fideos se leen por separado y se completan con chashu, ajitama y juntas; la larga extracción del caldo precede al montaje final. El tatar se distribuye en los cuencos antes del caldo muy caliente, luego llegan fideos, chashu, ajitama y unas pocas gotas de mayu.",
+      "description": "El ramen tonkotsu lleva un caldo denso y lechoso de huesos de cerdo. Si lo preparas desde cero, debe hervir al menos 5–6 horas antes del montaje. Cuece los fideos por separado y prepara el chashu y el ajitama con antelación si no los tienes listos. Pon el tare en los cuencos y añade el caldo caliente, los fideos y las guarniciones.",
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {
@@ -5630,7 +5630,7 @@
         "step_1": "Enjuaga los huesos de cerdo y déjalos en agua fría durante 15-30 minutos, cambiando el agua varias veces para eliminar sangre e impurezas.",
         "step_2": "Hervir los huesos 10 minutos, escurrir y enjuagar cuidadosamente; también limpiar la olla antes de empezar el caldo real.",
         "step_3": "Cubre los huesos con agua fresca, añade ajo y jengibre y lleva a ebullición vigoroso; espuma los coágulos oscuros en las primeras fases.",
-        "step_4": "Mantén un sello firme durante al menos 5-6 horas, rebosando con agua hirviendo cuando lo necesites: grasa y colágeno deben emulsionarse hasta hacer el caldo opaco y con cuerpo.",
+        "step_4": "Mantén un hervor vivo durante al menos 5–6 horas y añade más agua hirviendo cuando haga falta. La grasa y el colágeno deben emulsionarse hasta que el caldo quede opaco y con cuerpo.",
         "step_5": "Cuela el caldo, vuelve a ponerlo al fuego y ajusta su concentración. Prepara aparte el tare, el chashu, los huevos, los brotes, la cebolleta cortada, el nori y el mayu (aceite de ajo negro).",
         "step_6": "Lleva a hervir una olla separada de agua y cocina los fideos frescos para el tiempo indicado, generalmente 1-2 minutos; escólelos muy bien.",
         "step_7": "Ponga el tarro en el fondo de los cuencos precalentados, vierta el caldo tónkotsu caliente y revuelva.",
@@ -5748,7 +5748,7 @@
         },
         "acqua_o_dashi": {
           "name": "Agua o dashi",
-          "note": null
+          "note": "Si usas dashi, el tiempo para prepararlo no está incluido."
         }
       },
       "stepTexts": {
@@ -5763,15 +5763,15 @@
     },
     "recipe_000112": {
       "title": "Chashu don — arroz con cerdo braseado y huevo",
-      "description": "El Chashu Don pone sobre arroz japonés caliente rebanadas de cerdo chashu asado y calentado en su propio fondo. Una parte de la salsa de cocción se derrama sobre la carne; huevos y juntas completan el plato para servir inmediatamente. El chashu se sirve sobre el arroz todavía caliente con ajitama y cebolleta, evitando que la grasa del asado se enfríe.",
+      "description": "El chashu don combina arroz japonés caliente y lonchas de cerdo braseado que se calientan en su propio jugo. Riega la carne con un poco de ese jugo y termina el plato con un huevo ajitama y cebolleta. Sírvelo enseguida, antes de que la grasa del cerdo se enfríe y se solidifique.",
       "animeContext": "Esta receta está inspirada temáticamente en Naruto, Food Wars!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "chashu_chashu_brasato_1": {
-          "name": "chashu brasato",
-          "note": null
+          "name": "chashu de cerdo braseado",
+          "note": "Los tiempos indicados presuponen que el chashu ya está braseado."
         },
         "chashu_salsa_di_brasatura_del_chashu_2": {
-          "name": "salsa de brassato del chashu",
+          "name": "jugo de cocción del chashu",
           "note": null
         },
         "ciotola_riso_giapponese_cotto_e_ben_caldo_3": {
@@ -5780,7 +5780,7 @@
         },
         "ciotola_ajitama_4": {
           "name": "ajitama",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "finitura_cipollotto_fresco_affettato_5": {
           "name": "cebolleta fresca en rodajas",
@@ -5792,12 +5792,12 @@
         }
       },
       "stepTexts": {
-        "step_1": "Calienta el chashu en la sartén con una cucharada de su salsa de brasa hasta que la grasa vuelva suave y los bordes empiecen a caramelizar.",
-        "step_2": "Si utilizas rodajas en lugar de cubos, doral rápidamente a ambos lados o pasas con canela para obtener una superficie más aromática.",
-        "step_3": "Distribuir el arroz muy caliente en los cuencos y condimentarlo con parte de la salsa de soldadura.",
+        "step_1": "Calienta el chashu en la sartén con una cucharada de su jugo de cocción hasta que la grasa se ablande y los bordes empiecen a caramelizarse.",
+        "step_2": "Si usas lonchas en lugar de dados, dóralas brevemente por ambos lados en la sartén o usa un soplete de cocina para darles un toque tostado.",
+        "step_3": "Reparte el arroz bien caliente entre los cuencos y aderézalo con parte del jugo de cocción del chashu.",
         "step_4": "Pon el chashu sobre el arroz sin amontonarlo, para que cada bocado reciba carne y salsa.",
-        "step_5": "Corta el jeitama por la mitad y añádelo al tazón.",
-        "step_6": "Completa con cebolleta cortada y, si se espera, una pequeña cantidad de mayonesa Kewpie.",
+        "step_5": "Corta el huevo ajitama por la mitad y añádelo al cuenco.",
+        "step_6": "Termina con cebolleta en rodajas y, si la usas, un poco de mayonesa Kewpie.",
         "step_7": "Sirve inmediatamente, antes de que la grasa del chashu se enfríe y se solidifique."
       }
     },
@@ -6052,7 +6052,7 @@
         "step_2": "Prepara la salsa nanban llevando a hervor suave la salsa de soja, el vinagre de arroz, el mirin y el azúcar. Después deja que se temple.",
         "step_3": "Prepara la tártara mezclando huevo duro picado, cebolla y pepinillo bien escurrido, mayonesa japonesa, poco vinagre, sal y pimienta; mantenla en la nevera.",
         "step_4": "Escurrir el pollo de la marinada, pasarlo en el almidón de patatas o maíz y sacudir el exceso.",
-        "step_5": "Freír a 170-175°C en pequeños lotes hasta que los bocados estén dorados y el pollo esté completamente cocido; escurrir sobre la parrilla. Comprueba los trozos de pollo con un termómetro de cocina: el centro debe alcanzar al menos 74 °C. El dorado exterior o el tiempo de fritura por sí solos no garantizan la cocción.",
+        "step_5": "Fríe en tandas pequeñas a 170–175 °C hasta que el pollo esté dorado y bien cocido; deja que escurra sobre una rejilla. Comprueba con un termómetro de cocina que el centro alcance al menos 74 °C. El dorado exterior o el tiempo de fritura por sí solos no garantizan la cocción.",
         "step_6": "Sumerge el karaage todavía caliente en la salsa namban durante unos segundos, por lo que absorbe el condimento sin perder del todo la crujienteza.",
         "step_7": "Distribuye arroz caliente y col a julienne en los cuencos, añade el pollo namban y completa con la salsa tártara fría.",
         "step_8": "Sirve inmediatamente, manteniendo el contraste entre arroz caliente, pollo crujiente y tártaro fresco."
@@ -6108,7 +6108,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Demon Slayer, Emiya-san Chi no Kyou no Gohan. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "tofu_fermo_sbriciolato": {
-          "name": "tofu quieto desmenuzado",
+          "name": "tofu firme desmenuzado",
           "note": null
         },
         "daikon": {
@@ -6132,8 +6132,8 @@
           "note": null
         },
         "kombu_dashi": {
-          "name": "kombu Dashi (cola de alga)",
-          "note": null
+          "name": "dashi de kombu (caldo de alga kombu)",
+          "note": "El tiempo para preparar el dashi de kombu no está incluido. Para la versión vegetariana, usa dashi sin pescado."
         },
         "salsa_di_soia_e_1_di_sake_1_salsa_di_soia": {
           "name": "Salsa de soja",
@@ -6146,11 +6146,11 @@
       },
       "stepTexts": {
         "step_1": "Escurrir el tofu y desmenuzarlo gruesamente; cortar daikon, zanahoria, gobo y shiitake en piezas pequeñas y uniformes.",
-        "step_2": "Si usas gobo fresco, ponlo brevemente en el agua después del corte y luego cúbrelo bien.",
+        "step_2": "Si usas gobo fresco, déjalo unos instantes en agua después de cortarlo y luego escúrrelo bien.",
         "step_3": "Calienta el aceite de sésamo en una cazuela y rehoga las raíces y las setas durante 3–4 minutos.",
         "step_4": "Añadir el tofu y mezclar suavemente para vestirlo de aceite sin convertirlo en crema.",
         "step_5": "Vierte el kombu dashi, lleva a un hervor suave y quita la espuma que aflora.",
-        "step_6": "Cocine a fuego lento durante unos 15 minutos, hasta que las raíces sean tiernas pero no deshagadas.",
+        "step_6": "Cuece a fuego lento durante unos 15 minutos, hasta que las raíces estén tiernas pero no se deshagan.",
         "step_7": "Sazona con sake y salsa de soja, prueba y sirve caliente; evita el katsuobushi para mantener la sopa estrictamente vegetariana."
       }
     },
@@ -6291,7 +6291,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "caldo dashi condimentado con salsa de soja",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",
@@ -6343,12 +6343,12 @@
         }
       },
       "stepTexts": {
-        "step_1": "Utiliza unos muy fresco y manténlo refrigerado hasta el montaje; elimina suavemente cualquier exceso de líquido sin aplastar las gónadas.",
+        "step_1": "Utiliza uni fresco (gónadas de erizo de mar) y mantenlo refrigerado hasta el montaje. Retira con cuidado el exceso de líquido, sin aplastar las gónadas.",
         "step_2": "Prepara el arroz japonés, sazonalo como se indica si usas arroz sushi y deja que repose tapado y se temple: debe ser tibio, no hirviendo.",
         "step_3": "Comprueba que el uni sea expresamente apto para comer crudo y que se haya conservado según las indicaciones del proveedor. No lo pruebes para evaluar su seguridad: el olor y el sabor no son pruebas suficientes.",
         "step_4": "Distribuye el arroz en los cuencos sin comprimirlo y añade tiras finas de nori.",
-        "step_5": "Dispone de las lenguas de uno en una sola capa, manipulándolas lo menos posible para mantenerlas intactas.",
-        "step_6": "Añadir una pequeña cantidad de wasabi al lado, no directamente en todo el erizo.",
+        "step_5": "Coloca las piezas de uni en una sola capa y manipúlalas lo menos posible para que se mantengan intactas.",
+        "step_6": "Sirve un poco de wasabi a un lado, sin extenderlo sobre todo el uni.",
         "step_7": "Servir la salsa de soja por separado o verter muy poco en el momento de comer, por lo que el sabor delicado de la salsa de soja sigue siendo protagonista."
       }
     },
@@ -6541,7 +6541,7 @@
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia": {
           "name": "Salsa de soja",
@@ -6592,7 +6592,7 @@
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia_chiara": {
           "name": "Salsa de soja clara (Usukuchi)",
@@ -6609,7 +6609,7 @@
       },
       "stepTexts": {
         "step_1": "Limpia las gambas dejando la cola, elimina el hilo intestinal y practica pequeños cortes en el vientre para mantenerlas rectas en fritura.",
-        "step_2": "Prepara el caldo llevando dashi, salsa de soja clara y mirin a ligero arbusto; mantén el caldo caliente sin que se reduzca demasiado.",
+        "step_2": "Calienta el dashi, la salsa de soja clara y el mirin hasta que hiervan suavemente. Mantén el caldo caliente sin dejar que se reduzca demasiado.",
         "step_3": "Mezcla rápidamente harina de tempura y agua helada, dejando algunos pequeños grumos y manteniendo la masa fría.",
         "step_4": "Lleva el aceite a unos 170°C, pasa las gambas a la masa y fríelas pocos a la vez durante unos 2 minutos, hasta que sean ligeras y crujientes.",
         "step_5": "Escurrir la tempura sobre la rejilla sin cubrirla.",
@@ -6741,7 +6741,7 @@
         },
         "uovo_marinato_1_uovo_marinato_ajitsuke_tamago": {
           "name": "huevo marinado (Ajitsuke Tamago)",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "uovo_marinato_2_cipollotto_per_servire": {
           "name": "cebolleta para servir",
@@ -6750,12 +6750,12 @@
       },
       "stepTexts": {
         "step_1": "Enrolla la capa superior de pollo con la piel exterior y átala estrechamente con hilo de cocina.",
-        "step_2": "Ponlo en una olla, roda el rollo de pollo por todos lados.",
+        "step_2": "Dora el rollo de pollo por todos lados en un cazo.",
         "step_3": "Combina salsa de soja, sake, mirin, azúcar, jengibre y ajo.",
         "step_4": "Cubre y deja que se cocine a fuego bajo durante 15-20 minutos girando el pollo de vez en cuando hasta que la salsa se espese y glasee la carne. Antes de cortar el pollo enrollado, comprueba con un termómetro que el centro alcance al menos 74 °C; prolonga la cocción si hace falta. Ata con hilo de cocina, no con espaguetis.",
         "step_5": "Deja que el pollo se enfríe y corta con discos de oro.",
         "step_6": "Calienta el caldo de pollo y ajusta el sabor con 2 cucharadas del glaseado de la cocina del pollo.",
-        "step_7": "Cocine los fideos para ramen, escólelos en el tazón, añada el caldo y guárnelos con las rebanadas de Tori Chashu, huevo marinado a la mitad y cebolleta."
+        "step_7": "Cuece los fideos de ramen, escúrrelos y pásalos al cuenco. Añade el caldo y termina con las lonchas de chashu de pollo, el huevo marinado cortado por la mitad y la cebolleta."
       }
     },
     "recipe_000134": {
@@ -6817,7 +6817,7 @@
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia": {
           "name": "Salsa de soja",
@@ -6841,7 +6841,7 @@
         "step_2": "Seca bien y lleva el aceite a unos 170 °C.",
         "step_3": "Freír las berenjenas durante 3-4 minutos, girarlas una vez, hasta que la pulpa sea suave y la piel brillante.",
         "step_4": "Escúrrelas sobre una rejilla o papel absorbente sin aplastarlas.",
-        "step_5": "Lleva a bucear dashi, salsa de soja y mirin durante 1-2 minutos.",
+        "step_5": "Calienta el dashi, la salsa de soja y el mirin y deja que hiervan suavemente durante 1–2 minutos.",
         "step_6": "Pon las berenjenas calientes en un recipiente y vierte sobre él el caldo, dejándolas sazonar al menos 10 minutos.",
         "step_7": "Servir tibio o a temperatura ambiente con daikon rallado y jengibre fresco."
       }
@@ -6957,7 +6957,7 @@
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "miso_rosso_o_misto": {
           "name": "Miso rojo o mixto",
@@ -6976,10 +6976,10 @@
         "step_1": "Corta la barriga de cerdo, daikon y zanahoria en trozos finos y prepara el tofu de cubos.",
         "step_2": "Calienta el aceite de sésamo en cacerola y frota el cerdo hasta que cambia de color y libera parte de la grasa.",
         "step_3": "Añadir daikon y zanahoria y saltarlos durante unos 2 minutos para saborearlos en el fondo.",
-        "step_4": "Vierta el dashi, llévatelo a la ligera y quítale la espuma.",
+        "step_4": "Vierte el dashi, llévalo a un hervor suave y retira la espuma que se forme.",
         "step_5": "Cubre y cocina a fuego medio-bajo durante unos 10 minutos, hasta que las raíces se aferren.",
         "step_6": "Añadir el tofu y calentarlo durante 2-3 minutos sin mezclar enérgicamente.",
-        "step_7": "Apaga el fuego, suelta el miso en un cucharón de caldo e incorpóralo a la sopa sin volverla a marcar.",
+        "step_7": "Apaga el fuego, disuelve el miso en un cucharón de caldo e incorpóralo a la sopa sin que vuelva a hervir.",
         "step_8": "Completa con cebolleta y sirves muy caliente."
       }
     },
@@ -6994,7 +6994,7 @@
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "zucchero": {
           "name": "azúcar",
@@ -7115,7 +7115,7 @@
         "step_3": "Calienta a fuego bajo y remueve con unas varillas hasta obtener una mezcla uniforme y disolver el azúcar, sin que llegue a hervir.",
         "step_4": "Saca el fuego, aprieta bien la gelatina e incrustala hasta que esté completamente derretida.",
         "step_5": "Cuela la mezcla por un colador fino para eliminar residuos y conseguir una textura más suave.",
-        "step_6": "Vierta en las copas, deja encoger y mudate a la nevera por al menos 3 horas.",
+        "step_6": "Vierte la mezcla en vasitos, deja que se temple y refrigérala durante al menos 3 horas.",
         "step_7": "Guarniciones con poca crema montada y sésamo negra tostada sólo en el momento del servicio."
       }
     },
@@ -7394,7 +7394,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "huevos marinados Ajitsuke Tamago",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "germogli_di_soia_e_cipollotto_fresco_1_germogli_di_soia": {
           "name": "brotes de soja",
@@ -7413,7 +7413,7 @@
         "step_5": "Calienta el resto del caldo de pollo y une la base con el sésamo negro, mezclando vigorosamente con unas varillas para distribuir el sésamo de manera uniforme.",
         "step_6": "Cocine los fideos para ramen en abundante agua hirviendo sin salar durante 2 minutos, luego deslice cuidadosamente.",
         "step_7": "Añade el caldo negro y perfumado en los cuencos, coloca los fideos en el centro.",
-        "step_8": "Pon sobre la carne de cerdo rosolada, los huevos marinados divididos por la mitad, brotes de soja y abundante cebolleta."
+        "step_8": "Coloca encima el cerdo dorado, los huevos marinados cortados por la mitad, los brotes de soja y abundante cebolleta."
       }
     },
     "recipe_000148": {
@@ -7539,7 +7539,7 @@
         },
         "brodo_dashi_concentrato": {
           "name": "caldo Dashi concentrado",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia_scura": {
           "name": "Salsa de soja oscura",
@@ -7577,7 +7577,7 @@
     },
     "recipe_000151": {
       "title": "Chashu bun — panecillos al vapor rellenos de cerdo braseado",
-      "description": "Los Chashu Bun son sándwiches suaves de masa leudada, moldeados con concha y cocidos al vapor. Después de la cocción se abren y rellenan con rodajas de cerdo chashu glaseado, pepino y cebolla. Los sándwiches de vapor descansan antes de la cocción, luego se abren y llenan con chashu glaseado, pepino y cebolla.",
+      "description": "Los chashu buns son panecillos suaves de masa fermentada que se cuecen al vapor. Dobla la masa en forma de concha y déjala reposar antes de la cocción. Abre los panecillos calientes y rellénalos con lonchas de cerdo chashu glaseado, pepino fresco y cebolleta.",
       "animeContext": "Esta receta está inspirada temáticamente en Dragon Ball, Food Wars!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "farina_tipo_00": {
@@ -7585,7 +7585,7 @@
           "note": null
         },
         "lievito_di_birra_secco": {
-          "name": "levadura de cerveza seca",
+          "name": "levadura seca de panadería",
           "note": null
         },
         "zucchero": {
@@ -7605,11 +7605,11 @@
           "note": null
         },
         "maiale_chashu": {
-          "name": "cerdo Chashu (panza de cerdo asada) repasada en sartén",
-          "note": null
+          "name": "chashu (panceta de cerdo braseada), calentado en la sartén",
+          "note": "Los tiempos indicados presuponen que el chashu ya está braseado."
         },
         "salsa_della_brasatura_del_chashu_ridotta": {
-          "name": "salsa de la brasa del Chashu reducida",
+          "name": "jugo de cocción del chashu reducido",
           "note": null
         },
         "cetriolo_a_fettine_sottili": {
@@ -7628,12 +7628,12 @@
       "stepTexts": {
         "step_1": "Disuelve la levadura y el azúcar en agua tibia.",
         "step_2": "En un tazón, une harina, sal, aceite y líquido.",
-        "step_3": "Amasar durante unos 10 minutos, hasta que consigas un plato liso y elástico.",
-        "step_4": "Deja que la levadura se cubra durante 1 hora hasta que se duplique.",
-        "step_5": "Extiende la masa a aproximadamente 1 cm de espesor y obtiene 4 discos ovalados.",
-        "step_6": "Aprieta la superficie con poco aceite y dobla cada disco por la mitad, en forma de concha, insertando un trozo de papel horno en el interior para evitar que se quede.",
-        "step_7": "Deja reposar los sándwiches durante 15 minutos, luego cocínalos en la cesta de vapor durante unos 12 minutos a fuego medio.",
-        "step_8": "Abre suavemente los sándwiches calientes, elimina el papel del horno interior.",
+        "step_3": "Amasa durante unos 10 minutos, hasta que la masa quede lisa y elástica.",
+        "step_4": "Tapa la masa y déjala fermentar durante 1 hora, hasta que doble su volumen.",
+        "step_5": "Estira la masa hasta que tenga aproximadamente 1 cm de grosor y corta 4 discos ovalados.",
+        "step_6": "Pincela la superficie con un poco de aceite y dobla cada disco por la mitad en forma de concha. Coloca un trocito de papel de horno entre las dos capas para que no se peguen.",
+        "step_7": "Deja reposar los panecillos durante 15 minutos. Cuécelos en una cesta de vapor a fuego medio durante unos 12 minutos.",
+        "step_8": "Abre con cuidado los panecillos calientes y retira el papel de horno.",
         "step_9": "Rellena los panes al vapor con lonchas de chashu glaseadas con su salsa, rodajas de pepino fresco, cebolleta y un poco de mayonesa."
       }
     },
@@ -7737,12 +7737,12 @@
         "step_3": "Reduce la salsa de soja, el mirin, el sake y el azúcar en un cazo hasta obtener una salsa tare de textura siruposa.",
         "step_4": "Cocina las brochetas con un poco de aceite a fuego medio durante unos 3–4 minutos por lado; comprueba la cocción y no dependas únicamente del tiempo.",
         "step_5": "Pincela con la salsa tare durante los últimos minutos y gira las brochetas para glasearlas uniformemente.",
-        "step_6": "Sirve las brochetas glaseadas con una yema pasteurizada apta para consumo sin cocción en un cuenco aparte para mojar. Cocina las albóndigas de pollo hasta al menos 74 °C en el centro, comprobados con termómetro. Para mojar utiliza solo yema pasteurizada apta para consumo sin cocción; no uses yema cruda sin pasteurizar."
+        "step_6": "Cocina las albóndigas de pollo hasta al menos 74 °C en el centro, comprobados con termómetro. Para mojar utiliza solo yema pasteurizada apta para consumo sin cocción; no uses yema cruda sin pasteurizar. Sirve las brochetas glaseadas con una yema pasteurizada apta para consumo sin cocción en un cuenco aparte para mojar."
       }
     },
     "recipe_000154": {
       "title": "Kenchin udon — sopa budista de udon con tofu y raíces",
-      "description": "El Kenchin Udon es una sopa de udon con tofu desmenuzado y raíces como daikon y zanahoria en caldo de kombu. Las verduras se cocinan en la base, mientras que los fideos se levantan por separado y se unen en los cuencos al servicio. Los udons se lessan por separado y se recubren con sopa con tofu y raíces, completadas con cebollina y shichimi.",
+      "description": "El kenchin udon combina fideos udon, tofu desmenuzado y raíces como el daikon y la zanahoria en un caldo de kombu. Las verduras se cuecen en el caldo y los fideos, en una olla aparte. Reparte los udon entre los cuencos, vierte la sopa por encima y termina con cebollino y shichimi.",
       "animeContext": "Esta receta está inspirada temáticamente en Demon Slayer, Yuru Camp△. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "confezioni_di_udon_freschi_o_congelati": {
@@ -7767,7 +7767,7 @@
         },
         "brodo_kombu_dashi": {
           "name": "caldo Kombu Dashi (vegetariano)",
-          "note": null
+          "note": "El tiempo para preparar el dashi de kombu no está incluido. Para la versión vegetariana, usa dashi sin pescado."
         },
         "salsa_di_soia": {
           "name": "Salsa de soja",
@@ -7782,7 +7782,7 @@
           "note": null
         },
         "erba_cipollina_e_shichimi_togarashi_1_erba_cipollina": {
-          "name": "Cebolletas",
+          "name": "cebollino",
           "note": null
         },
         "erba_cipollina_e_shichimi_togarashi_2_shichimi_togarashi": {
@@ -7792,13 +7792,13 @@
       },
       "stepTexts": {
         "step_1": "Escurrir el tofu y desmenuzarlo gruesamente; cortar daikon, zanahoria y shiitake en trozos del tamaño similar.",
-        "step_2": "Calienta el aceite de sésamo en cazuela y rosola el tofu hasta que algunas partes toman color.",
+        "step_2": "Calienta el aceite de sésamo en una cazuela y saltea el tofu hasta que se dore por algunas partes.",
         "step_3": "Añade el daikon, la zanahoria y las setas shiitake, y saltea durante unos 3 minutos.",
-        "step_4": "Vierta el kombu dashi, lleva a un hervor suave y hornear cubierto durante unos 8-10 minutos, hasta que las raíces se mantienen.",
+        "step_4": "Vierte el dashi de kombu, llévalo a un hervor suave y deja cocer con la tapa puesta unos 8–10 minutos, hasta que las raíces estén tiernas.",
         "step_5": "Sazona con salsa de soja y mirin y prueba el caldo antes de añadir más sal.",
         "step_6": "Cuece los udon en una olla aparte durante el tiempo indicado, escúrrelos bien y repártelos entre los cuencos.",
-        "step_7": "Vierta sobre la sopa con tofu y verduras.",
-        "step_8": "Completa con cebollina y shichimi togarashi y sirvientes muy calientes."
+        "step_7": "Vierte la sopa de tofu y verduras sobre los fideos udon.",
+        "step_8": "Termina con cebollino y shichimi togarashi y sirve la sopa bien caliente."
       }
     },
     "recipe_000155": {
@@ -7864,7 +7864,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "Caldo Dashi ligero",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "sake_giapponese": {
           "name": "Sake japonés",

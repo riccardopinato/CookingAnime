@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000090",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Naruto",
   "animeReferences": [
@@ -152,11 +152,11 @@
         },
         "fettine_di_chashu": {
           "name": "Chashu slices (pork belly)",
-          "note": null
+          "note": "The times assume the chashu is already braised."
         },
         "uovo_marinato_ajitsuke_tamago_a_meta": {
-          "name": "marinated egg Ajitsuke Tamago in half",
-          "note": null
+          "name": "marinated egg (ajitsuke tamago), halved",
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "naruto": {
           "name": "naruto (spiral fish pasta)",
@@ -173,7 +173,7 @@
       },
       "steps": {
         "step_1": "Prepare the altar: in a saucepan heats soy sauce, mirin, ginger and garlic for 3 minutes over low heat, then filter.",
-        "step_2": "Heat the chicken broth or dashi until lightly boil and keep it ready without making it reduce excessively.",
+        "step_2": "Bring the chicken broth or dashi to a gentle simmer, then keep it hot without letting it reduce too much.",
         "step_3": "Prepare the toppings before cooking the noodles: slice the chashu, halve the marinated ajitama egg, finely chop the spring onion, and portion out the narutomaki and nori.",
         "step_4": "Pour the tarare on the bottom of two preheated ramen bowls and add the boiling broth, stirring to evenly distribute the seasoning.",
         "step_5": "Cook the fresh noodles in plenty of boiling water for about 2 minutes or for the time indicated by the manufacturer; drain them carefully without rinsing them.",
@@ -212,11 +212,11 @@
         },
         "fettine_di_chashu": {
           "name": "fettine di Chashu (pancia di maiale)",
-          "note": null
+          "note": "I tempi presuppongono che il chashu sia già brasato."
         },
         "uovo_marinato_ajitsuke_tamago_a_meta": {
           "name": "uovo marinato Ajitsuke Tamago a metà",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "naruto": {
           "name": "naruto (pasta di pesce a spirale)",
@@ -272,11 +272,11 @@
         },
         "fettine_di_chashu": {
           "name": "rodajas de Chashu (panza de cerdo)",
-          "note": null
+          "note": "Los tiempos indicados presuponen que el chashu ya está braseado."
         },
         "uovo_marinato_ajitsuke_tamago_a_meta": {
           "name": "huevo marinado Ajitsuke Tamago por la mitad",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "naruto": {
           "name": "naruto (pasta de pescado en espiral)",
@@ -293,7 +293,7 @@
       },
       "steps": {
         "step_1": "Prepara el tatar: en una olla calienta salsa de soja, mirin, jengibre y ajo durante 3 minutos a fuego bajo, luego filtra.",
-        "step_2": "Calienta el caldo de pollo o dashi hasta que se marque ligeramente y mantenlo listo sin que se reduzca excesivamente.",
+        "step_2": "Calienta el caldo de pollo o el dashi hasta que hierva suavemente. Mantenlo caliente sin que se reduzca demasiado.",
         "step_3": "Prepara los acompañamientos antes de cocer los fideos: corta el chashu en lonchas, parte por la mitad el huevo ajitama, pica la cebolleta y prepara las porciones de narutomaki y nori.",
         "step_4": "Derrama el tarro sobre el fondo de dos cuencos de ramen precalentados y añade el caldo caliente, mezclando para distribuir uniformemente el condimento.",
         "step_5": "Cocine los fideos frescos en abundante agua hirviendo durante unos 2 minutos o por el tiempo indicado por el fabricante; escúrrelos con cuidado sin enjuagarlos.",
@@ -331,12 +331,12 @@
           "note": null
         },
         "fettine_di_chashu": {
-          "name": "Coquilles de Chashu (cochons de porc)",
-          "note": null
+          "name": "tranches de chashu (poitrine de porc)",
+          "note": "Les temps indiqués supposent que le chashu est déjà braisé."
         },
         "uovo_marinato_ajitsuke_tamago_a_meta": {
-          "name": "œuf mariné Ajitsuke Tamago à moitié",
-          "note": null
+          "name": "œuf mariné (ajitsuke tamago) coupé en deux",
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "naruto": {
           "name": "naruto (pâte de poisson en spirale)",
@@ -353,7 +353,7 @@
       },
       "steps": {
         "step_1": "Prépare le tare : chauffe doucement la sauce soja, le mirin, le gingembre et l’ail dans une petite casserole pendant 3 minutes, puis filtre.",
-        "step_2": "Réchauffez le bouillon de poulet ou de dashi jusqu'à ce qu'il soit léger et tenez-le prêt sans le faire trop réduire.",
+        "step_2": "Portez le bouillon de poulet ou le dashi à léger frémissement et gardez-le au chaud sans le laisser trop réduire.",
         "step_3": "Préparez les garnitures avant les nouilles : tranchez le chashu, coupez l’œuf ajitama en deux, émincez la cébette et répartissez le narutomaki et le nori.",
         "step_4": "Verse le tare au fond de deux bols à ramen préchauffés, ajoute le bouillon brûlant et mélange pour répartir l’assaisonnement.",
         "step_5": "Faites cuire les nouilles fraîches dans beaucoup d'eau bouillante pendant environ 2 minutes ou pendant le temps indiqué par le fabricant; faites-les cuire avec soin sans les rincer.",
@@ -391,12 +391,12 @@
           "note": null
         },
         "fettine_di_chashu": {
-          "name": "Chashu-Fett (Schweinespeck)",
-          "note": null
+          "name": "Chashu in Scheiben (Schweinebauch)",
+          "note": "Die Zeitangaben setzen bereits geschmortes Chashu voraus."
         },
         "uovo_marinato_ajitsuke_tamago_a_meta": {
-          "name": "Mariniertes Ei Ajitsuke Tamago in der Mitte",
-          "note": null
+          "name": "halbiertes mariniertes Ei (Ajitsuke Tamago)",
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "naruto": {
           "name": "Naruto (Spirale-Fischpaste)",
@@ -452,11 +452,11 @@
         },
         "fettine_di_chashu": {
           "name": "Fatias de Chashu (barriga de porco)",
-          "note": null
+          "note": "Os tempos indicados pressupõem que o chashu já está estufado."
         },
         "uovo_marinato_ajitsuke_tamago_a_meta": {
           "name": "Ovo marinado Ajitsuke Tamago ao meio",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação nem a marinada dos ovos."
         },
         "naruto": {
           "name": "naruto (masa de peixe espiral)",

@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000062",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Yuru Camp△",
   "animeReferences": [
@@ -156,7 +156,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "pasta_di_sesamo_nero": {
           "name": "black sesame paste (Kuro Neri Goma)",
@@ -182,7 +182,7 @@
       "steps": {
         "step_1": "Clean vegetables and mushrooms.",
         "step_2": "Cut the Chinese cabbage into medium-sized pieces and the Shiitake mushrooms by making a cross incision on the chapel.",
-        "step_3": "In a bowl, melt the black sesame paste with miso, mirin and soy sauce, adding a ladle of hot dashi broth until you get a fluid and homogeneous mixture.",
+        "step_3": "In a bowl, mix the black sesame paste with the miso, mirin and soy sauce. Gradually stir in a ladleful of hot dashi until smooth and pourable.",
         "step_4": "In a pot, of terracotta (or large saucepan), it radiates the leaves of Chinese cabbage, tofu, Enoki mushrooms and Shiitakes.",
         "step_5": "In the middle place the slices of pork belly rolled slightly.",
         "step_6": "Add the remaining Dashi broth and black sesame mixture over the ingredients.",
@@ -218,7 +218,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "pasta_di_sesamo_nero": {
           "name": "pasta di sesamo nero (Kuro Neri Goma)",
@@ -280,7 +280,7 @@
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "pasta_di_sesamo_nero": {
           "name": "pasta de sésamo negra (Kuro Neri Goma)",
@@ -341,8 +341,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "pasta_di_sesamo_nero": {
           "name": "pâte de sésame noir (Kuro Neri Goma)",
@@ -404,7 +404,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "pasta_di_sesamo_nero": {
           "name": "Schwarzer Sesampaste (Kuro Neri Goma)",
@@ -430,10 +430,10 @@
       "steps": {
         "step_1": "Saubere Gemüse und Pilze.",
         "step_2": "Schneide den Chinakohl in Stücke mittlerer Größe und die Shiitake-Pilz durch eine Kreuzgravur auf der Kapelle.",
-        "step_3": "In einer Schüssel wird die schwarze Sesampaste mit Miso, Mirin und Sojasoße serviert, indem man dem Faden eine Schale heißer Dashi-Brühe hinzufügt, bis man eine flüssige und homogene Verbindung erhält.",
+        "step_3": "Die schwarze Sesampaste in einer Schüssel mit Miso, Mirin und Sojasauce verrühren. Nach und nach eine Kelle heiße Dashi-Brühe einrühren, bis eine glatte, flüssige Mischung entsteht.",
         "step_4": "In einem Topf, Terrakotta (oder große Kasserolle), System strahlt die Blätter der chinesischen Kohl, Tofu, Pilze Enoki und Shiitake.",
         "step_5": "In der Mitte platziert die Schweinebauchscheiben leicht gerollt.",
-        "step_6": "Fügen Sie die restlichen Dashi-Brühe und die Mischung zu schwarzem Sesam über den Zutaten hinzu.",
+        "step_6": "Die restliche Dashi-Brühe und die Mischung mit schwarzem Sesam über die Zutaten gießen.",
         "step_7": "Bedecken Sie mit dem Deckel und führen Sie zum Stempel bei mittlerer Hitze.",
         "step_8": "Das Kochen dauert etwa 10-12 Minuten, bis das Fleisch vollständig gekocht ist und das Gemüse nicht zart, sondern duftend ist.",
         "step_9": "Bringen Sie ihn direkt auf den Tisch und halten Sie den Topf warm!"
@@ -465,8 +465,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Coberto de Dashi",
-          "note": null
+          "name": "caldo de dashi",
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "pasta_di_sesamo_nero": {
           "name": "pasta de sésamo preto (Kuro Neri Goma)",

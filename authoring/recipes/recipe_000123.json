@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000123",
-  "contentVersion": 9,
+  "contentVersion": 10,
   "status": "published",
   "inspirationTitle": "Barakamon",
   "animeReferences": [
@@ -111,7 +111,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "flavored dashi broth with soy sauce",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",
@@ -151,7 +151,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "brodo dashi insaporito con salsa di soia",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",
@@ -191,7 +191,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "caldo dashi condimentado con salsa de soja",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",
@@ -231,7 +231,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "bouillon dashi assaisonné de sauce soja",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",
@@ -271,7 +271,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "Dashi-Brühe mit Sojasauce",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "Mirin",
@@ -311,7 +311,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "caldo de dashi aromatizado com molho de soja",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",

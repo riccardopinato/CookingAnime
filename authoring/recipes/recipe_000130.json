@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000130",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Emiya-san Chi no Kyou no Gohan",
   "animeReferences": [
@@ -133,7 +133,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia_chiara": {
           "name": "light soy sauce (Usukuchi)",
@@ -150,7 +150,7 @@
       },
       "steps": {
         "step_1": "Clean the shrimp leaving the tail, remove the intestinal thread and practice small cuts on the belly to keep them straight in frying.",
-        "step_2": "Prepare the broth by bringing dashi, light soy sauce and mirin to light sob; keep it warm without reducing it too much.",
+        "step_2": "Bring the dashi, light soy sauce and mirin to a gentle simmer. Keep the broth hot without letting it reduce too much.",
         "step_3": "Mix tempura flour and ice water quickly, leaving a few small lumps and keeping the batter cold.",
         "step_4": "Take the oil to about 170°C, pass the shrimps into the batter and fry them a few at a time for about 2 minutes, until they are light and crispy.",
         "step_5": "Drain the tempura on the grid without covering it.",
@@ -182,7 +182,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia_chiara": {
           "name": "salsa di soia chiara (Usukuchi)",
@@ -231,7 +231,7 @@
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia_chiara": {
           "name": "Salsa de soja clara (Usukuchi)",
@@ -248,7 +248,7 @@
       },
       "steps": {
         "step_1": "Limpia las gambas dejando la cola, elimina el hilo intestinal y practica pequeños cortes en el vientre para mantenerlas rectas en fritura.",
-        "step_2": "Prepara el caldo llevando dashi, salsa de soja clara y mirin a ligero arbusto; mantén el caldo caliente sin que se reduzca demasiado.",
+        "step_2": "Calienta el dashi, la salsa de soja clara y el mirin hasta que hiervan suavemente. Mantén el caldo caliente sin dejar que se reduzca demasiado.",
         "step_3": "Mezcla rápidamente harina de tempura y agua helada, dejando algunos pequeños grumos y manteniendo la masa fría.",
         "step_4": "Lleva el aceite a unos 170°C, pasa las gambas a la masa y fríelas pocos a la vez durante unos 2 minutos, hasta que sean ligeras y crujientes.",
         "step_5": "Escurrir la tempura sobre la rejilla sin cubrirla.",
@@ -279,8 +279,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia_chiara": {
           "name": "Sauce de soja claire (Usukuchi)",
@@ -329,7 +329,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia_chiara": {
           "name": "Sojasauce (Usukuchi)",
@@ -346,7 +346,7 @@
       },
       "steps": {
         "step_1": "Reinigen Sie die Garnelen, indem Sie den Schwanz verlassen, entfernen Sie den Darmfaden und üben Sie kleine Schnitte auf Ihrem Bauch, um sie gerade in der Bratform zu halten.",
-        "step_2": "Bereiten Sie die Brühe, indem Sie dashi, helle Sojasauce und Mirin zu leichten Auflauf; halten Sie es warm, ohne es zu reduzieren.",
+        "step_2": "Dashi, helle Sojasauce und Mirin leicht zum Köcheln bringen. Die Brühe warm halten, ohne sie zu stark einkochen zu lassen.",
         "step_3": "Mischen Sie schnell Mehl aus Tempura und Eiswasser, einige kleine Klumpen hinterlassen und halten Sie den Teig kalt.",
         "step_4": "Bring das Öl bei ca. 170°C, gib die Garnelen in den Teig und frittiere sie nur für 2 Minuten, bis sie leicht und knusprig sind.",
         "step_5": "Schütte die Tempura auf das Gitter, ohne sie zu bedecken.",
@@ -377,8 +377,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Coberto de Dashi",
-          "note": null
+          "name": "caldo de dashi",
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "salsa_di_soia_chiara": {
           "name": "molho de soja leve (Usukuchi)",
@@ -395,7 +395,7 @@
       },
       "steps": {
         "step_1": "Limpar os camarões que deixam a cauda, remover o fio intestinal e praticar pequenos cortes na barriga para mantê- los reto na fritura.",
-        "step_2": "Prepare o caldo trazendo dashi, molho de soja leve e mirin para soluçar; mantenha- o aquecido sem reduzi- lo demais.",
+        "step_2": "Leve o dashi, o molho de soja claro e o mirin a uma fervura suave. Mantenha o caldo quente sem o deixar reduzir demasiado.",
         "step_3": "Misture rapidamente farinha de tempura e água gelada, deixando alguns pequenos blocos e mantendo a massa fria.",
         "step_4": "Leve o óleo para cerca de 170°C, passe os camarões para a massa e frite- os alguns de cada vez por cerca de 2 minutos, até que sejam leves e crocantes.",
         "step_5": "Esgote a tempura na grade sem cobri- la.",

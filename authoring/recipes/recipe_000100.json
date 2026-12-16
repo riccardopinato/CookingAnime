@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000100",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Persona 5",
   "animeReferences": [
@@ -121,7 +121,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "fettine_sottili_di_maiale_o_manzo": {
           "name": "thin slices of pork or beef",
@@ -169,7 +169,7 @@
         },
         "brodo_dashi": {
           "name": "brodo dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "fettine_sottili_di_maiale_o_manzo": {
           "name": "fettine sottili di maiale o manzo",
@@ -217,7 +217,7 @@
         },
         "brodo_dashi": {
           "name": "caldo dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "fettine_sottili_di_maiale_o_manzo": {
           "name": "rodajas finas de cerdo o de ternera",
@@ -265,7 +265,7 @@
         },
         "brodo_dashi": {
           "name": "bouillon dashi",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "fettine_sottili_di_maiale_o_manzo": {
           "name": "Coquillages fins de porc ou de bœuf",
@@ -313,7 +313,7 @@
         },
         "brodo_dashi": {
           "name": "Brühe Dashi",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "fettine_sottili_di_maiale_o_manzo": {
           "name": "Schweineschmalz oder Rinderschmalz",
@@ -339,7 +339,7 @@
       "steps": {
         "step_1": "Die Zwiebel in Scheiben und das Fleisch in dünne, mundgerechte Stücke schneiden. Für die Udon-Nudeln in einem separaten Topf Wasser zum Kochen bringen.",
         "step_2": "Rosola Fleisch und Zwiebel in Kasserolle für ca. 3 Minuten, bis das Fleisch Farbe ändert und die Zwiebel beginnt zu erweichen.",
-        "step_3": "Fügen Sie dashi, Soja-Sauce und Mirin hinzu und bringen Sie es für 3-4 Minuten zum Auftauen.",
+        "step_3": "Dashi, Sojasauce und Mirin dazugeben und 3–4 Minuten sanft köcheln lassen.",
         "step_4": "Schalten Sie das Feuer aus, fügen Sie den Curryroux kurz nach und nach ein, bis er vollständig aufgelöst ist, dann zünden Sie es mit niedrigem Feuer wieder an.",
         "step_5": "Weitere 5 Minuten unter Rühren garen: Die Brühe soll den Löffel leicht überziehen, aber flüssig genug bleiben, um die Udon-Nudeln zu umhüllen.",
         "step_6": "Die Udon-Nudeln im separaten Wasser garen, gründlich abgießen und auf die Schüsseln verteilen.",
@@ -360,8 +360,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Coberto de Dashi",
-          "note": null
+          "name": "caldo de dashi",
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "fettine_sottili_di_maiale_o_manzo": {
           "name": "fatias finas de porco ou carne de bovino",

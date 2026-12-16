@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000108",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Food Wars! (Shokugeki no Soma)",
   "animeReferences": [
@@ -132,7 +132,7 @@
   "locales": {
     "en": {
       "title": "Tonkotsu Ramen — rich pork-bone broth ramen",
-      "description": "The Tonkotsu Ramen requires a broth of cooked pork bones for a long time until it becomes dense and milky. The noodles boil separately and are completed with chashu, ajitama and seals; the long extraction of the broth precedes the final assembly. The altar is distributed in the bowls before the very hot broth, then come noodles, chashu, ajitama and a few drops of mayu.",
+      "description": "Tonkotsu ramen has a rich, milky pork-bone broth. Making the broth from scratch calls for at least 5–6 hours at a boil before assembly. Cook the noodles separately, and prepare the chashu and ajitama in advance if they are not ready. Put the tare seasoning in the bowls, then add hot broth, noodles and the toppings.",
       "animeContext": "This recipe is thematically inspired by Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {
@@ -188,7 +188,7 @@
         "step_1": "Rinse the pig bones and leave them in cold water for 15-30 minutes, changing the water several times to remove blood and impurities.",
         "step_2": "Boil the bones 10 minutes, drain and rinse thoroughly; also clean the pot before starting the actual broth.",
         "step_3": "Cover the bones with fresh water, add garlic and ginger and bring to a vigorous boiling; foam the dark clots in the early stages.",
-        "step_4": "Keep a firm boil for at least 5-6 hours, bubbling with boiling water when needed: fat and collagen must emulsify until the broth is opaque and full-bodied.",
+        "step_4": "Maintain a vigorous boil for at least 5–6 hours and top up with boiling water when needed. The fat and collagen should emulsify until the broth is opaque and full-bodied.",
         "step_5": "Strain the broth, return it to the heat and adjust its concentration. Separately, prepare the tare, chashu, eggs, sprouts, sliced spring onion, nori and mayu (black garlic oil).",
         "step_6": "Bring to a boil a separate pot of water and cook the fresh noodles for the indicated time, usually 1-2 minutes; drain them very well.",
         "step_7": "Place the torre on the bottom of the preheated bowls, pour the boiling tonkotsu broth and mix.",
@@ -197,7 +197,7 @@
     },
     "it": {
       "title": "Tonkotsu Ramen (Ramen in Brodo Denso di Maiale)",
-      "description": "Il Tonkotsu Ramen richiede un brodo di ossa di maiale cotto a lungo fino a diventare denso e lattiginoso. I noodles si lessano separatamente e vengono completati con chashu, ajitama e guarnizioni; la lunga estrazione del brodo precede l’assemblaggio finale. Il tare viene distribuito nelle ciotole prima del brodo molto caldo, poi arrivano noodles, chashu, ajitama e poche gocce di mayu.",
+      "description": "Il tonkotsu ramen ha un brodo denso e lattiginoso di ossa di maiale. Per il brodo da zero, il passaggio di bollitura richiede almeno 5–6 ore, prima dell’assemblaggio. Cuoci i noodles a parte e prepara chashu e ajitama in anticipo se non li hai già pronti. Metti il tare nelle ciotole, aggiungi il brodo caldo, i noodles e le guarnizioni.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {
@@ -262,7 +262,7 @@
     },
     "es": {
       "title": "Tonkotsu ramen — ramen con caldo espeso de huesos de cerdo",
-      "description": "El Tonkotsu Ramen requiere un caldo de huesos de cerdo cocinado durante mucho tiempo hasta convertirse en denso y lechoso. Los fideos se leen por separado y se completan con chashu, ajitama y juntas; la larga extracción del caldo precede al montaje final. El tatar se distribuye en los cuencos antes del caldo muy caliente, luego llegan fideos, chashu, ajitama y unas pocas gotas de mayu.",
+      "description": "El ramen tonkotsu lleva un caldo denso y lechoso de huesos de cerdo. Si lo preparas desde cero, debe hervir al menos 5–6 horas antes del montaje. Cuece los fideos por separado y prepara el chashu y el ajitama con antelación si no los tienes listos. Pon el tare en los cuencos y añade el caldo caliente, los fideos y las guarniciones.",
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {
@@ -318,7 +318,7 @@
         "step_1": "Enjuaga los huesos de cerdo y déjalos en agua fría durante 15-30 minutos, cambiando el agua varias veces para eliminar sangre e impurezas.",
         "step_2": "Hervir los huesos 10 minutos, escurrir y enjuagar cuidadosamente; también limpiar la olla antes de empezar el caldo real.",
         "step_3": "Cubre los huesos con agua fresca, añade ajo y jengibre y lleva a ebullición vigoroso; espuma los coágulos oscuros en las primeras fases.",
-        "step_4": "Mantén un sello firme durante al menos 5-6 horas, rebosando con agua hirviendo cuando lo necesites: grasa y colágeno deben emulsionarse hasta hacer el caldo opaco y con cuerpo.",
+        "step_4": "Mantén un hervor vivo durante al menos 5–6 horas y añade más agua hirviendo cuando haga falta. La grasa y el colágeno deben emulsionarse hasta que el caldo quede opaco y con cuerpo.",
         "step_5": "Cuela el caldo, vuelve a ponerlo al fuego y ajusta su concentración. Prepara aparte el tare, el chashu, los huevos, los brotes, la cebolleta cortada, el nori y el mayu (aceite de ajo negro).",
         "step_6": "Lleva a hervir una olla separada de agua y cocina los fideos frescos para el tiempo indicado, generalmente 1-2 minutos; escólelos muy bien.",
         "step_7": "Ponga el tarro en el fondo de los cuencos precalentados, vierta el caldo tónkotsu caliente y revuelva.",
@@ -327,7 +327,7 @@
     },
     "fr": {
       "title": "Tonkotsu ramen — ramen au bouillon riche d’os de porc",
-      "description": "Le tonkotsu ramen se caractérise par un bouillon d'os de porc longuement mijoté jusqu'à obtenir une texture dense et laiteuse. Les nouilles sont cuites à part et servies aussitôt dans les bols chauds. Versez d'abord le tare, puis le bouillon très chaud; ajoutez les nouilles, le chashu, l'ajitama, les germes, le nori et quelques gouttes de mayu.",
+      "description": "Le ramen tonkotsu se prépare avec un bouillon d’os de porc dense et laiteux. Pour un bouillon maison, comptez au moins 5 à 6 heures à ébullition avant le dressage. Cuisez les nouilles à part et préparez à l’avance le chashu et l’ajitama s’ils ne sont pas prêts. Mettez le tare dans les bols et ajoutez le bouillon chaud, les nouilles et les garnitures.",
       "animeContext": "Cette recette s'inspire librement de Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {
@@ -383,7 +383,7 @@
         "step_1": "Rincer les os de porc et les laisser dans l'eau froide pendant 15-30 minutes, en changeant l'eau plusieurs fois pour éliminer le sang et les impuretés.",
         "step_2": "Débolitez les os 10 minutes, écoliez-les et rincez-les soigneusement; nettoyez également la casserole avant de commencer le bouillon proprement dit.",
         "step_3": "Couvrez les os avec de l'eau fraîche, ajoutez de l'ail et du gingembre et éblouissez vigoureusement; moussez les caillots foncés au début.",
-        "step_4": "Gardez une bulle ferme pendant au moins 5-6 heures, en bloquant avec de l'eau bouillante quand elle est nécessaire: graisse et collagène doivent s'émulsionr jusqu'à rendre le bouillon opaque et corsé.",
+        "step_4": "Maintenez une forte ébullition pendant au moins 5 à 6 heures en rajoutant de l’eau bouillante au besoin. La graisse et le collagène doivent s’émulsionner jusqu’à ce que le bouillon soit opaque et corsé.",
         "step_5": "Filtrez le bouillon, remettez-le à chauffer et ajustez sa concentration. Préparez séparément le tare, le chashu, les œufs, les pousses, la cébette émincée, le nori et le mayu (huile à l'ail noir).",
         "step_6": "Porte une casserole d’eau séparée à ébullition et fais cuire les nouilles fraîches pendant le temps indiqué, généralement 1 à 2 minutes. Égoutte-les soigneusement.",
         "step_7": "Dépose le tare au fond des bols préchauffés, verse le bouillon tonkotsu brûlant et mélange.",
@@ -392,7 +392,7 @@
     },
     "de": {
       "title": "Tonkotsu-Ramen – Ramen mit kräftiger Schweineknochenbrühe",
-      "description": "Für Tonkotsu Ramen werden Schweineknochen über viele Stunden ausgekocht, bis eine dichte, milchig-trübe Brühe entsteht. Die Nudeln werden separat gekocht und sofort mit Chashu, mariniertem Ei und Garnituren in der heißen Brühe serviert. Der Sarg wird in den Schalen vor der sehr heißen Brühe verteilt, dann kommen Nudeln, Chashu, Ajitama und ein paar Tropfen Mayu.",
+      "description": "Tonkotsu-Ramen hat eine kräftige, milchig-trübe Schweineknochenbrühe. Für selbst gekochte Brühe mindestens 5–6 Stunden Kochzeit vor dem Anrichten einplanen. Die Nudeln separat kochen und Chashu und Ajitama im Voraus zubereiten, falls sie noch nicht fertig sind. Tare-Würze in die Schalen geben, dann heiße Brühe, Nudeln und Garnituren hinzufügen.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {
@@ -448,7 +448,7 @@
         "step_1": "Spülen Sie die Schweineknochen und lassen Sie sie 15-30 Minuten in kaltem Wasser, indem Sie das Wasser mehrmals ändern, um Blut und Verunreinigungen zu beseitigen.",
         "step_2": "Bläse die Knochen 10 Minuten, schäle und spüle sie gründlich; wische auch den Topf, bevor du die richtige Brühe beginnst.",
         "step_3": "Bedecken Sie die Knochen mit frischem Wasser, fügen Sie Knoblauch und Ingwer hinzu und führen zu starkem Siede; Schaum die dunklen Gerinnsel in den frühen Stadien.",
-        "step_4": "Halten Sie ein festes Siegel für mindestens 5-6 Stunden, indem Sie mit kochendem Wasser, wenn Sie es benötigen: Fett und Kollagen müssen emulgieren, bis die Brühe matt und vollmundig.",
+        "step_4": "Die Brühe mindestens 5–6 Stunden kräftig kochen lassen und bei Bedarf kochendes Wasser nachgießen. Fett und Kollagen sollen sich verbinden, bis die Brühe trüb und vollmundig ist.",
         "step_5": "Die Brühe abseihen, erneut erhitzen und die Konzentration anpassen. Tare, Chashu, Eier, Sprossen, geschnittene Frühlingszwiebel, Nori und Mayu (schwarzes Knoblauchöl) separat bereitstellen.",
         "step_6": "Bringen Sie einen separaten Topf mit Wasser und kochen Sie frische Nudeln für die angegebene Zeit, in der Regel 1-2 Minuten; Schlitten sehr gut.",
         "step_7": "Legen Sie den Sarg auf den Boden der vorgewärmten Schalen, gießen Sie die kochende Tonkotsu-Brühe und mischen.",
@@ -457,7 +457,7 @@
     },
     "pt": {
       "title": "Tonkotsu ramen — ramen em caldo rico de ossos de porco",
-      "description": "O tonkotsu ramen utiliza um caldo de ossos de porco fervido durante muitas horas até ficar denso e esbranquiçado. Os noodles cozinham separadamente e entram apenas na montagem final. Coloque o tare nas tigelas aquecidas, verta o caldo muito quente e junte os noodles, o chashu, o ajitama, os rebentos, o nori e algumas gotas de mayu.",
+      "description": "O ramen tonkotsu leva um caldo espesso e leitoso de ossos de porco. Se o preparar de raiz, conte com pelo menos 5–6 horas de fervura antes de montar as taças. Coza os noodles à parte e prepare antecipadamente o chashu e o ajitama se ainda não estiverem prontos. Ponha o tare nas taças e junte o caldo quente, os noodles e os acompanhamentos.",
       "animeContext": "Esta receita inspira-se tematicamente em Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {
@@ -513,7 +513,7 @@
         "step_1": "Enxague os ossos de porco e deixe- os em água fria por 15-30 minutos, mudando a água várias vezes para remover sangue e impurezas.",
         "step_2": "Ferva os ossos 10 minutos, escorra e lave bem; também limpe o pote antes de iniciar o caldo real.",
         "step_3": "Cobrir os ossos com água fresca, adicionar alho e gengibre e levar a uma ebulição vigorosa; espume os coágulos escuros nos estágios iniciais.",
-        "step_4": "Mantenha um fervor firme durante pelo menos 5-6 horas, borbulhando com água fervente quando necessário: a gordura e o colágeno devem emulsionar até que o caldo seja opaco e encorpado.",
+        "step_4": "Mantenha uma fervura forte durante pelo menos 5–6 horas e acrescente água a ferver sempre que necessário. A gordura e o colagénio devem emulsionar até o caldo ficar opaco e encorpado.",
         "step_5": "Coa o caldo, volta a aquecê-lo e ajusta a concentração. Prepara à parte o tare, o chashu, os ovos, os rebentos, a cebola de rama cortada, o nori e o mayu (óleo de alho negro).",
         "step_6": "Traga para ferver uma panela separada de água e cozinhe os macarrão frescos para o tempo indicado, geralmente 1-2 minutos; escorra-os muito bem.",
         "step_7": "Coloque o torro no fundo das tigelas pré- aquecidas, verter o caldo de tonkotsu fervente e misturar.",

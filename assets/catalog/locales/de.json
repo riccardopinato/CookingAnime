@@ -322,7 +322,7 @@
         "heat_pan": "Die Takoyaki-Pfanne stark erhitzen und jede Mulde gut einfetten. So heiß vorheizen, dass ein Tropfen sofort zischt, und auch die Flächen zwischen den Mulden ölen.",
         "fill_moulds": "Die Mulden fast bis zum Rand mit Teig füllen. Mulden vollständig füllen und etwas Teig bewusst überlaufen lassen; dieser wird beim Drehen eingearbeitet.",
         "add_fillings": "In jede Mulde Oktopus sowie etwas Beni Shoga, Tenkasu und Frühlingszwiebel geben. Kleine Oktopuswürfel verwenden; zu viel Füllung erschwert das Drehen und lässt den Kern kalt.",
-        "turn_balls": "Sobald die Unterseite fest wird, die Stücke mit Holzstäbchen schrittweise drehen und überschüssigen Teig nach innen schieben, bis runde goldbraune Kugeln entstehen. Sobald der Rand fest ist, zunächst etwa 90° drehen, losen Teig unterschieben und schrittweise weiterdrehen.",
+        "turn_balls": "Sobald die Unterseite fest wird, die Stücke mit Holzstäbchen schrittweise drehen und überschüssigen Teig nach innen schieben, bis runde goldbraune Kugeln entstehen. Sobald der Rand fest ist, zunächst etwa 90° drehen, losen Teig unterschieben und schrittweise weiterdrehen. Mit der ersten Drehung nicht warten, bis eine Seite hart wird.",
         "finish": "Heiß mit Takoyaki-Sauce, japanischer Mayonnaise und Katsuobushi servieren. Prüfen, dass Oktopus heiß und Oberfläche gleichmäßig gebräunt ist; Sauce erst beim Servieren zugeben."
       }
     },
@@ -387,7 +387,7 @@
         },
         "eggs": {
           "name": "Große Eier",
-          "note": null
+          "note": "Für eine weiche Konsistenz nur pasteurisierte, zum Verzehr ohne Erhitzen geeignete Eier verwenden; gewöhnliche Eier vollständig durchgaren."
         },
         "steamed_rice": {
           "name": "Gedämpfter japanischer Reis",
@@ -416,9 +416,9 @@
       },
       "stepTexts": {
         "season_broth": "Dashi, Sojasauce, Mirin und Zucker in einer kleinen Pfanne sanft aufkochen. Kleine Pfanne und flachen Flüssigkeitsstand verwenden, damit sich der Geschmack konzentriert.",
-        "cook_chicken": "Zwiebel und Hähnchen hinzufügen, abdecken und bei mittlerer Hitze garen, bis das Fleisch durch und die Zwiebel weich ist. Huhn gleichmäßig schneiden und 6–8 Minuten garen, bis es sicher durch und die Zwiebel glasig ist.",
+        "cook_chicken": "Die Hähnchenkeule in gleichmäßige mundgerechte Stücke schneiden. Zwiebel und Hähnchen zugeben, zugedeckt bei mittlerer Hitze garen und einmal wenden. Etwa 6–8 Minuten einplanen, bis die Zwiebel glasig ist. Vor der Zugabe der Eier mit einem Lebensmittelthermometer prüfen, dass das dickste Hähnchenstück im Kern mindestens 74 °C (165 °F) erreicht.",
         "first_egg": "Die Eier nur leicht verquirlen und etwa drei Viertel über das Hähnchen gießen. Abdecken und kurz stocken lassen. Erste Portion spiralförmig eingießen, abdecken und ohne Rühren stocken lassen.",
-        "finish_egg": "Das restliche Ei zugeben, die Hitze ausschalten und kurz zugedeckt ruhen lassen, damit die Oberfläche weich und cremig bleibt. Nach dem restlichen Ei für sehr weiches Ergebnis nur Restwärme nutzen oder kurz bei niedriger Hitze bis zum gewünschten Gargrad weitergaren.",
+        "finish_egg": "Das restliche Ei zugeben. Bei gewöhnlichen Eiern bei schwacher Hitze weitergaren, bis das Ei gestockt ist und an der kühlsten Stelle mindestens 71,1 °C (160 °F) erreicht. Mit einem Lebensmittelthermometer prüfen. Der 30-Sekunden-Timer ist nur eine Erinnerung und kein Nachweis der Garung. Für die traditionelle weiche Konsistenz nur pasteurisierte, zum Verzehr ohne Erhitzen geeignete Eier verwenden und die Packungsangaben beachten.",
         "assemble": "Hähnchen, Ei und Würzbrühe auf heißen Reis geben und mit Mitsuba oder Schnittlauch abschließen. Sofort auf den Reis gleiten lassen und Pfannensaft darübergeben; Warten trocknet das Ei."
       }
     },
@@ -972,7 +972,7 @@
           "note": null
         },
         "eggs": {
-          "name": "Sehr frische Eier, optional",
+          "name": "Pasteurisierte Eier, zum Verzehr ohne Erhitzen geeignet (optional zum Dippen)",
           "note": null
         },
         "soy_sauce": {
@@ -1002,7 +1002,7 @@
         "sear_beef": "Einen breiten flachen Topf bei mittelhoher Hitze mit wenig neutralem Öl oder Rinderfett erhitzen. Einen Teil des Fleisches nur 20–30 Sekunden je Seite anbraten, bis es gerade die Farbe ändert.",
         "arrange_pot": "Fleisch zur Seite schieben und Tofu, Pilze, Kohl, Frühlingszwiebeln und Shirataki in getrennten Bereichen anordnen, damit alles gleichmäßig erhitzt.",
         "simmer": "Warishita bis ungefähr zur halben Höhe der Zutaten angießen. Teilweise abdecken und 8–10 Minuten bei mittlerer bis niedriger Hitze köcheln; restliches Fleisch erst gegen Ende kurz garen.",
-        "serve": "Direkt aus dem Topf servieren. Für den traditionellen Dip nur pasteurisierte oder sehr frische rohe Eier verwenden und lokale Lebensmittelsicherheitsregeln beachten."
+        "serve": "Direkt aus dem noch leicht köchelnden Topf servieren. Für den traditionellen ungegarten Dip nur pasteurisierte, dafür geeignete Eier verwenden und die Packungsangaben beachten. Sind keine erhältlich, Sukiyaki ohne Ei servieren."
       }
     },
     "recipe_000022": {
@@ -1838,8 +1838,8 @@
         "make_tare": "Sojasauce, Mirin, Sake, Zucker und Knoblauch 10–12 Minuten glänzend einkochen. Eine saubere Portion abteilen, bevor etwas rohes Huhn berührt.",
         "prep_skewers": "Holzspieße 20 Minuten wässern. Huhn und Frühlingszwiebel in etwa 2,5-cm-Stücke schneiden.",
         "assemble": "Huhn und Zwiebel abwechselnd aufspießen, ohne zu stark zu pressen.",
-        "grill_first": "Bei mittelhoher Hitze 4–5 Minuten je Seite grillen, bis das Huhn gebräunt und sicher durchgegart ist.",
-        "glaze_finish": "Erst kurz vor Ende mit sauberer Tare bestreichen und 30–60 Sekunden je Seite karamellisieren; außerhalb der Hitze nochmals glasieren."
+        "grill_first": "Die Spieße bei mittelhoher Hitze etwa 4–5 Minuten pro Seite grillen. Vor dem Glasieren mit einem Küchenthermometer prüfen, dass das dickste Hähnchenstück mindestens 74 °C Kerntemperatur erreicht. Bei Bedarf länger grillen; Bräunung und Zeit allein reichen nicht aus.",
+        "glaze_finish": "Wenn das Hähnchen 74 °C Kerntemperatur erreicht hat, mit der beiseitegestellten Tare und einem sauberen Pinsel bestreichen, der kein rohes Fleisch berührt hat. Etwa 30–60 Sekunden pro Seite karamellisieren lassen. Abseits der Hitze nochmals mit sauberer Tare bestreichen und sofort servieren."
       }
     },
     "recipe_000037": {
@@ -2429,7 +2429,7 @@
         "mix_eggs": "Eier sanft ohne Luft verrühren. Etwa 100 ml Ei mit rund 250 ml Dashi verwenden.",
         "strain_fill": "Mischen, fein passieren, Einlagen verteilen, Eierbrühe angießen und Blasen entfernen.",
         "steam": "Abdecken, 2 Minuten kräftiger und dann 10–12 Minuten sehr sanfter Dampf.",
-        "check_finish": "Glatt gestockt mit sanftem Wackeln in der Mitte; am Stäbchen soll klare Brühe, kein rohes Ei erscheinen."
+        "check_finish": "Die Creme soll glatt gestockt sein und in der Mitte leicht wackeln. Am dünnen Stäbchen soll klare Brühe statt flüssigem Ei austreten. Das ist nur ein Hinweis auf die Konsistenz. Vor dem Servieren mit einem Küchenthermometer im dicksten Hähnchenstück und in der Mitte der Creme jeweils mindestens 74 °C messen. Falls eine Stelle darunter liegt, sanft weiterdämpfen und erneut messen."
       }
     },
     "recipe_000049": {
@@ -2557,11 +2557,11 @@
         },
         "maiale_chashu": {
           "name": "Chashu-Schweinefleisch",
-          "note": null
+          "note": "Die Zeitangaben setzen bereits geschmortes Chashu voraus."
         },
         "uovo_marinate": {
           "name": "marinierte Eier (Ajitsuke Tamago)",
-          "note": null
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "germogli_di_bambu": {
           "name": "gewürzte Bambussprossen (Menma)",
@@ -2598,7 +2598,7 @@
           "note": null
         },
         "lievito_di_birra_secco": {
-          "name": "Trockenbierhefe",
+          "name": "Trockenbackhefe",
           "note": null
         },
         "zucchero": {
@@ -2685,7 +2685,7 @@
         },
         "dashi": {
           "name": "Dashi",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia": {
           "name": "Sojasoße",
@@ -2705,7 +2705,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "In einem Topf, fügen Sie die Dashi-Brühe, Soja-Sauce, Mirin und Zucker.",
+        "step_1": "Dashi-Brühe, Sojasauce, Mirin und Zucker in einem kleinen Topf mischen.",
         "step_2": "Die Sauce 2 Minuten sanft köcheln lassen, damit sich der Zucker löst und ein Teil des Alkohols aus dem Mirin verdampft.",
         "step_3": "Den Herd ausschalten und die Sauce beiseitestellen.",
         "step_4": "An der Bauchseite jeder Garnele 3–4 kleine diagonale Schnitte setzen und sie vorsichtig geradeziehen, damit sie sich beim Frittieren weniger krümmt.",
@@ -2718,7 +2718,7 @@
     },
     "recipe_000054": {
       "title": "Hambagu – japanisches Hacksteak mit Demi-Glace-Sauce",
-      "description": "Die Hambagus sind ovale Fleischbällchen aus gemischtem Hackfleisch, Zwiebeln und weichgemachtem Panko in der Milch. Nach dem Rost werden sie in einer Pfanne mit Deckel beendet, während die Kochsäfte zur Basis einer geschmackvollen Soße werden, die auf die Portionen zu gießen ist. Die Soße wird in der gleichen Pfanne gebaut, die für das Fleisch verwendet wird, indem der Rostboden wieder herausgenommen und es kurz verdichtet wird.",
+      "description": "Hambagu sind ovale Frikadellen aus gemischtem Hackfleisch, Zwiebeln und in Milch eingeweichtem Panko. In der Pfanne anbraten und zugedeckt fertig garen. Aus dem Bratensatz in derselben Pfanne eine Sauce zubereiten und kurz eindicken lassen, bevor sie über die Frikadellen gegeben wird.",
       "animeContext": "Dieses Rezept ist thematisch von Spy x Family, Food Wars! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "carne_macinata_mista": {
@@ -2797,7 +2797,7 @@
         },
         "brodo_dashi_intenso": {
           "name": "intensive Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "pasta_di_miso_rosso_o_misto": {
           "name": "Paste aus roter oder gemischter Miso (Aka Miso)",
@@ -2833,7 +2833,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "In einem Topf, in einem Terrakotta (Donabe) oder in einem Topf mit dickem Boden, fügen Sie die Dashi-Brühe und Mirin.",
+        "step_1": "Dashi und Mirin in einen Donabe (Tontopf) oder einen Topf mit dickem Boden geben.",
         "step_2": "Die Brühe leicht köcheln lassen.",
         "step_3": "Eine Kelle heiße Brühe abnehmen und die Misopaste darin mit einem Schneebesen oder Essstäbchen auflösen. Zurück in den Topf geben und gut verrühren.",
         "step_4": "Hähnchenstücke, Shiitakepilze und Tofuwürfel in die Brühe geben.",
@@ -3136,7 +3136,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "Marinierte Eier Ajitsuke Tamago",
-          "note": null
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "mais_dolce": {
           "name": "Zuckermais",
@@ -3200,7 +3200,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "pasta_di_sesamo_nero": {
           "name": "Schwarzer Sesampaste (Kuro Neri Goma)",
@@ -3226,10 +3226,10 @@
       "stepTexts": {
         "step_1": "Saubere Gemüse und Pilze.",
         "step_2": "Schneide den Chinakohl in Stücke mittlerer Größe und die Shiitake-Pilz durch eine Kreuzgravur auf der Kapelle.",
-        "step_3": "In einer Schüssel wird die schwarze Sesampaste mit Miso, Mirin und Sojasoße serviert, indem man dem Faden eine Schale heißer Dashi-Brühe hinzufügt, bis man eine flüssige und homogene Verbindung erhält.",
+        "step_3": "Die schwarze Sesampaste in einer Schüssel mit Miso, Mirin und Sojasauce verrühren. Nach und nach eine Kelle heiße Dashi-Brühe einrühren, bis eine glatte, flüssige Mischung entsteht.",
         "step_4": "In einem Topf, Terrakotta (oder große Kasserolle), System strahlt die Blätter der chinesischen Kohl, Tofu, Pilze Enoki und Shiitake.",
         "step_5": "In der Mitte platziert die Schweinebauchscheiben leicht gerollt.",
-        "step_6": "Fügen Sie die restlichen Dashi-Brühe und die Mischung zu schwarzem Sesam über den Zutaten hinzu.",
+        "step_6": "Die restliche Dashi-Brühe und die Mischung mit schwarzem Sesam über die Zutaten gießen.",
         "step_7": "Bedecken Sie mit dem Deckel und führen Sie zum Stempel bei mittlerer Hitze.",
         "step_8": "Das Kochen dauert etwa 10-12 Minuten, bis das Fleisch vollständig gekocht ist und das Gemüse nicht zart, sondern duftend ist.",
         "step_9": "Bringen Sie ihn direkt auf den Tisch und halten Sie den Topf warm!"
@@ -3375,7 +3375,7 @@
         "step_6": "Gehen Sie jede Schüssel zuerst in Mehl, dann in das zerstoßene Ei, und dann füllen Sie großzügig mit Panko, indem Sie leicht mit den Fingern drücken, um die Krümel gut zu haften.",
         "step_7": "Erhitzt reichlich Öl, um bei 170 °C zu braten.",
         "step_8": "Frittieren Sie die Menchi Katsu für 5-6 Minuten pro Seite bei mittlerer bis niedriger Hitze, bis die Kruste dunkel und goldig ist und das Innere gut gekocht und saftig.",
-        "step_9": "Schütten Sie es auf absorbierendes Papier und bringen Sie es in den heißen Tisch begleitet von frischem Kohl und Tonkatsu-Sauce."
+        "step_9": "Die Menchi Katsu auf Küchenpapier abtropfen lassen und heiß mit frischem Kohl und Tonkatsu-Sauce servieren."
       }
     },
     "recipe_000065": {
@@ -3519,7 +3519,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "Dashi Brühe kalt",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "farina": {
           "name": "Mehl",
@@ -3998,7 +3998,7 @@
         "step_1": "Braten Sie die Tonkatsu-Scheune in reichlich heißem Samenöl bei 170°C bis zur perfekten Vergoldung (ca. 5-6 Minuten).",
         "step_2": "Schütten Sie es auf absorbierendes Papier und schneiden Sie es in Streifen.",
         "step_3": "Legen Sie die Zwiebel und die Karotte mit einem Ölfaden in einen Topf.",
-        "step_4": "Brühe Dashi, Sojasoße und Mirin.",
+        "step_4": "Dashi, Sojasauce und Mirin dazugeben und verrühren.",
         "step_5": "Kochen Sie, solange das Gemüse halten.",
         "step_6": "Den Herd ausschalten, die zerbröselten Curry-Roux-Würfel zugeben und mit dem Schneebesen rühren, bis sie sich vollständig aufgelöst haben und eine dicke, samtige Brühe entstanden ist.",
         "step_7": "Die Udon-Nudeln 2 Minuten in kochendem Wasser garen, abgießen und auf zwei große Schüsseln verteilen.",
@@ -4025,7 +4025,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia": {
           "name": "Sojasoße",
@@ -4059,7 +4059,7 @@
       "stepTexts": {
         "step_1": "Wickle den Tofu-Brot in Küchenpapier und lege 15 Minuten lang auf ein Gewicht, um überschüssiges Wasser zu entfernen.",
         "step_2": "Schneide es dann auf 4 oder 6 große Würfel.",
-        "step_3": "In einem Topf erwärmt Dashi-Brühe mit Sojasoße, Mirin und Zucker, bis sie leicht fluchen.",
+        "step_3": "In einem kleinen Topf Dashi, Sojasauce, Mirin und Zucker erhitzen, bis die Mischung leicht köchelt.",
         "step_4": "Mach aus und halte dich warm.",
         "step_5": "Jeder Tofuwürfel wird in Maisstärke eingelegt und gleichmäßig auf allen Seiten geklebt.",
         "step_6": "Braten Sie in heißem Öl bei 180°C für 3-4 Minuten, bis das äußere Crosticin weiß und knusprig wird.",
@@ -4411,11 +4411,11 @@
         },
         "fettine_di_carne_chashu_di_maiale": {
           "name": "Schweine-Chashu in Scheiben",
-          "note": null
+          "note": "Die Zeitangaben setzen bereits geschmortes Chashu voraus."
         },
         "uovo_ajitsuke_tamago": {
           "name": "Marinierte Eier Ajitsuke Tamago",
-          "note": null
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "brodo_di_maiale_pollo_concentrato": {
           "name": "konzentrierte Schweine- und Hühnerbrühe",
@@ -4785,12 +4785,12 @@
           "note": null
         },
         "fettine_di_chashu": {
-          "name": "Chashu-Fett (Schweinespeck)",
-          "note": null
+          "name": "Chashu in Scheiben (Schweinebauch)",
+          "note": "Die Zeitangaben setzen bereits geschmortes Chashu voraus."
         },
         "uovo_marinato_ajitsuke_tamago_a_meta": {
-          "name": "Mariniertes Ei Ajitsuke Tamago in der Mitte",
-          "note": null
+          "name": "halbiertes mariniertes Ei (Ajitsuke Tamago)",
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "naruto": {
           "name": "Naruto (Spirale-Fischpaste)",
@@ -4893,7 +4893,7 @@
           "note": null
         },
         "brodo_granulare_dashi_o_pollo": {
-          "name": "Granatbrühe Dashi oder Huhn",
+          "name": "Dashi-Granulat oder Hühnerbrühe in Granulatform",
           "note": null
         },
         "pepe_nero_macinato_fresco_e_1_cucchiaino_di_olio_d_1_pepe_nero_macinato_fresco": {
@@ -4907,7 +4907,7 @@
       },
       "stepTexts": {
         "step_1": "Wasche die Sojasprossen in kaltem Wasser, streue sie sehr gut und trockne sie ab: sie müssen in die Pfanne fast trocken gehen, um knusprig zu bleiben.",
-        "step_2": "Schneide Speck, Karotte und Frühlingszwiebel in dünne Stücke und backe Sojasoße, Dashi-Granulat, Pfeffer und Sesamöl neben dem Wok.",
+        "step_2": "Speck, Karotte und Frühlingszwiebel in dünne Stücke schneiden. Sojasauce, Dashi-Granulat, Pfeffer und Sesamöl neben dem Wok bereitstellen.",
         "step_3": "Erhitzt den Wok mit hohem Fokus und rostet den Speck ohne andere Fette, bis er einen Teil seines Fetts freisetzt und Farbe annimmt.",
         "step_4": "Fügen Sie die Karotte hinzu und springen Sie für ca. 1 Minute, halten Sie das Feuer hoch.",
         "step_5": "Kombinieren Sie Knospen und Frühlingszwiebeln und springen Sie kräftig für ungefähr 2 Minuten: die Knospen müssen gerade erweichen, aber beißen.",
@@ -4942,7 +4942,7 @@
         },
         "dashi": {
           "name": "Dashi",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia": {
           "name": "Sojasoße",
@@ -5273,7 +5273,7 @@
         },
         "brodo_dashi": {
           "name": "Brühe Dashi",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "fettine_sottili_di_maiale_o_manzo": {
           "name": "Schweineschmalz oder Rinderschmalz",
@@ -5299,7 +5299,7 @@
       "stepTexts": {
         "step_1": "Die Zwiebel in Scheiben und das Fleisch in dünne, mundgerechte Stücke schneiden. Für die Udon-Nudeln in einem separaten Topf Wasser zum Kochen bringen.",
         "step_2": "Rosola Fleisch und Zwiebel in Kasserolle für ca. 3 Minuten, bis das Fleisch Farbe ändert und die Zwiebel beginnt zu erweichen.",
-        "step_3": "Fügen Sie dashi, Soja-Sauce und Mirin hinzu und bringen Sie es für 3-4 Minuten zum Auftauen.",
+        "step_3": "Dashi, Sojasauce und Mirin dazugeben und 3–4 Minuten sanft köcheln lassen.",
         "step_4": "Schalten Sie das Feuer aus, fügen Sie den Curryroux kurz nach und nach ein, bis er vollständig aufgelöst ist, dann zünden Sie es mit niedrigem Feuer wieder an.",
         "step_5": "Weitere 5 Minuten unter Rühren garen: Die Brühe soll den Löffel leicht überziehen, aber flüssig genug bleiben, um die Udon-Nudeln zu umhüllen.",
         "step_6": "Die Udon-Nudeln im separaten Wasser garen, gründlich abgießen und auf die Schüsseln verteilen.",
@@ -5353,7 +5353,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "Dashi Brühe kalt",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "mirin": {
           "name": "Mirin",
@@ -5377,7 +5377,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "In einer Schüssel knallen Sie vorsichtig die Eier mit dem Dashi, Mirin, Sojasoße und Salz, ohne sie zu montieren.",
+        "step_1": "Die Eier in einer Schüssel vorsichtig mit Dashi, Mirin, Sojasauce und Salz verquirlen, ohne sie schaumig zu schlagen.",
         "step_2": "Die Eimischung durch ein feines Sieb gießen, damit sie gleichmäßig und glatt wird.",
         "step_3": "Fügen Sie eine rechteckige Pfanne (makiyakinabe) mit Öltupfer bei mittlerer bis niedriger Hitze.",
         "step_4": "Fügen Sie eine dünne Schicht Ei hinzu, lassen Sie es leicht packen und rollen Sie es zu sich.",
@@ -5522,7 +5522,7 @@
     },
     "recipe_000106": {
       "title": "Yaki-Imo – japanische Ofen-Süßkartoffeln",
-      "description": "Das Yaki-Imo wird durch langsames Kochen der japanischen Süsskartoffeln mit der Schale gewonnen. Die lange Küche konzentriert die Süße und lässt das Fruchtfleisch weich, warm zu verzehren, ohne dass es gefüllt werden muss. Die Karte bewahrt den Dampf während der Ruhe, indem sie die Weichheit der süßen Kartoffel ergänzt, bevor sie geöffnet und geteilt wird.",
+      "description": "Für Yaki-Imo werden japanische Süßkartoffeln langsam mit Schale gebacken. Dabei werden sie süßer und das Fruchtfleisch wird weich. Heiß und ohne Füllung servieren. Etwa 60–75 Minuten Backzeit einplanen, danach 5–10 Minuten Ruhezeit im geschlossenen Päckchen (siehe Zubereitung).",
       "animeContext": "Dieses Rezept ist thematisch von My Neighbor Totoro, Yuru Camp△ inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
@@ -5574,7 +5574,7 @@
     },
     "recipe_000108": {
       "title": "Tonkotsu-Ramen – Ramen mit kräftiger Schweineknochenbrühe",
-      "description": "Für Tonkotsu Ramen werden Schweineknochen über viele Stunden ausgekocht, bis eine dichte, milchig-trübe Brühe entsteht. Die Nudeln werden separat gekocht und sofort mit Chashu, mariniertem Ei und Garnituren in der heißen Brühe serviert. Der Sarg wird in den Schalen vor der sehr heißen Brühe verteilt, dann kommen Nudeln, Chashu, Ajitama und ein paar Tropfen Mayu.",
+      "description": "Tonkotsu-Ramen hat eine kräftige, milchig-trübe Schweineknochenbrühe. Für selbst gekochte Brühe mindestens 5–6 Stunden Kochzeit vor dem Anrichten einplanen. Die Nudeln separat kochen und Chashu und Ajitama im Voraus zubereiten, falls sie noch nicht fertig sind. Tare-Würze in die Schalen geben, dann heiße Brühe, Nudeln und Garnituren hinzufügen.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {
@@ -5630,7 +5630,7 @@
         "step_1": "Spülen Sie die Schweineknochen und lassen Sie sie 15-30 Minuten in kaltem Wasser, indem Sie das Wasser mehrmals ändern, um Blut und Verunreinigungen zu beseitigen.",
         "step_2": "Bläse die Knochen 10 Minuten, schäle und spüle sie gründlich; wische auch den Topf, bevor du die richtige Brühe beginnst.",
         "step_3": "Bedecken Sie die Knochen mit frischem Wasser, fügen Sie Knoblauch und Ingwer hinzu und führen zu starkem Siede; Schaum die dunklen Gerinnsel in den frühen Stadien.",
-        "step_4": "Halten Sie ein festes Siegel für mindestens 5-6 Stunden, indem Sie mit kochendem Wasser, wenn Sie es benötigen: Fett und Kollagen müssen emulgieren, bis die Brühe matt und vollmundig.",
+        "step_4": "Die Brühe mindestens 5–6 Stunden kräftig kochen lassen und bei Bedarf kochendes Wasser nachgießen. Fett und Kollagen sollen sich verbinden, bis die Brühe trüb und vollmundig ist.",
         "step_5": "Die Brühe abseihen, erneut erhitzen und die Konzentration anpassen. Tare, Chashu, Eier, Sprossen, geschnittene Frühlingszwiebel, Nori und Mayu (schwarzes Knoblauchöl) separat bereitstellen.",
         "step_6": "Bringen Sie einen separaten Topf mit Wasser und kochen Sie frische Nudeln für die angegebene Zeit, in der Regel 1-2 Minuten; Schlitten sehr gut.",
         "step_7": "Legen Sie den Sarg auf den Boden der vorgewärmten Schalen, gießen Sie die kochende Tonkotsu-Brühe und mischen.",
@@ -5748,7 +5748,7 @@
         },
         "acqua_o_dashi": {
           "name": "Wasser oder Dashi",
-          "note": null
+          "note": "Wer Dashi verwendet, muss die Zeit für die Zubereitung zusätzlich einplanen."
         }
       },
       "stepTexts": {
@@ -5763,24 +5763,24 @@
     },
     "recipe_000112": {
       "title": "Chashu Don – Reisschale mit geschmortem Schweinefleisch und Ei",
-      "description": "Chashu Don ist eine Schale mit heißem japanischem Reis und dünnen Scheiben von geschmortem Chashu-Schweinefleisch. Das Fleisch wird in etwas Schmorsauce erwärmt und zusammen mit Ei und Garnituren auf dem Reis angerichtet. Sofort servieren, solange die Sauce warm ist. Das Chashu wird auf dem noch warmen Reis mit Ajitama und Zwiebeln serviert, so dass das Fett des Brasats nicht erkältet wird.",
+      "description": "Für Chashu Don werden Scheiben von geschmortem Schweinefleisch im eigenen Schmorsud erwärmt und auf heißem japanischem Reis angerichtet. Etwas Schmorsud über das Fleisch geben und mit einem marinierten Ajitama-Ei und Frühlingszwiebeln garnieren. Sofort servieren, bevor das Fett abkühlt und fest wird.",
       "animeContext": "Dieses Rezept ist thematisch von Naruto, Food Wars! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "chashu_chashu_brasato_1": {
-          "name": "chashu brasato",
-          "note": null
+          "name": "geschmortes Chashu",
+          "note": "Die Zeitangaben setzen bereits geschmortes Chashu voraus."
         },
         "chashu_salsa_di_brasatura_del_chashu_2": {
-          "name": "Chashu-Sauce",
+          "name": "Schmorsud vom Chashu",
           "note": null
         },
         "ciotola_riso_giapponese_cotto_e_ben_caldo_3": {
-          "name": "Japanischer Reis gekocht und sehr warm",
+          "name": "frisch gekochter oder bereits gegarter, heißer japanischer Reis",
           "note": null
         },
         "ciotola_ajitama_4": {
           "name": "Ajitama",
-          "note": null
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "finitura_cipollotto_fresco_affettato_5": {
           "name": "frische Frühlingszwiebel, in Ringe geschnitten",
@@ -5792,13 +5792,13 @@
         }
       },
       "stepTexts": {
-        "step_1": "Erhitzen Sie das Chashu in der Pfanne mit einem Löffel seiner Soße, bis das Fett wieder weich und die Ränder beginnen zu karamellieren.",
-        "step_2": "Wenn Sie Scheiben anstelle von Würfeln verwenden, golden Sie schnell auf beiden Seiten oder führen Sie sie mit dem Zimt durch, um eine aromatische Oberfläche zu erhalten.",
-        "step_3": "Geben Sie den sehr warmen Reis in die Schüssel und würzen Sie ihn mit einem Teil der Soße.",
-        "step_4": "Legen Sie das Chashu über den Reis, ohne ihn zu stopfen, so dass jeder Bissen Fleisch und Sauce erhält.",
-        "step_5": "Schneide die Hälfte des Ajitama aus und füge sie der Schüssel hinzu.",
-        "step_6": "Komplett mit geschnittener Frühlingszwiebel und, falls geplant, eine kleine Menge Mayonnaise Kewpie.",
-        "step_7": "Servieren Sie sofort, bevor das Fett des Chashu erkältet und repräsentiert wird."
+        "step_1": "Das Chashu mit einem Esslöffel Schmorsud in der Pfanne erwärmen, bis das Fett wieder weich wird und die Ränder zu karamellisieren beginnen.",
+        "step_2": "Bei Scheiben statt Würfeln beide Seiten kurz anbräunen oder mit einem Küchenbrenner abflämmen, damit Röstaromen entstehen.",
+        "step_3": "Den heißen Reis auf die Schüsseln verteilen und mit einem Teil des Schmorsuds würzen.",
+        "step_4": "Das Chashu gleichmäßig auf dem Reis verteilen, ohne es zu stapeln. So enthält jeder Bissen Fleisch und Sauce.",
+        "step_5": "Das Ajitama-Ei halbieren und in die Schüssel geben.",
+        "step_6": "Mit Frühlingszwiebeln in Ringen und gegebenenfalls etwas Kewpie-Mayonnaise garnieren.",
+        "step_7": "Sofort servieren, bevor das Fett des Chashu abkühlt und fest wird."
       }
     },
     "recipe_000113": {
@@ -6052,7 +6052,7 @@
         "step_2": "Für die Namban-Sauce Sojasauce, Reisessig, Mirin und Zucker kurz aufkochen und anschließend etwas abkühlen lassen.",
         "step_3": "Bereiten Sie die Tartara durch Mischen von gehackten gekochten Ei, Zwiebeln und Cornichons gut aufgefüllt, japanische Mayonnaise, wenig Essig, Salz und Pfeffer; halten Sie es im Kühlschrank.",
         "step_4": "Schütte das Huhn aus der Marinade, gib es in die Stärke von Kartoffeln oder Mais und schüttele das überschüssige.",
-        "step_5": "Frittieren Sie bei 170-175°C in kleinen Partien, bis die Bissen goldgelb und das Huhn vollständig gekocht sind; streuen Sie auf Gitter. Hähnchenstücke mit einem Lebensmittelthermometer kontrollieren: Die Kerntemperatur muss mindestens 74 °C erreichen. Bräunung und Frittierzeit allein beweisen keine vollständige Garung.",
+        "step_5": "In kleinen Portionen bei 170–175 °C frittieren, bis das Hähnchen goldbraun und durchgegart ist. Auf einem Gitter abtropfen lassen. Mit einem Lebensmittelthermometer prüfen, dass das Hähnchen mindestens 74 °C Kerntemperatur erreicht. Bräunung und Frittierzeit allein beweisen keine vollständige Garung.",
         "step_6": "Tauchen Sie die noch warme Karaage in die Namban-Sauce ein, so absorbiert sie den Würz, ohne die Knusprigheit zu verlieren.",
         "step_7": "Geben Sie heißem Reis und Kohl in Julienne Schüsseln, fügen Sie das Huhn Namban und komplett mit kalten Tartar-Sauce.",
         "step_8": "Servieren Sie sofort und halten Sie den Kontrast zwischen heißem Reis, knusprigem Huhn und frischem Tatar."
@@ -6104,11 +6104,11 @@
     },
     "recipe_000119": {
       "title": "Kenchinjiru – buddhistische Gemüsesuppe mit Tofu und Wurzelgemüse",
-      "description": "Kenchinjiru ist eine pflanzliche Suppe aus japanischen Wurzeln, Pilzen und Tofus zerbröckelt. Die Zutaten werden zuerst in einer Kasserolle gewürzt und dann in der Brühe getrunken, die mit Sojasoße und Sake ergänzt wird. Die kombu Dashi begleitet Wurzeln und Tofu ohne Katsuobushi, um diese vegetarische Version der Suppe zu erhalten.",
+      "description": "Kenchinjiru ist eine japanische Suppe aus Wurzelgemüse, Pilzen und zerbröseltem Tofu. Die Zutaten werden zuerst im Topf angebraten und köcheln dann in der Brühe. Zum Schluss mit Sojasauce und Sake abschmecken. Das Kombu-Dashi wird ohne Katsuobushi zubereitet, damit diese Variante vegetarisch bleibt.",
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer, Emiya-san Chi no Kyou no Gohan inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "tofu_fermo_sbriciolato": {
-          "name": "Tofu stille zerbröcchiolat",
+          "name": "zerbröselter fester Tofu",
           "note": null
         },
         "daikon": {
@@ -6132,8 +6132,8 @@
           "note": null
         },
         "kombu_dashi": {
-          "name": "kombu Dashi (Algabrühe)",
-          "note": null
+          "name": "Kombu-Dashi (Algenbrühe)",
+          "note": "Die Zubereitung des Kombu-Dashi ist zeitlich nicht eingerechnet. Für die vegetarische Variante Dashi ohne Fisch verwenden."
         },
         "salsa_di_soia_e_1_di_sake_1_salsa_di_soia": {
           "name": "Sojasoße",
@@ -6146,7 +6146,7 @@
       },
       "stepTexts": {
         "step_1": "Tofu abtropfen lassen und grob zerbröseln; Daikon, Karotte, Gobo und Shiitake in kleine, gleichmäßige Stücke schneiden.",
-        "step_2": "Wenn Sie frische Gobos verwenden, legen Sie sie kurz nach dem Schneiden ins Wasser und spülen Sie sie dann gut ab.",
+        "step_2": "Frisches Gobo nach dem Schneiden kurz in Wasser legen und dann gut abtropfen lassen.",
         "step_3": "Sesamöl im Topf erhitzen und Wurzelgemüse und Pilze zuerst 3–4 Minuten anbraten.",
         "step_4": "Fügen Sie Tofu hinzu und mischen Sie vorsichtig, um es mit Öl zu kleiden, ohne es in Creme zu reduzieren.",
         "step_5": "Das Kombu-Dashi zugießen, leicht aufkochen lassen und den entstehenden Schaum abschöpfen.",
@@ -6291,7 +6291,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "Dashi-Brühe mit Sojasauce",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "Mirin",
@@ -6343,12 +6343,12 @@
         }
       },
       "stepTexts": {
-        "step_1": "Verwenden Sie eine sehr frisch und gekühlt bis zur Montage; entfernen Sie vorsichtig jede überschüssige Flüssigkeit, ohne die Gonaden zu zerdrücken.",
+        "step_1": "Frischen Uni (Seeigelrogen) verwenden und bis zum Anrichten im Kühlschrank aufbewahren. Überschüssige Flüssigkeit vorsichtig entfernen, ohne den Rogen zu zerdrücken.",
         "step_2": "Den japanischen Reis zubereiten, bei Verwendung von Sushi-Reis entsprechend würzen und zugedeckt etwas abkühlen lassen: Er soll lauwarm, nicht heiß sein.",
         "step_3": "Prüfen Sie, ob der Uni ausdrücklich für den Rohverzehr geeignet ist und gemäß den Vorgaben des Lieferanten gelagert wurde. Probieren Sie ihn nicht zur Sicherheitsprüfung: Geruch und Geschmack reichen dafür nicht aus.",
         "step_4": "Geben Sie den Reis in die Schüssel, ohne ihn zu komprimieren und fügen Sie dünne Streifen von Nori hinzu.",
-        "step_5": "Legen Sie die Zungen in einer einzigen Schicht zusammen, um sie so wenig wie möglich zu behandeln, um sie intakt zu halten.",
-        "step_6": "Fügen Sie eine kleine Menge von Wasabi auf der Seite, nicht direkt auf den gesamten Igel.",
+        "step_5": "Den Uni in einer einzigen Lage anrichten und möglichst wenig anfassen, damit die Stücke ganz bleiben.",
+        "step_6": "Etwas Wasabi daneben geben, nicht über den gesamten Uni verteilen.",
         "step_7": "Servieren Sie die Soja-Sauce separat oder schütten Sie nur sehr wenig mit Draht, wenn Sie essen, so bleibt der zarte Geschmack der Sauce Hauptdarsteller."
       }
     },
@@ -6541,7 +6541,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia": {
           "name": "Sojasoße",
@@ -6592,7 +6592,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia_chiara": {
           "name": "Sojasauce (Usukuchi)",
@@ -6609,7 +6609,7 @@
       },
       "stepTexts": {
         "step_1": "Reinigen Sie die Garnelen, indem Sie den Schwanz verlassen, entfernen Sie den Darmfaden und üben Sie kleine Schnitte auf Ihrem Bauch, um sie gerade in der Bratform zu halten.",
-        "step_2": "Bereiten Sie die Brühe, indem Sie dashi, helle Sojasauce und Mirin zu leichten Auflauf; halten Sie es warm, ohne es zu reduzieren.",
+        "step_2": "Dashi, helle Sojasauce und Mirin leicht zum Köcheln bringen. Die Brühe warm halten, ohne sie zu stark einkochen zu lassen.",
         "step_3": "Mischen Sie schnell Mehl aus Tempura und Eiswasser, einige kleine Klumpen hinterlassen und halten Sie den Teig kalt.",
         "step_4": "Bring das Öl bei ca. 170°C, gib die Garnelen in den Teig und frittiere sie nur für 2 Minuten, bis sie leicht und knusprig sind.",
         "step_5": "Schütte die Tempura auf das Gitter, ohne sie zu bedecken.",
@@ -6741,7 +6741,7 @@
         },
         "uovo_marinato_1_uovo_marinato_ajitsuke_tamago": {
           "name": "Mariniertes Ei (Ajitsuke Tamago)",
-          "note": null
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "uovo_marinato_2_cipollotto_per_servire": {
           "name": "Frühlingszwiebel zum Servieren",
@@ -6750,12 +6750,12 @@
       },
       "stepTexts": {
         "step_1": "Drehen Sie die Hähnchenoberkeule mit der Haut nach außen und binden Sie sie fest mit Küchengarn.",
-        "step_2": "Legen Sie die Hähnchenrolle auf allen Seiten in einen Topf.",
+        "step_2": "Die Hähnchenrolle in einem kleinen Topf von allen Seiten anbraten.",
         "step_3": "Kombinieren Sie Sojasoße, Sake, Mirin, Zucker, Ingwer und Knoblauch.",
-        "step_4": "Bedecken Sie und lassen Sie das Huhn 15 bis 20 Minuten lang mit niedrigem Feuer backen, bis sich die Soße verdichtet und das Fleisch glasiert. Vor dem Aufschneiden des Hähnchenrollbratens mit einem Thermometer mindestens 74 °C Kerntemperatur prüfen; nötigenfalls länger garen. Küchengarn statt Spaghetti verwenden.",
+        "step_4": "Zugedeckt 15–20 Minuten bei schwacher Hitze garen. Das Hähnchen dabei gelegentlich wenden, bis die Sauce eindickt und das Fleisch glasiert. Vor dem Aufschneiden mit einem Thermometer mindestens 74 °C Kerntemperatur prüfen; bei Bedarf länger garen. Küchengarn statt Spaghetti verwenden.",
         "step_5": "Lass das Huhn abkühlen und schneide es in Goldscheiben.",
         "step_6": "Erhitzen Sie die Hühnerbrühe und regulieren Sie sie mit 2 Esslöffeln Hühnerkocherglasur.",
-        "step_7": "Kochen Sie die Ramen-Nudeln, streuen Sie sie in die Schüssel, fügen Sie die Brühe und garnieren Sie mit den Scheiben von Tori Chashu, mariniertes Ei in der Mitte und Frühlingszwiebeln."
+        "step_7": "Die Ramen-Nudeln kochen, abgießen und in die Schüssel geben. Die Brühe dazugießen und mit Tori-Chashu-Scheiben, halbiertem mariniertem Ei und Frühlingszwiebeln garnieren."
       }
     },
     "recipe_000134": {
@@ -6817,7 +6817,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia": {
           "name": "Sojasoße",
@@ -6841,7 +6841,7 @@
         "step_2": "Trocknet sie gut und bringt Öl bei ca. 170 °C.",
         "step_3": "Frittieren Sie die Auberginen für 3-4 Minuten, drehen Sie sie einmal, bis das Fruchtfleisch weich und die Schale glänzend ist.",
         "step_4": "Schläf sie auf Gitter oder absorbierendes Papier, ohne sie zu zerquetschen.",
-        "step_5": "Bringt dashi, Sojasauce und Mirin für 1-2 Minuten.",
+        "step_5": "Dashi, Sojasauce und Mirin 1–2 Minuten sanft köcheln lassen.",
         "step_6": "Setzen Sie die noch warmen Auberginen in einen Behälter und gießen Sie sie über die Brühe und lassen Sie sie mindestens 10 Minuten schmecken.",
         "step_7": "Lauwarm oder bei Zimmertemperatur mit geriebenem Daikon und frischem Ingwer servieren."
       }
@@ -6957,7 +6957,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "miso_rosso_o_misto": {
           "name": "rotes oder gemischtes Miso",
@@ -6994,7 +6994,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "zucchero": {
           "name": "Zucker",
@@ -7394,7 +7394,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "Marinierte Eier Ajitsuke Tamago",
-          "note": null
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "germogli_di_soia_e_cipollotto_fresco_1_germogli_di_soia": {
           "name": "Sojasprossen",
@@ -7413,7 +7413,7 @@
         "step_5": "Die restliche Hühnerbrühe erhitzen und die schwarze Sesambasis mit einem Schneebesen kräftig einrühren, bis sich der Sesam gleichmäßig verteilt.",
         "step_6": "Kochen Sie die Ramen-Nudeln in reichlich kochendem Wasser nicht salzig für 2 Minuten, dann spülen Sie sorgfältig.",
         "step_7": "Fügen Sie die schwarze und duftende Brühe in die Schüssel, adagia i nodels in der Mitte.",
-        "step_8": "Du hängst über das geröstete Schweinefleisch, die in der Mitte zerstreuten Marinier, Sojasprossen und reichlich Frühlingszwiebeln."
+        "step_8": "Das angebratene Schweinefleisch, die halbierten marinierten Eier, Sojasprossen und reichlich Frühlingszwiebeln darauf anrichten."
       }
     },
     "recipe_000148": {
@@ -7539,7 +7539,7 @@
         },
         "brodo_dashi_concentrato": {
           "name": "Dashi-Brühe konzentriert",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia_scura": {
           "name": "Dunkle Sojasoße",
@@ -7569,7 +7569,7 @@
         "step_4": "Lassen Sie das Fleisch für ein paar Minuten ruhen, dann schneiden Sie es in dünne Scheiben.",
         "step_5": "In derselben Pfanne einige Lauchstücke im ausgelassenen Entenfett anbraten, bis sie goldbraun und leicht karamellisiert sind.",
         "step_6": "In einem Topf, vereinen Sie Dashi, Soja-Sauce, Mirin und Zucker.",
-        "step_7": "Bring die Brühe zum Kochen, misch die gerösteten Lauch und die Entenscheiben zusammen und lass sie 2 Minuten lang weich werden. Für eine vorsichtige Zubereitung zu Hause die Entenbrust vor dem Servieren mit einem Thermometer auf mindestens 74 °C Kerntemperatur prüfen. Zeitangaben sind Richtwerte; kurzes Ziehen in Brühe ersetzt diese Kontrolle nicht.",
+        "step_7": "Die Brühe aufkochen, gerösteten Lauch und Entenscheiben hinzugeben und 2 Minuten köcheln lassen. Vor dem Servieren die Entenbrust mit einem Lebensmittelthermometer auf mindestens 74 °C Kerntemperatur prüfen. Die Zeitangabe ist ein Richtwert; kurzes Köcheln ersetzt die Kontrolle nicht.",
         "step_8": "Kochen Sie die Soba Nudeln in kochendem Wasser für ungefähr 4 Minuten; spülen Sie sie unter kaltem Wasser ab, um die Oberflächenstärke zu entfernen und erwärmen Sie sie kurz in heißem Wasser vor dem Service.",
         "step_9": "Geben Sie die Soba in die Schüssel und bedecken Sie sie mit heißer Brühe, Entenscheiben und Lauch.",
         "step_10": "Mit frisch geriebener Yuzu-Schale garnieren und sofort servieren."
@@ -7577,7 +7577,7 @@
     },
     "recipe_000151": {
       "title": "Chashu Bun – gedämpfte Brötchen mit geschmortem Schweinefleisch",
-      "description": "Die Chashu Buns sind flauschige Brötchen aus Sauerteig, geformt mit Muscheln und gedämpft gekocht. Nach dem Kochen werden sie geöffnet und mit geglastem Schweineschmalz, Gurke und Zwiebel gefüllt. Die Dampfbrötchen ruhen vor dem Kochen, dann werden sie geöffnet und mit glasiertem Chashu, Gurke und Zwiebel gefüllt.",
+      "description": "Chashu Buns sind weiche, gedämpfte Brötchen aus Hefeteig. Die Teigstücke werden muschelförmig zusammengeklappt und ruhen vor dem Dämpfen. Die warmen Brötchen vorsichtig öffnen und mit glasierten Chashu-Scheiben vom Schwein, frischer Gurke und Frühlingszwiebeln füllen.",
       "animeContext": "Dieses Rezept ist thematisch von Dragon Ball, Food Wars! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "farina_tipo_00": {
@@ -7585,7 +7585,7 @@
           "note": null
         },
         "lievito_di_birra_secco": {
-          "name": "Trockenbierhefe",
+          "name": "Trockenbackhefe",
           "note": null
         },
         "zucchero": {
@@ -7605,11 +7605,11 @@
           "note": null
         },
         "maiale_chashu": {
-          "name": "Chashu-Schweine (Schweinespeck) in der Pfanne",
-          "note": null
+          "name": "Chashu (geschmorter Schweinebauch), in der Pfanne erwärmt",
+          "note": "Die Zeitangaben setzen bereits geschmortes Chashu voraus."
         },
         "salsa_della_brasatura_del_chashu_ridotta": {
-          "name": "Reduzierte Chashu-Sauce",
+          "name": "eingekochter Schmorsud vom Chashu",
           "note": null
         },
         "cetriolo_a_fettine_sottili": {
@@ -7627,14 +7627,14 @@
       },
       "stepTexts": {
         "step_1": "Lösen Sie Hefe und Zucker im warmen Wasser.",
-        "step_2": "In einer Schüssel, fügen Sie Mehl, Salz, Öl und Flüssigkeit.",
-        "step_3": "Füge etwa 10 Minuten lang ein, bis du ein glattes, elastisches Päckchen bekommst.",
-        "step_4": "Lassen Sie für 1 Stunde bis zur Verdopplung bedeckt.",
-        "step_5": "Legen Sie den Teig auf ca. 1 cm dick und erhält 4 ovale Scheiben.",
-        "step_6": "Spenden Sie die Oberfläche mit wenig Öl und falten Sie jede Scheibe in der Mitte, in Form einer Schale, indem Sie ein Stück Backpapier innen, um zu verhindern, dass es fest.",
-        "step_7": "Lassen Sie die Sandwiches für 15 Minuten ruhen, dann kochen Sie sie im Dampfkorb für etwa 12 Minuten bei mittlerer Hitze.",
-        "step_8": "Öffne die warmen Sandwiches sanft, lösche das Backpapier.",
-        "step_9": "Machen Sie mit gut geglasten Chashu-Fetzen mit seiner Soße, frischen Gurke-Fetzen, Frühlingszwiebeln und einem Mayonnaisefaden."
+        "step_2": "Mehl, Salz, Öl und die Flüssigkeit in einer Schüssel vermischen.",
+        "step_3": "Etwa 10 Minuten kneten, bis der Teig glatt und elastisch ist.",
+        "step_4": "Den Teig zugedeckt 1 Stunde gehen lassen, bis sich sein Volumen verdoppelt hat.",
+        "step_5": "Den Teig etwa 1 cm dick ausrollen und 4 ovale Scheiben ausstechen.",
+        "step_6": "Die Oberfläche dünn mit Öl bestreichen und jede Scheibe wie eine Muschel zusammenklappen. Ein Stück Backpapier dazwischenlegen, damit die Teighälften nicht zusammenkleben.",
+        "step_7": "Die Brötchen 15 Minuten ruhen lassen und anschließend im Dämpfkorb bei mittlerer Hitze etwa 12 Minuten dämpfen.",
+        "step_8": "Die warmen Brötchen vorsichtig öffnen und das Backpapier entfernen.",
+        "step_9": "Die Brötchen mit Chashu-Scheiben, die mit der Sauce glasiert sind, frischen Gurkenscheiben, Frühlingszwiebeln und etwas Mayonnaise füllen."
       }
     },
     "recipe_000152": {
@@ -7737,12 +7737,12 @@
         "step_3": "Sojasauce, Mirin, Sake und Zucker in einem kleinen Topf zu einer sirupartigen Tare-Glasur einkochen.",
         "step_4": "Die Spieße in einer leicht geölten Pfanne bei mittlerer Hitze etwa 3–4 Minuten pro Seite braten; den Gargrad kontrollieren statt nur auf die Zeit zu achten.",
         "step_5": "In den letzten Minuten mehrfach mit Tare bestreichen und dabei häufig wenden, damit die Glasur gleichmäßig haftet.",
-        "step_6": "Die glasierten Spieße mit pasteurisiertem, zum Rohverzehr geeignetem Eigelb in einer separaten Schale als Dip servieren. Hähnchenbällchen mit einem Thermometer auf mindestens 74 °C Kerntemperatur garen. Zum Dippen nur pasteurisiertes, für den Rohverzehr geeignetes Eigelb verwenden, niemals rohes unpasteurisiertes Eigelb."
+        "step_6": "Hähnchenbällchen mit einem Thermometer auf mindestens 74 °C Kerntemperatur garen. Zum Dippen nur pasteurisiertes, für den Rohverzehr geeignetes Eigelb verwenden, niemals rohes unpasteurisiertes Eigelb. Die glasierten Spieße mit pasteurisiertem, zum Rohverzehr geeignetem Eigelb in einer separaten Schale als Dip servieren."
       }
     },
     "recipe_000154": {
       "title": "Kenchin Udon – buddhistische Udon-Suppe mit Tofu und Wurzelgemüse",
-      "description": "Das Kenchin Udon ist eine Suppe aus Udon mit zerbröckeltem Tofu und Wurzeln wie Daikon und Karotte aus kombu-Brühe. Gemüse wird in der Basis gekocht, während Nudeln getrennt gekocht und in den Schüsseln im Dienst zusammengefügt werden. Die Udon-Nudeln werden separat gekocht und in Schalen mit der Suppe aus Tofu und Wurzelgemüse serviert; zum Schluss mit Schnittlauch und Shichimi garnieren.",
+      "description": "Kenchin Udon ist eine Nudelsuppe mit zerbröseltem Tofu und Wurzelgemüse wie Daikon und Karotte in Kombu-Brühe. Das Gemüse gart in der Brühe, die Udon-Nudeln werden separat gekocht. Zum Servieren die Suppe über die Nudeln in den Schalen gießen und mit Schnittlauch und Shichimi garnieren.",
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer, Yuru Camp△ inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "confezioni_di_udon_freschi_o_congelati": {
@@ -7750,7 +7750,7 @@
           "note": null
         },
         "tofu_fermo_sbriciolato_a_mano": {
-          "name": "Tofu still von Hand zerbröckelt",
+          "name": "fester Tofu, von Hand zerbröselt",
           "note": null
         },
         "radice_di_daikon_a_fettine": {
@@ -7767,7 +7767,7 @@
         },
         "brodo_kombu_dashi": {
           "name": "Kombu Dashi (vegetarische Brühe)",
-          "note": null
+          "note": "Die Zubereitung des Kombu-Dashi ist zeitlich nicht eingerechnet. Für die vegetarische Variante Dashi ohne Fisch verwenden."
         },
         "salsa_di_soia": {
           "name": "Sojasoße",
@@ -7791,14 +7791,14 @@
         }
       },
       "stepTexts": {
-        "step_1": "Schütte den Tofu und zerbröckle ihn grob; schneide Daikon, Karotte und Shiitake in Stücke ähnlicher Größe.",
-        "step_2": "Erhitzt Sesamöl in Kasserolle und rostet Tofu, bis einige Teile Farbe bekommen.",
+        "step_1": "Den Tofu abtropfen lassen und grob zerbröseln. Daikon, Karotte und Shiitake in ähnlich große Stücke schneiden.",
+        "step_2": "Das Sesamöl in einem Topf erhitzen und den Tofu anbraten, bis er stellenweise goldbraun ist.",
         "step_3": "Daikon, Karotte und Shiitake zugeben und etwa 3 Minuten unter Rühren anbraten.",
         "step_4": "Das Kombu-Dashi zugießen, leicht aufkochen lassen und zugedeckt etwa 8–10 Minuten garen, bis das Wurzelgemüse weich ist.",
         "step_5": "Würze mit Sojasoße und Mirin und probiere die Brühe, bevor du noch mehr Salz hinzufügst.",
         "step_6": "Die Udon-Nudeln im separaten Topf für die angegebene Zeit garen, gründlich abgießen und auf die Schüsseln verteilen.",
-        "step_7": "Gieße mit Tofu und Gemüse über die Suppe.",
-        "step_8": "Komplett mit Schnittlauch und togarashi Schichimi und serviert sehr heiß."
+        "step_7": "Die Suppe mit Tofu und Gemüse über die Udon-Nudeln gießen.",
+        "step_8": "Mit Schnittlauch und Shichimi Togarashi garnieren und sehr heiß servieren."
       }
     },
     "recipe_000155": {
@@ -7864,7 +7864,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "Dashi-Brühe leicht",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "sake_giapponese": {
           "name": "Japanischer Sake",
@@ -8174,7 +8174,7 @@
         "step_3": "Fügen Sie Yuzu-Saft in den kalten Sirup ein und mischen Sie sorgfältig.",
         "step_4": "Die Mischung in einen flachen Edelstahlbehälter füllen und ins Gefrierfach stellen.",
         "step_5": "Nach 1 Stunde, sobald der Sorbetansatz am Rand fest wird, ausschließlich pasteurisiertes Eiweiß steif schlagen und vorsichtig unterheben. Kein rohes, unpasteurisiertes Eiweiß verwenden.",
-        "step_6": "Legen Sie 3 Stunden lang mit einer Gabel alle 45 Minuten kräftig in den Gefrierschrank, um die Eiskristalle zu brechen.",
+        "step_6": "Weitere 3 Stunden einfrieren. Alle 45 Minuten mit einer Gabel kräftig durchrühren, um die Eiskristalle aufzubrechen.",
         "step_7": "Servieren Sie in eisigen Bechern mit Minzefolie oder Zitrusscheiben."
       }
     }

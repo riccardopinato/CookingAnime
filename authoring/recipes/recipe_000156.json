@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000156",
-  "contentVersion": 9,
+  "contentVersion": 10,
   "status": "published",
   "inspirationTitle": "Ramen Daisuki Koizumi-san",
   "animeReferences": [
@@ -130,7 +130,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "Light Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "sake_giapponese": {
           "name": "Japanese sake",
@@ -183,7 +183,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "brodo Dashi leggero",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "sake_giapponese": {
           "name": "sake giapponese",
@@ -236,7 +236,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "Caldo Dashi ligero",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "sake_giapponese": {
           "name": "Sake japonés",
@@ -289,7 +289,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "bouillon dashi léger",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "sake_giapponese": {
           "name": "saké japonais",
@@ -342,7 +342,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "Dashi-Brühe leicht",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "sake_giapponese": {
           "name": "Japanischer Sake",
@@ -395,7 +395,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "Caldo de dashi leve",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "sake_giapponese": {
           "name": "Saquê japonês",

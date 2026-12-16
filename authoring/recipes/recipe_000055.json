@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000055",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Yuru Camp△",
   "animeReferences": [
@@ -131,7 +131,7 @@
         },
         "brodo_dashi_intenso": {
           "name": "intense dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "pasta_di_miso_rosso_o_misto": {
           "name": "red or mixed miso paste (Aka Miso)",
@@ -167,7 +167,7 @@
         }
       },
       "steps": {
-        "step_1": "In a pot, in terracotta (Donabe) or in a pot with a thick bottom, add the dashi broth and the mirin.",
+        "step_1": "Pour the dashi and mirin into a donabe (earthenware pot) or a heavy-bottomed pot.",
         "step_2": "Bring the dashi broth to a gentle simmer.",
         "step_3": "Take a ladle of hot broth, melt the miso paste inside with a whisk or chopsticks, then add it back into the pot mixing well.",
         "step_4": "Add the bite-sized chicken pieces, shiitake mushrooms and tofu cubes to the broth.",
@@ -188,7 +188,7 @@
         },
         "brodo_dashi_intenso": {
           "name": "brodo dashi intenso",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "pasta_di_miso_rosso_o_misto": {
           "name": "pasta di miso rosso o misto (Aka Miso)",
@@ -245,7 +245,7 @@
         },
         "brodo_dashi_intenso": {
           "name": "caldo dashi intenso",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "pasta_di_miso_rosso_o_misto": {
           "name": "pasta de miso roja o mixta (Aka Miso)",
@@ -281,7 +281,7 @@
         }
       },
       "steps": {
-        "step_1": "En una olla, en terracota (Donabe) o en una olla de fondo grueso, añade el caldo dashi y el mirin.",
+        "step_1": "Vierte el dashi y el mirin en una olla de barro (donabe) o de fondo grueso.",
         "step_2": "Lleva el caldo a un hervor suave.",
         "step_3": "Saca un cucharón de caldo caliente, disuelve en él la pasta de miso con unas varillas o palillos y vuelve a incorporarlo a la olla.",
         "step_4": "Añade al caldo los trozos de pollo, las setas shiitake y los dados de tofu.",
@@ -302,7 +302,7 @@
         },
         "brodo_dashi_intenso": {
           "name": "bouillon dashi intense",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "pasta_di_miso_rosso_o_misto": {
           "name": "pâte de miso rouge ou mélangée (Aka Miso)",
@@ -338,7 +338,7 @@
         }
       },
       "steps": {
-        "step_1": "Dans une casserole, en terre cuite (Donabe) ou dans une casserole au fond épaisse, ajoutez le bouillon dashi et le mirin.",
+        "step_1": "Versez le dashi et le mirin dans un donabe (marmite en terre cuite) ou une casserole à fond épais.",
         "step_2": "Portez le bouillon à léger frémissement.",
         "step_3": "Prenez une louche de bouillon chaud, détachez la pâte de miso à l'intérieur avec un smoothie ou des baguettes, puis ajoutez le tout dans la casserole en mélangeant bien.",
         "step_4": "Ajoutez les morceaux de poulet, les shiitakés et les dés de tofu au bouillon.",
@@ -359,7 +359,7 @@
         },
         "brodo_dashi_intenso": {
           "name": "intensive Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "pasta_di_miso_rosso_o_misto": {
           "name": "Paste aus roter oder gemischter Miso (Aka Miso)",
@@ -395,7 +395,7 @@
         }
       },
       "steps": {
-        "step_1": "In einem Topf, in einem Terrakotta (Donabe) oder in einem Topf mit dickem Boden, fügen Sie die Dashi-Brühe und Mirin.",
+        "step_1": "Dashi und Mirin in einen Donabe (Tontopf) oder einen Topf mit dickem Boden geben.",
         "step_2": "Die Brühe leicht köcheln lassen.",
         "step_3": "Eine Kelle heiße Brühe abnehmen und die Misopaste darin mit einem Schneebesen oder Essstäbchen auflösen. Zurück in den Topf geben und gut verrühren.",
         "step_4": "Hähnchenstücke, Shiitakepilze und Tofuwürfel in die Brühe geben.",
@@ -416,7 +416,7 @@
         },
         "brodo_dashi_intenso": {
           "name": "caldo intenso de dashi",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "pasta_di_miso_rosso_o_misto": {
           "name": "pasta miso vermelha ou mista (Aka Miso)",
@@ -452,7 +452,7 @@
         }
       },
       "steps": {
-        "step_1": "Em um pote, em terracota (Donabe) ou em um pote com um fundo espesso, adicione o caldo dashi e o mirin.",
+        "step_1": "Deite o dashi e o mirin num tacho de barro (donabe) ou de fundo espesso.",
         "step_2": "Deixe o caldo levantar fervura suave.",
         "step_3": "Retire uma concha de caldo quente, dissolva nela a pasta de miso com um batedor de varas ou pauzinhos e volte a juntar tudo à panela, mexendo bem.",
         "step_4": "Junte ao caldo os pedaços de frango, os cogumelos shiitake e os cubos de tofu.",

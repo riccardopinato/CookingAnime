@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000111",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Emiya-san Chi no Kyou no Gohan",
   "animeReferences": [
@@ -132,7 +132,7 @@
         },
         "acqua_o_dashi": {
           "name": "water or dashi",
-          "note": null
+          "note": "If you use dashi, allow extra time to make it."
         }
       },
       "steps": {
@@ -176,7 +176,7 @@
         },
         "acqua_o_dashi": {
           "name": "acqua o dashi",
-          "note": null
+          "note": "Se scegli il dashi, il tempo per prepararlo non è incluso."
         }
       },
       "steps": {
@@ -220,7 +220,7 @@
         },
         "acqua_o_dashi": {
           "name": "Agua o dashi",
-          "note": null
+          "note": "Si usas dashi, el tiempo para prepararlo no está incluido."
         }
       },
       "steps": {
@@ -264,7 +264,7 @@
         },
         "acqua_o_dashi": {
           "name": "Eau ou dashi",
-          "note": null
+          "note": "Si vous utilisez du dashi, son temps de préparation n’est pas inclus."
         }
       },
       "steps": {
@@ -308,7 +308,7 @@
         },
         "acqua_o_dashi": {
           "name": "Wasser oder Dashi",
-          "note": null
+          "note": "Wer Dashi verwendet, muss die Zeit für die Zubereitung zusätzlich einplanen."
         }
       },
       "steps": {
@@ -352,12 +352,12 @@
         },
         "acqua_o_dashi": {
           "name": "água ou dashi",
-          "note": null
+          "note": "Se optar por dashi, o tempo de preparação do caldo não está incluído."
         }
       },
       "steps": {
         "step_1": "Faça cortes superficiais na pele dos filetes de cavala e verta água a ferver por alguns segundos; escorra e seque para reduzir o cheiro intenso.",
-        "step_2": "Corte o gengibre em fatias finas e prepare- se em uma grande panela de água ou dashi, sake, mirin e açúcar.",
+        "step_2": "Corte o gengibre em fatias finas. Numa frigideira larga, junte água ou dashi, saqué, mirin e açúcar.",
         "step_3": "Traga o líquido para uma ebulição e adicione metade do gengibre.",
         "step_4": "Coloque a cavala com a pele virada para cima, cubra com uma otoshibuta ou papel de cozimento perfurado e cozinhe a fogo médio a baixo por cerca de 8-10 minutos.",
         "step_5": "Retire uma concha do líquido de cozedura, dissolva nela o miso e volte a deitá-lo na frigideira sem deixar ferver intensamente.",

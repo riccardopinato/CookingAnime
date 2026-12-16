@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000048",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "status": "published",
   "inspirationTitle": "Today's Menu for the Emiya Family",
   "animeReferences": [
@@ -157,7 +157,7 @@
         "mix_eggs": "Break the eggs and stir gently with chopsticks or a whisk without beating air into them. Measure roughly 100 ml egg for two large eggs and use about 250 ml dashi for the classic soft set.",
         "strain_fill": "Combine egg and seasoned dashi slowly, then pass through a fine sieve. Divide chicken, shrimp, shiitake and kamaboko between two heatproof cups and pour in the custard to about three-quarters full; pop or skim surface bubbles.",
         "steam": "Cover the cups. Steam over high heat for about 2 minutes to heat them, then reduce to very gentle steam for 10–12 minutes. The water should not violently boil around the cups or the custard will turn porous.",
-        "check_finish": "The surface should be smooth and set while the centre gives a delicate wobble. Insert a thin skewer: clear broth should appear around it, not raw egg. Garnish with mitsuba and serve warm."
+        "check_finish": "The custard should be smooth and set with a slight wobble in the centre. A thin skewer should bring up clear broth rather than liquid egg; that checks texture, not safety. Before serving, use a food thermometer to check at least 74°C (165°F) both in the thickest piece of chicken and in the centre of the custard. If either is below that, keep steaming gently and check again. Garnish with mitsuba and serve warm."
       }
     },
     "it": {
@@ -212,7 +212,7 @@
         "mix_eggs": "Rompi le uova e mescolale delicatamente con bacchette o frusta senza incorporare aria. Due uova grandi danno circa 100 ml: usa circa 250 ml di dashi per una consistenza morbida classica.",
         "strain_fill": "Unisci lentamente uova e dashi condito, poi filtra con colino fine. Distribuisci pollo, gamberi, shiitake e kamaboko in due tazze resistenti al calore e versa la crema fino a circa tre quarti; elimina le bolle in superficie.",
         "steam": "Copri le tazze. Cuoci a vapore forte circa 2 minuti per scaldarle, poi riduci a vapore dolcissimo per 10–12 minuti. L’acqua non deve bollire violentemente attorno alle tazze, altrimenti la crema diventa porosa.",
-        "check_finish": "La superficie deve essere liscia e rappresa, mentre il centro oscilla delicatamente. Inserendo uno stecchino deve affiorare brodo limpido, non uovo crudo. Completa con mitsuba e servi caldo."
+        "check_finish": "La crema deve essere liscia e rappresa, con il centro appena tremolante. Attorno a uno stecchino sottile deve affiorare brodo limpido, non uovo liquido: è un indizio di consistenza, non una verifica di sicurezza. Prima di servire misura con un termometro da cucina: servono almeno 74 °C sia al cuore del pezzo di pollo più spesso sia al centro della crema. Se uno dei due non raggiunge la temperatura, continua a cuocere a vapore dolce e controlla di nuovo. Completa con mitsuba e servi caldo."
       }
     },
     "es": {
@@ -267,7 +267,7 @@
         "mix_eggs": "Mezcla huevos suavemente sin aire. Para unos 100 ml de huevo usa aproximadamente 250 ml de dashi.",
         "strain_fill": "Combina y cuela. Reparte rellenos, vierte la crema y elimina burbujas.",
         "steam": "Tapa, cocina 2 minutos con vapor fuerte y luego 10–12 minutos con vapor muy suave.",
-        "check_finish": "Debe cuajar liso y temblar en el centro; un pincho debe liberar caldo claro, no huevo crudo."
+        "check_finish": "La crema debe quedar lisa, cuajada y ligeramente temblorosa en el centro. Si introduces un palillo fino, debe salir caldo claro, no huevo líquido: esto solo indica la textura. Antes de servir, comprueba con un termómetro que el trozo de pollo más grueso y el centro de la crema alcancen al menos 74 °C. Si alguno no llega, sigue cocinando al vapor suave y vuelve a medir."
       }
     },
     "fr": {
@@ -322,7 +322,7 @@
         "mix_eggs": "Mélangez doucement les œufs sans air. Environ 100 ml d’œuf pour 250 ml de dashi.",
         "strain_fill": "Mélangez, filtrez, répartissez les garnitures et versez la crème en éliminant les bulles.",
         "steam": "Couvrez, vapeur forte 2 minutes puis très douce 10–12 minutes.",
-        "check_finish": "La crème doit être lisse, prise et légèrement tremblante; un pic doit faire sortir du bouillon clair."
+        "check_finish": "La crème doit être lisse, prise et légèrement tremblante au centre. Un pic fin doit laisser remonter du bouillon clair, pas de l’œuf liquide : c’est un repère de texture, pas de sécurité. Avant de servir, vérifiez au thermomètre que le morceau de poulet le plus épais et le centre de la crème atteignent chacun au moins 74 °C. Sinon, poursuivez la cuisson à la vapeur douce et contrôlez à nouveau."
       }
     },
     "de": {
@@ -377,7 +377,7 @@
         "mix_eggs": "Eier sanft ohne Luft verrühren. Etwa 100 ml Ei mit rund 250 ml Dashi verwenden.",
         "strain_fill": "Mischen, fein passieren, Einlagen verteilen, Eierbrühe angießen und Blasen entfernen.",
         "steam": "Abdecken, 2 Minuten kräftiger und dann 10–12 Minuten sehr sanfter Dampf.",
-        "check_finish": "Glatt gestockt mit sanftem Wackeln in der Mitte; am Stäbchen soll klare Brühe, kein rohes Ei erscheinen."
+        "check_finish": "Die Creme soll glatt gestockt sein und in der Mitte leicht wackeln. Am dünnen Stäbchen soll klare Brühe statt flüssigem Ei austreten. Das ist nur ein Hinweis auf die Konsistenz. Vor dem Servieren mit einem Küchenthermometer im dicksten Hähnchenstück und in der Mitte der Creme jeweils mindestens 74 °C messen. Falls eine Stelle darunter liegt, sanft weiterdämpfen und erneut messen."
       }
     },
     "pt": {
@@ -432,7 +432,7 @@
         "mix_eggs": "Misture os ovos suavemente sem incorporar ar. Para cerca de 100 ml de ovo use aproximadamente 250 ml de dashi.",
         "strain_fill": "Misture, coe, distribua recheios, despeje o creme e elimine bolhas.",
         "steam": "Tampe, cozinhe 2 minutos com vapor forte e depois 10–12 minutos com vapor bem suave.",
-        "check_finish": "Deve ficar liso, firme e tremer levemente no centro; um palito deve liberar caldo claro, não ovo cru."
+        "check_finish": "O creme deve ficar liso e firme, mas ainda abanar ligeiramente no centro. Ao inserir um palito fino, deve aparecer caldo claro, não ovo líquido: isto só permite avaliar a textura. Antes de servir, confirme com um termómetro que o centro do pedaço mais espesso de frango e o centro do creme atingem pelo menos 74 °C. Se algum não atingir a temperatura, continue a cozer a vapor suave e volte a medir."
       }
     }
   }

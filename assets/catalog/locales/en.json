@@ -387,7 +387,7 @@
         },
         "eggs": {
           "name": "Large eggs",
-          "note": null
+          "note": "For a soft finish, use only pasteurized eggs suitable for use without cooking; cook ordinary eggs through."
         },
         "steamed_rice": {
           "name": "Steamed Japanese rice",
@@ -416,9 +416,9 @@
       },
       "stepTexts": {
         "season_broth": "Bring the dashi, soy sauce, mirin and sugar to a gentle boil in a small skillet. Keep the liquid shallow in a small pan so it concentrates around the chicken rather than turning the dish into soup.",
-        "cook_chicken": "Add the onion and chicken, cover and cook over medium heat until the chicken is cooked through and the onion has softened. Cut the thigh into even bite-size pieces and simmer about 6–8 minutes, turning once, until the thickest piece is safely cooked and the onion is translucent.",
+        "cook_chicken": "Cut the chicken thigh into even bite-size pieces. Add the onion and chicken, cover and cook over medium heat, turning once. Allow about 6–8 minutes, until the onion is translucent. Before adding the eggs, use a food thermometer to confirm at least 74°C (165°F) at the centre of the thickest piece of chicken.",
         "first_egg": "Beat the eggs lightly and pour roughly three quarters over the chicken. Cover and cook briefly so the egg begins to set. Pour the first portion in a loose spiral, cover, and let it form tender curds rather than stirring; this keeps the classic layered appearance.",
-        "finish_egg": "Add the remaining egg, turn off the heat and cover for a short rest so the surface stays soft and creamy. After adding the final egg, use residual heat only if you prefer a very soft finish; otherwise keep low heat briefly until it reaches the doneness you are comfortable eating.",
+        "finish_egg": "Add the remaining egg. If using ordinary eggs, keep cooking over low heat until the egg is set and reaches at least 71.1°C (160°F) at the coolest point, checked with a food thermometer. The 30-second timer is only a reminder, not a doneness check. For the traditional soft finish, use only pasteurized eggs suitable for use without cooking and follow the package directions.",
         "assemble": "Spoon the chicken, egg and seasoned broth over bowls of hot rice and finish with mitsuba or chives. Slide the topping onto rice immediately and spoon over the remaining pan juices; waiting in the pan dries the egg quickly."
       }
     },
@@ -972,7 +972,7 @@
           "note": null
         },
         "eggs": {
-          "name": "Very fresh eggs, optional for dipping",
+          "name": "Pasteurized eggs suitable for use without cooking (optional for dipping)",
           "note": null
         },
         "soy_sauce": {
@@ -1002,7 +1002,7 @@
         "sear_beef": "Heat a wide shallow pot over medium-high heat with a small film of neutral oil or beef fat. Sear part of the beef for only 20–30 seconds per side, stopping as soon as the surface changes colour so it does not toughen.",
         "arrange_pot": "Move the beef to one side and arrange tofu, mushrooms, cabbage, scallions and shirataki in separate sections. Keep shirataki away from a large pile of raw beef so the pot heats evenly.",
         "simmer": "Pour in enough warishita to come roughly halfway up the ingredients. Cover loosely and simmer over medium-low heat for 8–10 minutes, adding the remaining beef near the end and cooking it only until just done.",
-        "serve": "Serve directly from the pot while bubbling gently. If using raw egg as the traditional dip, use pasteurized or very fresh eggs and follow local food-safety guidance; the dish is also complete without egg."
+        "serve": "Serve directly from the pot while it simmers gently. For the traditional uncooked dip, use only pasteurized eggs suitable for that use and follow the package directions. If unavailable, serve the sukiyaki without egg."
       }
     },
     "recipe_000022": {
@@ -1838,8 +1838,8 @@
         "make_tare": "Combine soy sauce, mirin, sake, sugar and lightly crushed garlic in a small saucepan. Simmer gently 10–12 minutes until reduced and glossy. Divide the finished tare into a clean serving/glazing portion before it ever touches raw chicken.",
         "prep_skewers": "If using wooden skewers, soak them at least 20 minutes. Cut chicken into even 2.5 cm pieces and scallions into matching lengths; keep the skin attached because it bastes the meat and crisps on the grill.",
         "assemble": "Thread chicken and scallion alternately, packing pieces close but not compressed. Keep the exposed skewer ends clean so they are easy to turn.",
-        "grill_first": "Heat a grill or ridged pan to medium-high and oil lightly. Cook the skewers 4–5 minutes per side, turning as needed, until the chicken is browned and safely cooked through at the thickest piece.",
-        "glaze_finish": "Only after the chicken is essentially cooked, brush with the clean tare. Grill about 30–60 seconds per side until the glaze bubbles and caramelizes, then brush once more off the heat and serve immediately."
+        "grill_first": "Heat a grill or ridged pan to medium-high and oil lightly. Grill the skewers for about 4–5 minutes per side, turning as needed. Before glazing, use a food thermometer to check that the thickest piece of chicken reaches at least 74°C (165°F) at the centre. Continue cooking if needed; browning and time alone are not enough.",
+        "glaze_finish": "Once the chicken has reached 74°C (165°F) at the centre, brush it with the reserved tare using a clean brush that has not touched raw chicken. Grill for about 30–60 seconds per side so the glaze bubbles and caramelises, then brush once more off the heat with clean tare and serve at once."
       }
     },
     "recipe_000037": {
@@ -2429,7 +2429,7 @@
         "mix_eggs": "Break the eggs and stir gently with chopsticks or a whisk without beating air into them. Measure roughly 100 ml egg for two large eggs and use about 250 ml dashi for the classic soft set.",
         "strain_fill": "Combine egg and seasoned dashi slowly, then pass through a fine sieve. Divide chicken, shrimp, shiitake and kamaboko between two heatproof cups and pour in the custard to about three-quarters full; pop or skim surface bubbles.",
         "steam": "Cover the cups. Steam over high heat for about 2 minutes to heat them, then reduce to very gentle steam for 10–12 minutes. The water should not violently boil around the cups or the custard will turn porous.",
-        "check_finish": "The surface should be smooth and set while the centre gives a delicate wobble. Insert a thin skewer: clear broth should appear around it, not raw egg. Garnish with mitsuba and serve warm."
+        "check_finish": "The custard should be smooth and set with a slight wobble in the centre. A thin skewer should bring up clear broth rather than liquid egg; that checks texture, not safety. Before serving, use a food thermometer to check at least 74°C (165°F) both in the thickest piece of chicken and in the centre of the custard. If either is below that, keep steaming gently and check again. Garnish with mitsuba and serve warm."
       }
     },
     "recipe_000049": {
@@ -2557,11 +2557,11 @@
         },
         "maiale_chashu": {
           "name": "chashu pork",
-          "note": null
+          "note": "The times assume the chashu is already braised."
         },
         "uovo_marinate": {
           "name": "marinated eggs (ajitsuke tamago)",
-          "note": null
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "germogli_di_bambu": {
           "name": "seasoned bamboo shoots (menma)",
@@ -2685,7 +2685,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia": {
           "name": "Soy sauce",
@@ -2718,11 +2718,11 @@
     },
     "recipe_000054": {
       "title": "Hambagu — Japanese hamburger steak with demi-glace sauce",
-      "description": "Hambagu are oval meatballs of mixed minced meat, onion and panko softened in milk. After the roasting they are finished in a pan with lid, while the cooking juices become the base of a tasty sauce to be poured on the portions. The sauce is built in the same pan used for meat, recovering the browning bottom and allowing it to thicken briefly.",
+      "description": "Hambagu are oval patties made from mixed minced meat, onion and panko softened in milk. Brown the patties in a pan, finish cooking them with the lid on, then use the pan juices as the base of a sauce. Let the sauce thicken briefly before spooning it over the patties.",
       "animeContext": "This recipe is thematically inspired by Spy x Family, Food Wars!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "carne_macinata_mista": {
-          "name": "mixed minced meat (manzo and pork)",
+          "name": "mixed ground beef and pork",
           "note": null
         },
         "cipolla_dorata_tritata_finemente": {
@@ -2797,7 +2797,7 @@
         },
         "brodo_dashi_intenso": {
           "name": "intense dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "pasta_di_miso_rosso_o_misto": {
           "name": "red or mixed miso paste (Aka Miso)",
@@ -2833,7 +2833,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "In a pot, in terracotta (Donabe) or in a pot with a thick bottom, add the dashi broth and the mirin.",
+        "step_1": "Pour the dashi and mirin into a donabe (earthenware pot) or a heavy-bottomed pot.",
         "step_2": "Bring the dashi broth to a gentle simmer.",
         "step_3": "Take a ladle of hot broth, melt the miso paste inside with a whisk or chopsticks, then add it back into the pot mixing well.",
         "step_4": "Add the bite-sized chicken pieces, shiitake mushrooms and tofu cubes to the broth.",
@@ -3136,7 +3136,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "marinated eggs Ajitsuke Tamago",
-          "note": null
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "mais_dolce": {
           "name": "sweet corn",
@@ -3200,7 +3200,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "pasta_di_sesamo_nero": {
           "name": "black sesame paste (Kuro Neri Goma)",
@@ -3226,7 +3226,7 @@
       "stepTexts": {
         "step_1": "Clean vegetables and mushrooms.",
         "step_2": "Cut the Chinese cabbage into medium-sized pieces and the Shiitake mushrooms by making a cross incision on the chapel.",
-        "step_3": "In a bowl, melt the black sesame paste with miso, mirin and soy sauce, adding a ladle of hot dashi broth until you get a fluid and homogeneous mixture.",
+        "step_3": "In a bowl, mix the black sesame paste with the miso, mirin and soy sauce. Gradually stir in a ladleful of hot dashi until smooth and pourable.",
         "step_4": "In a pot, of terracotta (or large saucepan), it radiates the leaves of Chinese cabbage, tofu, Enoki mushrooms and Shiitakes.",
         "step_5": "In the middle place the slices of pork belly rolled slightly.",
         "step_6": "Add the remaining Dashi broth and black sesame mixture over the ingredients.",
@@ -3310,7 +3310,7 @@
       "animeContext": "This recipe is thematically inspired by Isekai Shokudo - Restaurant to Another World, Persona 5. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "carne_macinata_mista": {
-          "name": "mixed minced meat (manzo and pork)",
+          "name": "mixed ground beef and pork",
           "note": null
         },
         "cipolla_bionda_media_tritata_finemente": {
@@ -3519,7 +3519,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "cold Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "farina": {
           "name": "flour",
@@ -4025,7 +4025,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia": {
           "name": "Soy sauce",
@@ -4411,11 +4411,11 @@
         },
         "fettine_di_carne_chashu_di_maiale": {
           "name": "pork chashu slices",
-          "note": null
+          "note": "The times assume the chashu is already braised."
         },
         "uovo_ajitsuke_tamago": {
           "name": "marinated eggs (ajitsuke tamago)",
-          "note": null
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "brodo_di_maiale_pollo_concentrato": {
           "name": "concentrated pork-and-chicken broth",
@@ -4786,11 +4786,11 @@
         },
         "fettine_di_chashu": {
           "name": "Chashu slices (pork belly)",
-          "note": null
+          "note": "The times assume the chashu is already braised."
         },
         "uovo_marinato_ajitsuke_tamago_a_meta": {
-          "name": "marinated egg Ajitsuke Tamago in half",
-          "note": null
+          "name": "marinated egg (ajitsuke tamago), halved",
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "naruto": {
           "name": "naruto (spiral fish pasta)",
@@ -4807,7 +4807,7 @@
       },
       "stepTexts": {
         "step_1": "Prepare the altar: in a saucepan heats soy sauce, mirin, ginger and garlic for 3 minutes over low heat, then filter.",
-        "step_2": "Heat the chicken broth or dashi until lightly boil and keep it ready without making it reduce excessively.",
+        "step_2": "Bring the chicken broth or dashi to a gentle simmer, then keep it hot without letting it reduce too much.",
         "step_3": "Prepare the toppings before cooking the noodles: slice the chashu, halve the marinated ajitama egg, finely chop the spring onion, and portion out the narutomaki and nori.",
         "step_4": "Pour the tarare on the bottom of two preheated ramen bowls and add the boiling broth, stirring to evenly distribute the seasoning.",
         "step_5": "Cook the fresh noodles in plenty of boiling water for about 2 minutes or for the time indicated by the manufacturer; drain them carefully without rinsing them.",
@@ -4942,7 +4942,7 @@
         },
         "dashi": {
           "name": "dashi",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia": {
           "name": "Soy sauce",
@@ -4959,7 +4959,7 @@
       },
       "stepTexts": {
         "step_1": "Prepare two bowls with the rice warm and keep the tonkatsu cutlets already cooked and cut into strips about 2 cm wide.",
-        "step_2": "In a donburi sauce it simmers dashi, soy sauce, mirin and sugar; add the onion and cook 3-4 minutes until it becomes translucent.",
+        "step_2": "In a small donburi pan, bring the dashi, soy sauce, mirin and sugar to a simmer. Add the onion and cook for 3–4 minutes, until translucent.",
         "step_3": "Arrange over the onion a sliced cutlet without submerging it completely, so the breading absorbs flavor but does not dissolve.",
         "step_4": "Just beat an egg leaving visible egg white and yolk and pour about two thirds around and over the cutlet.",
         "step_5": "Distribute half of the cheese, cover and cook 60-90 seconds; add the remaining egg and turn off when it is still soft and shiny.",
@@ -5126,7 +5126,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "Open the clams in a pan with sake and a lid on fire. Before cooking, discard clams with broken shells and live clams that do not close when tapped; after cooking discard any that remain closed. Refrigerate the strained liquid if not using it immediately.",
+        "step_1": "Heat the clams and sake in a covered pan over high heat until the shells open. Before cooking, discard clams with broken shells and live clams that do not close when tapped; after cooking discard any that remain closed. Refrigerate the strained liquid if not using it immediately.",
         "step_2": "Separate the clams from the filtered broth and keep everything aside.",
         "step_3": "In a pot, melt the butter and brown the bacon with onion, carrot and potato for 5 minutes.",
         "step_4": "Dust with flour and mix well for 1 minute to toast.",
@@ -5273,7 +5273,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "fettine_sottili_di_maiale_o_manzo": {
           "name": "thin slices of pork or beef",
@@ -5353,7 +5353,7 @@
         },
         "brodo_dashi_freddo": {
           "name": "cold dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "mirin": {
           "name": "mirin",
@@ -5522,7 +5522,7 @@
     },
     "recipe_000106": {
       "title": "Yaki-Imo — Japanese roasted sweet potatoes",
-      "description": "The Yaki-Imo is obtained by slowly cooking the Japanese sweet potatoes with the peel. The prolonged cooking concentrates the sweetness and leaves the flesh soft, to be consumed hot without filling. The paper preserves the steam during rest, completing the softness of the sweet potato before opening and dividing it.",
+      "description": "Yaki-imo are Japanese sweet potatoes slowly baked with their skins on. The long bake brings out their sweetness and makes the flesh soft enough to serve hot without any filling. Allow about 60–75 minutes in the oven, then 5–10 minutes of resting in the closed parcels (see the steps).",
       "animeContext": "This recipe is thematically inspired by My Neighbor Totoro, Yuru Camp△. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
@@ -5534,7 +5534,7 @@
         "step_1": "Choose similar sizes, wash them carefully without peeling them and dry them well.",
         "step_2": "Bucherella the skin in some places with a toothpick to facilitate a uniform cooking.",
         "step_3": "For a creamier pulp, wrap each potato in freshly moist kitchen paper and then in aluminium; for a dry skin, use only aluminium.",
-        "step_4": "Cook in a static oven at 180-190°C for about 60-75 minutes, turning the paperwork in half cooking.",
+        "step_4": "Bake in a conventional oven at 180–190°C for about 60–75 minutes, turning the parcels over halfway through.",
         "step_5": "Check by sticking a toothpick into the thickest point: it must enter without resistance and the pulp must be soft to the center.",
         "step_6": "Leave to stand closed in the paper for 5-10 minutes, so the steam completes the cooking.",
         "step_7": "Open, divide in half and serve hot; the salt is optional and should only be added to the service."
@@ -5574,7 +5574,7 @@
     },
     "recipe_000108": {
       "title": "Tonkotsu Ramen — rich pork-bone broth ramen",
-      "description": "The Tonkotsu Ramen requires a broth of cooked pork bones for a long time until it becomes dense and milky. The noodles boil separately and are completed with chashu, ajitama and seals; the long extraction of the broth precedes the final assembly. The altar is distributed in the bowls before the very hot broth, then come noodles, chashu, ajitama and a few drops of mayu.",
+      "description": "Tonkotsu ramen has a rich, milky pork-bone broth. Making the broth from scratch calls for at least 5–6 hours at a boil before assembly. Cook the noodles separately, and prepare the chashu and ajitama in advance if they are not ready. Put the tare seasoning in the bowls, then add hot broth, noodles and the toppings.",
       "animeContext": "This recipe is thematically inspired by Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {
@@ -5630,7 +5630,7 @@
         "step_1": "Rinse the pig bones and leave them in cold water for 15-30 minutes, changing the water several times to remove blood and impurities.",
         "step_2": "Boil the bones 10 minutes, drain and rinse thoroughly; also clean the pot before starting the actual broth.",
         "step_3": "Cover the bones with fresh water, add garlic and ginger and bring to a vigorous boiling; foam the dark clots in the early stages.",
-        "step_4": "Keep a firm boil for at least 5-6 hours, bubbling with boiling water when needed: fat and collagen must emulsify until the broth is opaque and full-bodied.",
+        "step_4": "Maintain a vigorous boil for at least 5–6 hours and top up with boiling water when needed. The fat and collagen should emulsify until the broth is opaque and full-bodied.",
         "step_5": "Strain the broth, return it to the heat and adjust its concentration. Separately, prepare the tare, chashu, eggs, sprouts, sliced spring onion, nori and mayu (black garlic oil).",
         "step_6": "Bring to a boil a separate pot of water and cook the fresh noodles for the indicated time, usually 1-2 minutes; drain them very well.",
         "step_7": "Place the torre on the bottom of the preheated bowls, pour the boiling tonkotsu broth and mix.",
@@ -5748,7 +5748,7 @@
         },
         "acqua_o_dashi": {
           "name": "water or dashi",
-          "note": null
+          "note": "If you use dashi, allow extra time to make it."
         }
       },
       "stepTexts": {
@@ -5763,24 +5763,24 @@
     },
     "recipe_000112": {
       "title": "Chashu Don — braised pork and egg rice bowl",
-      "description": "The Chashu Don puts on Japanese rice hot slices of braised and heated chashu pork in its bottom. Part of the cooking sauce is poured on the meat; egg and seals complete the dish to be served immediately. The chashu is served on the still hot rice with ajitama and onion, avoiding that the braised fat cools.",
+      "description": "For chashu don, warm slices of braised pork in their own cooking liquid and lay them over hot Japanese rice. Spoon a little of the sauce over the pork and finish with a marinated ajitama egg and sliced spring onion. Serve straight away, while the pork fat is still soft.",
       "animeContext": "This recipe is thematically inspired by Naruto, Food Wars!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "chashu_chashu_brasato_1": {
           "name": "braised chashu",
-          "note": null
+          "note": "The times assume the chashu is already braised."
         },
         "chashu_salsa_di_brasatura_del_chashu_2": {
-          "name": "Chashu's maltodextrin sauce",
+          "name": "chashu braising liquid",
           "note": null
         },
         "ciotola_riso_giapponese_cotto_e_ben_caldo_3": {
-          "name": "Japanese rice cooked and well warm",
+          "name": "cooked Japanese rice, piping hot",
           "note": null
         },
         "ciotola_ajitama_4": {
           "name": "ajitama",
-          "note": null
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "finitura_cipollotto_fresco_affettato_5": {
           "name": "fresh spring onion, sliced",
@@ -5792,13 +5792,13 @@
         }
       },
       "stepTexts": {
-        "step_1": "Heat the chashu in a frying pan with a tablespoon of its soup sauce until the fat returns soft and the edges begin to caramelize.",
-        "step_2": "If you use slices instead of cubes, doral quickly on both sides or pass them with the cinnamon to obtain a more aromatic surface.",
-        "step_3": "Distribute the very hot rice into the bowls and season with some of the lard sauce.",
+        "step_1": "Warm the chashu in a frying pan with a tablespoon of its braising liquid until the fat softens and the edges begin to caramelize.",
+        "step_2": "If using slices rather than cubes, brown both sides briefly in the pan or use a kitchen torch to give the surface a roasted aroma.",
+        "step_3": "Divide the piping hot rice among the bowls and season it with a little of the braising liquid.",
         "step_4": "Place the chashu over the rice without crowding it, so that every bite receives meat and sauce.",
-        "step_5": "Cut the jitama in half and add it to the bowl.",
-        "step_6": "Complete with sliced spring onion and, if expected, a small amount of mayonnaise Kewpie.",
-        "step_7": "Serve immediately before the chashu's fat cools and repents."
+        "step_5": "Halve the ajitama egg and add it to the bowl.",
+        "step_6": "Finish with sliced spring onion and, if using it, a little Kewpie mayonnaise.",
+        "step_7": "Serve immediately, before the fat on the chashu cools and sets."
       }
     },
     "recipe_000113": {
@@ -6052,7 +6052,7 @@
         "step_2": "Prepare the Namban sauce bringing to light boiling soy sauce, rice vinegar, mirin and sugar, then let it warm.",
         "step_3": "Prepare the tartar by mixing chopped boiled egg, onion and pickle well drained, japanese mayonnaise, little vinegar, salt and pepper; keep it in the refrigerator.",
         "step_4": "Drain the chicken from marinade, pass it into potato or maize starch and shake the excess.",
-        "step_5": "Fry at 170-175°C in small lots until the bites are golden and the chicken is completely cooked; drain on grill. Check the chicken pieces with a food thermometer: the centre must reach at least 74°C (165°F). A golden crust or frying time alone does not guarantee doneness.",
+        "step_5": "Fry in small batches at 170–175°C until golden and cooked through; drain on a wire rack. Check with a food thermometer that the chicken reaches at least 74°C (165°F) at the centre. A golden crust or frying time alone does not guarantee doneness.",
         "step_6": "Immerse the karaage still warm in the namban sauce for a few seconds, so it absorbs the seasoning without completely losing the crispness.",
         "step_7": "Distribute hot rice and cabbage to julienne in the bowls, add the chicken namban and complete with the cold tartar sauce.",
         "step_8": "Serve immediately, keeping the contrast between hot rice, crispy chicken and fresh tartar."
@@ -6108,7 +6108,7 @@
       "animeContext": "This recipe is thematically inspired by Demon Slayer, Emiya-san Chi no Kyou no Gohan. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "tofu_fermo_sbriciolato": {
-          "name": "tofu firm crumbled",
+          "name": "crumbled firm tofu",
           "note": null
         },
         "daikon": {
@@ -6132,8 +6132,8 @@
           "note": null
         },
         "kombu_dashi": {
-          "name": "kombu Dashi (alga broth)",
-          "note": null
+          "name": "kombu dashi (kelp stock)",
+          "note": "The times exclude making the kombu dashi. For a vegetarian dish, use fish-free dashi."
         },
         "salsa_di_soia_e_1_di_sake_1_salsa_di_soia": {
           "name": "Soy sauce",
@@ -6147,10 +6147,10 @@
       "stepTexts": {
         "step_1": "Drain the tofu and crumble it coarsely; cut daikon, carrot, gobo and shiitake into small and uniform pieces.",
         "step_2": "If you use fresh gobo, briefly put it in the water after cutting and then drain it well.",
-        "step_3": "Heat sesame oil in casserole and brown before the roots and mushrooms for 3-4 minutes.",
+        "step_3": "Heat the sesame oil in a saucepan. First sauté the root vegetables and mushrooms for 3–4 minutes.",
         "step_4": "Add the tofu and mix gently to cover it with oil without reducing it to cream.",
         "step_5": "Pour the kombu dashi, bring to light boil and remove the foam that emerges.",
-        "step_6": "Bake over low heat for about 15 minutes, until the roots are tender but not undone.",
+        "step_6": "Simmer over low heat for about 15 minutes, until the root vegetables are tender but still hold their shape.",
         "step_7": "Season with sake and soy sauce, taste and serve hot; avoid katsuobushi if you want to keep the preparation strictly vegetarian."
       }
     },
@@ -6291,7 +6291,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "flavored dashi broth with soy sauce",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",
@@ -6343,12 +6343,12 @@
         }
       },
       "stepTexts": {
-        "step_1": "Use very fresh and keep it refrigerated until assembly; gently remove any excess liquid without crushing the gonads.",
+        "step_1": "Use very fresh uni (sea urchin roe) and keep it refrigerated until assembly. Gently drain excess liquid, taking care not to crush the roe.",
         "step_2": "Prepare the Japanese rice, season it as indicated if you use sushi rice and let it warm up covered: it must be warm, not boiling.",
         "step_3": "Check that the uni is expressly suitable for raw consumption and has been stored according to the supplier's instructions. Do not taste it to assess safety: neither smell nor flavour is sufficient evidence.",
         "step_4": "Distribute rice into bowls without compressing it and add thin strips of nori.",
-        "step_5": "Arrange the languages of one in one layer, handling them as little as possible to keep them intact.",
-        "step_6": "Add a small amount of wasabi to the side, not directly on the whole hedgehog.",
+        "step_5": "Arrange the sea urchin roe in a single layer, handling it as little as possible to keep it intact.",
+        "step_6": "Add a little wasabi on the side rather than spreading it over the sea urchin.",
         "step_7": "Serve the soy sauce separately or pour very little by thread only at the time of eating, so the delicate flavor of the uni remains the protagonist."
       }
     },
@@ -6429,7 +6429,7 @@
         "step_3": "Prepare a fluid batter with flour, egg and cold water, without working too hard.",
         "step_4": "Pass every skewer into the batter and then into the panko, pressing just to create a uniform layer.",
         "step_5": "Bring the oil to 170-175°C and fry a few skewers at a time, adjusting the times according to the ingredient.",
-        "step_6": "Drain on the grill and let stand for one minute; check that meat and shrimp are cooked in the middle.",
+        "step_6": "Drain the skewers on a wire rack and let them rest for one minute. Check that the meat and shrimp are cooked through.",
         "step_7": "Serve hot with kushikatsu sauce or tonkatsu separately, avoiding to leave the skewers immersed in the sauce."
       }
     },
@@ -6541,7 +6541,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia": {
           "name": "Soy sauce",
@@ -6592,7 +6592,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia_chiara": {
           "name": "light soy sauce (Usukuchi)",
@@ -6609,7 +6609,7 @@
       },
       "stepTexts": {
         "step_1": "Clean the shrimp leaving the tail, remove the intestinal thread and practice small cuts on the belly to keep them straight in frying.",
-        "step_2": "Prepare the broth by bringing dashi, light soy sauce and mirin to light sob; keep it warm without reducing it too much.",
+        "step_2": "Bring the dashi, light soy sauce and mirin to a gentle simmer. Keep the broth hot without letting it reduce too much.",
         "step_3": "Mix tempura flour and ice water quickly, leaving a few small lumps and keeping the batter cold.",
         "step_4": "Take the oil to about 170°C, pass the shrimps into the batter and fry them a few at a time for about 2 minutes, until they are light and crispy.",
         "step_5": "Drain the tempura on the grid without covering it.",
@@ -6741,7 +6741,7 @@
         },
         "uovo_marinato_1_uovo_marinato_ajitsuke_tamago": {
           "name": "marinated egg (Ajitsuke Tamago)",
-          "note": null
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "uovo_marinato_2_cipollotto_per_servire": {
           "name": "spring onion, for serving",
@@ -6817,7 +6817,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia": {
           "name": "Soy sauce",
@@ -6957,7 +6957,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "miso_rosso_o_misto": {
           "name": "Red or mixed miso",
@@ -6979,7 +6979,7 @@
         "step_4": "Pour the dashi, bring to light boil and remove any foam.",
         "step_5": "Cover and cook over medium to low heat for about 10 minutes until the roots become tender.",
         "step_6": "Add the tofu and heat it for 2-3 minutes without stirring vigorously.",
-        "step_7": "Turn off the heat, melt the miso in a ladle of broth and incorporate it to the soup without bringing it back to the boil.",
+        "step_7": "Turn off the heat, dissolve the miso in a ladleful of broth and stir it into the soup. Do not bring the soup back to a boil.",
         "step_8": "Complete with spring onion and serve very hot."
       }
     },
@@ -6994,7 +6994,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "zucchero": {
           "name": "sugar",
@@ -7394,7 +7394,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "marinated eggs Ajitsuke Tamago",
-          "note": null
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "germogli_di_soia_e_cipollotto_fresco_1_germogli_di_soia": {
           "name": "soy sprouts",
@@ -7509,7 +7509,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "Stretch the cold rice well with your hands to separate the grains. Use cooked rice cooled rapidly in a shallow layer, ideally within one hour, then refrigerated and used within 24 hours. Do not leave rice at room temperature; reheat only once until steaming hot throughout.",
+        "step_1": "Break up the cold rice with your hands to separate the grains. Use cooked rice cooled rapidly in a shallow layer, ideally within one hour, then refrigerated and used within 24 hours. Do not leave rice at room temperature; reheat only once until steaming hot throughout.",
         "step_2": "Heat a wok on a lively fire with sesame oil.",
         "step_3": "Gently sauté the garlic and half of the chopped spring onions.",
         "step_4": "Add beaten eggs and mix quickly to create soft scrambles.",
@@ -7539,7 +7539,7 @@
         },
         "brodo_dashi_concentrato": {
           "name": "concentrated Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia_scura": {
           "name": "Dark soy sauce",
@@ -7577,7 +7577,7 @@
     },
     "recipe_000151": {
       "title": "Chashu Bun — steamed buns stuffed with braised pork",
-      "description": "The Chashu Bun are soft sandwiches of leavened dough, shaped like a shell and steamed. After cooking they are opened and stuffed with glazed chashu pork slices, cucumber and onion. Steam sandwiches rest before cooking, then are opened and filled with frosted chashu, cucumber and onion.",
+      "description": "Chashu buns are soft steamed buns made with yeast dough. Fold each piece of dough into a shell shape and let it rest before steaming. Open the warm buns and fill them with slices of glazed chashu pork, fresh cucumber and spring onion.",
       "animeContext": "This recipe is thematically inspired by Dragon Ball, Food Wars!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "farina_tipo_00": {
@@ -7585,7 +7585,7 @@
           "note": null
         },
         "lievito_di_birra_secco": {
-          "name": "dry beer yeast",
+          "name": "dry baker's yeast",
           "note": null
         },
         "zucchero": {
@@ -7605,11 +7605,11 @@
           "note": null
         },
         "maiale_chashu": {
-          "name": "Chashu pig (braised pork belly) passed into a pan",
-          "note": null
+          "name": "chashu (braised pork belly), reheated in a pan",
+          "note": "The times assume the chashu is already braised."
         },
         "salsa_della_brasatura_del_chashu_ridotta": {
-          "name": "reduced Chashu malting sauce",
+          "name": "reduced chashu braising liquid",
           "note": null
         },
         "cetriolo_a_fettine_sottili": {
@@ -7626,14 +7626,14 @@
         }
       },
       "stepTexts": {
-        "step_1": "Melt the yeast and sugar in warm water.",
+        "step_1": "Dissolve the yeast and sugar in lukewarm water.",
         "step_2": "In a bowl, add flour, salt, oil and liquid.",
-        "step_3": "Knead for about 10 minutes until you get a smooth and elastic pan.",
-        "step_4": "Let rise for 1 hour until doubling.",
+        "step_3": "Knead for about 10 minutes, until the dough is smooth and elastic.",
+        "step_4": "Cover the dough and let it rise for 1 hour, until doubled in size.",
         "step_5": "Roll out the dough at about 1 cm thick and make 4 oval discs.",
-        "step_6": "Brush the surface with little oil and fold each disc in half, shaped like a shell, inserting a piece of paper oven inside to prevent it from being sold.",
-        "step_7": "Leave the sandwiches to rest for 15 minutes, then cook in the steam basket for about 12 minutes on medium heat.",
-        "step_8": "Gently open the hot sandwiches, remove the inside baking paper.",
+        "step_6": "Brush each oval lightly with oil and fold it in half like a shell. Slip a small piece of baking paper between the layers to keep them from sticking together.",
+        "step_7": "Let the buns rest for 15 minutes, then steam them in a steamer basket over medium heat for about 12 minutes.",
+        "step_8": "Gently open the warm buns and remove the baking paper.",
         "step_9": "Fill the steamed buns with chashu slices glazed in their sauce, fresh cucumber slices, spring onion and a drizzle of mayonnaise."
       }
     },
@@ -7737,7 +7737,7 @@
         "step_3": "Simmer the soy sauce, mirin, sake and sugar in a small pan until the tare glaze becomes syrupy.",
         "step_4": "Pan-grill the chicken skewers with a little oil over medium heat for approximately 3–4 minutes per side, checking doneness rather than relying on time alone.",
         "step_5": "Brush the skewers with tare during the final minutes, turning frequently to coat them evenly.",
-        "step_6": "Serve the glazed skewers with a separate bowl of pasteurized egg yolk suitable for uncooked consumption as a dipping sauce. Cook the chicken meatballs to at least 74°C (165°F) at the centre, measured with a food thermometer. For dipping use only pasteurized egg yolk suitable for eating without cooking; never use unpasteurized raw yolk."
+        "step_6": "Cook the chicken meatballs to at least 74°C (165°F) at the centre, measured with a food thermometer. For dipping use only pasteurized egg yolk suitable for eating without cooking; never use unpasteurized raw yolk. Serve the glazed skewers with a separate bowl of pasteurized egg yolk suitable for uncooked consumption as a dipping sauce."
       }
     },
     "recipe_000154": {
@@ -7750,7 +7750,7 @@
           "note": null
         },
         "tofu_fermo_sbriciolato_a_mano": {
-          "name": "tofu firm crumbled by hand",
+          "name": "firm tofu, crumbled by hand",
           "note": null
         },
         "radice_di_daikon_a_fettine": {
@@ -7767,7 +7767,7 @@
         },
         "brodo_kombu_dashi": {
           "name": "Kombu Dashi broth (vegetarian)",
-          "note": null
+          "note": "The times exclude making the kombu dashi. For a vegetarian dish, use fish-free dashi."
         },
         "salsa_di_soia": {
           "name": "Soy sauce",
@@ -7797,7 +7797,7 @@
         "step_4": "Pour the kombu dashi, bring to light boil and cook covered for about 8-10 minutes, until the roots are tender.",
         "step_5": "Season with soy sauce and mirin and taste the broth before adding more salt.",
         "step_6": "Cook the udon in a separate pot for the required time, drain well and distribute them in the bowls.",
-        "step_7": "Pour over the soup with tofu and vegetables.",
+        "step_7": "Ladle the tofu and vegetable soup over the udon.",
         "step_8": "Complete with chives and shichimi togarashi and serve very hot."
       }
     },
@@ -7864,7 +7864,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "Light Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "sake_giapponese": {
           "name": "Japanese sake",

@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000112",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Naruto",
   "animeReferences": [
@@ -98,24 +98,24 @@
   "locales": {
     "en": {
       "title": "Chashu Don — braised pork and egg rice bowl",
-      "description": "The Chashu Don puts on Japanese rice hot slices of braised and heated chashu pork in its bottom. Part of the cooking sauce is poured on the meat; egg and seals complete the dish to be served immediately. The chashu is served on the still hot rice with ajitama and onion, avoiding that the braised fat cools.",
+      "description": "For chashu don, warm slices of braised pork in their own cooking liquid and lay them over hot Japanese rice. Spoon a little of the sauce over the pork and finish with a marinated ajitama egg and sliced spring onion. Serve straight away, while the pork fat is still soft.",
       "animeContext": "This recipe is thematically inspired by Naruto, Food Wars!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "chashu_chashu_brasato_1": {
           "name": "braised chashu",
-          "note": null
+          "note": "The times assume the chashu is already braised."
         },
         "chashu_salsa_di_brasatura_del_chashu_2": {
-          "name": "Chashu's maltodextrin sauce",
+          "name": "chashu braising liquid",
           "note": null
         },
         "ciotola_riso_giapponese_cotto_e_ben_caldo_3": {
-          "name": "Japanese rice cooked and well warm",
+          "name": "cooked Japanese rice, piping hot",
           "note": null
         },
         "ciotola_ajitama_4": {
           "name": "ajitama",
-          "note": null
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "finitura_cipollotto_fresco_affettato_5": {
           "name": "fresh spring onion, sliced",
@@ -127,13 +127,13 @@
         }
       },
       "steps": {
-        "step_1": "Heat the chashu in a frying pan with a tablespoon of its soup sauce until the fat returns soft and the edges begin to caramelize.",
-        "step_2": "If you use slices instead of cubes, doral quickly on both sides or pass them with the cinnamon to obtain a more aromatic surface.",
-        "step_3": "Distribute the very hot rice into the bowls and season with some of the lard sauce.",
+        "step_1": "Warm the chashu in a frying pan with a tablespoon of its braising liquid until the fat softens and the edges begin to caramelize.",
+        "step_2": "If using slices rather than cubes, brown both sides briefly in the pan or use a kitchen torch to give the surface a roasted aroma.",
+        "step_3": "Divide the piping hot rice among the bowls and season it with a little of the braising liquid.",
         "step_4": "Place the chashu over the rice without crowding it, so that every bite receives meat and sauce.",
-        "step_5": "Cut the jitama in half and add it to the bowl.",
-        "step_6": "Complete with sliced spring onion and, if expected, a small amount of mayonnaise Kewpie.",
-        "step_7": "Serve immediately before the chashu's fat cools and repents."
+        "step_5": "Halve the ajitama egg and add it to the bowl.",
+        "step_6": "Finish with sliced spring onion and, if using it, a little Kewpie mayonnaise.",
+        "step_7": "Serve immediately, before the fat on the chashu cools and sets."
       }
     },
     "it": {
@@ -143,7 +143,7 @@
       "ingredients": {
         "chashu_chashu_brasato_1": {
           "name": "chashu brasato",
-          "note": null
+          "note": "I tempi presuppongono che il chashu sia già brasato."
         },
         "chashu_salsa_di_brasatura_del_chashu_2": {
           "name": "salsa di brasatura del chashu",
@@ -155,7 +155,7 @@
         },
         "ciotola_ajitama_4": {
           "name": "ajitama",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "finitura_cipollotto_fresco_affettato_5": {
           "name": "cipollotto fresco affettato",
@@ -178,15 +178,15 @@
     },
     "es": {
       "title": "Chashu don — arroz con cerdo braseado y huevo",
-      "description": "El Chashu Don pone sobre arroz japonés caliente rebanadas de cerdo chashu asado y calentado en su propio fondo. Una parte de la salsa de cocción se derrama sobre la carne; huevos y juntas completan el plato para servir inmediatamente. El chashu se sirve sobre el arroz todavía caliente con ajitama y cebolleta, evitando que la grasa del asado se enfríe.",
+      "description": "El chashu don combina arroz japonés caliente y lonchas de cerdo braseado que se calientan en su propio jugo. Riega la carne con un poco de ese jugo y termina el plato con un huevo ajitama y cebolleta. Sírvelo enseguida, antes de que la grasa del cerdo se enfríe y se solidifique.",
       "animeContext": "Esta receta está inspirada temáticamente en Naruto, Food Wars!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "chashu_chashu_brasato_1": {
-          "name": "chashu brasato",
-          "note": null
+          "name": "chashu de cerdo braseado",
+          "note": "Los tiempos indicados presuponen que el chashu ya está braseado."
         },
         "chashu_salsa_di_brasatura_del_chashu_2": {
-          "name": "salsa de brassato del chashu",
+          "name": "jugo de cocción del chashu",
           "note": null
         },
         "ciotola_riso_giapponese_cotto_e_ben_caldo_3": {
@@ -195,7 +195,7 @@
         },
         "ciotola_ajitama_4": {
           "name": "ajitama",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "finitura_cipollotto_fresco_affettato_5": {
           "name": "cebolleta fresca en rodajas",
@@ -207,26 +207,26 @@
         }
       },
       "steps": {
-        "step_1": "Calienta el chashu en la sartén con una cucharada de su salsa de brasa hasta que la grasa vuelva suave y los bordes empiecen a caramelizar.",
-        "step_2": "Si utilizas rodajas en lugar de cubos, doral rápidamente a ambos lados o pasas con canela para obtener una superficie más aromática.",
-        "step_3": "Distribuir el arroz muy caliente en los cuencos y condimentarlo con parte de la salsa de soldadura.",
+        "step_1": "Calienta el chashu en la sartén con una cucharada de su jugo de cocción hasta que la grasa se ablande y los bordes empiecen a caramelizarse.",
+        "step_2": "Si usas lonchas en lugar de dados, dóralas brevemente por ambos lados en la sartén o usa un soplete de cocina para darles un toque tostado.",
+        "step_3": "Reparte el arroz bien caliente entre los cuencos y aderézalo con parte del jugo de cocción del chashu.",
         "step_4": "Pon el chashu sobre el arroz sin amontonarlo, para que cada bocado reciba carne y salsa.",
-        "step_5": "Corta el jeitama por la mitad y añádelo al tazón.",
-        "step_6": "Completa con cebolleta cortada y, si se espera, una pequeña cantidad de mayonesa Kewpie.",
+        "step_5": "Corta el huevo ajitama por la mitad y añádelo al cuenco.",
+        "step_6": "Termina con cebolleta en rodajas y, si la usas, un poco de mayonesa Kewpie.",
         "step_7": "Sirve inmediatamente, antes de que la grasa del chashu se enfríe y se solidifique."
       }
     },
     "fr": {
       "title": "Chashu don — bol de riz au porc braisé et à l’œuf",
-      "description": "Le Chashu Don met sur le riz japonais chaud tranches de porc chashu braisé et chauffé dans son propre fond. Une partie de la sauce de cuisson est versée sur la viande; œuf et garnitures complètent le plat à servir immédiatement. Le chashu est servi sur le riz encore chaud avec l'ajitama et l'oignon, en évitant que la graisse du brasé ne refroidisse.",
+      "description": "Le chashu don associe du riz japonais bien chaud à des tranches de porc braisé réchauffées dans leur jus. Nappez la viande d’un peu de jus de cuisson et garnissez le bol d’un œuf mariné ajitama et de cébette émincée. Servez aussitôt, avant que la graisse du porc ne fige.",
       "animeContext": "Cette recette s'inspire librement de Naruto, Food Wars!. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "chashu_chashu_brasato_1": {
-          "name": "chashu brasé",
-          "note": null
+          "name": "chashu de porc braisé",
+          "note": "Les temps indiqués supposent que le chashu est déjà braisé."
         },
         "chashu_salsa_di_brasatura_del_chashu_2": {
-          "name": "Sauce de brassage du chashu",
+          "name": "jus de braisage du chashu",
           "note": null
         },
         "ciotola_riso_giapponese_cotto_e_ben_caldo_3": {
@@ -235,7 +235,7 @@
         },
         "ciotola_ajitama_4": {
           "name": "ajitama",
-          "note": null
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "finitura_cipollotto_fresco_affettato_5": {
           "name": "cébette fraîche émincée",
@@ -247,35 +247,35 @@
         }
       },
       "steps": {
-        "step_1": "Réchauffez le chashu dans la poêle avec une cuillère à soupe de sa sauce de brassage jusqu'à ce que la graisse revienne douce et que les bords commencent à caraméliser.",
-        "step_2": "Si vous utilisez des tranches au lieu de cubes, dorale rapidement des deux côtés ou passez-les avec le cannelle pour obtenir une surface plus aromatique.",
-        "step_3": "Distribuez le riz très chaud dans les bols et assaisonnez-le avec une partie de la sauce de brassage.",
-        "step_4": "Disposez le chashu sur le riz sans le taper, de sorte que chaque bouchée reçoive de la viande et de la sauce.",
+        "step_1": "Réchauffez le chashu à la poêle avec une cuillère à soupe de son jus de braisage, jusqu’à ce que la graisse ramollisse et que les bords commencent à caraméliser.",
+        "step_2": "Si vous utilisez des tranches plutôt que des dés, faites-les dorer rapidement sur les deux faces ou passez-les au chalumeau de cuisine pour leur donner un arôme grillé.",
+        "step_3": "Répartissez le riz bien chaud dans les bols et arrosez-le d’un peu de jus de braisage.",
+        "step_4": "Répartissez le chashu sur le riz sans l’entasser, pour que chaque bouchée contienne de la viande et de la sauce.",
         "step_5": "Coupez l'ajitama en deux et ajoutez-le au bol.",
-        "step_6": "Complétez avec la cébette coupé et, le cas échéant, une petite quantité de mayonnaise Kewpie.",
-        "step_7": "Servez-vous immédiatement avant que la graisse du chashu ne refroidisse et ne se représente."
+        "step_6": "Garnissez de cébette émincée et, si vous le souhaitez, d’un peu de mayonnaise Kewpie.",
+        "step_7": "Servez aussitôt, avant que la graisse du chashu ne refroidisse et ne fige."
       }
     },
     "de": {
       "title": "Chashu Don – Reisschale mit geschmortem Schweinefleisch und Ei",
-      "description": "Chashu Don ist eine Schale mit heißem japanischem Reis und dünnen Scheiben von geschmortem Chashu-Schweinefleisch. Das Fleisch wird in etwas Schmorsauce erwärmt und zusammen mit Ei und Garnituren auf dem Reis angerichtet. Sofort servieren, solange die Sauce warm ist. Das Chashu wird auf dem noch warmen Reis mit Ajitama und Zwiebeln serviert, so dass das Fett des Brasats nicht erkältet wird.",
+      "description": "Für Chashu Don werden Scheiben von geschmortem Schweinefleisch im eigenen Schmorsud erwärmt und auf heißem japanischem Reis angerichtet. Etwas Schmorsud über das Fleisch geben und mit einem marinierten Ajitama-Ei und Frühlingszwiebeln garnieren. Sofort servieren, bevor das Fett abkühlt und fest wird.",
       "animeContext": "Dieses Rezept ist thematisch von Naruto, Food Wars! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "chashu_chashu_brasato_1": {
-          "name": "chashu brasato",
-          "note": null
+          "name": "geschmortes Chashu",
+          "note": "Die Zeitangaben setzen bereits geschmortes Chashu voraus."
         },
         "chashu_salsa_di_brasatura_del_chashu_2": {
-          "name": "Chashu-Sauce",
+          "name": "Schmorsud vom Chashu",
           "note": null
         },
         "ciotola_riso_giapponese_cotto_e_ben_caldo_3": {
-          "name": "Japanischer Reis gekocht und sehr warm",
+          "name": "frisch gekochter oder bereits gegarter, heißer japanischer Reis",
           "note": null
         },
         "ciotola_ajitama_4": {
           "name": "Ajitama",
-          "note": null
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "finitura_cipollotto_fresco_affettato_5": {
           "name": "frische Frühlingszwiebel, in Ringe geschnitten",
@@ -287,26 +287,26 @@
         }
       },
       "steps": {
-        "step_1": "Erhitzen Sie das Chashu in der Pfanne mit einem Löffel seiner Soße, bis das Fett wieder weich und die Ränder beginnen zu karamellieren.",
-        "step_2": "Wenn Sie Scheiben anstelle von Würfeln verwenden, golden Sie schnell auf beiden Seiten oder führen Sie sie mit dem Zimt durch, um eine aromatische Oberfläche zu erhalten.",
-        "step_3": "Geben Sie den sehr warmen Reis in die Schüssel und würzen Sie ihn mit einem Teil der Soße.",
-        "step_4": "Legen Sie das Chashu über den Reis, ohne ihn zu stopfen, so dass jeder Bissen Fleisch und Sauce erhält.",
-        "step_5": "Schneide die Hälfte des Ajitama aus und füge sie der Schüssel hinzu.",
-        "step_6": "Komplett mit geschnittener Frühlingszwiebel und, falls geplant, eine kleine Menge Mayonnaise Kewpie.",
-        "step_7": "Servieren Sie sofort, bevor das Fett des Chashu erkältet und repräsentiert wird."
+        "step_1": "Das Chashu mit einem Esslöffel Schmorsud in der Pfanne erwärmen, bis das Fett wieder weich wird und die Ränder zu karamellisieren beginnen.",
+        "step_2": "Bei Scheiben statt Würfeln beide Seiten kurz anbräunen oder mit einem Küchenbrenner abflämmen, damit Röstaromen entstehen.",
+        "step_3": "Den heißen Reis auf die Schüsseln verteilen und mit einem Teil des Schmorsuds würzen.",
+        "step_4": "Das Chashu gleichmäßig auf dem Reis verteilen, ohne es zu stapeln. So enthält jeder Bissen Fleisch und Sauce.",
+        "step_5": "Das Ajitama-Ei halbieren und in die Schüssel geben.",
+        "step_6": "Mit Frühlingszwiebeln in Ringen und gegebenenfalls etwas Kewpie-Mayonnaise garnieren.",
+        "step_7": "Sofort servieren, bevor das Fett des Chashu abkühlt und fest wird."
       }
     },
     "pt": {
       "title": "Chashu don — tigela de arroz com porco estufado e ovo",
-      "description": "O Don Chashu coloca no fundo fatias quentes de arroz japonês de porco chashu brasado e aquecido. Parte do molho de cozinha é derramada na carne; ovos e selos completam o prato para ser servido imediatamente. O chashu é servido no arroz ainda quente com ajitama e cebola, evitando que a gordura brasada esfrie.",
+      "description": "O chashu don combina arroz japonês bem quente com fatias de porco estufado, aquecidas no próprio molho da cozedura. Regue a carne com um pouco desse molho e termine com um ovo marinado ajitama e cebola de rama às rodelas. Sirva de imediato, antes de a gordura arrefecer e solidificar.",
       "animeContext": "Esta receita inspira-se tematicamente em Naruto, Food Wars!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "chashu_chashu_brasato_1": {
-          "name": "Chashu brasado",
-          "note": null
+          "name": "chashu de porco estufado",
+          "note": "Os tempos indicados pressupõem que o chashu já está estufado."
         },
         "chashu_salsa_di_brasatura_del_chashu_2": {
-          "name": "Molho de maltodextrina de Chashu",
+          "name": "molho da cozedura do chashu",
           "note": null
         },
         "ciotola_riso_giapponese_cotto_e_ben_caldo_3": {
@@ -315,7 +315,7 @@
         },
         "ciotola_ajitama_4": {
           "name": "ajitama",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação nem a marinada dos ovos."
         },
         "finitura_cipollotto_fresco_affettato_5": {
           "name": "cebola de rama fresca às rodelas",
@@ -327,13 +327,13 @@
         }
       },
       "steps": {
-        "step_1": "Aqueça o chashu em uma frigideira com uma colher de sopa do molho de sopa até que a gordura retorne suave e as bordas comecem a caramelizar.",
-        "step_2": "Se você usar fatias em vez de cubos, doral rapidamente em ambos os lados ou passe- as com a canela para obter uma superfície mais aromática.",
-        "step_3": "Distribua o arroz muito quente nas tigelas e sazona com um pouco do molho de manteiga.",
-        "step_4": "Coloque o chashu sobre o arroz sem o aglomerar, de modo que cada mordida receba carne e molho.",
-        "step_5": "Cortar o jitama ao meio e adicioná- lo à tigela.",
-        "step_6": "Completar com cebola de rama cortada e, se esperado, uma pequena quantidade de maionese Kewpie.",
-        "step_7": "Servir imediatamente antes da gordura do chashu se arrepender e arrepender."
+        "step_1": "Aqueça o chashu numa frigideira com uma colher de sopa do molho da cozedura até a gordura amolecer e as bordas começarem a caramelizar.",
+        "step_2": "Se usar fatias em vez de cubos, aloure-as rapidamente dos dois lados ou use um maçarico de cozinha para dar à superfície um aroma tostado.",
+        "step_3": "Divida o arroz bem quente pelas tigelas e tempere-o com um pouco do molho da cozedura do chashu.",
+        "step_4": "Distribua o chashu sobre o arroz sem o amontoar, para que cada garfada tenha carne e molho.",
+        "step_5": "Corte o ovo ajitama ao meio e junte-o à tigela.",
+        "step_6": "Termine com cebola de rama às rodelas e, se usar, um pouco de maionese Kewpie.",
+        "step_7": "Sirva de imediato, antes de a gordura do chashu arrefecer e solidificar."
       }
     }
   }
