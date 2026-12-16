@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000055",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Yuru Camp△",
   "animeReferences": [
@@ -150,7 +150,7 @@
           "note": null
         },
         "tofu_rigido_a_cubetti": {
-          "name": "rigid cube tofu",
+          "name": "firm tofu, cubed",
           "note": null
         },
         "cipollotto_fresco_affettato": {
@@ -162,7 +162,7 @@
           "note": null
         },
         "aburaage": {
-          "name": "optional aburaage (fried tofu browser)",
+          "name": "optional aburaage (fried tofu sheet)",
           "note": null
         }
       },
@@ -264,7 +264,7 @@
           "note": null
         },
         "tofu_rigido_a_cubetti": {
-          "name": "tofu rígido de cubos",
+          "name": "tofu firme en dados",
           "note": null
         },
         "cipollotto_fresco_affettato": {
@@ -321,7 +321,7 @@
           "note": null
         },
         "tofu_rigido_a_cubetti": {
-          "name": "tofu rigide en cubes",
+          "name": "tofu ferme en dés",
           "note": null
         },
         "cipollotto_fresco_affettato": {
@@ -340,7 +340,7 @@
       "steps": {
         "step_1": "Versez le dashi et le mirin dans un donabe (marmite en terre cuite) ou une casserole à fond épais.",
         "step_2": "Portez le bouillon à léger frémissement.",
-        "step_3": "Prenez une louche de bouillon chaud, détachez la pâte de miso à l'intérieur avec un smoothie ou des baguettes, puis ajoutez le tout dans la casserole en mélangeant bien.",
+        "step_3": "Prenez une louche de bouillon chaud, dissolvez-y la pâte de miso avec un fouet ou des baguettes, puis ajoutez le tout dans la casserole en mélangeant bien.",
         "step_4": "Ajoutez les morceaux de poulet, les shiitakés et les dés de tofu au bouillon.",
         "step_5": "Faites mijoter le poulet à feu moyen ; 5 à 7 minutes sont indicatives. Vérifiez au thermomètre que la température à cœur atteint au moins 74 °C et prolongez la cuisson si nécessaire.",
         "step_6": "Combinez les nouilles udon directement dans le bouillon bouillant ragoût et laissez cuire encore 4-5 minutes pour absorber les saveurs du miso.",
@@ -378,7 +378,7 @@
           "note": null
         },
         "tofu_rigido_a_cubetti": {
-          "name": "Kubikmeter-Tofu",
+          "name": "fester Tofu in Würfeln",
           "note": null
         },
         "cipollotto_fresco_affettato": {
@@ -435,7 +435,7 @@
           "note": null
         },
         "tofu_rigido_a_cubetti": {
-          "name": "tofu rígido do cubo",
+          "name": "tofu firme em cubos",
           "note": null
         },
         "cipollotto_fresco_affettato": {
@@ -447,7 +447,7 @@
           "note": null
         },
         "aburaage": {
-          "name": "aburage opcional (Browser de tofu frito)",
+          "name": "aburaage opcional (folha de tofu frito)",
           "note": null
         }
       },

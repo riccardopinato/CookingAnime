@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000144",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -116,7 +116,7 @@
       "animeContext": "This recipe is thematically inspired by Food Wars!, Kaguya-sama: Love is War. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "gusci_di_frolla_per_tartelletta_gia_cotti": {
-          "name": "short shell for already cooked tartelletta",
+          "name": "Prebaked shortcrust tartlet shells",
           "note": null
         },
         "formaggio_spalmabile": {
@@ -132,7 +132,7 @@
           "note": null
         },
         "uovo": {
-          "name": "egg (separate egg yolks and egg whites)",
+          "name": "Egg, white and yolk separated",
           "note": null
         },
         "panna_fresca": {
@@ -155,7 +155,7 @@
         "step_4": "It incorporates the cream meringue in two shots, with delicate movements from the bottom to the top.",
         "step_5": "Fill the shells creating a small dome and smooth the surface.",
         "step_6": "Brush with little yolk or milk if you want a more intense gilding.",
-        "step_7": "Bake at 200°C for about 10-12 minutes, until the surface is golden but the center remains soft.",
+        "step_7": "Bake at 200°C for about 10–12 minutes, until golden and set with a creamy centre. Check that the egg filling reaches at least 71.1°C (160°F) at the centre; the time is a guide.",
         "step_8": "Allow to warm a few minutes before serving, avoiding to cook them beyond the point where the filling loses creaminess."
       }
     },
@@ -204,7 +204,7 @@
         "step_4": "Incorpora la meringa alla crema in due riprese, con movimenti delicati dal basso verso l’alto.",
         "step_5": "Riempi i gusci creando una piccola cupola e liscia la superficie.",
         "step_6": "Spennella con poco tuorlo o latte se desideri una doratura più intensa.",
-        "step_7": "Cuoci a 200°C per circa 10-12 minuti, finché la superficie è dorata ma il centro rimane soffice.",
+        "step_7": "Cuoci a 200 °C per circa 10–12 minuti, finché la superficie è dorata e il ripieno è cotto ma cremoso. Controlla che raggiunga almeno 71,1 °C al cuore: il tempo è indicativo.",
         "step_8": "Lascia intiepidire qualche minuto prima di servire, evitando di cuocerle oltre il punto in cui il ripieno perde cremosità."
       }
     },
@@ -214,7 +214,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Kaguya-sama: Love is War. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "gusci_di_frolla_per_tartelletta_gia_cotti": {
-          "name": "Conchas de burla para tarta ya cocidas",
+          "name": "Bases de tartaleta de masa quebrada ya horneadas",
           "note": null
         },
         "formaggio_spalmabile": {
@@ -230,7 +230,7 @@
           "note": null
         },
         "uovo": {
-          "name": "huevo (tuerzo y clara de huevo)",
+          "name": "Huevo, clara y yema separadas",
           "note": null
         },
         "panna_fresca": {
@@ -253,7 +253,7 @@
         "step_4": "Incorpora el merengue a la crema en dos tomas, con movimientos delicados desde abajo hacia arriba.",
         "step_5": "Llena las cáscaras creando una pequeña cúpula y suaviza la superficie.",
         "step_6": "Aprieta con poco yema o leche si deseas un dorado más intenso.",
-        "step_7": "Cocine a 200°C durante unos 10-12 minutos, hasta que la superficie sea dorada pero el centro permanezca suave.",
+        "step_7": "Hornea a 200 °C durante unos 10–12 minutos, hasta que la superficie esté dorada y el relleno, cuajado pero cremoso. Comprueba que alcance al menos 71,1 °C en el centro; el tiempo es orientativo.",
         "step_8": "Deja que se templen unos minutos antes de servir, evitando cocinarlas más allá del punto en que el relleno pierde cremosidad."
       }
     },
@@ -263,7 +263,7 @@
       "animeContext": "Cette recette s'inspire librement de Food Wars!, Kaguya-sama: Love is War. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "gusci_di_frolla_per_tartelletta_gia_cotti": {
-          "name": "coquilles de saucisson pour tortues déjà cuites",
+          "name": "Fonds de tartelette en pâte sablée déjà cuits",
           "note": null
         },
         "formaggio_spalmabile": {
@@ -279,7 +279,7 @@
           "note": null
         },
         "uovo": {
-          "name": "Oeuf (toil et albums séparés)",
+          "name": "Œuf, blanc et jaune séparés",
           "note": null
         },
         "panna_fresca": {
@@ -296,13 +296,13 @@
         }
       },
       "steps": {
-        "step_1": "Apportez les ingrédients de la farce à température ambiante et préparez les coquilles de smoothie déjà cuites et complètement froides.",
-        "step_2": "Travaillez des gâteaux, du beurre, du jaune d'oie, de la crème, de l'amidon et du jus de citron jusqu'à ce que vous obteniez une crème lisse.",
-        "step_3": "Montez l'albume en ajoutant progressivement le sucre restant, en vous arrêtant à une meringue brillante avec des pics doux.",
+        "step_1": "Amenez les ingrédients de la garniture à température ambiante. Préparez les fonds de tartelette déjà cuits et complètement froids.",
+        "step_2": "Travaillez le fromage frais, le beurre, le jaune d’œuf, la moitié du sucre, la crème, l’amidon et le jus de citron jusqu’à obtenir une crème lisse.",
+        "step_3": "Montez le blanc d’œuf en ajoutant progressivement le reste du sucre, jusqu’à obtenir une meringue brillante aux pics souples.",
         "step_4": "Il intègre la meringue à la crème à deux reprises, avec des mouvements délicats de bas en haut.",
         "step_5": "Remplissez les coquilles en créant un petit dôme et lissez la surface.",
         "step_6": "Éponge avec peu de jaune ou de lait si vous voulez une dorure plus intense.",
-        "step_7": "Faites cuire à 200°C pendant environ 10-12 minutes, jusqu'à ce que la surface soit dorée mais le centre reste doux.",
+        "step_7": "Enfournez à 200 °C environ 10 à 12 minutes, jusqu’à ce que la surface soit dorée et la garniture prise mais crémeuse. Vérifiez qu’elle atteint au moins 71,1 °C à cœur; le temps est indicatif.",
         "step_8": "Laissez-vous éveiller quelques minutes avant de servir, en évitant de les cuire au-delà du point où la farce perd de la crémosité."
       }
     },
@@ -312,7 +312,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Kaguya-sama: Love is War inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "gusci_di_frolla_per_tartelletta_gia_cotti": {
-          "name": "Follaschalen für bereits gekochten Würstchen",
+          "name": "Vorgebackene Tartelettböden aus Mürbeteig",
           "note": null
         },
         "formaggio_spalmabile": {
@@ -328,7 +328,7 @@
           "note": null
         },
         "uovo": {
-          "name": "Ei (Düse und getrennte Alben)",
+          "name": "Ei, Eiweiß und Eigelb getrennt",
           "note": null
         },
         "panna_fresca": {
@@ -345,13 +345,13 @@
         }
       },
       "steps": {
-        "step_1": "Bringen Sie die Zutaten der Füllung bei Raumtemperatur und bereiten Sie die bereits gekochten und völlig kalten Fruchtschalen vor.",
+        "step_1": "Die Zutaten für die Füllung auf Zimmertemperatur bringen. Die vorgebackenen, vollständig abgekühlten Tartelettböden bereitstellen.",
         "step_2": "Arbeite Cream Cheese, Butter, Eigelb, Hälfte Zucker, Sahne, Stärke und Zitronensaft, bis eine glatte Creme.",
-        "step_3": "Gebt den L-Albume, indem ihr den restlichen Zucker nach und nach zu einem glänzenden Mergel mit weichen Spitzen hinzufügt.",
+        "step_3": "Das Eiweiß aufschlagen und nach und nach den restlichen Zucker zugeben, bis der Eischnee glänzt und weiche Spitzen bildet.",
         "step_4": "Fügen Sie die Meringa in zwei Drehungen mit sanften Bewegungen von unten nach oben in die Creme ein.",
         "step_5": "Füllen Sie die Schalen, indem Sie eine kleine Kuppel und glatte Oberfläche.",
         "step_6": "Spenella mit wenig Eigelb oder Milch, wenn Sie eine intensivere Vergoldung wünschen.",
-        "step_7": "Kochen Sie bei 200 °C für ca. 10-12 Minuten, bis die Oberfläche goldig ist, aber das Zentrum weich bleibt.",
+        "step_7": "Bei 200 °C etwa 10–12 Minuten backen, bis die Oberfläche goldbraun und die Füllung gestockt, aber cremig ist. Prüfen, ob die Füllung im Kern mindestens 71,1 °C erreicht; die Zeit ist ein Richtwert.",
         "step_8": "Vor dem Servieren einige Minuten abkühlen lassen; nicht länger garen als nötig, damit die Füllung cremig bleibt."
       }
     },
@@ -361,7 +361,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Food Wars!, Kaguya-sama: Love is War. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "gusci_di_frolla_per_tartelletta_gia_cotti": {
-          "name": "shell curto para tartellatta já cozida",
+          "name": "Bases de tartelete de massa quebrada já cozidas",
           "note": null
         },
         "formaggio_spalmabile": {
@@ -394,13 +394,13 @@
         }
       },
       "steps": {
-        "step_1": "Traga os ingredientes de recheio à temperatura ambiente e prepare as carcasas curtas já cozidas e completamente frias.",
+        "step_1": "Deixe os ingredientes do recheio chegarem à temperatura ambiente e prepare as bases de tartelete já cozidas e completamente frias.",
         "step_2": "Trabalhe queijo creme, manteiga, gema, metade do açúcar, creme, amido e suco de limão até obter um creme suave.",
-        "step_3": "Adicione o açúcar restante gradualmente, parando em uma meringue brilhante com picos macios.",
+        "step_3": "Bata a clara e adicione gradualmente o resto do açúcar, até obter um merengue brilhante com picos moles.",
         "step_4": "Ele incorpora o creme meringue em duas doses, com movimentos delicados do fundo para o topo.",
         "step_5": "Preencha as conchas criando uma pequena cúpula e suave a superfície.",
         "step_6": "Escove com gema pequena ou leite se você quiser uma dor mais intensa.",
-        "step_7": "Cozinhe a 200°C por cerca de 10-12 minutos, até que a superfície esteja dourada, mas o centro permaneça macio.",
+        "step_7": "Coza no forno a 200 °C durante cerca de 10–12 minutos, até a superfície alourar e o recheio estar firme mas cremoso. Verifique que atinge pelo menos 71,1 °C no centro; o tempo é indicativo.",
         "step_8": "Deixe aquecer alguns minutos antes de servir, evitando cozinhá- los além do ponto em que o preenchimento perde cremosidade."
       }
     }

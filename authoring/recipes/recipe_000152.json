@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000152",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -120,7 +120,7 @@
         },
         "uovo_fresche": {
           "name": "fresh eggs",
-          "note": null
+          "note": "For a soft yolk, use only pasteurized eggs suitable for eating without cooking. With ordinary eggs, cook the whites and yolks until firm."
         },
         "formaggio_gouda_o_mozzarella_per_pizza_grattugiata": {
           "name": "Gouda cheese or Mozzarella cheese for grated pizza",
@@ -136,12 +136,12 @@
         }
       },
       "steps": {
-        "step_1": "Preheat the oven to 200°C and lightly burn two heat-resistant single portion pyrophiles.",
+        "step_1": "Preheat the oven to 200°C and lightly butter two individual ovenproof dishes.",
         "step_2": "Distribute hot rice on the bottom without compressing it and cover it with thick Japanese curry.",
         "step_3": "Create a hollow in the middle of each baking dish and gently break an egg inside.",
         "step_4": "Distribute the cheese around the egg and complete with a thin sprinkle of panko.",
-        "step_5": "Bake for about 10-12 minutes, until the cheese is melted and golden and the album is reprised.",
-        "step_6": "Check the yolk according to the desired result: to keep it soft avoids unnecessary extension of cooking.",
+        "step_5": "Bake for about 10–12 minutes, until the cheese is melted and golden and the egg white has set.",
+        "step_6": "For an ordinary egg, keep baking until both white and yolk are firm. For a softer yolk use only pasteurized eggs suitable for eating without cooking and follow the package instructions. Baking times are estimates.",
         "step_7": "Complete with parsley and serve immediately in the baking dish, paying attention to the temperature of the container."
       }
     },
@@ -164,7 +164,7 @@
         },
         "uovo_fresche": {
           "name": "uova fresche",
-          "note": null
+          "note": "Per il tuorlo morbido usa solo uova pastorizzate idonee al consumo senza cottura. Con uova comuni cuoci completamente albume e tuorlo."
         },
         "formaggio_gouda_o_mozzarella_per_pizza_grattugiata": {
           "name": "formaggio Gouda o Mozzarella per pizza grattugiata",
@@ -185,7 +185,7 @@
         "step_3": "Crea un incavo al centro di ogni pirofila e rompi delicatamente un uovo all’interno.",
         "step_4": "Distribuisci il formaggio intorno all’uovo e completa con una sottile spolverata di panko.",
         "step_5": "Inforna per circa 10-12 minuti, finché il formaggio è fuso e dorato e l’albume risulta rappreso.",
-        "step_6": "Controlla il tuorlo in base al risultato desiderato: per mantenerlo morbido evita di prolungare inutilmente la cottura.",
+        "step_6": "Con uova comuni prosegui la cottura finché albume e tuorlo sono sodi. Per il tuorlo più morbido usa solo uova pastorizzate idonee al consumo senza cottura e segui le indicazioni in confezione. I tempi sono indicativi.",
         "step_7": "Completa con prezzemolo e servi subito direttamente nella pirofila, facendo attenzione alla temperatura del recipiente."
       }
     },
@@ -208,7 +208,7 @@
         },
         "uovo_fresche": {
           "name": "Huevos frescos",
-          "note": null
+          "note": "Para una yema blanda usa solo huevos pasteurizados aptos para consumo sin cocción. Si usas huevos comunes, cuece clara y yema hasta que estén firmes."
         },
         "formaggio_gouda_o_mozzarella_per_pizza_grattugiata": {
           "name": "queso Gouda o Mozzarella para pizza rallado",
@@ -229,7 +229,7 @@
         "step_3": "Crea un hueco en el centro de cada pirófila y rompe suavemente un huevo en el interior.",
         "step_4": "Distribuye el queso alrededor del huevo y completa con un delgado polvo de panko.",
         "step_5": "Hornea durante unos 10–12 minutos, hasta que el queso se funda y se dore y la clara de huevo esté cuajada.",
-        "step_6": "Controla la yema según el resultado deseado: para mantenerla suave evita prolongar innecesariamente la cocción.",
+        "step_6": "Si usas huevos comunes, sigue horneando hasta que la clara y la yema estén firmes. Para una yema más blanda, usa solo huevos pasteurizados aptos para consumo sin cocción y sigue las instrucciones del envase. El tiempo es orientativo.",
         "step_7": "Completa con perejil y sirve directamente en la pirofílica, prestando atención a la temperatura del recipiente."
       }
     },
@@ -252,7 +252,7 @@
         },
         "uovo_fresche": {
           "name": "œufs frais",
-          "note": null
+          "note": "Pour un jaune coulant, utilisez seulement des œufs pasteurisés adaptés à la consommation sans cuisson. Pour les œufs ordinaires, faites cuire le blanc et le jaune jusqu’à ce qu’ils soient fermes."
         },
         "formaggio_gouda_o_mozzarella_per_pizza_grattugiata": {
           "name": "fromage Gouda ou Mozzarella pour pizza râpée",
@@ -272,8 +272,8 @@
         "step_2": "Distribuez le riz chaud au fond sans le compresser et couvrez-le avec le curry japonais dense.",
         "step_3": "Créez un creux au centre de chaque pirofile et cassez doucement un œuf à l'intérieur.",
         "step_4": "Distribuez le fromage autour de l'oeuf et complètez avec une fine soupe de panko.",
-        "step_5": "Inforna pendant environ 10-12 minutes, jusqu'à ce que le fromage soit fondu et doré et que l'albume soit représenté.",
-        "step_6": "Vérifiez le jaune d'œuf en fonction du résultat désiré: pour le garder doux, évitez de prolonger inutilement la cuisson.",
+        "step_5": "Enfournez environ 10 à 12 minutes, jusqu’à ce que le fromage soit fondu et doré et que le blanc d’œuf soit pris.",
+        "step_6": "Avec des œufs ordinaires, poursuivez la cuisson jusqu’à ce que le blanc et le jaune soient fermes. Pour un jaune plus coulant, utilisez seulement des œufs pasteurisés adaptés à la consommation sans cuisson et suivez les indications de l’emballage. La durée est indicative.",
         "step_7": "Complétez avec du persil et servez directement dans le pirophile, en veillant à la température du récipient."
       }
     },
@@ -296,14 +296,14 @@
         },
         "uovo_fresche": {
           "name": "frische Eier",
-          "note": null
+          "note": "Für ein weiches Eigelb nur pasteurisierte, zum Rohverzehr geeignete Eier verwenden. Normale Eier garen, bis Eiweiß und Eigelb fest sind."
         },
         "formaggio_gouda_o_mozzarella_per_pizza_grattugiata": {
           "name": "Gouda- oder Mozzarella-Käse für geriebene Pizza",
           "note": null
         },
         "panko": {
-          "name": "Panko (Japanischer Pony)",
+          "name": "Panko (japanisches Paniermehl)",
           "note": null
         },
         "prezzemolo_tritato": {
@@ -317,7 +317,7 @@
         "step_3": "In der Mitte jeder Form eine Vertiefung machen und vorsichtig ein Ei hineinschlagen.",
         "step_4": "Geben Sie den Käse rund um das Ei und komplett mit einem dünnen Staub von Panko.",
         "step_5": "Etwa 10–12 Minuten backen, bis der Käse geschmolzen und goldbraun ist und das Eiweiß gestockt ist.",
-        "step_6": "Prüfen Sie das Eigelb entsprechend dem gewünschten Ergebnis: Um es weich zu halten, vermeiden Sie unnötige Verlängerungen des Kochens.",
+        "step_6": "Normale Eier weitergaren, bis Eiweiß und Eigelb fest sind. Für ein weicheres Eigelb nur pasteurisierte, zum Rohverzehr geeignete Eier verwenden und die Packungsangaben beachten. Die Backzeit ist ein Richtwert.",
         "step_7": "Mit Petersilie bestreuen und sofort in der heißen ofenfesten Form servieren; Vorsicht beim Anfassen."
       }
     },
@@ -340,14 +340,14 @@
         },
         "uovo_fresche": {
           "name": "ovos frescos",
-          "note": null
+          "note": "Para uma gema mole, use apenas ovos pasteurizados próprios para consumo sem cozedura. Com ovos comuns, cozinhe até a clara e a gema ficarem firmes."
         },
         "formaggio_gouda_o_mozzarella_per_pizza_grattugiata": {
           "name": "Queijo Gouda ou queijo Mozzarella para pizza ralada",
           "note": null
         },
         "panko": {
-          "name": "panko (Pão japonês)",
+          "name": "Panko (pão ralado japonês)",
           "note": null
         },
         "prezzemolo_tritato": {
@@ -361,7 +361,7 @@
         "step_3": "Crie um oco no meio de cada prato de cozimento e quebre suavemente um ovo dentro.",
         "step_4": "Distribua o queijo à volta do ovo e finalize com uma camada fina de panko.",
         "step_5": "Leve ao forno durante cerca de 10–12 minutos, até o queijo derreter e alourar e a clara ficar firme.",
-        "step_6": "Verifique a gema de acordo com o resultado desejado: para mantê- la suave evita a extensão desnecessária do cozimento.",
+        "step_6": "Com ovos comuns, continue a assar até a clara e a gema ficarem firmes. Para uma gema mais mole, use apenas ovos pasteurizados próprios para consumo sem cozedura e siga as indicações da embalagem. O tempo é indicativo.",
         "step_7": "Complete com salsa e sirva imediatamente no prato de cozimento, prestando atenção à temperatura do recipiente."
       }
     }

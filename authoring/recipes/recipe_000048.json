@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000048",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "status": "published",
   "inspirationTitle": "Today's Menu for the Emiya Family",
   "animeReferences": [
@@ -265,7 +265,7 @@
         "prep_fillings": "Corta pollo y shiitake pequeños. Marca o blanquea el pollo y, si son grandes, las gambas; el vapor suave debe terminar la cocción.",
         "mix_seasoned_dashi": "Sazona dashi tibio con usukuchi, mirin y sal; no debe estar caliente.",
         "mix_eggs": "Mezcla huevos suavemente sin aire. Para unos 100 ml de huevo usa aproximadamente 250 ml de dashi.",
-        "strain_fill": "Combina y cuela. Reparte rellenos, vierte la crema y elimina burbujas.",
+        "strain_fill": "Combina y cuela con un colador fino. Reparte el relleno en dos tazas resistentes al calor, vierte la mezcla hasta unos tres cuartos de su capacidad y elimina las burbujas.",
         "steam": "Tapa, cocina 2 minutos con vapor fuerte y luego 10–12 minutos con vapor muy suave.",
         "check_finish": "La crema debe quedar lisa, cuajada y ligeramente temblorosa en el centro. Si introduces un palillo fino, debe salir caldo claro, no huevo líquido: esto solo indica la textura. Antes de servir, comprueba con un termómetro que el trozo de pollo más grueso y el centro de la crema alcancen al menos 74 °C. Si alguno no llega, sigue cocinando al vapor suave y vuelve a medir."
       }
@@ -320,7 +320,7 @@
         "prep_fillings": "Coupez poulet et shiitake petit. Saisissez ou blanchissez le poulet et, si grosses, les crevettes; la vapeur douce termine la cuisson.",
         "mix_seasoned_dashi": "Assaisonnez le dashi tiède avec usukuchi, mirin et sel; il ne doit pas être chaud.",
         "mix_eggs": "Mélangez doucement les œufs sans air. Environ 100 ml d’œuf pour 250 ml de dashi.",
-        "strain_fill": "Mélangez, filtrez, répartissez les garnitures et versez la crème en éliminant les bulles.",
+        "strain_fill": "Mélangez et filtrez au tamis fin. Répartissez les garnitures entre deux tasses résistantes à la chaleur, versez le mélange jusqu’aux trois quarts environ et retirez les bulles.",
         "steam": "Couvrez, vapeur forte 2 minutes puis très douce 10–12 minutes.",
         "check_finish": "La crème doit être lisse, prise et légèrement tremblante au centre. Un pic fin doit laisser remonter du bouillon clair, pas de l’œuf liquide : c’est un repère de texture, pas de sécurité. Avant de servir, vérifiez au thermomètre que le morceau de poulet le plus épais et le centre de la crème atteignent chacun au moins 74 °C. Sinon, poursuivez la cuisson à la vapeur douce et contrôlez à nouveau."
       }
@@ -375,7 +375,7 @@
         "prep_fillings": "Huhn und Shiitake klein schneiden. Huhn und bei großen Garnelen auch diese kurz blanchieren oder anbraten; sanfter Dampf soll nur fertig garen.",
         "mix_seasoned_dashi": "Lauwarmes Dashi mit Usukuchi, Mirin und Salz würzen; nicht heiß verwenden.",
         "mix_eggs": "Eier sanft ohne Luft verrühren. Etwa 100 ml Ei mit rund 250 ml Dashi verwenden.",
-        "strain_fill": "Mischen, fein passieren, Einlagen verteilen, Eierbrühe angießen und Blasen entfernen.",
+        "strain_fill": "Mischen und durch ein feines Sieb passieren. Einlagen auf zwei hitzebeständige Tassen verteilen, zu etwa drei Vierteln mit der Eierbrühe füllen und Blasen entfernen.",
         "steam": "Abdecken, 2 Minuten kräftiger und dann 10–12 Minuten sehr sanfter Dampf.",
         "check_finish": "Die Creme soll glatt gestockt sein und in der Mitte leicht wackeln. Am dünnen Stäbchen soll klare Brühe statt flüssigem Ei austreten. Das ist nur ein Hinweis auf die Konsistenz. Vor dem Servieren mit einem Küchenthermometer im dicksten Hähnchenstück und in der Mitte der Creme jeweils mindestens 74 °C messen. Falls eine Stelle darunter liegt, sanft weiterdämpfen und erneut messen."
       }
@@ -430,7 +430,7 @@
         "prep_fillings": "Corte frango e shiitake pequenos. Sele ou branqueie o frango e, se grandes, os camarões; o vapor suave deve apenas terminar a cocção.",
         "mix_seasoned_dashi": "Tempere dashi morno com usukuchi, mirin e sal; não use quente.",
         "mix_eggs": "Misture os ovos suavemente sem incorporar ar. Para cerca de 100 ml de ovo use aproximadamente 250 ml de dashi.",
-        "strain_fill": "Misture, coe, distribua recheios, despeje o creme e elimine bolhas.",
+        "strain_fill": "Misture e coe com um passador fino. Distribua o recheio por duas taças resistentes ao calor, verta a mistura até cerca de três quartos e elimine as bolhas.",
         "steam": "Tampe, cozinhe 2 minutos com vapor forte e depois 10–12 minutos com vapor bem suave.",
         "check_finish": "O creme deve ficar liso e firme, mas ainda abanar ligeiramente no centro. Ao inserir um palito fino, deve aparecer caldo claro, não ovo líquido: isto só permite avaliar a textura. Antes de servir, confirme com um termómetro que o centro do pedaço mais espesso de frango e o centro do creme atingem pelo menos 74 °C. Se algum não atingir a temperatura, continue a cozer a vapor suave e volte a medir."
       }

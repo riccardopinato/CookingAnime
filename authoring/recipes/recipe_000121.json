@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000121",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -111,11 +111,11 @@
       "animeContext": "This recipe is thematically inspired by Food Wars!, K-On!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "formaggio_spalmabile": {
-          "name": "spreadable cheese",
+          "name": "Spreadable cream cheese",
           "note": null
         },
         "uovo": {
-          "name": "egg (separate egg yolks and egg yolks)",
+          "name": "Eggs, whites and yolks separated",
           "note": null
         },
         "zucchero": {
@@ -140,14 +140,14 @@
         }
       },
       "steps": {
-        "step_1": "Dress the mold and prepare a larger baking tray for the water bath; preheat the oven to 150-160°C.",
-        "step_2": "Melt in a bainmaria cheese spreadable, butter and milk until the mixture is smooth, then let cool.",
+        "step_1": "Line the cake tin and prepare a larger baking pan for the water bath. Preheat the oven to 150–160°C.",
+        "step_2": "Melt the cream cheese, butter and milk together in a water bath, stirring until smooth. Let the mixture cool until lukewarm.",
         "step_3": "Embed the egg yolks one at a time and add sifted flour and starch, stirring only until the lumps are removed.",
         "step_4": "Mount the egg whites and add sugar in several shots until you get a shiny meringue with soft-medium peaks, not excessively rigid.",
-        "step_5": "Embed a third of the meringue at the base to lighten it, then join the rest with movements from bottom to top.",
+        "step_5": "Fold one-third of the meringue into the base to lighten it, then gently fold in the rest from the bottom up.",
         "step_6": "Pour into the mold, remove the larger bubbles with small blows and place the mold in the hot water bath.",
         "step_7": "Cook for about 60 minutes, adjusting the heat if the surface darkens too much; the center must be cooked but still elastic.",
-        "step_8": "Turn off the oven and let the cake stand with the open door open for 10-15 minutes, then deform and cool it completely before cutting."
+        "step_8": "Turn off the oven and let the cake rest with the door ajar for 10–15 minutes. Unmold it and let it cool completely before slicing."
       }
     },
     "it": {
@@ -201,11 +201,11 @@
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, K-On!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "formaggio_spalmabile": {
-          "name": "Queso esparcido",
+          "name": "Queso crema para untar",
           "note": null
         },
         "uovo": {
-          "name": "huevo (albúminas y yemas de huevo separadas)",
+          "name": "Huevos, claras y yemas separadas",
           "note": null
         },
         "zucchero": {
@@ -230,14 +230,14 @@
         }
       },
       "steps": {
-        "step_1": "Ponga el molde y prepare una bandeja más grande para el baño María; precaliente el horno a 150-160 °C.",
+        "step_1": "Forra el molde y prepara una bandeja mayor para el baño María. Precalienta el horno a 150–160 °C.",
         "step_2": "Derrite al baño María el queso crema, la mantequilla y la leche hasta obtener una mezcla lisa; deja que se temple.",
-        "step_3": "Envuelve las yemas uno a la vez y añade harina y almidón tambaleados, mezclando sólo hasta eliminar los grumos.",
+        "step_3": "Incorpora las yemas una a una. Añade la harina y el almidón tamizados y mezcla solo hasta eliminar los grumos.",
         "step_4": "Monta las claras y añade el azúcar en varias ocasiones hasta obtener un merengue brillante con picos suaves-medios, no excesivamente rígidos.",
         "step_5": "Inserta un tercio del merengue en la base para aliviarlo, luego une el resto con movimientos desde abajo hacia arriba.",
         "step_6": "Vierta en el molde, elimina las burbujas más grandes con pequeños golpes y coloca el molde en el baño maría caliente.",
         "step_7": "Cocine durante unos 60 minutos, ajustando el calor si la superficie oscurece demasiado; el centro debe ser cocinado pero todavía elástico.",
-        "step_8": "Apaga el horno y deja reposar el pastel con la puerta encerrada durante 10-15 minutos, luego desmoldea y enfría completamente antes del corte."
+        "step_8": "Apaga el horno y deja reposar el pastel de 10 a 15 minutos con la puerta entreabierta. Desmolda y deja enfriar por completo antes de cortar."
       }
     },
     "fr": {
@@ -246,11 +246,11 @@
       "animeContext": "Cette recette s'inspire librement de Food Wars!, K-On!. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "formaggio_spalmabile": {
-          "name": "fromage aplati",
+          "name": "Fromage frais à tartiner",
           "note": null
         },
         "uovo": {
-          "name": "œuf (albumes et jaunes d'œufs séparés)",
+          "name": "Œufs, blancs et jaunes séparés",
           "note": null
         },
         "zucchero": {
@@ -275,14 +275,14 @@
         }
       },
       "steps": {
-        "step_1": "Habillez le moule et préparez une plus grande plaque pour le bain-marie; préchauffez le four à 150-160°C.",
-        "step_2": "Dissoudre au bain-marie fromage enduit, beurre et lait jusqu'à ce que le composé soit lisse, puis laisser tiède.",
+        "step_1": "Chemisez le moule et préparez un plat plus grand pour le bain-marie. Préchauffez le four à 150–160 °C.",
+        "step_2": "Faites fondre le fromage frais, le beurre et le lait au bain-marie, en remuant jusqu’à ce que le mélange soit lisse. Laissez tiédir.",
         "step_3": "Incorporez les jaunes un à la fois et ajoutez de la farine et de l'amidon tamisés, en mélangeant seulement jusqu'à ce que les grumeaux soient éliminés.",
         "step_4": "Montez les blancs d'œuf et ajoutez le sucre en plusieurs reprises jusqu'à obtenir un meringue brillant avec des pics doux-moyens, pas trop rigide.",
         "step_5": "Il intègre un tiers de la meringue à la base pour la soulager, puis fusionne le reste avec des mouvements de bas en haut.",
         "step_6": "Verse dans le moule, élimine les bulles plus grandes avec de petits coups et place le moule dans le bain-marie chaud.",
         "step_7": "Faites cuire pendant environ 60 minutes, en réglant la chaleur si la surface s'assombrit trop; le centre doit être cuit mais encore élastique.",
-        "step_8": "Éteignez le four et laissez reposer le gâteau avec la porte entrouverte pendant 10-15 minutes, puis déformez-le et refroidissez-le complètement avant la coupe."
+        "step_8": "Éteignez le four et laissez reposer le gâteau 10 à 15 minutes avec la porte entrouverte. Démoulez et laissez refroidir complètement avant de découper."
       }
     },
     "de": {
@@ -291,11 +291,11 @@
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, K-On! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "formaggio_spalmabile": {
-          "name": "Käse, aufgeschäumt",
+          "name": "Streichfähiger Frischkäse",
           "note": null
         },
         "uovo": {
-          "name": "Ei (getrennte Alben und Eigelb)",
+          "name": "Eier, Eiweiß und Eigelb getrennt",
           "note": null
         },
         "zucchero": {
@@ -320,14 +320,14 @@
         }
       },
       "steps": {
-        "step_1": "Ziehen Sie die Form an und bereiten Sie ein größeres Backblech für das Wasserbad vor; erwärmen Sie den Ofen auf 150-160 °C.",
+        "step_1": "Die Form auskleiden und eine größere Backform für das Wasserbad bereitstellen. Den Ofen auf 150–160 °C vorheizen.",
         "step_2": "Frischkäse, Butter und Milch im Wasserbad schmelzen und glatt rühren; anschließend etwas abkühlen lassen.",
         "step_3": "Fügen Sie die Eigelb eins nach dem anderen ein und fügen Sie Mehl und Stärke, gesiebt, nur um die Klumpen zu entfernen.",
         "step_4": "Legen Sie die Alben fest und fügen Sie den Zucker mehrmals hinzu, bis Sie einen glänzenden Mergel mit weichen, nicht übermäßig starren Spitzen erhalten.",
         "step_5": "Fügen Sie ein Drittel der Meringa an der Basis ein, um sie zu erleichtern, und fügen Sie dann den Rest mit Bewegungen von unten nach oben zusammen.",
         "step_6": "Gießen Sie in die Form, entfernen Sie die größeren Blasen mit kleinen Schlägen und stellen Sie die Form im heißen Wasserbad.",
         "step_7": "Kochen Sie etwa 60 Minuten lang, wobei Sie die Wärme einstellen, wenn die Oberfläche zu dunkel wird; die Mitte muss gekocht, aber noch elastisch sein.",
-        "step_8": "Schalten Sie den Ofen aus und lassen Sie den Kuchen 10-15 Minuten lang mit der geöffneten Tür ruhen, dann formen Sie ihn und kühlen Sie ihn vollständig vor dem Schneiden ab."
+        "step_8": "Den Ofen ausschalten und den Kuchen bei angelehnter Tür 10–15 Minuten ruhen lassen. Aus der Form nehmen und vor dem Anschneiden vollständig abkühlen lassen."
       }
     },
     "pt": {
@@ -336,11 +336,11 @@
       "animeContext": "Esta receita inspira-se tematicamente em Food Wars!, K-On!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "formaggio_spalmabile": {
-          "name": "queijo espalhable",
+          "name": "Queijo-creme para barrar",
           "note": null
         },
         "uovo": {
-          "name": "ovo (separar gemas de ovo e gemas de ovo)",
+          "name": "Ovos, claras e gemas separadas",
           "note": null
         },
         "zucchero": {
@@ -365,14 +365,14 @@
         }
       },
       "steps": {
-        "step_1": "Veste o molde e prepare uma bandeja de cozimento maior para o banho de água; pré- aqueça o forno para 150-160°C.",
-        "step_2": "Derreta num queijo de bainmaria, manteiga e leite até que a mistura seja suave, em seguida, deixe esfriar.",
+        "step_1": "Forre a forma e prepare um tabuleiro maior para o banho-maria. Pré-aqueça o forno a 150–160 °C.",
+        "step_2": "Derreta o queijo-creme, a manteiga e o leite em banho-maria, mexendo até obter uma mistura lisa. Deixe amornar.",
         "step_3": "Incorpore as gemas de ovo um de cada vez e adicione farinha e amido varredos, agitando apenas até que os nódulos sejam removidos.",
         "step_4": "Montar as claras de ovo e adicionar açúcar em várias doses até que você obtenha uma meringue brilhante com picos suaves- médios, não excessivamente rígidos.",
-        "step_5": "Incorpore um terço da meringue na base para lixá- la, em seguida, junte- se ao resto com movimentos de baixo para cima.",
+        "step_5": "Envolva um terço do merengue na massa para a deixar mais leve e depois incorpore delicadamente o resto, de baixo para cima.",
         "step_6": "Verter no molde, remover as bolhas maiores com pequenos golpes e colocar o molde no banho de água quente.",
         "step_7": "Cozinhe por cerca de 60 minutos, ajustando o calor se a superfície escurecer demais; o centro deve ser cozido mas ainda elástico.",
-        "step_8": "Desligue o forno e deixe o bolo ficar com a porta aberta por 10-15 minutos, em seguida, deformá- lo e esfriá- lo completamente antes de cortar."
+        "step_8": "Desligue o forno e deixe o bolo repousar 10–15 minutos com a porta entreaberta. Desenforme e deixe arrefecer completamente antes de cortar."
       }
     }
   }

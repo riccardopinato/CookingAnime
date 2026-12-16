@@ -4,7 +4,7 @@
   "recipes": {
     "recipe_000001": {
       "title": "Huevos a la sartén con bacon crujiente",
-      "description": "Desayuno rústico de sartén con bacon crujiente y huevos cocidos suavemente en la misma grasa. El objetivo es bacon dorado, claras cuajadas y yemas aún tiernas si se desea.",
+      "description": "Desayuno rústico de sartén con bacon crujiente y huevos cocidos suavemente en la misma grasa. El objetivo es bacon dorado, claras cuajadas y yemas cuajadas con huevos comunes.",
       "animeContext": "La referencia es directa: Calcifer cocina bacon y huevos en Howl's Moving Castle. La app reconstruye el plato de forma culinaria sin copiar diálogos ni imágenes.",
       "ingredientTexts": {
         "smoked_bacon": {
@@ -32,7 +32,7 @@
         "heat_pan": "Calienta una sartén de hierro o de fondo grueso a fuego medio y derrite la mantequilla. Calienta la sartén 1–2 minutos antes de añadir la mantequilla; debe espumar sin quemarse.",
         "crisp_bacon": "Cocina el bacon hasta que los bordes queden dorados y crujientes. Gira una o dos veces y deja 4–6 minutos para que funda la grasa; baja el fuego si la carne se oscurece demasiado pronto.",
         "add_eggs": "Aparta el bacon hacia los lados y casca los huevos en el centro procurando no romper las yemas. Casca cada huevo primero en una taza y deslízalo a la sartén para controlar mejor la colocación.",
-        "finish_eggs": "Baja el fuego y cocina suavemente hasta que las claras cuajen y las yemas sigan tiernas. Cocina 3–5 minutos según el punto deseado; tapa el último minuto si la clara superior sigue translúcida.",
+        "finish_eggs": "Baja el fuego y cocina suavemente; los 3–5 minutos son orientativos. Tapa el último minuto si la parte superior de la clara sigue translúcida. Con huevos comunes, cocina hasta que cuajen clara y yema. Para una yema cremosa, usa solo huevos pasteurizados expresamente aptos para esta preparación.",
         "season_serve": "Añade pimienta negra y sirve de inmediato con pan rústico tostado. Deja reposar fuera del fuego solo 30 segundos; más tiempo seguirá cocinando las yemas."
       }
     },
@@ -132,7 +132,7 @@
         "simmer_onion": "Pon en una sartén pequeña el dashi, la salsa de soja, el mirin y el azúcar. Añade la cebolla y cocina suavemente hasta que se ablande. Mantén un hervor suave unos 5 minutos; la cebolla debe quedar tierna y debe quedar líquido para cocinar el huevo.",
         "add_tonkatsu": "Corta las chuletas fritas en tiras y colócalas sobre la cebolla. Coloca el tonkatsu con la corteza arriba y cocina solo 30–60 segundos antes del huevo para no ablandar toda la panura.",
         "add_eggs": "Bate los huevos apenas y viértelos sobre el cerdo sin homogeneizarlos por completo. Vierte el huevo en espiral para que una parte toque el caldo y otra quede sobre la chuleta.",
-        "steam_finish": "Tapa y cocina brevemente, dejando el huevo suave y cremoso. Normalmente bastan 60–90 segundos tapado; detente con la superficie aún brillante porque el calor residual sigue cuajando.",
+        "steam_finish": "Tapa y cocina a fuego suave; los 60–90 segundos son orientativos. El brillo de la superficie o el calor residual no demuestran la cocción. Antes de servir, comprueba con un termómetro de cocina que el centro de la preparación con huevo alcance al menos 71,1 °C; sigue cocinando si hace falta.",
         "assemble_bowl": "Reparte el arroz caliente en dos cuencos, coloca encima la mezcla de cerdo y huevo y termina con guisantes o cebollino. Usa arroz recién hecho y desliza el contenido de la sartén de una vez para mantener las capas."
       }
     },
@@ -172,7 +172,7 @@
       },
       "stepTexts": {
         "whisk_base": "Bate los huevos con el azúcar y la miel hasta obtener una mezcla más clara y ligeramente espumosa. Bate unos 2 minutos hasta que el azúcar casi se disuelva y la mezcla caiga en cinta, sin montarla en exceso.",
-        "finish_batter": "Disuelve la levadura en el agua, añádela al bol e incorpora la harina tamizada hasta conseguir una masa lisa. Deja de mezclar en cuanto desaparezca la harina; batir de más desarrolla gluten.",
+        "finish_batter": "Disuelve la levadura química en el agua, añádela al bol e incorpora la harina tamizada hasta conseguir una masa lisa. Deja de mezclar en cuanto desaparezca la harina; batir de más desarrolla gluten.",
         "rest_batter": "Deja reposar la masa 15 minutos en el frigorífico. Tras el reposo debe caer en cinta espesa y extenderse lentamente; añade solo una cucharadita de agua si está demasiado densa.",
         "cook_first_side": "Calienta una sartén antiadherente a fuego bajo, engrásala ligeramente y vierte porciones pequeñas y uniformes de masa. Usa siempre la misma medida; cuando aparezcan muchas burbujas y los 5 mm exteriores se vean mates, gira los discos.",
         "cook_second_side": "Da la vuelta a los discos y cocina brevemente la segunda cara hasta que se dore. El segundo lado suele necesitar solo 30–60 segundos; demasiado tiempo seca los discos.",
@@ -260,7 +260,7 @@
         },
         "aoki_seaweed": {
           "name": "Aonori (alga verde seca)",
-          "note": "término culinario corregido; ID interno estable conservado"
+          "note": "para terminar"
         }
       },
       "stepTexts": {
@@ -273,7 +273,7 @@
     },
     "recipe_000007": {
       "title": "Takoyaki de pulpo",
-      "description": "Takoyaki estilo Osaka, dorado por fuera y muy suave dentro, con pulpo, jengibre encurtido y tenkasu. La piastra caliente y los giros progresivos crean la forma.",
+      "description": "Takoyaki estilo Osaka, dorado por fuera y muy suave dentro, con pulpo, jengibre encurtido y tenkasu. La plancha caliente y los giros progresivos crean la forma.",
       "animeContext": "El takoyaki es una asociación recurrente en One Piece a través de Hatchan (Hachi), ligado a un negocio de takoyaki. La receta sigue el snack real de Osaka.",
       "ingredientTexts": {
         "octopus": {
@@ -365,10 +365,10 @@
         }
       },
       "stepTexts": {
-        "cook_rice_filling": "Saltea el pollo y la cebolla con un poco de aceite. Añade el arroz y el ketchup y mezcla hasta que el arroz quede caliente y bien condimentado. Cocina el pollo por completo y sofríe brevemente el kétchup en la sartén antes de mezclarlo con el arroz.",
+        "cook_rice_filling": "Saltea el pollo y la cebolla con un poco de aceite. Comprueba con un termómetro de cocina que el centro del trozo de pollo más grueso alcance al menos 74 °C; sigue cocinando si hace falta. Solo entonces sofríe brevemente el kétchup en la sartén; añade el arroz al vapor y saltéalo hasta que esté caliente y bien condimentado.",
         "shape_rice": "Forma con el arroz un montículo ovalado y compacto sobre el plato. Da forma con una cuchara sin comprimir demasiado para mantener el arroz tierno.",
         "beat_eggs": "Bate los huevos con la leche y un poco de sal y pimienta. Para una tortilla más lisa, cuela el huevo batido y deja reposar un minuto para eliminar burbujas.",
-        "cook_omelette": "Derrite la mantequilla en una sartén limpia a fuego medio-bajo y prepara una tortilla blanda y flexible. Cocina a fuego medio-bajo y retira con la superficie aún ligeramente brillante; el calor residual termina la cocción.",
+        "cook_omelette": "Derrite la mantequilla en una sartén limpia a fuego medio-bajo y prepara una tortilla suave y flexible. No des por terminada la cocción por el brillo superficial. Antes de servir, comprueba con un termómetro de cocina que el centro de la preparación con huevo alcance al menos 71,1 °C; sigue cocinando si hace falta.",
         "wrap_and_decorate": "Coloca la tortilla sobre el arroz cubriéndolo y dibuja encima un corazón o un mensaje corto con ketchup. Coloca la tortilla mientras aún está flexible y decora con kétchup solo después de emplatar."
       }
     },
@@ -558,7 +558,7 @@
     },
     "recipe_000013": {
       "title": "Arroz con curry japonés",
-      "description": "Curry japonés espeso con pollo, cebolla, zanahoria y patata, terminado con roux y un poco de manzana para redondear el dulzor. La salsa debe quedar brillante y densa.",
+      "description": "Curry japonés espeso con carne de vacuno o cerdo, cebolla, zanahoria y patata, terminado con roux y un poco de manzana para redondear el dulzor. La salsa debe quedar brillante y densa.",
       "animeContext": "El curry es una comida recurrente en Persona 5 a través de Café Leblanc y el curry de Sojiro. La app sigue la técnica real del curry japonés.",
       "ingredientTexts": {
         "beef_or_pork": {
@@ -752,7 +752,7 @@
       "stepTexts": {
         "step_1": "Corta el pollo en trozos de 3–4 cm y marina 20 minutos con soja, sake, jengibre y ajo. Corta piezas de 3–4 cm para cocción uniforme y deja algo de piel para proteger la carne. Marina en refrigeración y no demasiado tiempo; escurre el exceso antes de cubrir.",
         "step_2": "Reboza cada trozo abundantemente con fécula de patata. Cubre justo antes de freír y presiona algo de fécula en los pliegues para crear la corteza irregular típica.",
-        "step_3": "Fríe en tandas pequeñas para mantener temperatura; la primera fritura cocina sin dorar demasiado. Fríe a 160°C unos 4 minutos, escurre y deja reposar 2 minutos. Reposa en rejilla, no sobre papel, para evitar vapor y permitir que el calor llegue al centro. Sube la temperatura y fríe solo 1–2 minutos hasta dorado intenso; el pollo ya debe estar cocido de forma segura.",
+        "step_3": "Para la primera fritura, fríe en tandas pequeñas a unos 160 °C durante unos 4 minutos, hasta que el rebozado quede ligeramente dorado. Escurre y deja reposar 2 minutos sobre una rejilla, no sobre papel. Comprueba con un termómetro de cocina que el centro del trozo de pollo más grueso alcance al menos 74 °C; sigue cocinando si hace falta.",
         "step_4": "Fríe de nuevo a 180°C durante 1 minuto y sirve con limón. Prueba antes de añadir sal y sirve enseguida con limón mientras la corteza está seca y crujiente."
       }
     },
@@ -845,10 +845,10 @@
       },
       "stepTexts": {
         "step_1": "Amasa harina, levadura, agua templada y azúcar y deja levar 1 hora. Usa agua tibia, no caliente, para proteger la levadura; mezcla hasta que no quede harina seca. Amasa hasta que quede liso y elástico; si se rompe al estirar, reposa unos minutos y amasa de nuevo. Juzga la fermentación por volumen: debe casi duplicar y sentirse aireada; en frío puede necesitar más tiempo.",
-        "step_2": "Mezcla el cerdo con col escurrida, cebolleta, jengibre, soja y aceite de sésamo. Mezcla hasta que el cerdo quede ligeramente pegajoso y mantén frío; elimina exceso de agua de col y setas.",
+        "step_2": "Mezcla el cerdo con la col picada y escurrida, las setas shiitake picadas, la cebolleta, el jengibre, la salsa de soja y el aceite de sésamo. Retira antes el exceso de agua de la col y las setas si están muy húmedas. Mezcla hasta que el relleno se compacte y quede algo pegajoso, y guárdalo en el frigorífico hasta formar los bollos.",
         "step_3": "Divide la masa, forma discos con bordes finos y pon relleno en el centro. Mantén cubiertas las porciones sin usar para que no se seque el borde. Deja el centro más grueso que el borde, rellena y pliega el borde fino hacia arriba, cerrando con firmeza.",
         "step_4": "Pliega y pellizca los bordes para cerrar cada bollo. Deja que se hinchen visiblemente sin duplicar por completo; sobrefermentar puede hacerlos colapsar.",
-        "step_5": "Cuece al vapor sobre papel 15–18 minutos y espera un momento antes de abrir. Empieza con vapor activo, no abras durante la cocción y verifica el cerdo. Al terminar, apaga y espera 3–5 minutos antes de abrir gradualmente."
+        "step_5": "Coloca los bollos sobre cuadrados de papel de horno y cuécelos con el vapor ya activo y la tapa puesta unos 15–18 minutos. Antes de servir, comprueba con un termómetro de cocina que el centro del relleno de cerdo picado alcance al menos 71,1 °C; sigue cociendo si hace falta. Cuando estén cocidos, apaga el fuego, espera 3–5 minutos y abre la tapa poco a poco para que no se desinflen."
       }
     },
     "recipe_000019": {
@@ -931,7 +931,7 @@
         }
       },
       "stepTexts": {
-        "make_batter": "Bate huevo, azúcar y leche. Incorpora harina y levadura tamizadas solo hasta eliminar harina seca.",
+        "make_batter": "Bate huevo, azúcar y leche. Incorpora harina y levadura química tamizadas solo hasta eliminar harina seca.",
         "rest_batter": "Cubre y refrigera aproximadamente 1 hora. Remueve suavemente antes de cocinar y ajusta con muy poca leche solo si espesó demasiado.",
         "heat_mould": "Precalienta el molde a fuego medio-bajo y engrasa apenas. Una gota debe chisporrotear sin quemarse.",
         "fill_mould": "Llena alrededor del 60%, coloca anko en el centro sin tocar bordes y cubre con poca masa.",
@@ -1234,7 +1234,7 @@
       "stepTexts": {
         "make_dressing": "Disuelve el azúcar en el vinagre, añade soja, agua y aceite de sésamo y enfría al menos 5 minutos.",
         "make_kinshi": "Bate el huevo con sal, cocina una lámina muy fina a fuego medio-bajo, enfría, enrolla y corta en tiras finas.",
-        "prep_toppings": "Corta pepino y jamón en juliana, divide tomates, desmenuza surimi y blanquea brevemente los brotes. Mantén todo frío y bien escurrido.",
+        "prep_toppings": "Corta pepino y jamón cocido o chashu ya preparado en juliana, divide tomates, desmenuza surimi y blanquea brevemente los brotes. Mantén todo frío y bien escurrido.",
         "cook_chill_noodles": "Cuece el ramen 2–3 minutos o según el paquete. Escurre, enjuaga con agua fría para retirar almidón, enfría en hielo y vuelve a escurrir muy bien.",
         "plate": "Coloca los fideos fríos y distribuye las coberturas en secciones de colores separadas.",
         "dress_serve": "Añade la salsa fría justo antes de comer y una pequeña cantidad de karashi. Mezcla en la mesa y sirve de inmediato."
@@ -1364,7 +1364,7 @@
           "note": null
         },
         "ground_meat": {
-          "name": "Carne picada mixta",
+          "name": "Mezcla de carne picada de vacuno y cerdo",
           "note": null
         },
         "onion": {
@@ -1410,7 +1410,7 @@
       },
       "stepTexts": {
         "cook_potatoes": "Cuece las patatas en trozos hasta muy tiernas, escurre a fondo y aplasta en caliente; evapora humedad extra en la olla si es necesario.",
-        "cook_filling": "Sofríe cebolla en mantequilla, añade carne y dórala desmenuzando; sazona con soja, pimienta y nuez moscada.",
+        "cook_filling": "Sofríe cebolla en mantequilla, añade carne y dórala desmenuzando; sazona con soja, pimienta y nuez moscada. Antes de servir, comprueba con un termómetro de cocina que el centro de la carne picada alcance al menos 71,1 °C; sigue cocinando si hace falta.",
         "mix_cool": "Mezcla con la patata, extiende en una bandeja para enfriar rápido y refrigera cuando deje de humear hasta que esté firme.",
         "shape": "Forma ocho óvalos compactos de unos 2 cm y alisa grietas.",
         "bread": "Pasa por harina, huevo y panko; enfría brevemente mientras calienta el aceite.",
@@ -1640,7 +1640,7 @@
         "prep_cabbage_filling": "Sala la col 10 minutos y exprímela muy bien. Mezcla con cerdo, cebolleta, ajo, jengibre, soja y sésamo hasta que el relleno quede pegajoso; mantén frío.",
         "fold": "Pon una cucharadita de relleno, humedece el borde, pliega y sella expulsando aire. Mantén cubiertos los gyoza.",
         "brown_bases": "Dora las bases 2–3 minutos en sartén antiadherente con aceite.",
-        "steam": "Mezcla agua y maicena, vierte alrededor, tapa y cuece 5–6 minutos hasta que el cerdo esté cocido y casi no quede líquido.",
+        "steam": "Mezcla agua y maicena, vierte alrededor, tapa y cuece 5–6 minutos hasta que el cerdo esté cocido y casi no quede líquido. Antes de servir, comprueba con un termómetro de cocina que el centro de la carne picada alcance al menos 71,1 °C; sigue cocinando si hace falta.",
         "crisp_wings": "Destapa y cocina hasta formar una fina red dorada; añade unas gotas de aceite de sésamo y deja crujir 1–2 minutos.",
         "invert_serve": "Despega el borde e invierte sobre un plato grande. Sirve inmediatamente."
       }
@@ -1924,7 +1924,7 @@
         "shave": "Raspa directamente en cuencos fríos con poca presión, girando el recipiente para repartir la nieve.",
         "shape": "Forma una montaña alta sin compactar; el aire aporta ligereza.",
         "syrup": "Añade el sirope en varias pasadas para que penetre sin derrumbar el hielo.",
-        "finish": "Termina con leche condensada y, si deseas, anko y shiratama. Sirve inmediatamente."
+        "finish": "Termina con leche condensada y, si deseas, anko y shiratama ya cocidos. Sirve inmediatamente."
       }
     },
     "recipe_000039": {
@@ -1960,7 +1960,7 @@
       "stepTexts": {
         "prep_berries": "Lava las fresas rápidamente, quítales el pedúnculo y sécalas muy bien: la humedad hace que el anko resbale. Divide el anko en seis porciones de 25 g y envuelve cada fresa dejando la punta visible.",
         "mix_mochi": "Mezcla shiratamako, azúcar y agua sin grumos en un bol apto para microondas.",
-        "microwave": "Cocina tapado sin sellar 90 segundos a 600 W, remueve y cocina 60–90 segundos más hasta que quede brillante, translúcido y elástico.",
+        "microwave": "Cocina tapado sin sellar 90 segundos a 600 W, remueve y cocina 60–90 segundos más hasta que quede brillante, translúcido y elástico. La masa estará extremadamente caliente.",
         "dust_divide": "Vuelca sobre abundante almidón, enfría solo hasta poder tocar y divide en seis mientras sigue tibio.",
         "wrap": "Aplana en discos, coloca la fresa con la punta hacia abajo, estira el mochi y cierra sin rasgar.",
         "finish_store": "Retira almidón extra y sirve preferentemente el mismo día; la refrigeración prolongada endurece el mochi."
@@ -2068,7 +2068,7 @@
         "separate_eggs": "Separa claras y yemas en cuencos limpios. Bate yemas con nata, sal y pimienta.",
         "whip_whites": "Monta claras a picos firmes y brillantes sin llegar a secarlas.",
         "fold": "Incorpora un tercio a las yemas y luego el resto con movimientos envolventes.",
-        "cook_covered": "Derrite la mantequilla en una sartén antiadherente de 20–22 cm a fuego bajo. Vierte la mezcla, nivela suavemente, tapa y cocina 5–6 minutos hasta que la base esté dorada y la superficie apenas cuajada y elástica. Mantén el fuego suave.",
+        "cook_covered": "Derrite la mantequilla en una sartén antiadherente de 20–22 cm a fuego bajo. Vierte la mezcla, nivela suavemente, tapa y cocina 5–6 minutos hasta que la base esté dorada y la superficie apenas cuajada y elástica. Mantén el fuego suave. Antes de servir, comprueba con un termómetro de cocina que el centro de la preparación con huevo alcance al menos 71,1 °C; sigue cocinando si hace falta.",
         "fold_serve": "Dobla sin aplastar, sirve en plato caliente y coloca la salsa de tomate alrededor. Termina con cebollino."
       }
     },
@@ -2148,7 +2148,7 @@
         "stir_fry_proteins": "Saltea cerdo, gambas y calamar a fuego fuerte 2–3 minutos sin terminar de cocinarlos.",
         "stir_fry_veg": "Añade zanahoria, col, shiitake y kamaboko y saltea 2–3 minutos manteniendo textura.",
         "simmer_soup": "Vierte el caldo, lleva a hervor vivo, añade brotes y cocina unos 2 minutos.",
-        "add_noodles": "Añade los noodles directamente y cuece 3–4 minutos o según el paquete. Sirve inmediatamente."
+        "add_noodles": "Añade los noodles directamente y cuece 3–4 minutos o según el paquete. Termina de cocinar el marisco antes de repartir en los cuencos y servir inmediatamente."
       }
     },
     "recipe_000043": {
@@ -2224,7 +2224,7 @@
         }
       },
       "stepTexts": {
-        "make_caramel": "Cuece azúcar y agua sin remover hasta ámbar. Retira y añade con cuidado el agua caliente; reparte en moldes.",
+        "make_caramel": "Cuece azúcar y agua sin remover hasta ámbar. Retira y añade con cuidado el agua caliente. Mantén el rostro apartado: el caramelo salpica al añadir el agua caliente. Reparte en los moldes.",
         "warm_milk": "Calienta leche, azúcar y vainilla hasta humear sin hervir.",
         "mix_eggs": "Mezcla huevos y yema suavemente sin crear espuma.",
         "temper_filter": "Vierte leche caliente poco a poco, filtra dos veces y reparte sobre el caramelo. Cubre los moldes.",
@@ -2427,7 +2427,7 @@
         "prep_fillings": "Corta pollo y shiitake pequeños. Marca o blanquea el pollo y, si son grandes, las gambas; el vapor suave debe terminar la cocción.",
         "mix_seasoned_dashi": "Sazona dashi tibio con usukuchi, mirin y sal; no debe estar caliente.",
         "mix_eggs": "Mezcla huevos suavemente sin aire. Para unos 100 ml de huevo usa aproximadamente 250 ml de dashi.",
-        "strain_fill": "Combina y cuela. Reparte rellenos, vierte la crema y elimina burbujas.",
+        "strain_fill": "Combina y cuela con un colador fino. Reparte el relleno en dos tazas resistentes al calor, vierte la mezcla hasta unos tres cuartos de su capacidad y elimina las burbujas.",
         "steam": "Tapa, cocina 2 minutos con vapor fuerte y luego 10–12 minutos con vapor muy suave.",
         "check_finish": "La crema debe quedar lisa, cuajada y ligeramente temblorosa en el centro. Si introduces un palillo fino, debe salir caldo claro, no huevo líquido: esto solo indica la textura. Antes de servir, comprueba con un termómetro que el trozo de pollo más grueso y el centro de la crema alcancen al menos 74 °C. Si alguno no llega, sigue cocinando al vapor suave y vuelve a medir."
       }
@@ -2461,8 +2461,8 @@
       "stepTexts": {
         "prep_leaves_filling": "Usa solo hojas de kashiwa vendidas para uso culinario, nunca recogidas al aire libre. Enjuaga según el envase y forma ocho bolas de anko de 25 g.",
         "mix_dough": "Mezcla joshinko y azúcar y añade casi toda el agua poco a poco hasta una masa espesa y lisa; reserva algo de agua.",
-        "cook_mochi": "Cocina al microondas en intervalos, removiendo, hasta que la masa esté completamente cocida, muy caliente y algo translúcida, unos 3–4 minutos según potencia.",
-        "knead": "Amasa primero con espátula húmeda y luego con manos mojadas hasta quedar lisa y flexible, sin excederte.",
+        "cook_mochi": "Tapa sin cerrar herméticamente. Cocina al microondas en intervalos, removiendo, hasta que la masa esté completamente cocida, muy caliente y algo translúcida, unos 3–4 minutos según potencia.",
+        "knead": "Amasa primero con espátula húmeda y luego con las manos húmedas solo cuando se pueda tocar sin quemarse hasta quedar lisa y flexible, sin excederte.",
         "shape_fill": "Divide en ocho, forma óvalos, aplana, coloca anko y dobla en media luna sellando suavemente.",
         "wrap_serve": "Envuelve en hoja de kashiwa alimentaria; la hoja aromatiza pero no se come. Sirve el mismo día."
       }
@@ -2590,7 +2590,7 @@
     },
     "recipe_000052": {
       "title": "Kare pan — bollitos fritos crujientes rellenos de curry",
-      "description": "El Kare Pan encierra un relleno de curry denso en una envoltura leudada y empanada en el panko. Después de una primera levadura la masa se divide, rellena y sella, luego los sándwiches se fríen hasta obtener una corteza dorada y crujiente. El curry debe ser muy frío antes del relleno: así el cierre permanece compacto y el panko se adhiere durante la fritura.",
+      "description": "El Kare Pan encierra un relleno de curry denso en una envoltura leudada y empanada en el panko. Después de una primera levadura la masa se divide, rellena y sella, luego los sándwiches se fríen hasta obtener una corteza dorada y crujiente. El curry debe ser muy frío antes del relleno: así el cierre permanece compacto y el panko se adhiere durante la fritura. Calcula 1 hora de levado y 15 minutos de reposo tras el empanado. Ten listo y bien frío el curry cocinado; la fritura tarda unos 2–3 minutos por lado.",
       "animeContext": "Esta receta está inspirada temáticamente en Black Butler (Kuroshitsuji), My Hero Academia. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "farina_00": {
@@ -2712,7 +2712,7 @@
         "step_5": "Trabaja un poco la yema con agua helada.",
         "step_6": "Mezclar la harina a la vez y mezclar muy poco con los palillos (la masa debe permanecer grumosa y fría).",
         "step_7": "Caliente abundante aceite a 180 °C.",
-        "step_8": "Infarina ligeramente las gambas y las verduras, sumérgelas en la masa fría y fríelas durante unos 2-3 minutos hasta que la tempura sea dorada y crujiente.",
+        "step_8": "Enharina ligeramente las gambas y las verduras y sumérgelas en la masa fría. Fríe unos 2–3 minutos hasta que el rebozado esté dorado, crujiente y bien cocido. Antes de servir, comprueba que la carne de las gambas esté firme y opaca; el dorado del rebozado no basta.",
         "step_9": "Reparte el arroz caliente en cuencos donburi y riega con una cucharada de tentsuyu. Coloca encima las gambas y verduras en tempura, añade un poco más de salsa caliente y sirve enseguida."
       }
     },
@@ -2779,10 +2779,10 @@
         "step_6": "Practica una ligera presión en el centro de cada hamburguesa con el pulgar (evitará que se hincha excesivamente durante la cocción).",
         "step_7": "Calienta un hilo de aceite en una sartén a fuego medio.",
         "step_8": "Cocine las hamburguesas durante 3 minutos por cada lado hasta que dore.",
-        "step_9": "Añade 2 cucharadas de agua en la sartén, cubre inmediatamente con la tapa y deja que el vapor se cocine a fuego lento durante 6-8 minutos.",
+        "step_9": "Añade 2 cucharadas de agua a la sartén, tapa enseguida y cocina a fuego bajo durante unos 6–8 minutos. Antes de retirar las hamburguesas, comprueba con un termómetro de cocina que el centro de la más gruesa alcance al menos 71,1 °C. Sigue cocinando si hace falta; el tiempo es orientativo.",
         "step_10": "Transfiere las hamburguesas a los platos.",
         "step_11": "En la misma sartén con zumos de carne, une la mantequilla, el ketchup, la salsa tonkatsu, el agua y el azúcar.",
-        "step_12": "Haz que se emborrache durante 2 minutos mediante la mezcla hasta obtener una salsa brillante y densa.",
+        "step_12": "Deja que la salsa hierva suavemente durante 2 minutos, removiendo hasta que quede brillante y espesa.",
         "step_13": "Añadir la salsa caliente sobre los Hambagu y llevar a la mesa con arroz o verduras."
       }
     },
@@ -2816,7 +2816,7 @@
           "note": null
         },
         "tofu_rigido_a_cubetti": {
-          "name": "tofu rígido de cubos",
+          "name": "tofu firme en dados",
           "note": null
         },
         "cipollotto_fresco_affettato": {
@@ -2845,7 +2845,7 @@
     },
     "recipe_000056": {
       "title": "Chirashizushi — arroz de sushi festivo con pescado y verduras",
-      "description": "El Chirashizushi dispone sobre el arroz sushi sazonado y tipido de un mosaico de strippers de frittata, pescado, gambas, pepino y huevos de salmón. La preparación es sobre todo un ensamblaje delicado; los ingredientes de mar destinados a ser servidos crudos requieren una verificación específica de aptitud y conservación.",
+      "description": "El chirashizushi se prepara con arroz para sushi sazonado y templado, cubierto con tiras finas de tortilla, pescado, gambas cocidas, pepino y huevas de salmón. Coloca los ingredientes con cuidado justo antes de servir. Si se van a comer crudos, deben ser expresamente aptos para ello y conservarse según las indicaciones del proveedor.",
       "animeContext": "Esta receta está inspirada temáticamente en Fruits Basket, Kimi ni Todoke. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "riso_per_sushi_cotto_e_condito_con_aceto_di_riso": {
@@ -2861,19 +2861,19 @@
           "note": null
         },
         "salmone_fresco_per_sashimi_a_cubetti": {
-          "name": "salmón fresco para sashimi de cubitos",
+          "name": "Salmón en dados, expresamente apto para consumo crudo",
           "note": null
         },
         "tonno_fresco_a_cubetti": {
-          "name": "atún fresco de cubitos",
+          "name": "Atún en dados, expresamente apto para consumo crudo",
           "note": null
         },
         "gamberi_cotti_sgusciati": {
-          "name": "Camarones cocidos desvainados",
+          "name": "gambas cocidas y peladas",
           "note": null
         },
         "uovo": {
-          "name": "huevo (para hacer la tortilla fina kinghi tamago)",
+          "name": "huevos, para la tortilla fina kinshi tamago",
           "note": null
         },
         "cetriolo_giapponese_a_fettine_sottili": {
@@ -2899,7 +2899,7 @@
         "step_3": "Prepara una tortilla muy fina en una sartén ligeramente engrasada, deja enfriar y córtala en tiras finas (kinshi tamago).",
         "step_4": "Cubre la superficie del arroz con las tiras de tortilla.",
         "step_5": "Distribuye los dados de salmón y atún, las gambas cocidas y peladas y las rodajas finas de pepino. Utiliza salmón y atún expresamente aptos para consumo crudo y sigue las indicaciones del proveedor sobre congelación y refrigeración. Consérvalos fríos hasta servir: el aspecto fresco no garantiza su seguridad.",
-        "step_6": "Añade unas cucharadas de huevas de salmón (ikura) en el centro; termina con sésamo tostado y tiras de nori.",
+        "step_6": "Añade unas cucharadas de huevas de salmón (ikura) en el centro; termina con sésamo tostado y tiras de nori. Usa solo ikura expresamente aptas para servir sin cocción y respeta la etiqueta y la refrigeración; si no puedes comprobarlo, omítelas.",
         "step_7": "Sirve fresco, con salsa de soja y wasabi aparte."
       }
     },
@@ -2941,7 +2941,7 @@
           "note": null
         },
         "spiedini_di_bambu": {
-          "name": "Pinceles de bambú",
+          "name": "brochetas de bambú",
           "note": null
         }
       },
@@ -2984,7 +2984,7 @@
           "note": null
         },
         "spiedini_di_bambu": {
-          "name": "Pinceles de bambú",
+          "name": "brochetas de bambú",
           "note": null
         }
       },
@@ -3058,7 +3058,7 @@
           "note": null
         },
         "zucchero_semolato": {
-          "name": "azúcar semilado",
+          "name": "azúcar granulado",
           "note": null
         },
         "farina_per_pane_o_farina_00_setacciata": {
@@ -3164,8 +3164,8 @@
         "step_2": "Une el sake y el azúcar.",
         "step_3": "Luego incorpora el miso rojo y el miso blanco mezclando vigorosamente con una cuchara de madera para tostar ligeramente el miso sin quemarlo.",
         "step_4": "Añade lentamente el caldo de pollo caliente, mezclando bien para disolver completamente el miso.",
-        "step_5": "Haz que el fuego sea dulce durante 10-15 minutos para mezclar todos los sabores.",
-        "step_6": "En una sartén separada, salta los brotes de soja con una gota de aceite de sésamo durante 2 minutos manteniendo crujientes.",
+        "step_5": "Deja que hierva a fuego suave durante 10-15 minutos para mezclar todos los sabores. Antes de servir, comprueba con un termómetro de cocina que el centro de la carne picada alcance al menos 71,1 °C; sigue cocinando si hace falta.",
+        "step_6": "En otra sartén, saltea los brotes de soja con un poco de aceite de sésamo. Los 2 minutos son orientativos: cocina bien los brotes antes de añadirlos al ramen.",
         "step_7": "Cocine en agua hirviendo los fideos frescos en abundante agua hirviendo no salada siguiendo las instrucciones del envase (unos 2-3 minutos), luego escúrrelos cuidadosamente.",
         "step_8": "Sobre la base de cada tazón, añade el caldo caliente con el miso y la carne.",
         "step_9": "Añade los fideos escurridos y colócalos en el centro.",
@@ -3179,7 +3179,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Yuru Camp△, Emiya-san Chi no Kyou no Gohan. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "fette_sottili_di_pancia_di_maiale": {
-          "name": "Rebanadas delgadas de vientre de cerdo (o lonza)",
+          "name": "Rebanadas delgadas de vientre de cerdo (o lomo de cerdo)",
           "note": null
         },
         "cavolo_cinese": {
@@ -3230,7 +3230,7 @@
         "step_4": "En una olla, de terracota (o cacerola grande), sistema radiante las hojas de col china, el tofu, los hongos Enoki y los Shiitake.",
         "step_5": "En el centro coloca las rodajas de vientre de cerdo enrolladas ligeramente.",
         "step_6": "Añadir el restante caldo Dashi y la mezcla al sésamo negro sobre los ingredientes.",
-        "step_7": "Cubre con la tapa y lleva a marcar a fuego medio.",
+        "step_7": "Tapa y lleva a ebullición a fuego medio.",
         "step_8": "Continúe cocinando durante unos 10-12 minutos hasta que la carne esté completamente cocinada y las verduras no sean tiernas, sino fragantes.",
         "step_9": "¡Lleva a la mesa directamente a la mesa manteniendo la olla caliente!"
       }
@@ -3249,7 +3249,7 @@
           "note": null
         },
         "polpa_di_granchio_o_surimi_sfilacciato": {
-          "name": "Carne de cangrejo o de surimi desfilada",
+          "name": "carne de cangrejo ya cocida o surimi desmenuzado",
           "note": null
         },
         "cipollotto_freschi_affettati_finemente": {
@@ -3299,7 +3299,7 @@
         "step_3": "En un cuenco, bate ligeramente los cuatro huevos con una pizca de sal y pimienta, el aceite de sésamo, la carne de cangrejo desmenuzada y la mitad de las cebolletas cortadas finas.",
         "step_4": "Calienta un hilo de aceite abundante en una sartén antiadherente a fuego vivo.",
         "step_5": "Añadir la mitad de la mezcla de huevos por cada porción.",
-        "step_6": "Sigue cocinando durante 1 minuto moviendo la sartén para que la base cuaje pero la parte superior se mantenga increíblemente cremosa y suave.",
+        "step_6": "Mueve la sartén suavemente mientras la tortilla se cuece y cuaja la base. El minuto del temporizador es orientativo: la tortilla debe quedar tierna, no cruda. Antes de servir, comprueba con un termómetro de cocina que el centro de la preparación con huevo alcance al menos 71,1 °C; sigue cocinando si hace falta.",
         "step_7": "Pone la tortilla dorada sobre una montaña de arroz caliente colocada en el centro de un plato de fondo.",
         "step_8": "Cubre generosamente la tortilla con la salsa ankake agridulce bien caliente y termina con las cebolletas restantes."
       }
@@ -3358,7 +3358,7 @@
           "note": null
         },
         "cavolo_cappuccio_affettato_sottilissimo_e_salsa_to_1_cavolo_cappuccio_affettato": {
-          "name": "col capucha cortada delgada",
+          "name": "repollo blanco cortado muy fino",
           "note": null
         },
         "cavolo_cappuccio_affettato_sottilissimo_e_salsa_to_2_salsa_tonkatsu_per_servire": {
@@ -3374,18 +3374,18 @@
         "step_5": "Pasa la carne de una mano a la otra golpeándola suavemente para eliminar cualquier burbuja de aire interior que haría que la chuleta se rompiera durante la cocción.",
         "step_6": "Pasa cada chuleta primero en la harina, luego en el huevo batido y finalmente cubre generosamente de Panko presionando ligeramente con los dedos para que las migajas se adhieran bien.",
         "step_7": "Caliente abundante aceite para freír a 170°C.",
-        "step_8": "Fríe los Menchi Katsu durante 5-6 minutos por lado a fuego medio-bajo hasta que la corteza sea oscura y dorada y el interior esté bien cocido y jugoso.",
+        "step_8": "Fríe los menchi katsu a fuego medio-bajo unos 5–6 minutos por lado, hasta que el rebozado quede dorado. Antes de servir, comprueba con un termómetro de cocina que el centro de la pieza más gruesa alcance al menos 71,1 °C. Sigue cocinando si hace falta: el color y el tiempo no bastan.",
         "step_9": "Escurre los menchi katsu sobre papel absorbente y sírvelos calientes con col fresca y salsa tonkatsu."
       }
     },
     "recipe_000065": {
       "title": "Shogayaki — lomo de cerdo al jengibre",
-      "description": "En Shogayaki, las rodajas delgadas de cerdo se ensalzan ligeramente, rosaladas en sartén y cubiertas con una salsa de jengibre, soja, mirin y sake. El condimento se reduce en pocos momentos hasta glasear la carne, a servir con col cortada fina. El jengibre entra en la salsa antes de la reducción en la sartén; col fresca y arroz caliente acompañan a las rodajas glaseadas.",
+      "description": "Enharina ligeramente las lonchas finas de cerdo, dóralas en una sartén y glasea con una salsa de jengibre, soja, mirin y sake. Reduce la salsa unos instantes y sirve el cerdo con repollo fresco cortado fino y arroz caliente.",
       "animeContext": "Esta receta está inspirada temáticamente en Cooking Papa, Food Wars! - Shokugeki no Soma. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "fettine_sottili_di_lombata_o_pancia_di_maiale": {
           "name": "rodajas finas de chuleta o vientre de cerdo",
-          "note": null
+          "note": "Para estos filetes finos de cerdo de pieza entera, comprueba con un termómetro al menos 63 °C en el centro y déjalos reposar al menos 3 minutos tras la cocción y antes de servir."
         },
         "farina": {
           "name": "harina (para espolvorear ligeramente)",
@@ -3416,7 +3416,7 @@
           "note": null
         },
         "cavolo_cappuccio_grattugiato_e_maionese_giapponese_1_cavolo_cappuccio_grattugiat": {
-          "name": "col capucha rallado",
+          "name": "repollo finamente rallado",
           "note": null
         },
         "cavolo_cappuccio_grattugiato_e_maionese_giapponese_2_maionese_giapponese_kewpie": {
@@ -3440,7 +3440,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars! - Shokugeki no Soma, Cooking Master Boy. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "melanzana_perline_o_giapponesi": {
-          "name": "Berenjena perlas o japonesas (cortadas en palillos de 5 cm)",
+          "name": "berenjenas finas Perline o japonesas (en bastones de 5 cm)",
           "note": null
         },
         "carne_macinata_di_maiale": {
@@ -3448,7 +3448,7 @@
           "note": null
         },
         "d_aglio_e_1_cm_di_zenzero_tritati_1_spicchio_spicchio_d_aglio": {
-          "name": "Racimos de ajo",
+          "name": "diente de ajo",
           "note": null
         },
         "d_aglio_e_1_cm_di_zenzero_tritati_2_cm_di_zenzero_tritati": {
@@ -3490,8 +3490,8 @@
         "step_3": "En la misma sartén, une el ajo, el jengibre y la carne picada.",
         "step_4": "Rosola desgranando la carne hasta que cambia de color y libera sus jugos.",
         "step_5": "Combina el miso, la salsa de soja, el sake y el azúcar mediante la mezcla durante 1 minuto.",
-        "step_6": "Añade el caldo de pollo y vuelve a marcar.",
-        "step_7": "Combina las berenjenas doradas en la sartén, amalgama suavemente para absorber los sabores durante 2 minutos.",
+        "step_6": "Añade el caldo de pollo y deja que vuelva a hervir.",
+        "step_7": "Combina las berenjenas doradas en la sartén, amalgama suavemente para absorber los sabores durante 2 minutos. Antes de espesar la salsa, comprueba con un termómetro que la carne picada de cerdo ha alcanzado al menos 71,1 °C.",
         "step_8": "Luego añade el almidón de maíz disuelto al hilo hasta obtener una salsa densa y envolvente.",
         "step_9": "Espolvorea con cebolleta fresca y lleva a la mesa sobre un tazón de arroz caliente."
       }
@@ -3502,11 +3502,11 @@
       "animeContext": "Esta receta está inspirada temáticamente en K-On!, March Comes in Like a Lion. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "cavolo_cappuccio_tagliato_finissimo": {
-          "name": "col de capucha cortada muy fina",
+          "name": "repollo cortado muy fino",
           "note": null
         },
         "frutti_di_mare": {
-          "name": "Mariscos (gamberitos/calamares) o carne de cerdo cortada",
+          "name": "gambas o calamares, o cerdo cortado en trozos",
           "note": null
         },
         "tenkasu_1_tenkasu_palline_di_pastella_fritta": {
@@ -3537,8 +3537,8 @@
         "step_4": "Saltea los ingredientes durante 3 minutos.",
         "step_5": "Con dos espátulas pequeñas forma un anillo amplio con la mezcla de col, dejando un hueco en el centro de la plancha.",
         "step_6": "Añade suavemente la masa líquida al centro del volcán en dos tomas, dejándola espesar ligeramente antes de mezclarlo todo juntos.",
-        "step_7": "Extiende el compuesto aplanado sobre la placa.",
-        "step_8": "Sigue cocinando hasta que la parte inferior cree una corteza oscura y crujiente.",
+        "step_7": "Extiende la mezcla en una capa fina sobre la plancha caliente.",
+        "step_8": "Sigue cocinando hasta que la parte inferior cree una corteza oscura y crujiente. Cuece bien la masa en el centro y no la pruebes cruda. Si usas gambas, comprueba que la carne esté firme y opaca; si optas por carne, comprueba la cocción interior adecuada para el corte.",
         "step_9": "Come el monjayaki directamente de la plancha con espátulas metálicas pequeñas llamadas hagashi, con cuidado de no quemarte."
       }
     },
@@ -3564,7 +3564,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levadura para pasteles",
+          "name": "polvo de hornear",
           "note": null
         },
         "3_cucchiai_d_acqua": {
@@ -3596,9 +3596,9 @@
         "step_1": "Trabaja las yemas con azúcar y almidón de maíz.",
         "step_2": "Calienta la leche con la vainilla sin hervir; viértela poco a poco sobre las yemas mientras remueves.",
         "step_3": "Devuelve la mezcla al fuego y remueve constantemente a fuego bajo hasta que espese.",
-        "step_4": "Deja que se enfríe cubierto con película de contacto.",
+        "step_4": "Antes de servir, comprueba con un termómetro de cocina que el centro de la preparación con huevo alcance al menos 71,1 °C; sigue cocinando si hace falta. Pasa la crema a un recipiente poco profundo, cubre su superficie con film alimentario y enfríala rápidamente. Refrigérala hasta el momento de rellenar.",
         "step_5": "Trabaja los huevos con azúcar y miel hasta que se aclaren.",
-        "step_6": "Disuelve la levadura en el agua y añádela a los huevos.",
+        "step_6": "Disuelve el polvo de hornear en el agua y añádelo a los huevos.",
         "step_7": "Tamiza la harina e incorpórala suavemente a la masa.",
         "step_8": "Descansa la masa en la nevera durante 15 minutos.",
         "step_9": "Calienta una sartén antiadherente ligeramente unta de aceite y limpia con papel absorbente.",
@@ -3609,7 +3609,7 @@
     },
     "recipe_000069": {
       "title": "Tarta de queso al yuzu al horno",
-      "description": "La Yuzu Cheesecake tiene una base de galletas y mantequilla y un relleno de queso perfumado con jugo y corteza de yuzu. Después de la cocción en el horno debe enfriarse y descansar en la nevera para ajustar la consistencia antes del corte. La cheesecake debe enfriarse antes del descanso en la nevera: el centro ligeramente temblando se estabiliza sin una cocción excesiva.",
+      "description": "La Yuzu Cheesecake tiene una base de galletas y mantequilla y un relleno de queso perfumado con jugo y corteza de yuzu. Después de la cocción en el horno debe enfriarse y descansar en la nevera para ajustar la consistencia antes del corte. La cheesecake debe enfriarse antes del descanso en la nevera: el centro ligeramente temblando se estabiliza sin una cocción excesiva. Calcula 15 minutos de nevera para la base, unos 45–50 minutos de horno, el enfriado y al menos 4 horas en la nevera antes de servir.",
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars! - Shokugeki no Soma, Kaichou wa Maid-sama!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "biscotti_secco": {
@@ -3621,7 +3621,7 @@
           "note": null
         },
         "formaggio_spalmabile": {
-          "name": "queso esparcido (Tipo Filadelfia) suavizado",
+          "name": "queso crema para untar (tipo Philadelphia), ablandado",
           "note": null
         },
         "panna_fresca": {
@@ -3656,8 +3656,8 @@
         "step_4": "Añade el huevo y mezcla bien.",
         "step_5": "Mezcla la crema fresca, el jugo y la corteza de Yuzu y, finalmente, la harina tamizada hasta que la mezcla esté lisa y aterciopelada.",
         "step_6": "Añade la crema sobre la base de la galleta.",
-        "step_7": "Cocinar en horno estático precalentado a 160°C durante unos 45-50 minutos (el centro debe permanecer ligeramente temblando).",
-        "step_8": "Enfría a temperatura ambiente y luego descansa en la nevera durante al menos 4 horas antes de servir decorando con rodajas delgadas de cítricos."
+        "step_7": "Cocinar en horno estático precalentado a 160°C durante unos 45-50 minutos (el centro debe permanecer ligeramente temblando). El tiempo es orientativo: comprueba con un termómetro que el centro del relleno llegue al menos a 71,1 °C.",
+        "step_8": "Enfría a temperatura ambiente y luego descansa en la nevera durante al menos 4 horas antes de servir decorando con rodajas delgadas de cítricos. No dejes la tarta fuera del frigorífico más de 2 horas, o 1 hora si el ambiente supera los 32 °C."
       }
     },
     "recipe_000070": {
@@ -3710,7 +3710,7 @@
           "note": null
         },
         "d_aglio_tritato": {
-          "name": "Racimos de ajo picados",
+          "name": "diente de ajo picado",
           "note": null
         },
         "zenzero_grattugiato": {
@@ -3754,7 +3754,7 @@
           "note": null
         },
         "bok_choy": {
-          "name": "bok choy (maldito chino) desmenuzado",
+          "name": "pak choi (col china) escaldado",
           "note": null
         },
         "cipollotto_fresco_tritato": {
@@ -3764,14 +3764,14 @@
       },
       "stepTexts": {
         "step_1": "En una sartén calienta el aceite de sésamo, rosa el ajo y el jengibre triturados.",
-        "step_2": "Une la carne de cerdo picada y deja que se cocine a fuego vivo con una cucharada de madera.",
-        "step_3": "Combina la pasta picante, la salsa de soja y el azúcar.",
-        "step_4": "Cocina mientras la carne se vuelva dorada y crujiente, guarda eso.",
+        "step_2": "Añade la carne de cerdo picada y cocínala a fuego vivo, desmenuzándola con una cuchara de madera.",
+        "step_3": "Añade el miso o el doubanjiang picante, la salsa de soja y el azúcar.",
+        "step_4": "Dora la carne, comprueba con un termómetro que el cerdo picado haya alcanzado al menos 71,1 °C y resérvalo.",
         "step_5": "En los dos cuencos de ramen, dividimos la pasta de sésamo, la salsa de soja y el aceite picante Rayu.",
         "step_6": "Mezcla bien en el fondo de cada tazón.",
-        "step_7": "Ponlo en una olla, calienta el caldo de pollo junto con la leche de soja sin hervirlo fuerte para evitar que la leche se cague.",
+        "step_7": "Calienta el caldo de pollo con la leche de soja en un cazo, sin que hierva con fuerza para que no se corte.",
         "step_8": "Añade el caldo caliente en los cuencos y mezcla bien con las varillas para disolver la pasta de sésamo en el fondo.",
-        "step_9": "Cocine los fideos de ramen en agua hirviendo durante 2 minutos, escríbalos cuidadosamente y agilízalos en el caldo.",
+        "step_9": "Cuece los fideos de ramen en agua hirviendo durante 2 minutos, escúrrelos bien y ponlos en el caldo.",
         "step_10": "Coloca en el centro una cucharada generosa de carne picante, las hojas de bok choy escaldadas y un poco de cebolleta fresca picada."
       }
     },
@@ -3789,7 +3789,7 @@
           "note": null
         },
         "cavolo_cappuccio_tagliato_a_listarelle": {
-          "name": "col capucha cortada en las listas",
+          "name": "repollo cortado en tiras",
           "note": null
         },
         "carota_tagliata_a_julienne": {
@@ -3821,11 +3821,11 @@
           "note": null
         },
         "aoni": {
-          "name": "Aonores (algas en polvo)",
+          "name": "aonori (algas en polvo)",
           "note": null
         },
         "beni_shoga": {
-          "name": "Productos Shoga (ceniza roja en vinagre)",
+          "name": "beni shoga (jengibre rojo encurtido)",
           "note": null
         },
         "katsuobushi": {
@@ -3892,11 +3892,11 @@
         "step_1": "Corta la barriga de cerdo a cubotes grandes de alrededor de 4-5 cm.",
         "step_2": "Pon el cerdo en una olla grande, cúbrelo con agua y añade el jengibre y la parte verde de las cebolletas.",
         "step_3": "Deja cocer a fuego lento durante 45 minutos para retirar parte del exceso de grasa.",
-        "step_4": "Escaléalo y enjuáguelo bajo agua tibia.",
+        "step_4": "Escurre la panceta cocida y enjuágala brevemente con agua tibia.",
         "step_5": "En la olla limpia agregas 400 ml de agua, el Sake, el Mirin, la salsa de soja y el azúcar, lo que hace hervir.",
         "step_6": "Une los cubos de cerdo hervidos, cubre con un Otoshibuta (o un disco de papel horno) y deja cocinar a fuego muy bajo durante otros 40 minutos hasta que la carne sea increíblemente tierna y suave.",
         "step_7": "Añade los huevos cocidos y pelados durante los últimos 15 minutos de cocción para que absorban el sabor del caldo oscuro.",
-        "step_8": "Arregla los cubos de cerdo muy tierna y el huevo cortado por la mitad en los platos de fondo, almohadilla con el fondo de cocción estrecho y acompaña con una pizca de mostaza Karashi."
+        "step_8": "Sirve los dados de cerdo tierno y los huevos partidos en platos hondos, báñalos con el jugo de cocción reducido y acompaña con un poco de mostaza karashi."
       }
     },
     "recipe_000074": {
@@ -3937,7 +3937,7 @@
           "note": null
         },
         "fagottini_di_tofu_fritto_con_mochi": {
-          "name": "Fagotinas de tofu frita con mochi (Kinchaku)",
+          "name": "saquitos de tofu frito rellenos de mochi (kinchaku)",
           "note": null
         }
       },
@@ -3970,7 +3970,7 @@
           "note": null
         },
         "carota_a_dadini": {
-          "name": "zanahoria de dados",
+          "name": "zanahoria en dados",
           "note": null
         },
         "brodo_dashi": {
@@ -3995,13 +3995,13 @@
         }
       },
       "stepTexts": {
-        "step_1": "Freír la chuleta Tonkatsu en abundante aceite de semillas calientes a 170°C hasta un dorado perfecto (aproximadamente 5-6 minutos).",
+        "step_1": "Fríe las chuletas de cerdo empanadas en aceite a 170 °C durante unos 5–6 minutos, hasta dorarlas. Sigue las instrucciones del envase y comprueba la cocción del centro; el tiempo y el color no bastan.",
         "step_2": "Escurrir sobre papel absorbente y cortarlo en tiras.",
         "step_3": "Pon la cebolla y la zanahoria en una olla con un hilo de aceite.",
         "step_4": "Une el caldo Dashi, la salsa de soja y el Mirin.",
-        "step_5": "Cocine hasta que las verduras se mantengan.",
+        "step_5": "Cocina hasta que las verduras estén tiernas.",
         "step_6": "Apaga el fuego, añade los dados de roux de curry desmenuzados y remueve con unas varillas hasta que se disuelvan y el caldo quede espeso y homogéneo.",
-        "step_7": "Cocine los udon en agua hirviendo durante 2 minutos, escúlelos y dívilos en dos cuencos grandes.",
+        "step_7": "Cuece los udon 2 minutos en agua hirviendo, escúrrelos y repártelos entre dos cuencos grandes.",
         "step_8": "Añade el caldo denso al curry caliente sobre los udon.",
         "step_9": "Ajusta la chuleta Tonkatsu crujiente sobre la superficie y adorna con abundante cebolleta fresca."
       }
@@ -4016,7 +4016,7 @@
           "note": null
         },
         "amido_di_mais": {
-          "name": "almidón de maíz (Katakuriko)",
+          "name": "almidón de maíz",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -4057,10 +4057,10 @@
         }
       },
       "stepTexts": {
-        "step_1": "Envuelve el trozo de tofu en papel de cocina y apoya sobre un peso durante 15 minutos para eliminar el exceso de agua.",
+        "step_1": "Envuelve el bloque de tofu en papel de cocina y ponle un peso encima durante 15 minutos para quitar el exceso de agua.",
         "step_2": "Córtalo luego a 4 ó 6 cubos grandes.",
         "step_3": "En una olla, calienta el caldo Dashi con la salsa de soja, el Mirin y el azúcar hasta que llega a hervir ligeramente.",
-        "step_4": "Apágalo y mantén el calor.",
+        "step_4": "Apaga el fuego y mantén el caldo caliente.",
         "step_5": "Pasa cada cubo de tofu en el almidón de maíz y se une uniformemente a todos los lados.",
         "step_6": "Freír en aceite caliente a 180°C durante 3-4 minutos hasta que la corteza exterior se vuelva blanca y crujiente.",
         "step_7": "Arregla los cubos de tofu frito caliente en tazones individuales.",
@@ -4075,7 +4075,7 @@
       "ingredientTexts": {
         "anguilla_grigliata": {
           "name": "Anguilla a la parrilla (Unagi Kabayaki, disponible congelada en las tiendas asiáticas)",
-          "note": null
+          "note": "Utiliza anguila kabayaki ya cocinada y, si está congelada, sigue las instrucciones de descongelación de su envase."
         },
         "riso_per_sushi_cotto_al_vapore": {
           "name": "arroz para sushi cocido al vapor",
@@ -4127,7 +4127,7 @@
           "note": null
         },
         "albume_d_uovo": {
-          "name": "Albúminas de huevo",
+          "name": "clara de huevo",
           "note": null
         },
         "sake": {
@@ -4139,7 +4139,7 @@
           "note": null
         },
         "d_aglio_tritato": {
-          "name": "Racimos de ajo picados",
+          "name": "diente de ajo picado",
           "note": null
         },
         "cipollotto_tritato": {
@@ -4167,34 +4167,34 @@
           "note": null
         },
         "amido_scioglimento": {
-          "name": "Almidón disolución",
+          "name": "almidón para espesar la salsa",
           "note": null
         }
       },
       "stepTexts": {
         "step_1": "Seca bien los camarones con papel de cocina.",
         "step_2": "En un tazón, mezcla las gambas con la clara de huevo, el Sake y el almidón de maíz.",
-        "step_3": "Deja descansar 10 minutos.",
+        "step_3": "Deja marinar 10 minutos en el frigorífico. Desecha el marinado crudo que sobre.",
         "step_4": "Calienta 2 cucharadas de aceite en el wok y salta las gambas durante 1-2 minutos hasta que se pongan rosas.",
         "step_5": "Sácalos del wok y mantenlos a un lado.",
         "step_6": "En el mismo wok une un hilo de aceite, sofree bajo fuego el ajo, el jengibre y la pasta picante Doubanjiang hasta que liberen sus aromas.",
         "step_7": "Añade ketchup, caldo de pollo, salsa de soja y azúcar.",
-        "step_8": "Lleva a embotellar, luego une el almidón disuelto en una cucharada de agua para hacer espesar la salsa.",
-        "step_9": "Pon las gambas en la sartén junto con la cebolleta picada, salta durante 1 minuto para envolverlas completamente en la salsa brillante y picante.",
+        "step_8": "Lleva la salsa a ebullición y añade el almidón disuelto en una cucharada de agua para espesarla.",
+        "step_9": "Pon las gambas en la sartén junto con la cebolleta picada, salta durante 1 minuto para envolverlas completamente en la salsa brillante y picante. Comprueba que las gambas estén firmes y opacas también en el centro; si hace falta, cocina un poco más.",
         "step_10": "Sirve de inmediato con arroz blanco."
       }
     },
     "recipe_000079": {
       "title": "Kani cream korokke — croquetas cremosas de cangrejo",
-      "description": "Las Kani Cream Korokke son croquetas de cobertura crujiente y relleno cremoso de cangrejo, cebolla y bechamel espesa. Enfría el relleno hasta que pueda moldearse, empana las croquetas ovaladas y fríelas hasta que estén doradas. Escurre y sirve calientes con salsa tonkatsu; el exterior crujiente contrasta con el interior suave.",
+      "description": "Las Kani Cream Korokke son croquetas de cobertura crujiente y relleno cremoso de cangrejo, cebolla y bechamel espesa. Enfría el relleno hasta que pueda moldearse, empana las croquetas ovaladas y fríelas hasta que estén doradas. Escurre y sirve calientes con salsa tonkatsu; el exterior crujiente contrasta con el interior suave. Deja que el relleno se endurezca al menos 1 hora en la nevera antes de formar, empanar y freír.",
       "animeContext": "Esta receta está inspirada temáticamente en Isekai Shokudo (Restaurant to Another World), Spy x Family. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "polpa_di_granchio": {
-          "name": "pulpa de cangrejo (o surimi picado finamente)",
+          "name": "carne de cangrejo cocida (o surimi listo para comer, picado fino)",
           "note": null
         },
         "cipolla_tritata_finissimamente": {
-          "name": "Cebolleta picada finamente",
+          "name": "cebolla bien picada",
           "note": null
         },
         "burro": {
@@ -4247,7 +4247,7 @@
         "step_6": "Con las manos ligeramente aceitadas, divide el compuesto frío en 8 porciones ovaladas.",
         "step_7": "Pasa cada croqueta en la harina, luego en el huevo batido y finalmente en el Panko haciendo que se adhiera bien.",
         "step_8": "Freír en abundante aceite caliente a 180°C durante 3 minutos hasta que dore y crujiente.",
-        "step_9": "Escolale y adagiale sobre papel absorbente.",
+        "step_9": "Escurre las croquetas sobre papel absorbente.",
         "step_10": "Sirve con salsa Tonkatsu."
       }
     },
@@ -4283,7 +4283,7 @@
         "step_3": "Espolvorea generosamente de sal gruesa y deja reposar 10 minutos.",
         "step_4": "Seca la humedad de la sal con papel absorbente.",
         "step_5": "Asa el pescado en una parrilla caliente o en el horno a 220 °C durante aproximadamente 6–7 minutos por lado.",
-        "step_6": "Continúa hasta que la piel esté dorada y crujiente, con algunas marcas tostadas.",
+        "step_6": "Continúa hasta que la piel esté dorada y crujiente, con algunas marcas tostadas. Comprueba con un termómetro al menos 63 °C en la parte más gruesa de la carne.",
         "step_7": "Coloca los pescados enteros en platos rectangulares alargados.",
         "step_8": "Acompaña con daikon fresco rallado, unas gotas de salsa de soja y una rodaja de limón."
       }
@@ -4331,11 +4331,11 @@
         "step_2": "Transfiéralas inmediatamente al agua y al hielo para bloquear la cocción, luego pelícalas.",
         "step_3": "Separa 1 huevo y córtalo por la mitad (servirá para el centro del sándwich).",
         "step_4": "Aplasta los otros 3 huevos en un tazón con el tenedor, dejando algunos trozos visibles.",
-        "step_5": "Combina la mayonesa Kewpie, la leche, el azúcar, una pizca de sal y pimienta.",
-        "step_6": "Mezcla bien hasta obtener una consistencia untada.",
+        "step_5": "Añade a los huevos machacados la mayonesa Kewpie, la leche, el azúcar, una pizca de sal y pimienta.",
+        "step_6": "Mezcla bien hasta obtener una consistencia fácil de untar.",
         "step_7": "Pon un velo de mantequilla suave en las rebanadas de pan.",
         "step_8": "Coloca medio huevo cocido en el centro de la rebanada y cúbrelo generosamente con la mezcla de huevo triturado.",
-        "step_9": "Cúbrete con la segunda rebanada de pan.",
+        "step_9": "Cubre el relleno con otra rebanada de pan.",
         "step_10": "Presiona ligeramente el sándwich, luego envuélvelo en película durante 5 minutos.",
         "step_11": "Córtalo a la mitad exactamente en el centro del huevo para revelar la sección decorativa."
       }
@@ -4346,7 +4346,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Yuru Camp△, Golden Kamuy. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "sovracosce_e_ali_di_pollo_con_osso_e_pelle_1_sovracosce": {
-          "name": "Sobre muslos de pollo con hueso y piel",
+          "name": "contramuslos de pollo con hueso y piel",
           "note": null
         },
         "sovracosce_e_ali_di_pollo_con_osso_e_pelle_2_ali_di_pollo_con_osso": {
@@ -4392,10 +4392,10 @@
       },
       "stepTexts": {
         "step_1": "En una olla, Nabe (o olla grande) coloca el agua, el alga Kombu y los pedazos de pollo con el hueso.",
-        "step_2": "Trae a ebullición lento a fuego medio eliminando constantemente la espuma en la superficie con una espuma para obtener un caldo límpido y rico.",
+        "step_2": "Lleva a ebullición suave a fuego medio y retira la espuma con una espumadera para mantener el caldo claro.",
         "step_3": "Después de 20 minutos, retira el alga Kombu, añade el Sake y deja que el pollo se cocine durante otros 15 minutos hasta que la carne se ponga tierna y el caldo blanco opalescente.",
         "step_4": "Añade la col china troceada, las setas shiitake con cortes en forma de estrella, las cebolletas y el tofu en dados.",
-        "step_5": "Cocine durante 8-10 minutos hasta que las verduras se mantengan.",
+        "step_5": "Cocina 8–10 minutos, hasta que las verduras estén tiernas. Antes de servir, comprueba con un termómetro que el pollo alcance 74 °C en la parte más gruesa, sin tocar el hueso.",
         "step_6": "Pon la olla en el centro de la mesa.",
         "step_7": "Cada comensal toma trozos de pollo y verduras mojándolos en la salsa Ponzu fresca."
       }
@@ -4459,7 +4459,7 @@
         "step_2": "Incorpora la salsa de soja, el mirin, el vinagre de arroz, el aceite picante y el katsuobushi en polvo para conseguir un caldo de inmersión rico en umami.",
         "step_3": "Cuece los fideos gruesos en abundante agua hirviendo durante el tiempo indicado en el envase (normalmente 5–6 minutos).",
         "step_4": "Escurre enseguida los fideos, enjuágalos bajo agua corriente muy fría (con hielo si es posible) para retirar el almidón superficial, sepáralos suavemente y vuelve a escurrirlos bien hasta que queden firmes y elásticos.",
-        "step_5": "Coloca los fideos fríos en un plato o bandeja de bambú y acompáñalos con lonchas de chashu de cerdo, medio huevo marinado y una lámina de nori.",
+        "step_5": "Coloca los fideos fríos en un plato o una bandeja de bambú. Reparte el chashu de cerdo y el nori y sirve un huevo marinado partido en dos por cada ración.",
         "step_6": "Sirve el caldo concentrado muy caliente en un cuenco pequeño separado.",
         "step_7": "Toma una pequeña porción de fideos fríos con los palillos, sumérgela brevemente en el caldo caliente y cómela inmediatamente."
       }
@@ -4470,7 +4470,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Isekai Izakaya Nobu. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "petto_o_sovracoscia_di_pollo_senza_pelle": {
-          "name": "pechuga o sobrecosca de pollo sin piel",
+          "name": "pechuga o contramuslo de pollo sin piel",
           "note": null
         },
         "farina_00_e_1_uovo_sbattuto_per_impanare_1_farina_00": {
@@ -4478,7 +4478,7 @@
           "note": null
         },
         "farina_00_e_1_uovo_sbattuto_per_impanare_2_uovo_sbattuto_per_impanare": {
-          "name": "Huevo batido para patinar",
+          "name": "huevo batido para rebozar",
           "note": null
         },
         "salsa_di_soia": {
@@ -4524,7 +4524,7 @@
       },
       "stepTexts": {
         "step_1": "En un tazón, aplasta el huevo duro con el tenedor; une la mayonesa Kewpie, la cebolla picada, el jugo de limón, sal y pimienta.",
-        "step_2": "Amalgama y mantenlo fresco.",
+        "step_2": "Mezcla bien y refrigera la salsa hasta utilizarla.",
         "step_3": "En una olla, calienta la salsa de soja, el vinagre de arroz y el azúcar hasta que el azúcar se derrite.",
         "step_4": "Añade la salsa a una gran pirófila.",
         "step_5": "Corta el pollo en trozos grandes, de tamaño uniforme.",
@@ -4540,7 +4540,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Demon Slayer, Samurai Champloo. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "farina_di_warabimochi": {
-          "name": "harina de Warabimochi (o almidón de tapioca/papate)",
+          "name": "harina para warabimochi (o almidón de tapioca o de patata)",
           "note": null
         },
         "zucchero": {
@@ -4552,7 +4552,7 @@
           "note": null
         },
         "farina_di_soia_tosta": {
-          "name": "harina de soja dura (Kinako)",
+          "name": "harina de soja tostada (kinako)",
           "note": null
         },
         "sciroppo_di_zucchero_nero_giapponese": {
@@ -4567,7 +4567,7 @@
         "step_4": "Prepara un tazón grande con agua y cubitos de hielo.",
         "step_5": "Pasa cucharadas de la masa gelatinosa caliente al agua con hielo para que cuaje y se enfríe rápidamente.",
         "step_6": "Corta o separa la masa gelatinosa ya fría en dados translúcidos directamente dentro del agua fría.",
-        "step_7": "Escurrir los cubos de Warabi Mochi, colocarlos en los platillos y espolvorear abundantemente con la harina de Kinako y la cola de jarabe de Kuromitsu dulce."
+        "step_7": "Escurre los dados, repártelos en los platos, espolvorea con kinako y riega con jarabe kuromitsu."
       }
     },
     "recipe_000086": {
@@ -4580,7 +4580,7 @@
           "note": null
         },
         "albumi_d_uovo_freschi_e_freddi": {
-          "name": "Albúminas de huevo frescas y frías",
+          "name": "claras de huevo frescas y frías",
           "note": null
         },
         "latte_intero": {
@@ -4596,11 +4596,11 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levadura para pasteles",
+          "name": "polvo de hornear",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "azúcar semilado",
+          "name": "azúcar granulado",
           "note": null
         },
         "burro_per_la_padella": {
@@ -4618,7 +4618,7 @@
       },
       "stepTexts": {
         "step_1": "En un tazón, trabaja las yemas con leche y vainilla.",
-        "step_2": "Colocar la harina y la levadura y unirlos a las yemas mediante la mezcla hasta obtener una masa lisa.",
+        "step_2": "Tamiza la harina y el polvo de hornear e incorpóralos a las yemas hasta obtener una masa lisa.",
         "step_3": "En un tazón muy limpio, monta las claras con unas varillass eléctricos, añadiendo el azúcar en tres tomas hasta obtener un merengue brillante y estable, con picos firmes pero sin secarse.",
         "step_4": "Inserta 1/3 del merengue en la masa de yemas con la espátula para suavizarla.",
         "step_5": "Incorpora el resto del merengue con movimientos envolventes de abajo arriba para no perder el aire de la mezcla.",
@@ -4626,8 +4626,8 @@
         "step_7": "Crea colinas altas de pasta.",
         "step_8": "Une 1 cucharadita de agua al fondo de la sartén y cubre inmediatamente con una tapa alta.",
         "step_9": "Cocine durante 5-6 minutos a fuego mínimo.",
-        "step_10": "Une una segunda capa de masa sobre los panqueques, cubre y deja hornear otros 2 minutos.",
-        "step_11": "Gira suavemente los panqueques, une otra cucharadita de agua, cubre y deja cocer durante otros 5 minutos.",
+        "step_10": "Añade una segunda capa de masa sobre las tortitas, tapa la sartén y cuece otros 2 minutos.",
+        "step_11": "Gira suavemente los panqueques, une otra cucharadita de agua, cubre y deja cocer durante otros 5 minutos. El tiempo es orientativo: sigue a fuego bajo si es necesario, hasta que el centro quede cuajado y sin masa cruda.",
         "step_12": "Sirve calientes y suaves con azúcar y jarabe de arce."
       }
     },
@@ -4637,11 +4637,11 @@
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, K-On!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "dischi_di_pan_di_spagna_o_meringhe_tonde_pronte": {
-          "name": "Discos de pan de españa o merengue redondos listos",
+          "name": "discos de bizcocho o merengues redondos ya preparados",
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "crema fresca para montar",
+          "name": "nata para montar",
           "note": null
         },
         "zucchero_a_velo_per_panna": {
@@ -4666,11 +4666,11 @@
         }
       },
       "stepTexts": {
-        "step_1": "En un tazón, trabaja la crema de castañas con mantequilla suave y ron con batidora eléctrica hasta que se vuelve aterciopelada y sin grumos.",
+        "step_1": "Bate la crema de castañas con la mantequilla ablandada y el ron, o con la leche en lugar del ron, hasta que no queden grumos.",
         "step_2": "Pasa la crema por un tamiz fino para que pueda salir con facilidad por la boquilla para Mont Blanc.",
         "step_3": "Coloca los discos de bizcocho o merengue en los platos.",
         "step_4": "Pon una castaña entera en almíbar en el centro de cada disco.",
-        "step_5": "Cubre la castaña creando una montaña/cúpula alta de crema montada utilizando una espátula.",
+        "step_5": "Monta la nata con el azúcar glas indicado para la nata. Cubre las castañas formando cúpulas altas con una espátula.",
         "step_6": "Inserte la crema de castañas en una sac-à-poche con una boquilla de agujeros múltiples (boqueta para Mont Blanc/spaghetti).",
         "step_7": "Aprieta la crema de castañas alrededor de la cúpula de nata montada creando hilos superpuestos hasta cubrirla completamente.",
         "step_8": "Espolvorea la parte superior con azúcar glas, como si fuera nieve, y corona con una castaña en almíbar."
@@ -4686,11 +4686,11 @@
           "note": null
         },
         "panna_fresca_liquida_da_montare_freddissima": {
-          "name": "crema fresca líquida para montar fríamente",
+          "name": "nata para montar, muy fría",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "azúcar semilado",
+          "name": "azúcar granulado",
           "note": null
         },
         "vaniglia": {
@@ -4719,7 +4719,7 @@
         "step_6": "Cierra con las otras rebanadas de pan.",
         "step_7": "Envuelve bien los sándwiches en film transparente y marca la diagonal por la que vas a cortarlos.",
         "step_8": "Deja reposar en la nevera durante 20 minutos.",
-        "step_9": "Corta por la mitad con un cuchillo afilado siguiendo la línea para mostrar el diseño de la fruta."
+        "step_9": "Recuerda la diagonal marcada, retira el film y corta el sándwich por la mitad siguiendo esa línea."
       }
     },
     "recipe_000089": {
@@ -4747,7 +4747,7 @@
       "stepTexts": {
         "step_1": "Lava juntos el arroz glutinoso y el arroz normal hasta que el agua se límpie.",
         "step_2": "Cuece el arroz en una arrocera o en una olla con 280 ml de agua durante 15 minutos desde que empiece a hervir.",
-        "step_3": "Deja reposar durante 10 minutos.",
+        "step_3": "Deja reposar tapado durante 10 minutos.",
         "step_4": "Con un mazo de madera (kine) o una cuchara, machaca el arroz caliente en la olla hasta que los granos queden parcialmente deshechos y la masa resulte pegajosa y compacta, sin convertirla por completo en puré.",
         "step_5": "Divide el arroz en 6 porciones ovaladas con las manos húmedas.",
         "step_6": "Toma una porción de mermelada de alubias rojas Anko (cerca de 40g), aplanala en la palma de la mano protegida con película transparente.",
@@ -4777,7 +4777,7 @@
           "note": null
         },
         "d_aglio_schiacciato": {
-          "name": "Racimo de ajo aplastado",
+          "name": "diente de ajo machacado",
           "note": null
         },
         "zenzero_fresco": {
@@ -4806,10 +4806,10 @@
         }
       },
       "stepTexts": {
-        "step_1": "Prepara el tatar: en una olla calienta salsa de soja, mirin, jengibre y ajo durante 3 minutos a fuego bajo, luego filtra.",
+        "step_1": "Prepara el tare: calienta la salsa de soja, el mirin, el jengibre y el ajo a fuego bajo durante 3 minutos y cuela la mezcla.",
         "step_2": "Calienta el caldo de pollo o el dashi hasta que hierva suavemente. Mantenlo caliente sin que se reduzca demasiado.",
         "step_3": "Prepara los acompañamientos antes de cocer los fideos: corta el chashu en lonchas, parte por la mitad el huevo ajitama, pica la cebolleta y prepara las porciones de narutomaki y nori.",
-        "step_4": "Derrama el tarro sobre el fondo de dos cuencos de ramen precalentados y añade el caldo caliente, mezclando para distribuir uniformemente el condimento.",
+        "step_4": "Vierte el tare en el fondo de dos cuencos de ramen precalentados y mezcla con el caldo caliente para repartir el condimento.",
         "step_5": "Cocine los fideos frescos en abundante agua hirviendo durante unos 2 minutos o por el tiempo indicado por el fabricante; escúrrelos con cuidado sin enjuagarlos.",
         "step_6": "Transfiera los fideos al caldo y sepárense con los palillos para que no se queden apilados.",
         "step_7": "Completa con chashu, medio ajitama, narutomaki, cebolleta y nori; sirve inmediatamente mientras que fideos y caldo son todavía muy calientes."
@@ -4864,7 +4864,7 @@
         "step_4": "Distribuir sobre pollo, shiitake, zanahoria y aburaage sin mezclar: los ingredientes cocinarán al vapor mientras el arroz absorbe el condimento.",
         "step_5": "Lleva a un hervor suave, tapa, reduce el fuego al mínimo y cuece unos 15 minutos sin levantar la tapa; en una arrocera utiliza el programa normal.",
         "step_6": "Apaga y deja reposar durante 10 minutos, por lo que la humedad se redistribuye y los granos terminan la cocción.",
-        "step_7": "Desgrana de abajo hacia arriba con una espátula, incorporando suavemente los condimentos sin aplastar el arroz, y sirviendo caliente."
+        "step_7": "Comprueba con un termómetro que el centro de los trozos de pollo más grandes llegue al menos a 74 °C. Si hace falta, cocina un poco más y vuelve a comprobarlo. Separa los granos con una espátula, mezcla con cuidado y sirve caliente."
       }
     },
     "recipe_000092": {
@@ -4908,20 +4908,20 @@
       "stepTexts": {
         "step_1": "Lava los brotes de soja en agua fría, escólelos muy bien y séquelos: tienen que entrar en la sartén casi secos para permanecer crujientes.",
         "step_2": "Corta tocino, zanahoria y cebolleta en trozos delgados y prepara salsa de soja, dashi granular, pimienta y aceite de sésamo junto al wok.",
-        "step_3": "Calienta el wok a fuego alto y frota el tocino sin más grasa hasta que libera parte de su grasa y toma color.",
+        "step_3": "Calienta el wok a fuego fuerte y dora la panceta sin añadir grasa, hasta que suelte parte de su grasa y tome color.",
         "step_4": "Añade la zanahoria y salta durante aproximadamente 1 minuto, manteniendo el fuego alto.",
-        "step_5": "Mezclar brotes y cebolleta y saltar enérgicamente durante unos 2 minutos: los brotes deben suavizarse apenas pero conservar mordiente.",
+        "step_5": "Añade los brotes de soja y la cebolleta y saltéalos a fuego alto. Sigue hasta que los brotes estén completamente cocinados y calientes por todas partes; 2 minutos es solo una referencia.",
         "step_6": "Sazona con salsa de soja y dashi, mezcla durante unos segundos y apaga antes de que se forme agua en el fondo.",
         "step_7": "Completa con pimienta negra y aceite de sésamo y sirve inmediatamente."
       }
     },
     "recipe_000093": {
       "title": "Katsudon con queso — arroz con filete empanado y queso",
-      "description": "Este Katsu Donburi pone sobre arroz caliente una chuleta tonkatsu con cebolla y condimento al dashi, luego la completa con queso fundido. La cocción final debe calentar la chuleta sin empapar excesivamente el panatura. El queso se funde sobre la chuleta mientras el huevo permanece suave; todo se transfiere sobre el arroz sin romper las capas.",
+      "description": "Este katsudon combina arroz caliente, un filete tonkatsu ya cocinado, cebolla al dashi y queso fundido. Calienta el filete sin empapar el empanado y cocina completamente el huevo común, como se indica en los pasos. Para un acabado cremoso, usa solo un huevo pasteurizado etiquetado como apto sin cocción.",
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Yuri!!! on ICE. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "cotolette_di_maiale_tonkatsu_gia_pronte_e_affettat": {
-          "name": "Mechas de cerdo Tonkatsu ya preparadas y cortadas",
+          "name": "filetes de cerdo tonkatsu ya cocinados y en tiras",
           "note": null
         },
         "riso_bianco_cotto": {
@@ -4963,7 +4963,7 @@
         "step_3": "Coloca la chuleta cortada en tiras sobre la cebolla sin sumergirla del todo, para que el empanado absorba el sabor sin deshacerse.",
         "step_4": "Bate ligeramente un huevo, dejando todavía visibles la clara y la yema, y vierte unos dos tercios alrededor de la chuleta.",
         "step_5": "Reparte la mitad del queso, tapa y cocina 60–90 segundos; añade el resto del huevo y apaga cuando esté cuajado al punto deseado.",
-        "step_6": "Desliza con cuidado el contenido de la sartén pequeña sobre el arroz caliente sin romper la chuleta.",
+        "step_6": "Con huevos comunes, sigue cocinando hasta medir al menos 71,1 °C en el centro con un termómetro. Para un acabado deliberadamente cremoso, usa solo huevos pasteurizados expresamente aptos para preparaciones sin cocción. Desliza con cuidado el contenido de la sartén pequeña sobre el arroz caliente sin romper la chuleta.",
         "step_7": "Completa con queso residual o cebollina y sirve inmediatamente, antes de que el huevo pierda cremosidad."
       }
     },
@@ -4973,7 +4973,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Yuru Camp△, Golden Kamuy. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "trancio_di_salmone_fresco_a_bocconcini": {
-          "name": "Trancio de salmón fresco a bocadillos",
+          "name": "lomo de salmón fresco en trozos de bocado",
           "note": null
         },
         "miso_rosso_o_misto": {
@@ -4997,7 +4997,7 @@
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_1_carota_a_rondelle": {
-          "name": "zanahorias de vaina",
+          "name": "zanahoria en rodajas",
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_2_patata_a_cubetti": {
@@ -5010,11 +5010,11 @@
         }
       },
       "stepTexts": {
-        "step_1": "Controla el salmón eliminando posibles espinas y córtalo en bocadillos; prepara patata, zanahoria, col, tofu y setas en trozos de tamaño similar.",
+        "step_1": "Retira las espinas del salmón y córtalo en trozos de bocado. Corta la patata, la zanahoria, la col, el tofu y las setas en trozos de tamaño similar.",
         "step_2": "Calienta el dashi en una olla donabe hasta que hierva suavemente; disuelve el miso con un cucharón de caldo caliente en un cuenco y devuélvelo a la olla.",
         "step_3": "Añade patatas y zanahorias y cocinas a fuego lento durante unos 8-10 minutos, hasta que empiecen a ablandarse.",
         "step_4": "Junta col, tofu y setas y continúa durante 3-4 minutos.",
-        "step_5": "Ajusta el salmón a la superficie y cocine suavemente otros 6-8 minutos, sin hervir violentamente para no desvanecerlo.",
+        "step_5": "Ajusta el salmón a la superficie y cocine suavemente otros 6-8 minutos, sin hervir violentamente para no desvanecerlo. Comprueba que el salmón alcance 63 °C en el centro del trozo más grueso y cocina bien las setas enoki si las usas. No las añadas crudas al servir.",
         "step_6": "Prueba el caldo y corrige con poco miso suelto aparte si lo necesitas; evita hervir durante mucho tiempo después de añadir el miso.",
         "step_7": "Apaga, añade la mantequilla al centro y sirve el nabe bien caliente directamente desde la olla."
       }
@@ -5033,7 +5033,7 @@
           "note": null
         },
         "sale_marino_fino": {
-          "name": "sal marina hasta",
+          "name": "sal marina fina",
           "note": null
         },
         "sake_e_1_cucchiaino_di_olio_di_sesamo_chiaro_1_sake": {
@@ -5049,11 +5049,11 @@
           "note": null
         },
         "succo_di_yuzu_fresco_2_scorza_grattugiata": {
-          "name": "corteza rallado",
+          "name": "ralladura para el caldo (la ralladura fresca final va aparte como guarnición)",
           "note": "para su incorporación en el caldo; la corteza fresca final sigue siendo un sello separado"
         },
         "guarnizioni_fettine_di_petto_di_pollo_cotto_a_bass": {
-          "name": "pecho de pollo cocido a baja temperatura",
+          "name": "pechuga de pollo ya completamente cocinada",
           "note": null
         },
         "germogli_di_bambu": {
@@ -5061,7 +5061,7 @@
           "note": null
         },
         "uovo_sodo_barzotto": {
-          "name": "Huevo duro barrote",
+          "name": "huevo duro (para yema cremosa, solo huevo pasteurizado apto)",
           "note": null
         },
         "scorza_di_yuzu_fresca": {
@@ -5072,10 +5072,10 @@
       "stepTexts": {
         "step_1": "Prepara con antelación el pollo, el menma, el huevo de yema ligeramente cremosa y la ralladura de yuzu; pon a hervir una olla aparte para los fideos.",
         "step_2": "Calienta el caldo de pollo colado con sal y sake hasta que hierva muy suavemente; prueba y ajusta el punto de sal sin tapar el sabor del caldo.",
-        "step_3": "Apaga el fuego e incorpora jugo de yuzu y aceite de sésamo sólo al final, para preservar los aromas cítricos.",
+        "step_3": "Apaga el fuego e incorpora jugo de yuzu y aceite de sésamo sólo al final, para preservar los aromas cítricos. Añade también la ralladura destinada al caldo; reserva la de la guarnición.",
         "step_4": "Cocine los fideos en el agua hirviendo según el espesor, escurrirlos cuando todavía son elásticos; sacuda bien para eliminar el exceso de agua.",
         "step_5": "Reparte los fideos en los cuencos precalentados y vierte el caldo al yuzu.",
-        "step_6": "Añadir pollo, menma y medio huevo dejando una parte de los fideos visible.",
+        "step_6": "Usa solo huevo pasteurizado expresamente apto para servir sin cocción si la yema está cremosa. Con un huevo común, añade únicamente huevo con clara y yema totalmente cuajadas. Añadir pollo, menma y medio huevo dejando una parte de los fideos visible.",
         "step_7": "Completa con corteza de yuzu recién rallado y sirve inmediatamente, antes de que los fideos sigan absorvendo caldo."
       }
     },
@@ -5085,7 +5085,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Emiya-san Chi no Kyou no Gohan, Food Wars!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "vongole_asari": {
-          "name": "Almejas asari (o veraces) frescas y purgadas",
+          "name": "almejas asari o similares, vivas y depuradas, de un proveedor autorizado",
           "note": null
         },
         "patata_media_a_cubetti_piccoli": {
@@ -5101,7 +5101,7 @@
           "note": null
         },
         "pancetta_a_dadini": {
-          "name": "Tocino con dadini",
+          "name": "panceta en dados",
           "note": null
         },
         "burro_e_1_5_cucchiai_di_farina_1_burro": {
@@ -5149,7 +5149,7 @@
           "note": null
         },
         "gamberetti_sgusciati_a_pezzetti": {
-          "name": "camarones de camarón (opcional)",
+          "name": "gambas peladas en trocitos (opcional)",
           "note": null
         },
         "farina_tipo_00_setacciata": {
@@ -5175,7 +5175,7 @@
         "step_3": "Pon la yema en el agua helada e incorpora la harina con pocas mezclas: la masa debe permanecer fría y ligeramente grumosa.",
         "step_4": "Sólo vierte la cantidad de masa necesaria para atar verduras y camarones, sin transformar la mezcla en una masa pesada.",
         "step_5": "Forma pequeños montones en una espumadora o entre dos cucharas y deslízalos suavemente en el aceite.",
-        "step_6": "Fríe unos cuantos kakiages a la vez durante 2-3 minutos por lado, gírándolos una sola vez, hasta que sean dorados y ligeros.",
+        "step_6": "Fríe unos cuantos kakiages a la vez durante 2-3 minutos por lado, gírándolos una sola vez, hasta que sean dorados y ligeros. La masa debe quedar bien cocida; si has añadido gambas, comprueba que la carne esté firme y opaca.",
         "step_7": "Escurrir sobre la parrilla, sala de inmediato y servicio caliente con tentsuyu o sal al matcha."
       }
     },
@@ -5185,7 +5185,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Cooking Papa, My Hero Academia. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "sovracosce_di_pollo_disossate_con_la_pelle": {
-          "name": "Sobre muslos de pollo deshuesado con piel",
+          "name": "contramuslos de pollo deshuesados y con piel",
           "note": null
         },
         "riso_cotto_per_donburi": {
@@ -5218,11 +5218,11 @@
         }
       },
       "stepTexts": {
-        "step_1": "Bucherella la piel del pollo con un tenedor y rosólalo en la sartén a fuego medio partiendo del lado con la piel, sin añadir grasa.",
+        "step_1": "Pincha la piel del pollo con un tenedor y dóralo en una sartén a fuego medio, primero por el lado de la piel y sin añadir grasa.",
         "step_2": "Cocine durante 6-7 minutos hasta que la piel se vuelva dorada y crujiente, luego gire el pollo y deje cocer durante otros 4 minutos.",
         "step_3": "Eliminar el exceso de grasa de la sartén con papel de cocina.",
         "step_4": "Mezcla los ingredientes de la salsa teriyaki y agrégala en la sartén con el pollo.",
-        "step_5": "Hacer que la salsa se emborrache hasta que se reduzca y se haga brillante y glaseada, nace continuamente el pollo.",
+        "step_5": "Deja reducir el teriyaki a fuego suave y baña el pollo con la salsa hasta que quede brillante. Antes de retirarlo, verifica con un termómetro al menos 74 °C en la parte más gruesa.",
         "step_6": "Corta el pollo a rayas, ponlo sobre el arroz caliente, añade sobre la salsa caramelizada y completa con sésamo y cebolleta."
       }
     },
@@ -5298,10 +5298,10 @@
       },
       "stepTexts": {
         "step_1": "Corta la cebolla en rodajas y la carne en trozos finos; pon a hervir aparte una olla de agua para los fideos udon.",
-        "step_2": "Rosola carne y cebolla en cazuela durante unos 3 minutos, hasta que la carne cambia de color y la cebolla comienza a suavizarse.",
+        "step_2": "Dora la carne y la cebolla en una cazuela durante unos 3 minutos, hasta que la carne cambie de color y la cebolla empiece a ablandarse.",
         "step_3": "Añade el dashi, salsa de soja y mirin y lleva a hervir durante 3-4 minutos.",
         "step_4": "Apaga el fuego, incorpora el roux del curry poco a poco hasta que se derrite completamente, luego vuelve a encender a fuego bajo.",
-        "step_5": "Cuece otros 5 minutos removiendo: el caldo debe cubrir ligeramente la cuchara, pero seguir lo bastante fluido para envolver los udon.",
+        "step_5": "Cuece otros 5 minutos removiendo: el caldo debe cubrir ligeramente la cuchara, pero seguir lo bastante fluido para envolver los udon. Antes de servir, comprueba con un termómetro que los trozos más gruesos alcancen la temperatura interna segura para el corte utilizado.",
         "step_6": "Cuece los fideos udon en el agua aparte, escúrrelos bien y repártelos entre los cuencos.",
         "step_7": "Vierte el curry bien caliente sobre los udon, añade cebolleta y sirve de inmediato."
       }
@@ -5333,7 +5333,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "Usa arroz apenas cocido pero lo suficientemente tibio como para ser manipulado; humedece y sala ligeramente las manos.",
+        "step_1": "Usa arroz recién cocido, templado solo lo suficiente para poder manejarlo. Humedece y sala ligeramente las manos.",
         "step_2": "Divide el arroz en cuatro porciones y forma triángulos compactos, presionando lo suficiente para que no se rompan durante la parrilla.",
         "step_3": "Mezcla salsa de soja y mirin en un cuenco y prepara un pincel de cocina.",
         "step_4": "Derrite la mitad de la mantequilla en una sartén antiadherente y dora los onigiri a fuego medio unos 3 minutos por lado, sin moverlos hasta que se forme una costra.",
@@ -5380,9 +5380,9 @@
         "step_1": "En un cuenco, bate suavemente los huevos con el dashi, el mirin, la salsa de soja y la sal, sin hacer espuma.",
         "step_2": "Cuela la mezcla con un colador fino para que quede perfectamente homogénea.",
         "step_3": "Unge una sartén rectangular (makiyakinabe) con papel absorbente empapado en aceite de fuego medio-bajo.",
-        "step_4": "Añade una fina capa de huevo, haz raptar ligeramente y enrollalo hacia ti.",
+        "step_4": "Vierte una capa fina de huevo, deja que empiece a cuajar y enróllala hacia ti.",
         "step_5": "Mueve el rollo al fondo, unge la sartén de nuevo y añade otra capa para que el huevo fluya por debajo del rollo.",
-        "step_6": "Repite la operación 4-5 veces hasta que el rollo se vuelva alto y estratificado.",
+        "step_6": "Repite la operación 4-5 veces hasta que el rollo se vuelva alto y estratificado. Antes de retirar el rollo del fuego, verifica con un termómetro al menos 71,1 °C en la parte más gruesa.",
         "step_7": "Modelo con una estera de bambú, corta en rodajas gruesas y lleva a la mesa con daikon rallado y salsa de soja."
       }
     },
@@ -5404,7 +5404,7 @@
           "note": null
         },
         "dango_o_shiratama_piccolini": {
-          "name": "tango o shiratama pequeños",
+          "name": "dango o shiratama pequeños",
           "note": null
         },
         "panna_montata_zuccherata": {
@@ -5416,7 +5416,7 @@
           "note": null
         },
         "cialde_o_bastoncini_pocky_al_matcha_per_guarnire": {
-          "name": "waffles o palillos puntky al matcha para guarnecer",
+          "name": "barquillos o palitos Pocky de matcha para decorar",
           "note": null
         }
       },
@@ -5440,7 +5440,7 @@
           "note": null
         },
         "macinato_di_maiale_o_manzo": {
-          "name": "Triturado de cerdo o carne de vacuno",
+          "name": "carne picada de cerdo o de vacuno",
           "note": null
         },
         "cipolla_tritata_finemente": {
@@ -5512,7 +5512,7 @@
       "stepTexts": {
         "step_1": "Suelte el shiratamako en el agua hasta eliminar los grumos, luego inserte al shiroan en una sartén antiadherente.",
         "step_2": "Cuece a fuego muy bajo mientras remueves y aplastas la masa, hasta que pierda humedad, se vuelva elástica y se despegue de la sartén.",
-        "step_3": "Transfiera la masa a una bandeja y échela varias veces mientras se enfría para obtener una masa lisa y uniforme.",
+        "step_3": "Pasa la masa a una bandeja y trabájala varias veces mientras se enfría, hasta que quede lisa y uniforme.",
         "step_4": "Divídelo en las porciones necesarias y colorea pequeñas partes con cantidades mínimas de colorante, amasando hasta que el tinte sea homogéneo.",
         "step_5": "Forma cuatro bolas de anko de alrededor de 15 g cada una y manténlas cubiertas para que no se sequen.",
         "step_6": "Aplana una porción de nerikiri, coloca el anko en el centro y sella bien la unión por la parte inferior.",
@@ -5526,7 +5526,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en My Neighbor Totoro, Yuru Camp△. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
-          "name": "Batatas japonesas de pasta azul/amarilla (Satsumaimo)",
+          "name": "boniatos japoneses de pulpa morada o amarilla (satsumaimo)",
           "note": null
         }
       },
@@ -5537,7 +5537,7 @@
         "step_4": "Ásalos en horno convencional a 180–190 °C durante 60–75 minutos, girando los paquetes a mitad de cocción.",
         "step_5": "Compruebe poniendo un palillo en el punto más grueso: debe entrar sin resistencia y la pulpa debe ser suave hasta el centro.",
         "step_6": "Déjalos reposar envueltos durante 5–10 minutos para que el vapor termine la cocción.",
-        "step_7": "Abra, divida por la mitad y sirva caliente; la sal es opcional y sólo se debe añadir al servicio."
+        "step_7": "Abra, divida por la mitad y sirva caliente; la sal es opcional y sólo se debe añadir al servicio. Para guardar las sobras, abre el envoltorio y refrigéralas enseguida; no dejes los boniatos envueltos en papel de aluminio a temperatura ambiente."
       }
     },
     "recipe_000107": {
@@ -5582,7 +5582,7 @@
           "note": null
         },
         "brodo_acqua_fredda_piu_acqua_bollente_per_i_rabbocchi_2": {
-          "name": "agua fría, más agua hirviendo para los rabos",
+          "name": "agua fría, más agua hirviendo para reponer el líquido",
           "note": null
         },
         "brodo_zenzero_fresco_a_fette_3": {
@@ -5598,7 +5598,7 @@
           "note": null
         },
         "tare_tare_di_miso_o_salsa_di_soia_6": {
-          "name": "miso o salsa de soja",
+          "name": "salsa tare de miso o de soja",
           "note": null
         },
         "topping_chashu_7": {
@@ -5631,10 +5631,10 @@
         "step_2": "Hervir los huesos 10 minutos, escurrir y enjuagar cuidadosamente; también limpiar la olla antes de empezar el caldo real.",
         "step_3": "Cubre los huesos con agua fresca, añade ajo y jengibre y lleva a ebullición vigoroso; espuma los coágulos oscuros en las primeras fases.",
         "step_4": "Mantén un hervor vivo durante al menos 5–6 horas y añade más agua hirviendo cuando haga falta. La grasa y el colágeno deben emulsionarse hasta que el caldo quede opaco y con cuerpo.",
-        "step_5": "Cuela el caldo, vuelve a ponerlo al fuego y ajusta su concentración. Prepara aparte el tare, el chashu, los huevos, los brotes, la cebolleta cortada, el nori y el mayu (aceite de ajo negro).",
+        "step_5": "Cuela el caldo, vuelve a ponerlo al fuego y ajusta su concentración. Prepara aparte el tare, el chashu, los huevos, los brotes, la cebolleta cortada, el nori y el mayu (aceite de ajo negro). Cocina por completo los brotes de soja aparte antes de usarlos como guarnición.",
         "step_6": "Lleva a hervir una olla separada de agua y cocina los fideos frescos para el tiempo indicado, generalmente 1-2 minutos; escólelos muy bien.",
-        "step_7": "Ponga el tarro en el fondo de los cuencos precalentados, vierta el caldo tónkotsu caliente y revuelva.",
-        "step_8": "Añade los fideos y termina enseguida con chashu, medio huevo marinado ajitama, brotes, cebolleta, nori y unas gotas de mayu."
+        "step_7": "Pon el tare en el fondo de los cuencos precalentados, vierte el caldo tonkotsu caliente y remueve.",
+        "step_8": "Añade los fideos y termina enseguida con chashu, medio huevo marinado ajitama, brotes bien cocidos, cebolleta, nori y unas gotas de mayu."
       }
     },
     "recipe_000109": {
@@ -5647,7 +5647,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "crema fresca para montar",
+          "name": "nata para montar",
           "note": null
         },
         "latte_intero": {
@@ -5664,7 +5664,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "Mezcla la leche, el azúcar y sube a una olla y calientalos a fuego medio hasta que el azúcar esté completamente disuelto, sin hervir.",
+        "step_1": "Mezcla la leche, el azúcar y la sal en un cazo. Calienta a fuego medio hasta que se disuelva el azúcar, sin dejar que hierva.",
         "step_2": "Incorpora la pasta de sésamo negra con unas varillas hasta obtener una base uniforme y sin grumos.",
         "step_3": "Enfría la mezcla primero brevemente y después en el frigorífico hasta que esté bien fría.",
         "step_4": "Monta la crema hasta una textura suave, no demasiado firme.",
@@ -5675,15 +5675,15 @@
     },
     "recipe_000110": {
       "title": "Motsunabe — estofado de casquería y puerros de Fukuoka",
-      "description": "El Motsunabe se cuece trippa u otros despojos limpios junto con col, puerros chinos y aromas en un caldo sabroso. La preparación de los despojos requiere especial atención antes de la cocción; las verduras se añaden a tiempo para permanecer reconocibles. El nira se añade en los últimos minutos de cocción de los despojos, que requieren limpieza precisa antes de entrar en el caldo.",
+      "description": "El motsunabe reúne callos u otras vísceras ya limpios y precocidos, repollo y tofu en un caldo sabroso. Calienta las vísceras según las indicaciones del envase y añade el nira en los últimos minutos.",
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Golden Kamuy. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "trippa_o_frattaglie_di_manzo_maiale_pulite": {
-          "name": "Trippa o despojos de ternera/cerdo limpios",
+          "name": "callos u otras vísceras de vacuno o cerdo, limpios y precocidos",
           "note": null
         },
         "cespo_di_cavolo_cappuccio_sfogliato": {
-          "name": "cespo de col, capuchón desgrasado",
+          "name": "repollo con las hojas separadas",
           "note": null
         },
         "erba_cipollina_porri_cinesi": {
@@ -5723,7 +5723,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Emiya-san Chi no Kyou no Gohan, Cooking Papa. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "sgombro_fresco": {
-          "name": "caballa fresca",
+          "name": "filetes de caballa fresca",
           "note": null
         },
         "miso": {
@@ -5796,7 +5796,7 @@
         "step_2": "Si usas lonchas en lugar de dados, dóralas brevemente por ambos lados en la sartén o usa un soplete de cocina para darles un toque tostado.",
         "step_3": "Reparte el arroz bien caliente entre los cuencos y aderézalo con parte del jugo de cocción del chashu.",
         "step_4": "Pon el chashu sobre el arroz sin amontonarlo, para que cada bocado reciba carne y salsa.",
-        "step_5": "Corta el huevo ajitama por la mitad y añádelo al cuenco.",
+        "step_5": "Parte el huevo ajitama por la mitad y pon una mitad en cada cuenco.",
         "step_6": "Termina con cebolleta en rodajas y, si la usas, un poco de mayonesa Kewpie.",
         "step_7": "Sirve inmediatamente, antes de que la grasa del chashu se enfríe y se solidifique."
       }
@@ -5811,7 +5811,7 @@
           "note": null
         },
         "albume_d_uovo": {
-          "name": "Albúminas de huevo",
+          "name": "Clara de huevo",
           "note": null
         },
         "amido_di_mais": {
@@ -5851,7 +5851,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Non Non Biyori, Karakkai Jozu no Takagi-san. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "noodles_somen_sottilissimi": {
-          "name": "fiodles Somen delgadas",
+          "name": "Fideos sōmen muy finos",
           "note": null
         },
         "brodo_mentsuyu_freddo_di_frigorifero": {
@@ -5903,7 +5903,7 @@
           "note": null
         },
         "frutta_mista": {
-          "name": "Frutos mezclados (mandriles, melocotones almíbar, arándanos)",
+          "name": "Fruta variada (mandarinas, melocotones en almíbar y arándanos)",
           "note": null
         },
         "sciroppo_di_zucchero_nero_kuromitsu": {
@@ -5935,7 +5935,7 @@
           "note": null
         },
         "radice_di_gobo_2_carota_a_fiammifero": {
-          "name": "zanahoria de fósforo",
+          "name": "Zanahoria cortada en bastones finos",
           "note": null
         },
         "olio_di_sesamo": {
@@ -5979,7 +5979,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, My Hero Academia. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "pollo_sovracosce_di_pollo_disossate_senza_pelle_a_bocconcini_1": {
-          "name": "Conchas de pollo deshuesadas, sin piel, de bocadillos",
+          "name": "Contramuslos de pollo deshuesados y sin piel, cortados en trozos de bocado",
           "note": null
         },
         "pollo_salsa_di_soia_2": {
@@ -6035,7 +6035,7 @@
           "note": null
         },
         "tartara_cetriolino_sottaceto_tritato_15": {
-          "name": "pepinillo pepinillo picado",
+          "name": "Pepinillo encurtido picado",
           "note": null
         },
         "ciotola_riso_giapponese_cotto_16": {
@@ -6043,7 +6043,7 @@
           "note": null
         },
         "ciotola_cavolo_cappuccio_a_julienne_17": {
-          "name": "col capucha de julienne",
+          "name": "Repollo cortado en juliana",
           "note": null
         }
       },
@@ -6188,7 +6188,7 @@
           "note": null
         },
         "finitura_beni_shoga_8": {
-          "name": "bienes shoga",
+          "name": "Beni shōga (jengibre rojo encurtido)",
           "note": null
         }
       },
@@ -6197,7 +6197,7 @@
         "step_2": "Calienta una sartén grande, dora el cerdo y añade la zanahoria, la col y los brotes, si los utilizas. Saltea hasta que las verduras empiecen a ablandarse.",
         "step_3": "Añadir fideos y algunas cucharadas de agua, cubrir durante 1-2 minutos y luego separarlos completamente.",
         "step_4": "Añade la salsa yakisoba y saltea hasta que se evapore el exceso de líquido y los fideos queden bien cubiertos; reserva caliente.",
-        "step_5": "Echa los huevos con leche y una pizca de sal, luego cocina en una sartén limpia una tortilla fina aún suave en el centro.",
+        "step_5": "Bate los huevos con la leche y una pizca de sal. En una sartén limpia, cuece una tortilla fina hasta que cuaje por completo y alcance al menos 71,1 °C en el centro. Rellénala mientras siga flexible.",
         "step_6": "Pon una porción de yaquisoba en el centro de la tortilla, dobla los bordes y vuelca sobre el plato con el cierre hacia abajo.",
         "step_7": "Completa con salsa yakisoba, mayonesa Kewpie y aonori; añade bienes shoga o katsoubushi si estás previsto.",
         "step_8": "Sirve inmediatamente antes de que se seque la tortilla."
@@ -6209,11 +6209,11 @@
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, K-On!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "formaggio_spalmabile": {
-          "name": "Queso esparcido",
+          "name": "Queso crema para untar",
           "note": null
         },
         "uovo": {
-          "name": "huevo (albúminas y yemas de huevo separadas)",
+          "name": "Huevos, claras y yemas separadas",
           "note": null
         },
         "zucchero": {
@@ -6238,14 +6238,14 @@
         }
       },
       "stepTexts": {
-        "step_1": "Ponga el molde y prepare una bandeja más grande para el baño María; precaliente el horno a 150-160 °C.",
+        "step_1": "Forra el molde y prepara una bandeja mayor para el baño María. Precalienta el horno a 150–160 °C.",
         "step_2": "Derrite al baño María el queso crema, la mantequilla y la leche hasta obtener una mezcla lisa; deja que se temple.",
-        "step_3": "Envuelve las yemas uno a la vez y añade harina y almidón tambaleados, mezclando sólo hasta eliminar los grumos.",
+        "step_3": "Incorpora las yemas una a una. Añade la harina y el almidón tamizados y mezcla solo hasta eliminar los grumos.",
         "step_4": "Monta las claras y añade el azúcar en varias ocasiones hasta obtener un merengue brillante con picos suaves-medios, no excesivamente rígidos.",
         "step_5": "Inserta un tercio del merengue en la base para aliviarlo, luego une el resto con movimientos desde abajo hacia arriba.",
         "step_6": "Vierta en el molde, elimina las burbujas más grandes con pequeños golpes y coloca el molde en el baño maría caliente.",
         "step_7": "Cocine durante unos 60 minutos, ajustando el calor si la superficie oscurece demasiado; el centro debe ser cocinado pero todavía elástico.",
-        "step_8": "Apaga el horno y deja reposar el pastel con la puerta encerrada durante 10-15 minutos, luego desmoldea y enfría completamente antes del corte."
+        "step_8": "Apaga el horno y deja reposar el pastel de 10 a 15 minutos con la puerta entreabierta. Desmolda y deja enfriar por completo antes de cortar."
       }
     },
     "recipe_000122": {
@@ -6254,7 +6254,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Grand Blue, Free!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "anguria_fresca_a_cubetti_ghiacciati": {
-          "name": "sandía fresca de cubos congelados",
+          "name": "Sandía bien fría, en cubos",
           "note": null
         },
         "palline_di_mochi_shiratama": {
@@ -6309,10 +6309,10 @@
       "stepTexts": {
         "step_1": "Si el arroz cocido tiene mucho almidón, enjuágalo brevemente bajo agua fría y escúrrelo; así el zosui quedará más ligero.",
         "step_2": "Corta el pollo en tiras finas y lleva el dashi con salsa de soja y mirin a un hervor suave.",
-        "step_3": "Añade el pollo y cocina unos 4-5 minutos, o hasta que esté bien cocido, retirando la espuma si aparece.",
+        "step_3": "Añade el pollo y cuécelo unos 4–5 minutos, retirando la espuma. Comprueba con un termómetro que el centro de las tiras más gruesas alcance al menos 74 °C; sigue cocinando si hace falta.",
         "step_4": "Incorpora el arroz y deja hervir suavemente otros 4-5 minutos, removiendo con cuidado para no romper los granos.",
         "step_5": "Bate el huevo ligeramente, sin homogeneizarlo del todo, y viértelo en un hilo fino sobre la superficie.",
-        "step_6": "Apaga el fuego, tapa durante aproximadamente 1 minuto y deja que el huevo termine de cuajar con el calor residual.",
+        "step_6": "Tapa y cuece a fuego bajo alrededor de 1 minuto, hasta que el huevo cuaje por completo. Si queda huevo líquido, continúa la cocción suave; el temporizador es orientativo.",
         "step_7": "Termina con cebolleta y sirve enseguida, cuando el arroz esté tierno pero los granos aún mantengan su forma."
       }
     },
@@ -6358,7 +6358,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Lucky Star, Sound! Euphonium. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "impasto_impasto_brioche_per_choco_cornet_1": {
-          "name": "Amasar bollos para Choco Cornet",
+          "name": "Masa de brioche para choco cornet",
           "note": null
         },
         "farcitura_crema_al_cioccolato_densa_2": {
@@ -6429,13 +6429,13 @@
         "step_3": "Prepara una masa fluida con harina, huevo y agua fría, sin trabajar demasiado.",
         "step_4": "Pasa cada brocheta por la masa y luego por el panko, presionando suavemente para lograr una cobertura uniforme.",
         "step_5": "Lleva el aceite a 170-175°C y fríe unos pocos pinchos a la vez, ajustando los tiempos según el ingrediente.",
-        "step_6": "Escurrir sobre la parrilla y dejar reposar un minuto; comprobar que la carne y el camarón están cocidos en el centro.",
+        "step_6": "Deja escurrir las brochetas sobre una rejilla y déjalas reposar un minuto. Comprueba que la carne y los camarones se hayan cocido hasta el centro.",
         "step_7": "Sirve las brochetas calientes con salsa kushikatsu o tonkatsu aparte, sin dejarlas sumergidas en ella."
       }
     },
     "recipe_000127": {
       "title": "Mizumochi / raindrop cake — gelatina transparente de agua",
-      "description": "El Mizumochi, o Raindrop Cake, es una gelatina de agua muy delicada espesada con agar-agar y moldeada en formas transparentes. Después de la consolidación se utiliza inmediatamente con kinako y kuromitsu añadidos al lado para no ocultar su aspecto. La gelatina transparente debe estar completamente en la nevera antes de ser deformada, con kinako y kuromitsu servidos al lado.",
+      "description": "El Mizumochi, o Raindrop Cake, es una gelatina de agua muy delicada espesada con agar-agar y moldeada en formas transparentes. Después de la consolidación se utiliza inmediatamente con kinako y kuromitsu añadidos al lado para no ocultar su aspecto. La gelatina transparente debe estar completamente en la nevera antes de ser deformada, con kinako y kuromitsu servidos al lado. Tras disolver el agar al fuego y dejar templar la mezcla, calcula unas 2–4 horas en la nevera. Desmolda solo cuando esté completamente firme.",
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Demon Slayer. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "mochi_d_acqua_acqua_minerale_a_basso_residuo_fisso_1": {
@@ -6487,11 +6487,11 @@
           "note": null
         },
         "cipolla_dorate": {
-          "name": "cebollas doradas (afiladas delgadas)",
+          "name": "Cebollas amarillas cortadas en láminas finas",
           "note": null
         },
         "carota": {
-          "name": "zanahoria (de toque)",
+          "name": "Zanahorias en trozos",
           "note": null
         },
         "patata_medie": {
@@ -6499,7 +6499,7 @@
           "note": null
         },
         "noce_di_roux_per_curry_giapponese": {
-          "name": "nuez de roux para curry japonesa (o polvo de curry + harina)",
+          "name": "Porción de roux de curry japonés (o curry en polvo y harina)",
           "note": null
         },
         "brodo_di_carne": {
@@ -6528,7 +6528,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Demon Slayer, Jujutsu Kaisen. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "tagliolini_soba": {
-          "name": "Cortasoles Soba (grano sarraceno)",
+          "name": "Fideos soba de trigo sarraceno",
           "note": null
         },
         "pancia_o_lonza_di_maiale_affettata_sottilissima": {
@@ -6536,7 +6536,7 @@
           "note": null
         },
         "porro_grande": {
-          "name": "Puerro grande (cortado en carretes de 3 cm)",
+          "name": "Puerro grande, cortado en trozos de 3 cm",
           "note": null
         },
         "brodo_dashi": {
@@ -6611,7 +6611,7 @@
         "step_1": "Limpia las gambas dejando la cola, elimina el hilo intestinal y practica pequeños cortes en el vientre para mantenerlas rectas en fritura.",
         "step_2": "Calienta el dashi, la salsa de soja clara y el mirin hasta que hiervan suavemente. Mantén el caldo caliente sin dejar que se reduzca demasiado.",
         "step_3": "Mezcla rápidamente harina de tempura y agua helada, dejando algunos pequeños grumos y manteniendo la masa fría.",
-        "step_4": "Lleva el aceite a unos 170°C, pasa las gambas a la masa y fríelas pocos a la vez durante unos 2 minutos, hasta que sean ligeras y crujientes.",
+        "step_4": "Lleva el aceite a unos 170 °C. Pasa las gambas por la masa y fríelas en tandas pequeñas unos 2 minutos. Continúa si es necesario hasta que estén crujientes por fuera y la carne esté firme y opaca.",
         "step_5": "Escurrir la tempura sobre la rejilla sin cubrirla.",
         "step_6": "Cuece los udon en agua aparte, escúrrelos bien y repártelos entre los cuencos.",
         "step_7": "Vierte el caldo hirviendo sobre los udon y añade cebolleta.",
@@ -6628,7 +6628,7 @@
           "note": null
         },
         "tenkasu": {
-          "name": "tenkasu (crujientes fritas para tempura)",
+          "name": "Tenkasu (trocitos crujientes de masa de tempura frita)",
           "note": null
         },
         "cetriolo_tagliato_a_julienne": {
@@ -6636,7 +6636,7 @@
           "note": null
         },
         "uovo_sodo_o_uovo_cotto_a_bassa_temperatura": {
-          "name": "huevo duro o huevo cocido a baja temperatura (Onsen Tamago)",
+          "name": "Huevo duro o onsen tamago listo para consumir, conservado en frío",
           "note": null
         },
         "salsa_mentsuyu_concentrata": {
@@ -6668,7 +6668,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Chainsaw Man, Spy x Family. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "spesse_di_pane_da_tramezzino_giapponese": {
-          "name": "Panes gruesos de sándwich japonés (Shokupan)",
+          "name": "Rebanadas gruesas de pan de molde japonés (shokupan)",
           "note": null
         },
         "cotolette_di_maiale_fritte": {
@@ -6680,7 +6680,7 @@
           "note": null
         },
         "cavolo_cappuccio_affettato_sottilissimo": {
-          "name": "col capucha cortada delgada",
+          "name": "Repollo cortado en tiras muy finas",
           "note": null
         },
         "burro_per_spalmare": {
@@ -6704,7 +6704,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Ramen Daisuki Koizumi-san. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "noodles_per_ramen": {
-          "name": "fiodles para Ramen",
+          "name": "Fideos para ramen",
           "note": null
         },
         "sovracosce_di_pollo_disossate_con_pelle": {
@@ -6749,18 +6749,18 @@
         }
       },
       "stepTexts": {
-        "step_1": "Enrolla la capa superior de pollo con la piel exterior y átala estrechamente con hilo de cocina.",
+        "step_1": "Enrolla el contramuslo de pollo deshuesado con la piel hacia fuera y átalo firmemente con hilo de cocina.",
         "step_2": "Dora el rollo de pollo por todos lados en un cazo.",
         "step_3": "Combina salsa de soja, sake, mirin, azúcar, jengibre y ajo.",
         "step_4": "Cubre y deja que se cocine a fuego bajo durante 15-20 minutos girando el pollo de vez en cuando hasta que la salsa se espese y glasee la carne. Antes de cortar el pollo enrollado, comprueba con un termómetro que el centro alcance al menos 74 °C; prolonga la cocción si hace falta. Ata con hilo de cocina, no con espaguetis.",
-        "step_5": "Deja que el pollo se enfríe y corta con discos de oro.",
+        "step_5": "Deja reposar brevemente el rollo de pollo cocido. Retira el hilo y córtalo transversalmente en rodajas.",
         "step_6": "Calienta el caldo de pollo y ajusta el sabor con 2 cucharadas del glaseado de la cocina del pollo.",
         "step_7": "Cuece los fideos de ramen, escúrrelos y pásalos al cuenco. Añade el caldo y termina con las lonchas de chashu de pollo, el huevo marinado cortado por la mitad y la cebolleta."
       }
     },
     "recipe_000134": {
       "title": "Shirasu don — arroz con chanquetes y huevo",
-      "description": "El Shirasu Don combina arroz japonés caliente, blanquecitos ya cocidos y una yema obtenida a partir de huevo pasteurizado adecuado para el consumo previsto. Los ingredientes se disponen en el tazón justo antes del servicio, con salsa de soja añadida a hilo. El shirasu ya cocido se dispone sobre el arroz con yema pasteurizada adecuado para el consumo sin cocción, añadiendo soja sólo al servicio.",
+      "description": "El Shirasu Don combina arroz japonés caliente, pequeños pescados shirasu ya cocidos y una yema obtenida a partir de huevo pasteurizado adecuado para el consumo previsto. Los ingredientes se disponen en el tazón justo antes del servicio, con salsa de soja añadida a hilo. El shirasu ya cocido se dispone sobre el arroz con yema pasteurizada adecuado para el consumo sin cocción, añadiendo soja sólo al servicio.",
       "animeContext": "Esta receta está inspirada temáticamente en La collina dei papaveri, Midnight Diner. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "riso_giapponese_caldo_cotto_al_vapore": {
@@ -6768,7 +6768,7 @@
           "note": null
         },
         "shirasu": {
-          "name": "shirasu (blanquetas hervidas o al vapor)",
+          "name": "Shirasu (pescaditos ya hervidos o cocidos al vapor)",
           "note": null
         },
         "tuorlo_d_uovo_fresco": {
@@ -6788,18 +6788,18 @@
           "note": null
         },
         "cipollotto_e_alga_nori_a_striscioline_2_alga_nori_a_striscioline": {
-          "name": "Alga nori",
+          "name": "Alga nori cortada en tiras",
           "note": null
         }
       },
       "stepTexts": {
         "step_1": "Prepara el arroz japonés y sírvele bien caliente, luego déjalo descansar un minuto en el tazón para dispersar el vapor más intenso.",
-        "step_2": "Escurrir bien los shirasu y comprobar que no hay exceso de líquido; si son muy salados, pruébalos antes de añadir más salsa de soja.",
+        "step_2": "Escurre bien los shirasu ya cocidos. Pruébalos antes de añadir más salsa de soja para comprobar cuán salados están.",
         "step_3": "Prepara los acompañamientos: ralla el jengibre, corta fina la cebolleta y corta el nori en tiras.",
         "step_4": "Reparte los pescaditos shirasu cocidos sobre el arroz sin aplastarlos.",
         "step_5": "Haz un pequeño hueco en el centro y coloca una yema pasteurizada apta para consumo sin cocción. No utilices una yema cruda sin pasteurizar.",
         "step_6": "Añade jengibre, cebolleta y nori en pequeñas cantidades separadas, así cada bocado se puede ajustar al gusto.",
-        "step_7": "Verter la salsa de soja de hilo sólo inmediatamente antes de comer y mezclar parcialmente la yema con arroz y shirasu, manteniendo diferentes texturas en el tazón."
+        "step_7": "Añade la salsa de soja en un hilo justo antes de comer y mezcla ligeramente la yema con el arroz y los shirasu para conservar las distintas texturas."
       }
     },
     "recipe_000135": {
@@ -6808,7 +6808,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Emiya-san Chi no Kyou no Gohan, Demon Slayer. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "melanzana_perline_o_corte_giapponesi": {
-          "name": "berenjena perlas o corte japonesa",
+          "name": "Berenjenas tipo perlina o japonesas cortas",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -6852,7 +6852,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Demon Slayer, Samurai Champloo. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "tofu_solido": {
-          "name": "tofu sólido (prestado y secado)",
+          "name": "Tofu firme, prensado y bien seco en la superficie",
           "note": null
         },
         "miso_rosso_o_bianco": {
@@ -6896,11 +6896,11 @@
           "note": null
         },
         "cavolo_cappuccio_affettato": {
-          "name": "col capucha cortada",
+          "name": "Repollo cortado en tiras",
           "note": null
         },
         "carota_a_striscioline": {
-          "name": "zanahoria de strasciolina",
+          "name": "Zanahoria en tiras finas",
           "note": null
         },
         "cipolla_affettata": {
@@ -6920,7 +6920,7 @@
           "note": null
         },
         "katsuobushi": {
-          "name": "katsuobushi (hoyos de bonito) para servir",
+          "name": "Katsuobushi (copos de bonito seco) para servir",
           "note": null
         }
       },
@@ -7048,7 +7048,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "crema fresca para montar",
+          "name": "nata para montar",
           "note": null
         },
         "crema_pasticcera_o_mascarpone": {
@@ -7077,7 +7077,7 @@
     },
     "recipe_000141": {
       "title": "Kurogoma pudding — pudin de sésamo negro",
-      "description": "El Kurogoma Pudding es un pudín suave de leche, nata y pasta de sésamo negro, engrasado con gelatina. El compuesto se calienta sin hervir, filtrado y dejado reposar en la nevera, luego guarnecido con sésamo tostado. El compuesto de sésamo negro se filtra antes de enderezar en los vasos, que se decoran con crema y semillas tostadas.",
+      "description": "El Kurogoma Pudding es un pudín suave de leche, nata y pasta de sésamo negro, engrasado con gelatina. El compuesto se calienta sin hervir, filtrado y dejado reposar en la nevera, luego guarnecido con sésamo tostado. El compuesto de sésamo negro se filtra antes de enderezar en los vasos, que se decoran con crema y semillas tostadas. Remoja la gelatina unos 10 minutos; calienta la mezcla sin hervir y, cuando se temple, deja cuajar al menos 3 horas en la nevera.",
       "animeContext": "Esta receta está inspirada temáticamente en Gintama, Saiki K.. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "pasta_di_sesamo_nero": {
@@ -7097,7 +7097,7 @@
           "note": null
         },
         "gelatina_in_fogli": {
-          "name": "gelatina en hojas (cola de pescado)",
+          "name": "Gelatina en hojas",
           "note": null
         },
         "panna_montata_e_sesamo_nero_tostata_per_guarnire_1_panna_montata": {
@@ -7105,7 +7105,7 @@
           "note": null
         },
         "panna_montata_e_sesamo_nero_tostata_per_guarnire_2_sesamo_nero_tostato_per_guarn": {
-          "name": "Albahaca negra tostada para guarnición",
+          "name": "Sésamo negro tostado para decorar",
           "note": null
         }
       },
@@ -7166,7 +7166,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Cardcaptor Sakura, K-On!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "rotolo_di_pasta_frolla_fresca": {
-          "name": "Rollo de pasta fresca",
+          "name": "Rollo de masa quebrada fresca",
           "note": null
         },
         "crema_pasticcera_alla_vaniglia": {
@@ -7174,7 +7174,7 @@
           "note": null
         },
         "frutta_fresca_mista": {
-          "name": "Fruta fresca mixta (frugonas, kiwis, arándanos, mandarinas)",
+          "name": "Fruta fresca variada (fresas, kiwis, arándanos y mandarinas)",
           "note": null
         },
         "gelatina_per_dolci": {
@@ -7199,7 +7199,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Kaguya-sama: Love is War. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "gusci_di_frolla_per_tartelletta_gia_cotti": {
-          "name": "Conchas de burla para tarta ya cocidas",
+          "name": "Bases de tartaleta de masa quebrada ya horneadas",
           "note": null
         },
         "formaggio_spalmabile": {
@@ -7215,7 +7215,7 @@
           "note": null
         },
         "uovo": {
-          "name": "huevo (tuerzo y clara de huevo)",
+          "name": "Huevo, clara y yema separadas",
           "note": null
         },
         "panna_fresca": {
@@ -7238,7 +7238,7 @@
         "step_4": "Incorpora el merengue a la crema en dos tomas, con movimientos delicados desde abajo hacia arriba.",
         "step_5": "Llena las cáscaras creando una pequeña cúpula y suaviza la superficie.",
         "step_6": "Aprieta con poco yema o leche si deseas un dorado más intenso.",
-        "step_7": "Cocine a 200°C durante unos 10-12 minutos, hasta que la superficie sea dorada pero el centro permanezca suave.",
+        "step_7": "Hornea a 200 °C durante unos 10–12 minutos, hasta que la superficie esté dorada y el relleno, cuajado pero cremoso. Comprueba que alcance al menos 71,1 °C en el centro; el tiempo es orientativo.",
         "step_8": "Deja que se templen unos minutos antes de servir, evitando cocinarlas más allá del punto en que el relleno pierde cremosidad."
       }
     },
@@ -7252,7 +7252,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levadura para pasteles",
+          "name": "Polvo de hornear",
           "note": null
         },
         "zucchero_grezzo_di_canna": {
@@ -7284,7 +7284,7 @@
     },
     "recipe_000146": {
       "title": "Maguro don — arroz con atún rojo fresco y wasabi",
-      "description": "El maguro Don dispone de rodajas de atún rojo expresamente aptas para el consumo crudo sobre arroz sushi sazonado e tiepidito. El atún se mantiene refrigerado según las indicaciones del proveedor; un breve marinado aromatizado el pescado pero no constituye un tratamiento de seguridad. Las rodajas de atún deberán estar expresamente aptas para el consumo crudo y mantenerse refrigeradas según las indicaciones del proveedor.",
+      "description": "El maguro Don dispone de rodajas de atún rojo expresamente aptas para el consumo crudo sobre arroz de sushi sazonado y templado. El atún se mantiene refrigerado según las indicaciones del proveedor; un breve marinado aromatizado el pescado pero no constituye un tratamiento de seguridad. Las rodajas de atún deberán estar expresamente aptas para el consumo crudo y mantenerse refrigeradas según las indicaciones del proveedor.",
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Midnight Diner: Tokyo Stories. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "filetto_di_tonno_rosso_per_sushi": {
@@ -7335,8 +7335,8 @@
       "stepTexts": {
         "step_1": "Enjuaga cuidadosamente el arroz para sushi bajo agua fría corriente hasta que el agua sea transparente.",
         "step_2": "Cocine el arroz a fuego lento con tapa durante 12 minutos.",
-        "step_3": "Ponlo en una olla, suelta azúcar y sal en vinagre de arroz calentando ligeramente.",
-        "step_4": "Mezclar la mezcla de vinagre con el arroz caliente desgranándolo suavemente con una espátula de madera y hacer que se tierre.",
+        "step_3": "En un cazo, calienta ligeramente el vinagre de arroz y disuelve en él el azúcar y la sal.",
+        "step_4": "Incorpora la mezcla de vinagre al arroz caliente, separando suavemente los granos con una espátula de madera. Deja que el arroz se temple.",
         "step_5": "Utiliza atún expresamente apto para consumo crudo y mantenlo refrigerado según las indicaciones del proveedor. Con un cuchillo y una tabla limpios, córtalo en lonchas de 7–8 mm, inclinando la hoja 45 grados.",
         "step_6": "En un tazón, mezcla la salsa de soja con el mirin.",
         "step_7": "Aliña el atún con la mezcla de soja y mirin durante 1–2 minutos y mantenlo refrigerado hasta servir. Marinarlo no hace seguro un pescado inadecuado para consumo crudo.",
@@ -7361,7 +7361,7 @@
           "note": null
         },
         "sesamo_nero_tostato_pestato_al_mortaio": {
-          "name": "Albahaca negra tostada en mortero",
+          "name": "Semillas de sésamo negro tostadas y machacadas en mortero",
           "note": null
         },
         "brodo_di_pollo_ricco_o_dashi": {
@@ -7406,14 +7406,14 @@
         }
       },
       "stepTexts": {
-        "step_1": "En una sartén calienta el aceite de sésamo y sufre ajo y jengibre.",
-        "step_2": "Añade la carne picada de cerdo y rosola hasta que crujiente.",
+        "step_1": "Calienta el aceite de sésamo en una sartén y sofríe el ajo y el jengibre.",
+        "step_2": "Añade la carne picada de cerdo, desmenúzala y dórala hasta que alcance al menos 71,1 °C, comprobados con un termómetro de cocina.",
         "step_3": "Sazona con 1 cucharada de salsa de soja y TobanDjan.",
         "step_4": "En un mortero o tazón, emulsionan la pasta de sésamo negra con el sésamo tostado, 1 cucharada de salsa de soja y un cucharón de caldo caliente hasta obtener una crema lisa.",
         "step_5": "Calienta el resto del caldo de pollo y une la base con el sésamo negro, mezclando vigorosamente con unas varillas para distribuir el sésamo de manera uniforme.",
         "step_6": "Cocine los fideos para ramen en abundante agua hirviendo sin salar durante 2 minutos, luego deslice cuidadosamente.",
         "step_7": "Añade el caldo negro y perfumado en los cuencos, coloca los fideos en el centro.",
-        "step_8": "Coloca encima el cerdo dorado, los huevos marinados cortados por la mitad, los brotes de soja y abundante cebolleta."
+        "step_8": "Añade el cerdo cocido, los huevos marinados cortados por la mitad, los brotes de soja bien cocidos y cebolleta abundante."
       }
     },
     "recipe_000148": {
@@ -7460,7 +7460,7 @@
         "step_3": "En una olla, combina salsa de soja, mirin, sake, azúcar y jengibre rallado.",
         "step_4": "Cocine bajo fuego durante 3-4 minutos hasta que la salsa se espese ligeramente.",
         "step_5": "Calienta bien una plancha o sartén de hierro a fuego fuerte.",
-        "step_6": "Rejilla calamares y tentáculos durante 2-3 minutos por lado.",
+        "step_6": "Asa a la plancha los calamares y los tentáculos unos 2–3 minutos por cada lado.",
         "step_7": "Pincela generosamente el calamar con salsa teriyaki durante los últimos 2 minutos de cocción, dándole la vuelta hasta que quede brillante y caramelizado.",
         "step_8": "Corta el calamar en rodajas siguiendo las incisiones ya practicadas.",
         "step_9": "Sirve con mayonesa Kewpie aparte y un poco de Shichimi Togarashi."
@@ -7476,7 +7476,7 @@
           "note": null
         },
         "polpa_di_granchio_fresca_o_in_scatola_scolata": {
-          "name": "pulpa de cangrejo fresca o enlatada",
+          "name": "Carne de cangrejo ya cocida, fresca o de conserva escurrida",
           "note": null
         },
         "uovo_sbattute": {
@@ -7514,7 +7514,7 @@
         "step_3": "Sofríe suavemente el ajo y la mitad de las cebolletas picadas.",
         "step_4": "Añade los huevos batidos y revuelve rápidamente para crear revueltos suaves.",
         "step_5": "Añade el arroz al wok inmediatamente y salta a fuego fuerte durante 3-4 minutos, desgranando constantemente con la espátula.",
-        "step_6": "Añade la pulpa de cangrejo desfibrada y mezcla suavemente para mezclar sin exhalar excesivamente la pulpa.",
+        "step_6": "Incorpora con cuidado la carne de cangrejo ya cocida y separada en trozos, sin desmenuzarla demasiado. Caliéntalo todo hasta que esté humeante por completo.",
         "step_7": "Añade la salsa de soja a lo largo del borde enrollado del wok para hacerla caramelizar antes de incorporarla al arroz.",
         "step_8": "Ajusta de sal y abundante pimienta blanca.",
         "step_9": "Incorpora las cebolletas frescas restantes y sirve bien caliente."
@@ -7534,7 +7534,7 @@
           "note": null
         },
         "porri_lunghi_giapponesi": {
-          "name": "Puerros largos japoneses (Naganegi) cortados con toque de 4 cm",
+          "name": "Puerros japoneses largos (naganegi), cortados en trozos de 4 cm",
           "note": null
         },
         "brodo_dashi_concentrato": {
@@ -7577,7 +7577,7 @@
     },
     "recipe_000151": {
       "title": "Chashu bun — panecillos al vapor rellenos de cerdo braseado",
-      "description": "Los chashu buns son panecillos suaves de masa fermentada que se cuecen al vapor. Dobla la masa en forma de concha y déjala reposar antes de la cocción. Abre los panecillos calientes y rellénalos con lonchas de cerdo chashu glaseado, pepino fresco y cebolleta.",
+      "description": "Los chashu buns son panecillos suaves de masa fermentada que se cuecen al vapor. Dobla la masa en forma de concha y déjala reposar antes de la cocción. Abre los panecillos calientes y rellénalos con lonchas de cerdo chashu glaseado, pepino fresco y cebolleta. Calcula 1 hora de levado y 15 minutos más de reposo antes de unos 12 minutos al vapor. Prepara el chashu de antemano si no lo tienes listo.",
       "animeContext": "Esta receta está inspirada temáticamente en Dragon Ball, Food Wars!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "farina_tipo_00": {
@@ -7656,7 +7656,7 @@
         },
         "uovo_fresche": {
           "name": "Huevos frescos",
-          "note": null
+          "note": "Para una yema blanda usa solo huevos pasteurizados aptos para consumo sin cocción. Si usas huevos comunes, cuece clara y yema hasta que estén firmes."
         },
         "formaggio_gouda_o_mozzarella_per_pizza_grattugiata": {
           "name": "queso Gouda o Mozzarella para pizza rallado",
@@ -7677,7 +7677,7 @@
         "step_3": "Crea un hueco en el centro de cada pirófila y rompe suavemente un huevo en el interior.",
         "step_4": "Distribuye el queso alrededor del huevo y completa con un delgado polvo de panko.",
         "step_5": "Hornea durante unos 10–12 minutos, hasta que el queso se funda y se dore y la clara de huevo esté cuajada.",
-        "step_6": "Controla la yema según el resultado deseado: para mantenerla suave evita prolongar innecesariamente la cocción.",
+        "step_6": "Si usas huevos comunes, sigue horneando hasta que la clara y la yema estén firmes. Para una yema más blanda, usa solo huevos pasteurizados aptos para consumo sin cocción y sigue las instrucciones del envase. El tiempo es orientativo.",
         "step_7": "Completa con perejil y sirve directamente en la pirofílica, prestando atención a la temperatura del recipiente."
       }
     },
@@ -7699,7 +7699,7 @@
           "note": null
         },
         "amido_di_mais": {
-          "name": "almidón de maíz (Katakuriko)",
+          "name": "Almidón de maíz",
           "note": null
         },
         "uovo": {
@@ -7807,7 +7807,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Emiya-san Chi no Kyou no Gohan, Midnight Diner. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "tranci_di_ricciola_fresca": {
-          "name": "Trances de Ricciola fresco (Buri)",
+          "name": "Porciones de pez limón fresco (buri)",
           "note": null
         },
         "radice_di_daikon_pelata_e_tagliata_a_dischi_di_2_c": {
@@ -7846,7 +7846,7 @@
         "step_4": "Lleva el caldo a ebullición y añade con cuidado el daikon y el pescado.",
         "step_5": "Cubre con una tapa interior otoshibuta y cuece a fuego bajo durante 20 minutos.",
         "step_6": "Combina la salsa de soja en los últimos 10 minutos reduciendo el líquido hasta que esté denso y brillante.",
-        "step_7": "Servir el pescado y el Daikon bien impregnados del fondo de cocción oscuro y sabroso."
+        "step_7": "Comprueba que el pescado esté cocido por completo. Sirve el pez limón y el daikon bañados en el fondo oscuro de cocción."
       }
     },
     "recipe_000156": {
@@ -7879,7 +7879,7 @@
           "note": null
         },
         "burro_di_malga": {
-          "name": "manteca de malta",
+          "name": "Mantequilla alpina",
           "note": null
         },
         "mais_dolce_e_cipollotto_fresco_per_guarnire_1_mais_dolce": {
@@ -7896,7 +7896,7 @@
         "step_2": "Cubre con tapa y cocina a fuego vivo durante 3-4 minutos hasta que las almejas se abran. Utiliza almejas vivas y depuradas de un proveedor fiable. Desecha las conchas rotas o que no se cierren al tocarlas y, tras cocinarlas bien, las que sigan cerradas. No uses líquido de almejas desechadas.",
         "step_3": "Filtra cuidadosamente el líquido liberado de las almejas y mantenlo a un lado junto con los moluscos abiertos.",
         "step_4": "Mezcla el jugo de almejas con el caldo Dashi, añade la salsa de soja clara y un poco de sal.",
-        "step_5": "Calienta bien el caldo en las almejas sin que se reduzca excesivamente.",
+        "step_5": "Calienta bien el caldo de almejas sin que se reduzca excesivamente.",
         "step_6": "Cocine los fideos para ramen en abundante agua hirviendo durante 2 minutos y escurrir.",
         "step_7": "Reparte los fideos en los cuencos y cúbrelos con caldo caliente en las almejas.",
         "step_8": "Coloca encima las almejas con sus conchas, el maíz dulce y la cebolleta fresca. Añade una nuez de mantequilla para enriquecer el caldo al derretirse."
@@ -7958,7 +7958,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en K-On!, Cardcaptor Sakura. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "uovo": {
-          "name": "huevo (albúminas y yemas de huevo separadas)",
+          "name": "Huevos, claras y yemas separadas",
           "note": null
         },
         "farina_per_dolci": {
@@ -7970,7 +7970,7 @@
           "note": null
         },
         "zucchero_semolato": {
-          "name": "azúcar semilado",
+          "name": "azúcar granulado",
           "note": null
         },
         "olio_di_semi_di_arachidi": {
@@ -7982,7 +7982,7 @@
           "note": null
         },
         "cremor_tartaro": {
-          "name": "cremor tártaro",
+          "name": "Cremor tártaro",
           "note": null
         }
       },
@@ -8011,7 +8011,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levadura para pasteles",
+          "name": "Levadura química",
           "note": null
         },
         "tuorlo_d_uovo": {
@@ -8023,15 +8023,15 @@
           "note": null
         },
         "castagne_sciroppate_o_lesse_intatte": {
-          "name": "Castañas en almíbar o lejías intactas",
+          "name": "Castañas enteras en almíbar o cocidas en agua",
           "note": null
         },
         "tuorlo_per_spennellatura": {
-          "name": "Yema de huevo para el despellejamiento",
+          "name": "Yema de huevo para pincelar",
           "note": null
         },
         "salsa_di_soia_per_spennellatura": {
-          "name": "Salsa de soja para el despellejamiento",
+          "name": "Salsa de soja para pincelar",
           "note": null
         },
         "semi_di_sesamo_nero": {
@@ -8046,14 +8046,14 @@
         "step_4": "Envuelve cada castaña entera con 20 g de pasta Shiro-an creando una bola regular.",
         "step_5": "Divide la masa en 8 porciones, extendílalas en disco y envuelve las bolas de castaña y Shiro-an sellando bien los bordes y dando una forma a castaña.",
         "step_6": "Ponlo en una bandeja con papel de horno.",
-        "step_7": "Mezcla la yema con la salsa de soja y solo la parte superior de los manjus.",
+        "step_7": "Mezcla la yema reservada para el glaseado con la salsa de soja y pincela solo la parte superior de los manju.",
         "step_8": "Ponga la punta en las semillas de sésamo negra.",
         "step_9": "Cocine en horno ventilado a 170°C durante 12-15 minutos hasta que la cúpula esté bien dorada y brillante."
       }
     },
     "recipe_000160": {
       "title": "Coffee jelly — gelatina de café con helado y nata",
-      "description": "La Coffee Jelly es una gelatina de café azucarada que se deja reposar en la nevera y se sirve con cubitos. La consistencia se puede obtener con gelatina o agar siguiendo métodos de activación diferentes; se completa con crema y helado de vainilla. La gelatina de café se corta en cubos y se sirve fría con crema y helado de vainilla sólo al final.",
+      "description": "La Coffee Jelly es una gelatina de café azucarada que se deja reposar en la nevera y se sirve con cubitos. La consistencia se puede obtener con gelatina o agar siguiendo métodos de activación diferentes; se completa con crema y helado de vainilla. La gelatina de café se corta en cubos y se sirve fría con crema y helado de vainilla sólo al final. Calentar y activar el gelificante no incluye el cuajado: después de preparar la mezcla, refrigérala al menos 2 horas.",
       "animeContext": "Esta receta está inspirada temáticamente en The Disastrous Life of Saiki K., K-On!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "caffe_espresso_lungo_o_americano_zuccherato": {
@@ -8061,7 +8061,7 @@
           "note": null
         },
         "zucchero_semolato": {
-          "name": "azúcar semilado",
+          "name": "azúcar granulado",
           "note": null
         },
         "gelatina_in_fogli": {
@@ -8069,7 +8069,7 @@
           "note": "Alternativamente, utiliza aproximadamente 2 g de agar-agar, siguiendo el método de activación específico del producto."
         },
         "panna_fresca_da_montare": {
-          "name": "crema fresca para montar",
+          "name": "nata para montar",
           "note": null
         },
         "gelato_alla_vaniglia": {
@@ -8079,11 +8079,11 @@
       },
       "stepTexts": {
         "step_1": "Pon la gelatina en remojo en agua fría durante unos 5 minutos; si usas agar, sigue el hervido previsto para ese gelificante.",
-        "step_2": "Prepara el café y suelta el azúcar mientras aún está caliente.",
+        "step_2": "Prepara el café y disuelve el azúcar mientras todavía esté caliente.",
         "step_3": "Si usas gelatina, retira del fuego y añade las hojas previamente hidratadas y bien escurridas hasta que se disuelvan; si usas agar, hierve la mezcla el tiempo necesario para activarlo.",
         "step_4": "Vierte en una fuente baja o directamente en los vasos y deja que se enfríe.",
-        "step_5": "Transferir a la nevera durante al menos 2 horas, hasta que la gelatina esté completamente afinada.",
-        "step_6": "Si has usado un pirófila, corta el café helado en cubos regulares y repartelos en los vasos.",
+        "step_5": "Refrigera durante al menos 2 horas, hasta que la gelatina esté completamente cuajada.",
+        "step_6": "Si usaste una fuente baja, corta la gelatina de café cuajada en cubos regulares y repártelos entre los vasos.",
         "step_7": "Completa con crema fresca o ligeramente montada y una bola de helado de vainilla justo antes de servir."
       }
     },
@@ -8144,7 +8144,7 @@
     },
     "recipe_000162": {
       "title": "Sorbete de yuzu — refrescante cítrico japonés",
-      "description": "El sorbete de yuzu se elabora con un almíbar de agua y azúcar y zumo de este cítrico, que se enfría antes de congelarlo. La receta utiliza clara de huevo pasteurizada para aligerar la textura: no debe sustituirse por clara cruda sin pasteurizar. La receta utiliza clara de huevo pasteurizada, incorporada durante la congelación; las mezclas sucesivas rompen los cristales del sorbete de yuzu.",
+      "description": "El sorbete de yuzu se elabora con un almíbar de agua y azúcar y zumo de este cítrico, que se enfría antes de congelarlo. La receta utiliza clara de huevo pasteurizada para aligerar la textura: no debe sustituirse por clara cruda sin pasteurizar. La receta utiliza clara de huevo pasteurizada, incorporada durante la congelación; las mezclas sucesivas rompen los cristales del sorbete de yuzu. Planifica dos etapas de congelación: 1 hora antes de añadir la clara pasteurizada y otras 3 horas después, removiendo cada 45 minutos. No es tiempo de preparación activa.",
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Kaguya-sama: Love is War. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "succo_di_yuzu_fresco_o_100_puro_imbottigliato": {

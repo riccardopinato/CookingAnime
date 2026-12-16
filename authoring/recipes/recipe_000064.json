@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000064",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Isekai Shokudo - Restaurant to Another World",
   "animeReferences": [
@@ -186,7 +186,7 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "egg beaten",
+          "name": "beaten egg",
           "note": null
         },
         "panko": {
@@ -213,8 +213,8 @@
         "step_4": "Divide the dough into 4 oval portions.",
         "step_5": "Gently toss the meat mixture between your hands to remove trapped air, so the patties hold together during cooking.",
         "step_6": "Pass each schnitzel first into the flour, then into the beaten egg and finally cover it generously with Panko pressing lightly with your fingers to make the crumbs stick well.",
-        "step_7": "Heats plenty of oil to fry at 170°C.",
-        "step_8": "Fry the Menchi Katsu for 5-6 minutes per side on medium-low heat until the crust is dark and golden and the inside is well cooked and juicy.",
+        "step_7": "Heat plenty of frying oil to 170°C.",
+        "step_8": "Fry the menchi katsu over medium-low heat for about 5–6 minutes per side, until golden. Before serving, use a food thermometer to confirm at least 71.1°C (160°F) at the centre of the thickest cutlet. Continue cooking if needed; colour and time alone are not doneness checks.",
         "step_9": "Drain on absorbent paper and serve hot accompanied by fresh cabbage and Tonkatsu sauce."
       }
     },
@@ -288,7 +288,7 @@
         "step_5": "Passa la carne da una mano all'altra sbattendola delicatamente per eliminare eventuali bolle d'aria interne che farebbero rompere la cotoletta durante la cottura.",
         "step_6": "Passa ciascuna cotoletta prima nella farina, poi nell'uovo sbattuto ed infine ricoprila generosamente di Panko pressando leggermente con le dita per far aderire bene le briciole.",
         "step_7": "Scalda abbondante olio per friggere a 170°C.",
-        "step_8": "Friggi le Menchi Katsu per 5-6 minuti per lato a fuoco medio-basso finché la crosta non è scura e dorata e l'interno ben cotto e succoso.",
+        "step_8": "Friggi le menchi katsu a fuoco medio-basso per circa 5–6 minuti per lato, finché la panatura è dorata. Prima di servirle, controlla con un termometro da cucina che il centro della cotoletta più spessa arrivi ad almeno 71,1 °C. Se necessario, prolunga la cottura: doratura e tempo da soli non bastano.",
         "step_9": "Scola su carta assorbente e porta in tavola calde accompagnate da cavolo cappuccio fresco e salsa Tonkatsu."
       }
     },
@@ -346,7 +346,7 @@
           "note": null
         },
         "cavolo_cappuccio_affettato_sottilissimo_e_salsa_to_1_cavolo_cappuccio_affettato": {
-          "name": "col capucha cortada delgada",
+          "name": "repollo blanco cortado muy fino",
           "note": null
         },
         "cavolo_cappuccio_affettato_sottilissimo_e_salsa_to_2_salsa_tonkatsu_per_servire": {
@@ -362,7 +362,7 @@
         "step_5": "Pasa la carne de una mano a la otra golpeándola suavemente para eliminar cualquier burbuja de aire interior que haría que la chuleta se rompiera durante la cocción.",
         "step_6": "Pasa cada chuleta primero en la harina, luego en el huevo batido y finalmente cubre generosamente de Panko presionando ligeramente con los dedos para que las migajas se adhieran bien.",
         "step_7": "Caliente abundante aceite para freír a 170°C.",
-        "step_8": "Fríe los Menchi Katsu durante 5-6 minutos por lado a fuego medio-bajo hasta que la corteza sea oscura y dorada y el interior esté bien cocido y jugoso.",
+        "step_8": "Fríe los menchi katsu a fuego medio-bajo unos 5–6 minutos por lado, hasta que el rebozado quede dorado. Antes de servir, comprueba con un termómetro de cocina que el centro de la pieza más gruesa alcance al menos 71,1 °C. Sigue cocinando si hace falta: el color y el tiempo no bastan.",
         "step_9": "Escurre los menchi katsu sobre papel absorbente y sírvelos calientes con col fresca y salsa tonkatsu."
       }
     },
@@ -384,7 +384,7 @@
           "note": null
         },
         "pangrattato": {
-          "name": "pangrattate",
+          "name": "chapelure",
           "note": null
         },
         "latte": {
@@ -408,11 +408,11 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "Oeuf claqué",
+          "name": "œuf battu",
           "note": null
         },
         "panko": {
-          "name": "Panko (chapelure japonais)",
+          "name": "panko (chapelure japonaise)",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -435,8 +435,8 @@
         "step_4": "Diviser la pâte en 4 portions ovales.",
         "step_5": "La viande passe d'une main à l'autre en la tapant doucement pour éliminer les bulles d'air internes qui casseraient la côtelette pendant la cuisson.",
         "step_6": "Il passe chaque côtelette d'abord dans la farine, puis dans l'œuf claqué et enfin il recouvre généreusement de Panko en poussant légèrement avec les doigts pour faire bien adhérer les miettes.",
-        "step_7": "Chauffage abondant d'huile pour frire à 170°C.",
-        "step_8": "Faites frire les menchi katsu de 5 à 6 minutes par face à feu moyen-doux, jusqu’à ce que la panure soit bien dorée et la viande cuite à cœur et encore juteuse.",
+        "step_7": "Chauffez suffisamment d’huile de friture à 170 °C.",
+        "step_8": "Faites frire les menchi katsu à feu moyen-doux environ 5 à 6 minutes par face, jusqu’à obtenir une panure dorée. Avant de servir, vérifiez au thermomètre de cuisine que le centre de la galette la plus épaisse atteint au moins 71,1 °C. Prolongez la cuisson au besoin : la couleur et le temps ne suffisent pas.",
         "step_9": "Égouttez les menchi katsu sur du papier absorbant et servez-les chauds avec du chou frais et de la sauce tonkatsu."
       }
     },
@@ -458,7 +458,7 @@
           "note": null
         },
         "pangrattato": {
-          "name": "Pangratat",
+          "name": "Semmelbrösel",
           "note": null
         },
         "latte": {
@@ -482,11 +482,11 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "Eier, die geschlagen wurden",
+          "name": "verquirltes Ei",
           "note": null
         },
         "panko": {
-          "name": "Panko (Japanischer Pony)",
+          "name": "Panko (japanisches Paniermehl)",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -494,7 +494,7 @@
           "note": null
         },
         "cavolo_cappuccio_affettato_sottilissimo_e_salsa_to_1_cavolo_cappuccio_affettato": {
-          "name": "Grünkohl, dünn geschnitten",
+          "name": "Weißkohl, sehr fein geschnitten",
           "note": null
         },
         "cavolo_cappuccio_affettato_sottilissimo_e_salsa_to_2_salsa_tonkatsu_per_servire": {
@@ -509,8 +509,8 @@
         "step_4": "Teilen Sie den Teig in 4 ovale Portionen.",
         "step_5": "Das Fleisch wird von einer Hand in die andere geschüttet, um jede innere Luftblase zu entfernen, die beim Kochen die Schüssel zerbricht.",
         "step_6": "Gehen Sie jede Schüssel zuerst in Mehl, dann in das zerstoßene Ei, und dann füllen Sie großzügig mit Panko, indem Sie leicht mit den Fingern drücken, um die Krümel gut zu haften.",
-        "step_7": "Erhitzt reichlich Öl, um bei 170 °C zu braten.",
-        "step_8": "Frittieren Sie die Menchi Katsu für 5-6 Minuten pro Seite bei mittlerer bis niedriger Hitze, bis die Kruste dunkel und goldig ist und das Innere gut gekocht und saftig.",
+        "step_7": "Reichlich Frittieröl auf 170 °C erhitzen.",
+        "step_8": "Die Menchi Katsu bei mittlerer bis niedriger Hitze etwa 5–6 Minuten pro Seite frittieren, bis die Panade goldbraun ist. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern des dicksten Stücks messen. Bei Bedarf länger garen; Farbe und Zeit allein reichen nicht aus.",
         "step_9": "Die Menchi Katsu auf Küchenpapier abtropfen lassen und heiß mit frischem Kohl und Tonkatsu-Sauce servieren."
       }
     },
@@ -532,7 +532,7 @@
           "note": null
         },
         "pangrattato": {
-          "name": "grãos de grãos",
+          "name": "pão ralado",
           "note": null
         },
         "latte": {
@@ -560,7 +560,7 @@
           "note": null
         },
         "panko": {
-          "name": "Panko (Pães japonesas)",
+          "name": "panko (pão ralado japonês)",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -584,7 +584,7 @@
         "step_5": "Passe a carne de uma mão para outra, batendo- a suavemente para eliminar quaisquer bolhas de ar internas que quebrassem o cortete durante o cozimento.",
         "step_6": "Passe cada schnitzel primeiro para a farinha, depois para o ovo batido e finalmente cubra- o generosamente com o Panko pressionando levemente com os dedos para que as migalhas fiquem bem.",
         "step_7": "Aquece muito óleo para fritar a 170°C.",
-        "step_8": "Frite o Menchi Katsu por 5-6 minutos por lado em fogo médio- baixo até que a crosta esteja escura e dourada e o interior esteja bem cozido e suculento.",
+        "step_8": "Frite os menchi katsu em lume médio-baixo durante cerca de 5–6 minutos de cada lado, até o panado ficar dourado. Antes de servir, confirme com um termómetro de cozinha que o centro da peça mais grossa atingiu pelo menos 71,1 °C. Prolongue a cozedura se for preciso; a cor e o tempo não bastam.",
         "step_9": "Escorra os menchi katsu em papel absorvente e sirva-os quentes com couve fresca e molho tonkatsu."
       }
     }

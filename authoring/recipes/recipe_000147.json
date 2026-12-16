@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000147",
-  "contentVersion": 8,
+  "contentVersion": 9,
   "status": "published",
   "inspirationTitle": "Ramen Daisuki Koizumi-san",
   "animeReferences": [
@@ -149,7 +149,7 @@
           "note": null
         },
         "sesamo_nero_tostato_pestato_al_mortaio": {
-          "name": "Black sesame toasted mortar beaten",
+          "name": "Toasted black sesame seeds, crushed in a mortar",
           "note": null
         },
         "brodo_di_pollo_ricco_o_dashi": {
@@ -194,14 +194,14 @@
         }
       },
       "steps": {
-        "step_1": "In a pan heats sesame oil and fry garlic and ginger.",
-        "step_2": "Add the ground pork and brown until crispy.",
+        "step_1": "Heat the sesame oil in a skillet and sauté the garlic and ginger.",
+        "step_2": "Add the ground pork, break it up and brown it, cooking it to at least 71.1°C (160°F) as checked with a food thermometer.",
         "step_3": "Taste with 1 tablespoon soy sauce and TobanDjan.",
         "step_4": "In a mortar or bowl, emulsify the black sesame paste with toasted sesame, 1 tablespoon soy sauce and a ladle of hot broth until you get a smooth cream.",
         "step_5": "Heat the remaining chicken broth and combine the base with black sesame, mixing vigorously with a whisk to distribute sesame evenly.",
         "step_6": "Cook the noodles for ramen in plenty of unsalted boiling water for 2 minutes, then drain thoroughly.",
         "step_7": "Add the black broth and scented in the bowls, place the noodles in the center.",
-        "step_8": "Place the browned pork on top, the marinated eggs split in half, soy sprouts and abundant spring onion."
+        "step_8": "Top with the cooked pork, halved marinated eggs, thoroughly cooked bean sprouts and plenty of spring onion."
       }
     },
     "it": {
@@ -264,13 +264,13 @@
       },
       "steps": {
         "step_1": "In una padella scalda l'olio di sesamo e soffriggi aglio e zenzero.",
-        "step_2": "Aggiungi la carne macinata di maiale e rosola finché croccante.",
+        "step_2": "Aggiungi il maiale macinato, sgranalo e fallo rosolare fino a raggiungere almeno 71,1 °C, verificati con un termometro alimentare.",
         "step_3": "Insaporisci con 1 cucchiaio di salsa di soia e TobanDjan.",
         "step_4": "In un mortaio o ciotola, emulsiona la pasta di sesamo nero con il sesamo tostato pestato, 1 cucchiaio di salsa di soia e un mestolo di brodo caldo fino a ottenere una crema liscia.",
         "step_5": "Scalda il restante brodo di pollo e unisci la base al sesamo nero, amalgamando energicamente con una frusta per distribuire il sesamo in modo uniforme.",
         "step_6": "Cuoci i noodles per ramen in abbondante acqua bollente non salata per 2 minuti, poi scola accuratamente.",
         "step_7": "Aggiungi il brodo nero e profumato nelle ciotole, adagia i noodles al centro.",
-        "step_8": "Disponi sopra la carne di maiale rosolata, le uova marinate divise a metà, germogli di soia e abbondante cipollotto."
+        "step_8": "Completa con il maiale cotto, le uova marinate divise a metà, i germogli di soia ben cotti e abbondante cipollotto."
       }
     },
     "es": {
@@ -287,7 +287,7 @@
           "note": null
         },
         "sesamo_nero_tostato_pestato_al_mortaio": {
-          "name": "Albahaca negra tostada en mortero",
+          "name": "Semillas de sésamo negro tostadas y machacadas en mortero",
           "note": null
         },
         "brodo_di_pollo_ricco_o_dashi": {
@@ -332,14 +332,14 @@
         }
       },
       "steps": {
-        "step_1": "En una sartén calienta el aceite de sésamo y sufre ajo y jengibre.",
-        "step_2": "Añade la carne picada de cerdo y rosola hasta que crujiente.",
+        "step_1": "Calienta el aceite de sésamo en una sartén y sofríe el ajo y el jengibre.",
+        "step_2": "Añade la carne picada de cerdo, desmenúzala y dórala hasta que alcance al menos 71,1 °C, comprobados con un termómetro de cocina.",
         "step_3": "Sazona con 1 cucharada de salsa de soja y TobanDjan.",
         "step_4": "En un mortero o tazón, emulsionan la pasta de sésamo negra con el sésamo tostado, 1 cucharada de salsa de soja y un cucharón de caldo caliente hasta obtener una crema lisa.",
         "step_5": "Calienta el resto del caldo de pollo y une la base con el sésamo negro, mezclando vigorosamente con unas varillas para distribuir el sésamo de manera uniforme.",
         "step_6": "Cocine los fideos para ramen en abundante agua hirviendo sin salar durante 2 minutos, luego deslice cuidadosamente.",
         "step_7": "Añade el caldo negro y perfumado en los cuencos, coloca los fideos en el centro.",
-        "step_8": "Coloca encima el cerdo dorado, los huevos marinados cortados por la mitad, los brotes de soja y abundante cebolleta."
+        "step_8": "Añade el cerdo cocido, los huevos marinados cortados por la mitad, los brotes de soja bien cocidos y cebolleta abundante."
       }
     },
     "fr": {
@@ -356,7 +356,7 @@
           "note": null
         },
         "sesamo_nero_tostato_pestato_al_mortaio": {
-          "name": "Carvi noir grillé battu au mortier",
+          "name": "Graines de sésame noir grillées et pilées au mortier",
           "note": null
         },
         "brodo_di_pollo_ricco_o_dashi": {
@@ -401,14 +401,14 @@
         }
       },
       "steps": {
-        "step_1": "Dans une poêle chauffe l'huile de sésame et souffre de l'ail et du gingembre.",
-        "step_2": "Ajoutez la viande hachée de porc et de rosole jusqu'à ce qu'elle croustille.",
+        "step_1": "Chauffez l’huile de sésame dans une poêle et faites revenir l’ail et le gingembre.",
+        "step_2": "Ajoutez le porc haché, émiettez-le et faites-le dorer jusqu’à ce qu’il atteigne au moins 71,1 °C, vérifiés avec un thermomètre de cuisine.",
         "step_3": "Savourez avec 1 cuillère à soupe de sauce soja et TobanDjan.",
         "step_4": "Dans un mortier ou un bol, émulsionne la pâte de sésame noir avec le sésame grillé battu, 1 cuillère à soupe de sauce de soja et une louche de bouillon chaud jusqu'à obtenir une crème lisse.",
         "step_5": "Chauffez le reste du bouillon de poulet et joignez la base au sésame noir, en mélangeant vigoureusement avec un fouet pour distribuer le sésame de manière uniforme.",
         "step_6": "Faites cuire les nouilles pour ramen dans de l'eau bouillante non salée pendant 2 minutes, puis égouttez soigneusement.",
         "step_7": "Ajoutez le bouillon noir et parfumé dans les bols, adagie les nouilles au centre.",
-        "step_8": "Garnissez de porc doré, d’œufs marinés coupés en deux, de pousses de soja et d’une généreuse quantité de cébette."
+        "step_8": "Garnissez de porc cuit, d’œufs marinés coupés en deux, de pousses de soja bien cuites et de cébette."
       }
     },
     "de": {
@@ -470,14 +470,14 @@
         }
       },
       "steps": {
-        "step_1": "In einer Pfanne wärmt das Sesamöl auf und lastet Knoblauch und Ingwer.",
-        "step_2": "Fügen Sie bis knuspriges Schweinefleisch und Rosola gemahlenes Fleisch hinzu.",
+        "step_1": "Sesamöl in einer Pfanne erhitzen und Knoblauch und Ingwer anschwitzen.",
+        "step_2": "Schweinehackfleisch dazugeben, zerteilen und anbraten, bis es mit einem Lebensmittelthermometer gemessen mindestens 71,1 °C erreicht.",
         "step_3": "Schmecken Sie mit 1 Esslöffel Sojasauce und TobanDjan.",
         "step_4": "In einem Mörser oder Schüssel, emulgieren Sie die Pasta aus schwarzem Sesam mit dem gehackten Sesam, 1 Esslöffel Sojasauce und eine Schale heiße Brühe, bis eine glatte Creme.",
         "step_5": "Die restliche Hühnerbrühe erhitzen und die schwarze Sesambasis mit einem Schneebesen kräftig einrühren, bis sich der Sesam gleichmäßig verteilt.",
         "step_6": "Kochen Sie die Ramen-Nudeln in reichlich kochendem Wasser nicht salzig für 2 Minuten, dann spülen Sie sorgfältig.",
         "step_7": "Fügen Sie die schwarze und duftende Brühe in die Schüssel, adagia i nodels in der Mitte.",
-        "step_8": "Das angebratene Schweinefleisch, die halbierten marinierten Eier, Sojasprossen und reichlich Frühlingszwiebeln darauf anrichten."
+        "step_8": "Mit gegartem Schweinehackfleisch, halbierten marinierten Eiern, gut durchgegarten Sojasprossen und reichlich Frühlingszwiebel garnieren."
       }
     },
     "pt": {
@@ -494,7 +494,7 @@
           "note": null
         },
         "sesamo_nero_tostato_pestato_al_mortaio": {
-          "name": "Argamassa torrada de sésamo preto batida",
+          "name": "Sementes de sésamo preto tostadas e esmagadas num almofariz",
           "note": null
         },
         "brodo_di_pollo_ricco_o_dashi": {
@@ -540,13 +540,13 @@
       },
       "steps": {
         "step_1": "Em uma panela aquece azeite de sésamo e frita alho e gengibre.",
-        "step_2": "Adicione o porco molhado e marrom até crocante.",
+        "step_2": "Junte a carne de porco picada, desfaça-a e aloure-a até atingir pelo menos 71,1 °C, confirmados com um termómetro de cozinha.",
         "step_3": "Prove com 1 colher de sopa de molho de soja e TobanDjan.",
         "step_4": "Em um argamassa ou tigela, emulsifique a pasta de sésamo preto com sésamo torrado, 1 colher de sopa de molho de soja e um colher de caldo quente até que você obtenha um creme suave.",
         "step_5": "Aqueça o caldo de frango restante e combine a base com sésamo preto, misturando- se vigorosamente com um batido para distribuir o sésamo uniformemente.",
         "step_6": "Cozinhe os macarrão para ramen em muita água fervente não salgada por 2 minutos, em seguida, escorra bem.",
         "step_7": "Adicione o caldo preto e perfumado nas tigelas, coloque os macarrão no centro.",
-        "step_8": "Disponha por cima a carne de porco alourada, os ovos marinados cortados ao meio, os rebentos de soja e bastante cebola de rama."
+        "step_8": "Guarneça com o porco cozinhado, os ovos marinados cortados ao meio, os rebentos de soja bem cozinhados e bastante cebola de rama."
       }
     }
   }

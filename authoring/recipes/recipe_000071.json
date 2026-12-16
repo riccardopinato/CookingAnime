@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000071",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Food Wars! (Shokugeki no Soma)",
   "animeReferences": [
@@ -221,14 +221,14 @@
       },
       "steps": {
         "step_1": "In a pan heats sesame oil, browns the chopped garlic and ginger.",
-        "step_2": "Combine the minced pork and let it cook over a live heat by stretching it with a wooden spoon.",
-        "step_3": "Combine spicy pasta, soy sauce and sugar.",
-        "step_4": "Cook until the meat becomes golden and crispy, set aside.",
+        "step_2": "Add the ground pork and fry over high heat, breaking it up with a wooden spoon.",
+        "step_3": "Add the miso or spicy doubanjiang, soy sauce and sugar.",
+        "step_4": "Cook until browned, and check with a food thermometer that the ground pork has reached at least 71.1°C (160°F) before setting it aside.",
         "step_5": "In the two bowls from ramen, divide equally sesame paste, soy sauce and Rayu spicy oil.",
         "step_6": "Mix well at the bottom of each bowl.",
-        "step_7": "Put in a saucepan, heat the chicken broth together with the soy milk without boiling it hard to prevent the milk from renneting.",
+        "step_7": "Heat the chicken broth and soy milk in a saucepan without letting it boil vigorously, so the soy milk does not split.",
         "step_8": "Add the hot broth in the bowls and mix well with the whisk to dissolve the sesame paste on the bottom.",
-        "step_9": "Bake ramen noodles in boiling water for 2 minutes, drain thoroughly and place them in the broth.",
+        "step_9": "Cook the ramen noodles in boiling water for 2 minutes, drain well and add them to the broth.",
         "step_10": "Garnish in the center with a generous spoonful of spicy meat, the boiled bok choy leaves and a sprinkle of chopped fresh spring onion."
       }
     },
@@ -301,8 +301,8 @@
       "steps": {
         "step_1": "In una padella scalda l'olio di sesamo, rosola l'aglio e lo zenzero tritati.",
         "step_2": "Unisci la carne di maiale macinata e lascia cuocere a fuoco vivo sgranandola con un cucchiaio di legno.",
-        "step_3": "Unisci la pasta piccante, la salsa di soia e lo zucchero.",
-        "step_4": "Cuoci finché la carne diventa dorata e croccante, metti da parte.",
+        "step_3": "Unisci il miso oppure il Doubanjiang piccante, la salsa di soia e lo zucchero.",
+        "step_4": "Cuoci finché il macinato è dorato e verifica con un termometro che abbia raggiunto almeno 71,1 °C prima di tenerlo da parte.",
         "step_5": "Nelle due ciotole da portata da ramen, dividi equamente la pasta di sesamo, la salsa di soia e l'olio piccante Rayu.",
         "step_6": "Amalgama bene sul fondo di ciascuna ciotola.",
         "step_7": "Metti in un pentolino, scalda il brodo di pollo insieme al latte di soia senza farlo bollire forte per evitare che il latte cagli.",
@@ -325,7 +325,7 @@
           "note": null
         },
         "d_aglio_tritato": {
-          "name": "Racimos de ajo picados",
+          "name": "diente de ajo picado",
           "note": null
         },
         "zenzero_grattugiato": {
@@ -369,7 +369,7 @@
           "note": null
         },
         "bok_choy": {
-          "name": "bok choy (maldito chino) desmenuzado",
+          "name": "pak choi (col china) escaldado",
           "note": null
         },
         "cipollotto_fresco_tritato": {
@@ -379,14 +379,14 @@
       },
       "steps": {
         "step_1": "En una sartén calienta el aceite de sésamo, rosa el ajo y el jengibre triturados.",
-        "step_2": "Une la carne de cerdo picada y deja que se cocine a fuego vivo con una cucharada de madera.",
-        "step_3": "Combina la pasta picante, la salsa de soja y el azúcar.",
-        "step_4": "Cocina mientras la carne se vuelva dorada y crujiente, guarda eso.",
+        "step_2": "Añade la carne de cerdo picada y cocínala a fuego vivo, desmenuzándola con una cuchara de madera.",
+        "step_3": "Añade el miso o el doubanjiang picante, la salsa de soja y el azúcar.",
+        "step_4": "Dora la carne, comprueba con un termómetro que el cerdo picado haya alcanzado al menos 71,1 °C y resérvalo.",
         "step_5": "En los dos cuencos de ramen, dividimos la pasta de sésamo, la salsa de soja y el aceite picante Rayu.",
         "step_6": "Mezcla bien en el fondo de cada tazón.",
-        "step_7": "Ponlo en una olla, calienta el caldo de pollo junto con la leche de soja sin hervirlo fuerte para evitar que la leche se cague.",
+        "step_7": "Calienta el caldo de pollo con la leche de soja en un cazo, sin que hierva con fuerza para que no se corte.",
         "step_8": "Añade el caldo caliente en los cuencos y mezcla bien con las varillas para disolver la pasta de sésamo en el fondo.",
-        "step_9": "Cocine los fideos de ramen en agua hirviendo durante 2 minutos, escríbalos cuidadosamente y agilízalos en el caldo.",
+        "step_9": "Cuece los fideos de ramen en agua hirviendo durante 2 minutos, escúrrelos bien y ponlos en el caldo.",
         "step_10": "Coloca en el centro una cucharada generosa de carne picante, las hojas de bok choy escaldadas y un poco de cebolleta fresca picada."
       }
     },
@@ -444,11 +444,11 @@
           "note": null
         },
         "tagliolini_per_ramen_freschi": {
-          "name": "Cutters pour ramen frais",
+          "name": "nouilles fraîches pour ramen",
           "note": null
         },
         "bok_choy": {
-          "name": "Bok choy (chou chinois) décoloré",
+          "name": "pak-choï (chou chinois) blanchi",
           "note": null
         },
         "cipollotto_fresco_tritato": {
@@ -458,12 +458,12 @@
       },
       "steps": {
         "step_1": "Dans une poêle chauffe l'huile de sésame, rousse l'ail et le gingembre hachés.",
-        "step_2": "Combinez la viande de porc hachée et laissez cuire à feu vif en l'églantant avec une cuillère en bois.",
-        "step_3": "Mélangez les pâtes épicées, la sauce soja et le sucre.",
-        "step_4": "Tu cuisines jusqu'à ce que la viande soit dorée et croustillante, mets de côté.",
+        "step_2": "Ajoutez le porc haché et faites-le revenir à feu vif en l’émiettant avec une cuillère en bois.",
+        "step_3": "Ajoutez le miso ou le doubanjiang piquant, la sauce soja et le sucre.",
+        "step_4": "Faites dorer le porc haché puis vérifiez au thermomètre qu’il a atteint au moins 71,1 °C avant de le réserver.",
         "step_5": "Dans les deux bols de ramen, on divise équitablement la pâte de sésame, la sauce soja et l'huile piquante Rayu.",
         "step_6": "Amalgame bien au fond de chaque bol.",
-        "step_7": "Mettez dans une casserole, réchauffez le bouillon de poulet avec du lait de soja sans le faire bouillir fort pour éviter que le lait ne chie.",
+        "step_7": "Réchauffez le bouillon de volaille et le lait de soja dans une casserole sans forte ébullition, pour éviter que le lait de soja se sépare.",
         "step_8": "Ajoutez le bouillon chaud dans les bols et amalgamez bien avec le fouet pour dissoudre la pâte de sésame au fond.",
         "step_9": "Fais cuire les nouilles ramen 2 minutes dans l’eau bouillante, égoutte-les soigneusement et dépose-les dans le bouillon.",
         "step_10": "Garnissez le centre d'une généreuse cuillerée de viande épicée, de feuilles de bok choy blanchies et d'une pincée de cébette fraîche hachée."
@@ -527,7 +527,7 @@
           "note": null
         },
         "bok_choy": {
-          "name": "Bok choy (chinesischer Kohl) geschlitzt",
+          "name": "Pak Choi (blanchiert)",
           "note": null
         },
         "cipollotto_fresco_tritato": {
@@ -537,15 +537,15 @@
       },
       "steps": {
         "step_1": "In einer Pfanne erwärmt das Sesamöl, rostet Knoblauch und gemahlenen Ingwer.",
-        "step_2": "Vermischen Sie das gemahlene Schweinefleisch und lassen Sie es mit einem Löffel aus Holz mit lebendigem Feuer kochen.",
-        "step_3": "Kombinieren Sie die würzige Pasta, Sojasoße und Zucker.",
-        "step_4": "Kochen Sie, bis das Fleisch goldig und knusprig wird, legen Sie es beiseite.",
+        "step_2": "Das Schweinehack bei starker Hitze anbraten und mit einem Holzlöffel zerteilen.",
+        "step_3": "Miso oder scharfes Doubanjiang, Sojasauce und Zucker zugeben.",
+        "step_4": "Das Hackfleisch anbraten und vor dem Beiseitestellen mit dem Küchenthermometer mindestens 71,1 °C prüfen.",
         "step_5": "Die Sesampaste, Sojasauce und das scharfe Rayu-Öl gleichmäßig auf zwei vorgewärmte Ramen-Schalen verteilen.",
         "step_6": "Vermischen Sie sich gut am Boden jeder Schüssel.",
-        "step_7": "Legen Sie die Hühnerbrühe in einen Topf, erwärmen Sie die Hühnerbrühe zusammen mit Sojamilch, ohne es stark kochen zu lassen, um zu verhindern, dass die Milch fällt.",
+        "step_7": "Hühnerbrühe und Sojamilch im Topf erhitzen, aber nicht stark kochen lassen, damit die Sojamilch nicht ausflockt.",
         "step_8": "Die heiße Brühe in die Schüsseln geben und die Sesampaste am Boden mit einem Schneebesen gründlich darin auflösen.",
         "step_9": "Die Ramen-Nudeln 2 Minuten in kochendem Wasser garen, gründlich abgießen und in die Brühe geben.",
-        "step_10": "Grillen Sie in die Mitte mit einem großzügigen Esslöffel würziges Fleisch, Bok-choy-Blatt und einem frisch gehackten fein geschnittene Frühlingszwiebeln."
+        "step_10": "Jede Schale mit einem großzügigen Löffel würzigem Hackfleisch, blanchierten Pak-Choi-Blättern und etwas gehackter Frühlingszwiebel garnieren."
       }
     },
     "pt": {
@@ -616,15 +616,15 @@
       },
       "steps": {
         "step_1": "Em uma panela aquece o óleo de sésamo, marrom o alho picado e o gengibre.",
-        "step_2": "Combine o porco picado e deixe- o cozinhar em um calor vivo alongando- o com uma colher de madeira.",
-        "step_3": "Combine massa picante, molho de soja e açúcar.",
-        "step_4": "Cozinhe até que a carne se torne dourada e crocante, reservada.",
+        "step_2": "Junte a carne de porco picada e cozinhe em lume forte, desfazendo-a com uma colher de pau.",
+        "step_3": "Junte o miso ou o doubanjiang picante, o molho de soja e o açúcar.",
+        "step_4": "Doure a carne de porco picada e confirme com um termómetro que atingiu pelo menos 71,1 °C antes de a reservar.",
         "step_5": "Nas duas tigelas de ramen, divida igualmente pasta de sésamo, molho de soja e óleo picante Rayu.",
         "step_6": "Misture bem no fundo de cada tigela.",
-        "step_7": "Colocar numa panela, aquecer o caldo de frango junto com o leite de soja sem fervê- lo difícilmente para evitar que o leite se enrole.",
+        "step_7": "Aqueça o caldo de frango com o leite de soja num tacho sem ferver em força, para o leite de soja não talhar.",
         "step_8": "Adicione o caldo quente nas tigelas e misture bem com o batido para dissolver a pasta de sésamo no fundo.",
         "step_9": "Coze macarrão ramen em água fervente por 2 minutos, escorra bem e coloque- os no caldo.",
-        "step_10": "Decorar no centro com uma colher generosa de carne picante, as folhas bok choy cozidas e um copo de cebola de rama fresca picada."
+        "step_10": "Guarneça com uma colher generosa de carne picante, folhas de pak choi escaldadas e um pouco de cebola de rama fresca picada."
       }
     }
   }

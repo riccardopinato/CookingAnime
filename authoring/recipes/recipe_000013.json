@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000013",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "status": "published",
   "inspirationTitle": "Persona 5",
   "prepMinutes": 15,
@@ -105,7 +105,7 @@
         "step_3": "Stir in the grated apple, turn off the heat briefly and dissolve the curry roux until smooth. Add the apple finely grated so it dissolves into the sauce rather than leaving fruit pieces. Start with a modest amount; sweetness varies greatly by apple variety. Turn off the heat before adding the roux and dissolve it completely, one piece at a time. Roux sitting on the bottom over direct heat can scorch before it disperses.",
         "step_4": "Return to low heat until the sauce is rich and thick, then serve beside hot steamed rice. Return to low heat and stir from the bottom for 5–10 minutes until the sauce coats a spoon. Add a splash of hot water only if it becomes thicker than a pourable gravy. Let the curry stand off heat for 5 minutes before serving; the sauce settles and thickens slightly, while the rice should stay freshly steamed and separate."
       },
-      "description": "A thick Japanese curry rice with chicken, onion, carrot and potato, finished with commercial curry roux and a small amount of grated apple for rounded sweetness. The sauce should be glossy and spoon-coating rather than soupy.",
+      "description": "A thick Japanese curry rice with beef or pork, onion, carrot and potato, finished with commercial curry roux and a small amount of grated apple for rounded sweetness. The sauce should be glossy and spoon-coating rather than soupy.",
       "animeContext": "Curry is a recurring Persona 5 food through Café Leblanc and Sojiro’s signature curry. This app bowl follows real Japanese curry-rice technique rather than attempting to duplicate a fictional secret recipe."
     },
     "it": {
@@ -146,7 +146,7 @@
         "step_3": "Aggiungi la mela grattugiata, spegni brevemente il fuoco e sciogli il roux di curry mescolando bene. Aggiungi la mela grattugiata finemente, così si scioglie nella salsa senza lasciare pezzi. Parti con una quantità moderata: la dolcezza cambia molto tra varietà. Spegni il fuoco prima di aggiungere il roux e scioglilo completamente, un pezzo alla volta. Sul fondo a calore diretto può bruciare prima di disperdersi.",
         "step_4": "Riporta a fuoco basso finché la salsa è ricca e densa, poi servi accanto al riso caldo. Riporta a fuoco basso e mescola dal fondo per 5–10 minuti, finché la salsa vela il cucchiaio. Aggiungi poca acqua calda solo se diventa più densa di una salsa colabile. Lascia riposare il curry 5 minuti fuori dal fuoco prima di servire: la salsa si assesta e addensa leggermente, mentre il riso deve restare appena cotto e ben distinto."
       },
-      "description": "Un curry rice giapponese denso con pollo, cipolla, carota e patata, completato con roux da curry e una piccola quantità di mela grattugiata per una dolcezza più rotonda. La salsa deve essere lucida e abbastanza densa da velare il cucchiaio, non brodosa.",
+      "description": "Un curry rice giapponese denso con manzo o maiale, cipolla, carota e patata, completato con roux da curry e una piccola quantità di mela grattugiata per una dolcezza più rotonda. La salsa deve essere lucida e abbastanza densa da velare il cucchiaio, non brodosa.",
       "animeContext": "Il curry è un cibo ricorrente in Persona 5 attraverso il Café Leblanc e il curry caratteristico di Sojiro. La versione dell’app segue la tecnica reale del curry rice giapponese, senza fingere di riprodurre una ricetta segreta fittizia."
     },
     "es": {
@@ -187,7 +187,7 @@
         "step_3": "Añade la manzana rallada, apaga un momento el fuego y disuelve el roux de curry. Añade la manzana muy rallada para que se funda; usa poca al principio porque el dulzor varía. Apaga el fuego antes de añadir el roux y disuélvelo pieza a pieza para evitar que se queme en el fondo.",
         "step_4": "Vuelve a fuego bajo hasta que la salsa espese y sirve junto al arroz. Vuelve a fuego bajo 5–10 minutos hasta que cubra la cuchara; añade agua caliente solo si espesa demasiado. Deja reposar el curry 5 minutos fuera del fuego antes de servir; la salsa se asienta."
       },
-      "description": "Curry japonés espeso con pollo, cebolla, zanahoria y patata, terminado con roux y un poco de manzana para redondear el dulzor. La salsa debe quedar brillante y densa.",
+      "description": "Curry japonés espeso con carne de vacuno o cerdo, cebolla, zanahoria y patata, terminado con roux y un poco de manzana para redondear el dulzor. La salsa debe quedar brillante y densa.",
       "animeContext": "El curry es una comida recurrente en Persona 5 a través de Café Leblanc y el curry de Sojiro. La app sigue la técnica real del curry japonés."
     },
     "fr": {
@@ -228,7 +228,7 @@
         "step_3": "Ajoutez la pomme râpée, coupez brièvement le feu et faites fondre le roux de curry. Ajoutez la pomme finement râpée pour qu’elle fonde; commencez modestement car le sucre varie. Coupez le feu avant le roux et dissolvez-le morceau par morceau pour éviter qu’il n’attache.",
         "step_4": "Remettez à feu doux jusqu’à épaississement puis servez avec le riz chaud. Remettez à feu doux 5–10 minutes jusqu’à ce que la sauce nappe; ajoutez un peu d’eau chaude seulement si trop épaisse. Laissez reposer le curry 5 minutes hors du feu avant de servir; la sauce se stabilise."
       },
-      "description": "Curry japonais épais au poulet, oignon, carotte et pomme de terre, terminé au roux et avec un peu de pomme pour arrondir la douceur. La sauce doit être brillante et nappante.",
+      "description": "Curry japonais épais au bœuf ou au porc, oignon, carotte et pomme de terre, terminé au roux et avec un peu de pomme pour arrondir la douceur. La sauce doit être brillante et nappante.",
       "animeContext": "Le curry revient dans Persona 5 via le Café Leblanc et le curry de Sojiro. L’application suit la vraie technique du curry japonais."
     },
     "de": {
@@ -269,7 +269,7 @@
         "step_3": "Geriebene Apfel zugeben, kurz vom Herd nehmen und die Curry-Roux einrühren. Apfel fein reiben, damit er sich auflöst; zunächst sparsam dosieren, da Sorten unterschiedlich süß sind. Hitze vor dem Roux ausschalten und stückweise vollständig lösen, damit nichts am Boden anbrennt.",
         "step_4": "Bei niedriger Hitze eindicken lassen und mit heißem Reis servieren. 5–10 Minuten bei niedriger Hitze rühren, bis die Sauce den Löffel überzieht; nur bei zu starker Dicke heißes Wasser zugeben. Curry vor dem Servieren 5 Minuten vom Herd ruhen lassen; die Sauce setzt sich."
       },
-      "description": "Dickes japanisches Curry mit Huhn, Zwiebel, Karotte und Kartoffel, Curry-Roux und etwas geriebenem Apfel für runde Süße. Die Sauce soll glänzend und löffelbeschichtend sein.",
+      "description": "Dickes japanisches Curry mit Rind- oder Schweinefleisch, Zwiebel, Karotte und Kartoffel, Curry-Roux und etwas geriebenem Apfel für runde Süße. Die Sauce soll glänzend und löffelbeschichtend sein.",
       "animeContext": "Curry ist in Persona 5 über Café Leblanc und Sojiros Curry wiederkehrend. Die App folgt realer japanischer Curry-Technik."
     },
     "pt": {
@@ -310,7 +310,7 @@
         "step_3": "Junte a maçã ralada, desligue o fogo por um instante e dissolva o roux de curry. Adicione a maçã bem ralada para dissolver; comece com pouco, pois a doçura varia. Desligue o fogo antes do roux e dissolva peça por peça para evitar que queime no fundo.",
         "step_4": "Volte ao fogo baixo até engrossar e sirva ao lado do arroz quente. Volte ao fogo baixo por 5–10 minutos até cobrir a colher; adicione água quente apenas se engrossar demais. Deixe o curry descansar 5 minutos fora do fogo antes de servir; o molho se estabiliza."
       },
-      "description": "Curry japonês espesso com frango, cebola, cenoura e batata, finalizado com roux e um pouco de maçã para doçura arredondada. O molho deve ficar brilhante e encorpado.",
+      "description": "Curry japonês espesso com carne de vaca ou de porco, cebola, cenoura e batata, finalizado com roux e um pouco de maçã para doçura arredondada. O molho deve ficar brilhante e encorpado.",
       "animeContext": "Curry é uma comida recorrente em Persona 5 por meio do Café Leblanc e do curry de Sojiro. O app segue técnica real de curry japonês."
     }
   },

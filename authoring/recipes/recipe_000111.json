@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000111",
-  "contentVersion": 8,
+  "contentVersion": 9,
   "status": "published",
   "inspirationTitle": "Emiya-san Chi no Kyou no Gohan",
   "animeReferences": [
@@ -107,7 +107,7 @@
       "animeContext": "This recipe is thematically inspired by Emiya-san Chi no Kyou no Gohan, Cooking Papa. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "sgombro_fresco": {
-          "name": "fresh mackerel",
+          "name": "fresh mackerel fillets",
           "note": null
         },
         "miso": {
@@ -140,8 +140,8 @@
         "step_2": "Cut the ginger into thin slices and prepare in a large pan water or dashi, sake, mirin and sugar.",
         "step_3": "Bring the liquid to a boil and add half the ginger.",
         "step_4": "Place the mackerel with the skin facing upwards, cover with an otoshibuta or perforated baking paper and cook over medium to low heat for about 8-10 minutes.",
-        "step_5": "Take a ladle from the bottom, melt the miso and put it back in the pan without boiling it violently.",
-        "step_6": "Continue napping the fillets with the bottom for 3-5 minutes, until the sauce becomes shiny and slightly dense.",
+        "step_5": "Scoop out a ladleful of the cooking liquid, dissolve the miso in it, then return it to the pan without bringing it to a vigorous boil.",
+        "step_6": "Keep spooning the cooking liquid over the fillets for 3–5 minutes, until the sauce is glossy and slightly thickened. Before serving, check with a food thermometer that the thickest fillet reaches 63°C (145°F) at the centre.",
         "step_7": "Complete with the ginger left and serve immediately, with the skin intact and the meat still juicy."
       }
     },
@@ -151,7 +151,7 @@
       "animeContext": "Questa ricetta è ispirata tematicamente a Emiya-san Chi no Kyou no Gohan, Cooking Papa. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "sgombro_fresco": {
-          "name": "sgombro fresco",
+          "name": "filetti di sgombro fresco",
           "note": null
         },
         "miso": {
@@ -185,7 +185,7 @@
         "step_3": "Porta il liquido a bollore e aggiungi metà dello zenzero.",
         "step_4": "Sistema lo sgombro con la pelle rivolta verso l’alto, copri con un otoshibuta o con carta forno forata e cuoci a fuoco medio-basso per circa 8-10 minuti.",
         "step_5": "Preleva un mestolo del fondo, scioglici il miso e rimettilo in padella senza farlo bollire violentemente.",
-        "step_6": "Continua a nappare i filetti con il fondo per 3-5 minuti, finché la salsa diventa lucida e leggermente densa.",
+        "step_6": "Continua a nappare i filetti con il fondo per 3-5 minuti, finché la salsa diventa lucida e leggermente densa. Prima di servire verifica almeno 63 °C al cuore del filetto più spesso con un termometro.",
         "step_7": "Completa con lo zenzero rimasto e servi subito, con la pelle integra e la carne ancora succosa."
       }
     },
@@ -195,7 +195,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Emiya-san Chi no Kyou no Gohan, Cooking Papa. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "sgombro_fresco": {
-          "name": "caballa fresca",
+          "name": "filetes de caballa fresca",
           "note": null
         },
         "miso": {
@@ -239,7 +239,7 @@
       "animeContext": "Cette recette s'inspire librement de Emiya-san Chi no Kyou no Gohan, Cooking Papa. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "sgombro_fresco": {
-          "name": "maquereau frais",
+          "name": "filets de maquereau frais",
           "note": null
         },
         "miso": {
@@ -272,8 +272,8 @@
         "step_2": "Coupez le gingembre en tranches fines et préparez dans une poêle large eau ou dashi, saké, mirin et sucre.",
         "step_3": "Apportez le liquide à ébullition et ajoutez la moitié du gingembre.",
         "step_4": "Le maquereau avec la peau dirigée vers le haut, couvre avec un otoshibuta ou avec du papier four perforé et cuisinez à feu moyen à bas pendant environ 8-10 minutes.",
-        "step_5": "Prends une louche du fond, lâche le miso et remets-le dans une poêle sans le faire bouillir violemment.",
-        "step_6": "Continuez à napper les filets avec le fond pendant 3 à 5 minutes, jusqu'à ce que la sauce soit brillante et légèrement dense.",
+        "step_5": "Prélevez une louche du liquide de cuisson, délayez-y le miso et reversez-le dans la poêle sans forte ébullition.",
+        "step_6": "Continuez à napper les filets avec le fond pendant 3 à 5 minutes, jusqu'à ce que la sauce soit brillante et légèrement dense. Avant de servir, vérifiez au thermomètre que le filet le plus épais atteint 63 °C à cœur.",
         "step_7": "Complétez avec le gingembre restant et servez immédiatement, avec la peau intacte et la viande encore juteuse."
       }
     },
@@ -283,7 +283,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Emiya-san Chi no Kyou no Gohan, Cooking Papa inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "sgombro_fresco": {
-          "name": "Frischer Makrele",
+          "name": "frische Makrelenfilets",
           "note": null
         },
         "miso": {
@@ -327,7 +327,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Emiya-san Chi no Kyou no Gohan, Cooking Papa. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "sgombro_fresco": {
-          "name": "sarjeta fresca",
+          "name": "filetes de cavala fresca",
           "note": null
         },
         "miso": {

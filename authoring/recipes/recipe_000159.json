@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000159",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Fruits Basket",
   "animeReferences": [
@@ -133,7 +133,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "yeast for desserts",
+          "name": "Baking powder",
           "note": null
         },
         "tuorlo_d_uovo": {
@@ -141,11 +141,11 @@
           "note": null
         },
         "pasta_di_fagioli_bianchi": {
-          "name": "white bean paste (Shiro-an)",
+          "name": "Sweet white bean paste (shiro-an)",
           "note": null
         },
         "castagne_sciroppate_o_lesse_intatte": {
-          "name": "chestnuts in syrup or unbroken",
+          "name": "Whole chestnuts in syrup or whole boiled chestnuts",
           "note": null
         },
         "tuorlo_per_spennellatura": {
@@ -163,7 +163,7 @@
       },
       "steps": {
         "step_1": "In a bowl, mix the condensed milk with the egg yolk.",
-        "step_2": "Sift the flour with the yeast and add it to the mixture, kneading until you get a soft bread.",
+        "step_2": "Sift the flour with the baking powder, add it to the mixture and knead until you have a soft dough.",
         "step_3": "Leave in the fridge for 20 minutes.",
         "step_4": "Wrap each whole chestnut with 20g of Shiro-an paste creating a regular ball.",
         "step_5": "Divide the dough into 8 portions, roll out the disc and wrap the chestnut balls and Shiro-an by sealing well the edges and giving a chestnut shape.",
@@ -241,7 +241,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levadura para pasteles",
+          "name": "Levadura química",
           "note": null
         },
         "tuorlo_d_uovo": {
@@ -253,15 +253,15 @@
           "note": null
         },
         "castagne_sciroppate_o_lesse_intatte": {
-          "name": "Castañas en almíbar o lejías intactas",
+          "name": "Castañas enteras en almíbar o cocidas en agua",
           "note": null
         },
         "tuorlo_per_spennellatura": {
-          "name": "Yema de huevo para el despellejamiento",
+          "name": "Yema de huevo para pincelar",
           "note": null
         },
         "salsa_di_soia_per_spennellatura": {
-          "name": "Salsa de soja para el despellejamiento",
+          "name": "Salsa de soja para pincelar",
           "note": null
         },
         "semi_di_sesamo_nero": {
@@ -276,7 +276,7 @@
         "step_4": "Envuelve cada castaña entera con 20 g de pasta Shiro-an creando una bola regular.",
         "step_5": "Divide la masa en 8 porciones, extendílalas en disco y envuelve las bolas de castaña y Shiro-an sellando bien los bordes y dando una forma a castaña.",
         "step_6": "Ponlo en una bandeja con papel de horno.",
-        "step_7": "Mezcla la yema con la salsa de soja y solo la parte superior de los manjus.",
+        "step_7": "Mezcla la yema reservada para el glaseado con la salsa de soja y pincela solo la parte superior de los manju.",
         "step_8": "Ponga la punta en las semillas de sésamo negra.",
         "step_9": "Cocine en horno ventilado a 170°C durante 12-15 minutos hasta que la cúpula esté bien dorada y brillante."
       }
@@ -349,7 +349,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "Kuchenhefe",
+          "name": "Backpulver",
           "note": null
         },
         "tuorlo_d_uovo": {
@@ -357,19 +357,19 @@
           "note": null
         },
         "pasta_di_fagioli_bianchi": {
-          "name": "Weiße Bohnen (Shiro-an)",
+          "name": "Süße weiße Bohnenpaste (Shiro-an)",
           "note": null
         },
         "castagne_sciroppate_o_lesse_intatte": {
-          "name": "Kastanien, intakt oder intakt gelesen",
+          "name": "Ganze Esskastanien in Sirup oder in Wasser gekocht",
           "note": null
         },
         "tuorlo_per_spennellatura": {
-          "name": "Eigelb zum Zerkleinern",
+          "name": "Eigelb zum Bestreichen",
           "note": null
         },
         "salsa_di_soia_per_spennellatura": {
-          "name": "Sojasoße zum Zerkleinern",
+          "name": "Sojasoße zum Bestreichen",
           "note": null
         },
         "semi_di_sesamo_nero": {
@@ -379,12 +379,12 @@
       },
       "steps": {
         "step_1": "In einer Schüssel mischt er die kondensierte Milch mit dem Eigelb.",
-        "step_2": "Das Mehl mit der Hefe sieben und mit der Mischung mischen, bis du ein weiches Brot bekommst.",
-        "step_3": "Lassen Sie sich 20 Minuten im Kühlschrank ausruhen.",
-        "step_4": "Umwickle jede ganze Kastanie mit 20g White-an Pasta, indem du einen regulären Ball kreierst.",
+        "step_2": "Mehl und Backpulver sieben, zur Mischung geben und zu einem weichen Teig kneten.",
+        "step_3": "Den Teig 20 Minuten im Kühlschrank ruhen lassen.",
+        "step_4": "Jede ganze Esskastanie mit 20 g Shiro-an umhüllen und zu einer gleichmäßigen Kugel formen.",
         "step_5": "Teilen Sie den Teig in 8 Portionen, legen Sie ihn in Scheiben und wickeln Sie die Kastanienbälle und Shiro-an gut versiegeln die Kanten und geben eine Kastanienform.",
         "step_6": "Legen Sie auf einem Backblech mit Backpapier.",
-        "step_7": "Mischen Sie den Eigelb mit Sojasoße und spinella nur den oberen Teil der Manju.",
+        "step_7": "Das zum Bestreichen bestimmte Eigelb mit Sojasoße verrühren und nur die Oberseite der Manju damit bestreichen.",
         "step_8": "Tauchen Sie die Spitze in die Samen von schwarzem Sesam ein.",
         "step_9": "Kochen Sie in einem belüfteten Ofen bei 170 °C für 12-15 Minuten, bis die Kuppel gut goldig und glänzend ist."
       }
@@ -403,7 +403,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levedura para sobremesas",
+          "name": "Fermento em pó para bolos",
           "note": null
         },
         "tuorlo_d_uovo": {
@@ -411,19 +411,19 @@
           "note": null
         },
         "pasta_di_fagioli_bianchi": {
-          "name": "pasta de feijão branco (Shiro- an)",
+          "name": "Pasta doce de feijão branco (shiro-an)",
           "note": null
         },
         "castagne_sciroppate_o_lesse_intatte": {
-          "name": "castanhas em xarope ou ininterrupto",
+          "name": "Castanhas inteiras em calda ou cozidas em água",
           "note": null
         },
         "tuorlo_per_spennellatura": {
-          "name": "gema de ovo para escovar",
+          "name": "Gema de ovo para pincelar",
           "note": null
         },
         "salsa_di_soia_per_spennellatura": {
-          "name": "Molho de soja para escovar",
+          "name": "Molho de soja para pincelar",
           "note": null
         },
         "semi_di_sesamo_nero": {
@@ -433,12 +433,12 @@
       },
       "steps": {
         "step_1": "Numa tigela, misturar o leite condensado com a gema de ovo.",
-        "step_2": "Tameie a farinha com a levedura e adicione- a à mistura, amassando até obter um pão macio.",
+        "step_2": "Peneire a farinha com o fermento em pó e junte-os à mistura. Amasse até obter uma massa macia.",
         "step_3": "Deixe no frigorífico por 20 minutos.",
-        "step_4": "Enrole cada castanha inteira com 20g de uma pasta de Shiro criando uma bola regular.",
+        "step_4": "Envolva cada castanha inteira em 20 g de pasta shiro-an e forme uma bola regular.",
         "step_5": "Divida a massa em 8 porções, role o disco e enrole as bolas de castanha e Shiro- an selando bem as bordas e dando uma forma de castanha.",
         "step_6": "Colocar em uma bandeja de cozimento com papel de cozimento.",
-        "step_7": "Misture a gema com o molho de soja e escove apenas o topo do manju.",
+        "step_7": "Misture a gema reservada com o molho de soja e pincele apenas a parte superior dos manju.",
         "step_8": "Mergulhe a ponta nas sementes de sésamo preto.",
         "step_9": "Cozinhe em forno ventilado a 170°C durante 12-15 minutos até que a cúpula fique bem dourada e brilhante."
       }

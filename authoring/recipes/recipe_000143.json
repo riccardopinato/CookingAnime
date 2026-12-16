@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000143",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Cardcaptor Sakura",
   "animeReferences": [
@@ -96,7 +96,7 @@
       "animeContext": "This recipe is thematically inspired by Cardcaptor Sakura, K-On!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "rotolo_di_pasta_frolla_fresca": {
-          "name": "roll of fresh short pastry",
+          "name": "Roll of fresh shortcrust pastry",
           "note": null
         },
         "crema_pasticcera_alla_vaniglia": {
@@ -104,7 +104,7 @@
           "note": null
         },
         "frutta_fresca_mista": {
-          "name": "fresh mixed fruit (frogs, kiwis, blueberries, mandarin)",
+          "name": "Mixed fresh fruit (strawberries, kiwi fruit, blueberries, mandarins)",
           "note": null
         },
         "gelatina_per_dolci": {
@@ -162,7 +162,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Cardcaptor Sakura, K-On!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "rotolo_di_pasta_frolla_fresca": {
-          "name": "Rollo de pasta fresca",
+          "name": "Rollo de masa quebrada fresca",
           "note": null
         },
         "crema_pasticcera_alla_vaniglia": {
@@ -170,7 +170,7 @@
           "note": null
         },
         "frutta_fresca_mista": {
-          "name": "Fruta fresca mixta (frugonas, kiwis, arándanos, mandarinas)",
+          "name": "Fruta fresca variada (fresas, kiwis, arándanos y mandarinas)",
           "note": null
         },
         "gelatina_per_dolci": {
@@ -195,15 +195,15 @@
       "animeContext": "Cette recette s'inspire librement de Cardcaptor Sakura, K-On!. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "rotolo_di_pasta_frolla_fresca": {
-          "name": "rouleau de pâte à modeler frais",
+          "name": "Rouleau de pâte sablée fraîche",
           "note": null
         },
         "crema_pasticcera_alla_vaniglia": {
-          "name": "crème pâte à la vanille",
+          "name": "Crème pâtissière à la vanille",
           "note": null
         },
         "frutta_fresca_mista": {
-          "name": "Fruits frais mélangés (fragoles, kiwis, myrtilles, génisses)",
+          "name": "Fruits frais variés (fraises, kiwis, myrtilles et mandarines)",
           "note": null
         },
         "gelatina_per_dolci": {
@@ -212,14 +212,14 @@
         }
       },
       "steps": {
-        "step_1": "Revêtez les moules beurrés avec la pâte à pilonner, refilez les bords et percez le fond avec une fourchette.",
+        "step_1": "Foncez les moules beurrés avec la pâte sablée, coupez l’excédent et piquez le fond à la fourchette.",
         "step_2": "Refroidir les coquilles formées pendant 15-20 minutes avant la cuisson, afin de maintenir la forme.",
         "step_3": "Faites cuire en blanc à 180°C pendant environ 15-20 minutes, jusqu'à ce qu'ils soient uniformément dorés.",
-        "step_4": "Déformer et laisser refroidir complètement sur une grille.",
+        "step_4": "Démoulez et laissez refroidir complètement sur une grille.",
         "step_5": "Remplissez chaque coquille froide avec de la crème pâtissière bien froide, en la nivelant sans dépasser le bord.",
         "step_6": "Coupez les fruits juste avant l'utilisation, sèchez-la et placez-la de façon compacte sur la crème.",
-        "step_7": "Éponge avec un voile de gélatine neutre pour polir et protéger les fruits.",
-        "step_8": "Conservez au frais et servez-vous dans la journée pour garder la grue croustillante."
+        "step_7": "Badigeonnez les fruits d’un voile de nappage neutre pour les faire briller et les protéger.",
+        "step_8": "Réservez au réfrigérateur et servez dans la journée pour que les fonds restent croustillants."
       }
     },
     "de": {
@@ -228,15 +228,15 @@
       "animeContext": "Dieses Rezept ist thematisch von Cardcaptor Sakura, K-On! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "rotolo_di_pasta_frolla_fresca": {
-          "name": "Frischer Teig Rolle",
+          "name": "Rolle frischer Mürbeteig",
           "note": null
         },
         "crema_pasticcera_alla_vaniglia": {
-          "name": "Vanille-Pastillencreme",
+          "name": "Vanille-Konditorcreme",
           "note": null
         },
         "frutta_fresca_mista": {
-          "name": "Mischungen von frischem Obst (Kiefernfrüchte, Kiwifrüchte, Preiselbeeren, Mandarinen)",
+          "name": "Gemischtes frisches Obst (Erdbeeren, Kiwis, Heidelbeeren, Mandarinen)",
           "note": null
         },
         "gelatina_per_dolci": {
@@ -261,7 +261,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Cardcaptor Sakura, K-On!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "rotolo_di_pasta_frolla_fresca": {
-          "name": "rolo de pastelaria curta fresca",
+          "name": "Rolo de massa quebrada fresca",
           "note": null
         },
         "crema_pasticcera_alla_vaniglia": {
@@ -269,7 +269,7 @@
           "note": null
         },
         "frutta_fresca_mista": {
-          "name": "frutas frescas (sapos, kiwis, mirtilos, mandarim)",
+          "name": "Fruta fresca variada (morangos, kiwis, mirtilos e tangerinas)",
           "note": null
         },
         "gelatina_per_dolci": {

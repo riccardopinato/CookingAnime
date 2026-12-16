@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000102",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -138,10 +138,10 @@
       "steps": {
         "step_1": "In a bowl, gently beat the eggs with the dashi, mirin, soy sauce and salt, without whipping in air.",
         "step_2": "Filter the mixture with a strainer to make it perfectly homogeneous.",
-        "step_3": "Grease a rectangular frying pan (makiyakinabe) with absorbent paper soaked in oil over medium-low heat.",
-        "step_4": "Add a thin layer of egg, have it retract slightly and roll towards you.",
+        "step_3": "Lightly grease the rectangular pan (makiyakinabe) and warm it over medium-low heat. If using kitchen paper to spread the oil, remove it before cooking.",
+        "step_4": "Pour in a thin layer of egg, let it begin to set and roll it towards you.",
         "step_5": "Place the roll on the bottom, grease the pan again and add another layer by pouring the egg under the roll.",
-        "step_6": "Repeat the operation 4-5 times until the roll becomes high and stratified.",
+        "step_6": "Repeat the operation 4-5 times until the roll becomes high and stratified. Before taking the roll off the heat, use a food thermometer to check at least 71.1°C (160°F) in the thickest part.",
         "step_7": "Shape with a bamboo mat, cut into thick slices and serve with grated daikon and soy sauce."
       }
     },
@@ -185,7 +185,7 @@
         "step_3": "Ungi una padella rettangolare (makiyakinabe) con carta assorbente imbevuta d'olio a fuoco medio-basso.",
         "step_4": "Aggiungi un sottile strato di uovo, fai rapprendere leggermente e arrotolalo verso di te.",
         "step_5": "Sposta il rotolino sul fondo, ungi di nuovo la padella e aggiungi un altro strato facendo fluire l'uovo sotto il rotolo.",
-        "step_6": "Ripeti l'operazione per 4-5 volte finché il rotolo diventa alto e stratificato.",
+        "step_6": "Ripeti l'operazione per 4-5 volte finché il rotolo diventa alto e stratificato. Prima di togliere il rotolo dal fuoco, verifica con un termometro che la parte più spessa raggiunga almeno 71,1 °C.",
         "step_7": "Modella con una stuoietta di bambù, taglia a fette spesse e porta in tavola con daikon grattugiato e salsa di soia."
       }
     },
@@ -227,9 +227,9 @@
         "step_1": "En un cuenco, bate suavemente los huevos con el dashi, el mirin, la salsa de soja y la sal, sin hacer espuma.",
         "step_2": "Cuela la mezcla con un colador fino para que quede perfectamente homogénea.",
         "step_3": "Unge una sartén rectangular (makiyakinabe) con papel absorbente empapado en aceite de fuego medio-bajo.",
-        "step_4": "Añade una fina capa de huevo, haz raptar ligeramente y enrollalo hacia ti.",
+        "step_4": "Vierte una capa fina de huevo, deja que empiece a cuajar y enróllala hacia ti.",
         "step_5": "Mueve el rollo al fondo, unge la sartén de nuevo y añade otra capa para que el huevo fluya por debajo del rollo.",
-        "step_6": "Repite la operación 4-5 veces hasta que el rollo se vuelva alto y estratificado.",
+        "step_6": "Repite la operación 4-5 veces hasta que el rollo se vuelva alto y estratificado. Antes de retirar el rollo del fuego, verifica con un termómetro al menos 71,1 °C en la parte más gruesa.",
         "step_7": "Modelo con una estera de bambú, corta en rodajas gruesas y lleva a la mesa con daikon rallado y salsa de soja."
       }
     },
@@ -270,10 +270,10 @@
       "steps": {
         "step_1": "Dans un bol, battez délicatement les œufs avec le dashi, le mirin, la sauce soja et le sel, sans les faire mousser.",
         "step_2": "Filtrer le composé avec une passoire pour le rendre parfaitement homogène.",
-        "step_3": "Ajoutez une poêle rectangulaire (makiyakinabe) avec du papier absorbant imbibé d'huile à feu moyen à bas.",
-        "step_4": "Ajoutez une fine couche d'oeuf, faites-le rapatrier légèrement et roulez-le vers vous.",
+        "step_3": "Huilez légèrement la poêle rectangulaire (makiyakinabe) et faites-la chauffer à feu moyen-doux. Si vous étalez l’huile avec du papier absorbant, retirez-le avant la cuisson.",
+        "step_4": "Versez une fine couche d’œuf, laissez-la commencer à prendre, puis roulez-la vers vous.",
         "step_5": "Déplacez le rouleau sur le fond, mettez à nouveau la poêle et ajoutez une autre couche en faisant couler l'œuf sous le rouleau.",
-        "step_6": "Répétez l'opération 4 à 5 fois jusqu'à ce que le rouleau soit haut et stratifié.",
+        "step_6": "Répétez l'opération 4 à 5 fois jusqu'à ce que le rouleau soit haut et stratifié. Avant de retirer le rouleau du feu, vérifiez au thermomètre qu’il atteint au moins 71,1 °C dans sa partie la plus épaisse.",
         "step_7": "Modèle avec une natte de bambou, coupe en tranches épaisses et porte à table avec daikon râpé et sauce de soja."
       }
     },
@@ -314,10 +314,10 @@
       "steps": {
         "step_1": "Die Eier in einer Schüssel vorsichtig mit Dashi, Mirin, Sojasauce und Salz verquirlen, ohne sie schaumig zu schlagen.",
         "step_2": "Die Eimischung durch ein feines Sieb gießen, damit sie gleichmäßig und glatt wird.",
-        "step_3": "Fügen Sie eine rechteckige Pfanne (makiyakinabe) mit Öltupfer bei mittlerer bis niedriger Hitze.",
-        "step_4": "Fügen Sie eine dünne Schicht Ei hinzu, lassen Sie es leicht packen und rollen Sie es zu sich.",
+        "step_3": "Die rechteckige Pfanne (Makiyakinabe) leicht ölen und bei mittlerer bis schwacher Hitze erwärmen. Wird das Öl mit Küchenpapier verteilt, dieses vor dem Garen entfernen.",
+        "step_4": "Eine dünne Eischicht eingießen, leicht stocken lassen und zu sich hin aufrollen.",
         "step_5": "Legen Sie die Rolle auf den Boden, salben Sie die Pfanne wieder und fügen Sie eine andere Schicht hinzu, indem Sie das Ei unter die Rolle gießen.",
-        "step_6": "Wiederholen Sie die Operation 4-5 Mal, bis die Rolle hoch und statisch wird.",
+        "step_6": "Wiederholen Sie die Operation 4-5 Mal, bis die Rolle hoch und statisch wird. Vor dem Herausnehmen an der dicksten Stelle des Omeletts mit einem Küchenthermometer mindestens 71,1 °C prüfen.",
         "step_7": "Mit einer Bambusmatte formen, in dicke Scheiben schneiden und mit geriebenem Daikon und Sojasauce servieren."
       }
     },
@@ -358,10 +358,10 @@
       "steps": {
         "step_1": "Numa tigela, bata delicadamente os ovos com o dashi, o mirin, o molho de soja e o sal, sem os bater em castelo.",
         "step_2": "Filtrar a mistura com um filtro para torná- la perfeitamente homogênea.",
-        "step_3": "Graxa uma frigideira retangular (makiyakinabe) com papel absorvente embebido em óleo a fogo médio- baixo.",
-        "step_4": "Adicione uma camada fina de ovo, faça- o retrair ligeiramente e role em direção a você.",
+        "step_3": "Unte levemente a frigideira retangular (makiyakinabe) e aqueça em lume médio-brando. Se usar papel de cozinha para espalhar o óleo, retire-o antes de cozinhar.",
+        "step_4": "Verta uma camada fina de ovo, deixe começar a firmar e enrole na sua direção.",
         "step_5": "Colocar o rolo no fundo, engraxar a panela novamente e adicionar outra camada derramando o ovo sob o rolo.",
-        "step_6": "Repita a operação 4-5 vezes até que o rolo se torne alto e estratificado.",
+        "step_6": "Repita a operação 4-5 vezes até que o rolo se torne alto e estratificado. Antes de retirar o rolo do lume, confirme com um termómetro pelo menos 71,1 °C na parte mais espessa.",
         "step_7": "Molde com uma esteira de bambu, corte em fatias grossas e sirva com daikon ralado e molho de soja."
       }
     }

@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000151",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Dragon Ball",
   "animeReferences": [
@@ -131,7 +131,7 @@
   "locales": {
     "en": {
       "title": "Chashu Bun — steamed buns stuffed with braised pork",
-      "description": "Chashu buns are soft steamed buns made with yeast dough. Fold each piece of dough into a shell shape and let it rest before steaming. Open the warm buns and fill them with slices of glazed chashu pork, fresh cucumber and spring onion.",
+      "description": "Chashu buns are soft steamed buns made with yeast dough. Fold each piece of dough into a shell shape and let it rest before steaming. Open the warm buns and fill them with slices of glazed chashu pork, fresh cucumber and spring onion. Allow 1 hour for rising and another 15 minutes for resting before about 12 minutes of steaming. Make the chashu in advance if not already prepared.",
       "animeContext": "This recipe is thematically inspired by Dragon Ball, Food Wars!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "farina_tipo_00": {
@@ -193,7 +193,7 @@
     },
     "it": {
       "title": "Chashu Bun (Panino al Vapore Farcito con Maiale Brasato)",
-      "description": "I Chashu Bun sono panini soffici di impasto lievitato, modellati a conchiglia e cotti al vapore. Dopo la cottura vengono aperti e farciti con fettine di maiale chashu glassato, cetriolo e cipollotto. I panini a vapore riposano prima della cottura, poi vengono aperti e riempiti con chashu glassato, cetriolo e cipollotto.",
+      "description": "I Chashu Bun sono panini soffici di impasto lievitato, modellati a conchiglia e cotti al vapore. Dopo la cottura vengono aperti e farciti con fettine di maiale chashu glassato, cetriolo e cipollotto. I panini a vapore riposano prima della cottura, poi vengono aperti e riempiti con chashu glassato, cetriolo e cipollotto. Prevedi 1 ora di lievitazione e altri 15 minuti di riposo prima di circa 12 minuti di cottura al vapore. Prepara il chashu in anticipo se non lo hai già pronto.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Dragon Ball, Food Wars!. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "farina_tipo_00": {
@@ -255,7 +255,7 @@
     },
     "es": {
       "title": "Chashu bun — panecillos al vapor rellenos de cerdo braseado",
-      "description": "Los chashu buns son panecillos suaves de masa fermentada que se cuecen al vapor. Dobla la masa en forma de concha y déjala reposar antes de la cocción. Abre los panecillos calientes y rellénalos con lonchas de cerdo chashu glaseado, pepino fresco y cebolleta.",
+      "description": "Los chashu buns son panecillos suaves de masa fermentada que se cuecen al vapor. Dobla la masa en forma de concha y déjala reposar antes de la cocción. Abre los panecillos calientes y rellénalos con lonchas de cerdo chashu glaseado, pepino fresco y cebolleta. Calcula 1 hora de levado y 15 minutos más de reposo antes de unos 12 minutos al vapor. Prepara el chashu de antemano si no lo tienes listo.",
       "animeContext": "Esta receta está inspirada temáticamente en Dragon Ball, Food Wars!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "farina_tipo_00": {
@@ -317,7 +317,7 @@
     },
     "fr": {
       "title": "Chashu bun — brioches vapeur farcies de porc braisé",
-      "description": "Les chashu buns sont de petits pains moelleux en pâte levée, cuits à la vapeur. Pliez les disques de pâte en forme de coquille et laissez-les reposer avant la cuisson. Ouvrez les pains encore chauds et garnissez-les de tranches de porc chashu laqué, de concombre et de cébette.",
+      "description": "Les chashu buns sont de petits pains moelleux en pâte levée, cuits à la vapeur. Pliez les disques de pâte en forme de coquille et laissez-les reposer avant la cuisson. Ouvrez les pains encore chauds et garnissez-les de tranches de porc chashu laqué, de concombre et de cébette. Prévoyez 1 heure de levée puis 15 minutes de repos avant environ 12 minutes à la vapeur. Préparez le chashu à l’avance s’il n’est pas déjà prêt.",
       "animeContext": "Cette recette s'inspire librement de Dragon Ball, Food Wars!. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "farina_tipo_00": {
@@ -379,7 +379,7 @@
     },
     "de": {
       "title": "Chashu Bun – gedämpfte Brötchen mit geschmortem Schweinefleisch",
-      "description": "Chashu Buns sind weiche, gedämpfte Brötchen aus Hefeteig. Die Teigstücke werden muschelförmig zusammengeklappt und ruhen vor dem Dämpfen. Die warmen Brötchen vorsichtig öffnen und mit glasierten Chashu-Scheiben vom Schwein, frischer Gurke und Frühlingszwiebeln füllen.",
+      "description": "Chashu Buns sind weiche, gedämpfte Brötchen aus Hefeteig. Die Teigstücke werden muschelförmig zusammengeklappt und ruhen vor dem Dämpfen. Die warmen Brötchen vorsichtig öffnen und mit glasierten Chashu-Scheiben vom Schwein, frischer Gurke und Frühlingszwiebeln füllen. 1 Stunde Gehzeit und weitere 15 Minuten Ruhezeit vor rund 12 Minuten im Dampf einplanen. Chashu bei Bedarf vorher zubereiten.",
       "animeContext": "Dieses Rezept ist thematisch von Dragon Ball, Food Wars! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "farina_tipo_00": {
@@ -441,7 +441,7 @@
     },
     "pt": {
       "title": "Chashu bun — pãezinhos a vapor recheados com porco estufado",
-      "description": "Os chashu buns são pãezinhos macios de massa levedada, cozidos a vapor. Dobre os discos de massa em forma de concha e deixe-os repousar antes da cozedura. Abra os pães ainda quentes e recheie-os com fatias de porco chashu glaseado, pepino fresco e cebola de rama.",
+      "description": "Os chashu buns são pãezinhos macios de massa levedada, cozidos a vapor. Dobre os discos de massa em forma de concha e deixe-os repousar antes da cozedura. Abra os pães ainda quentes e recheie-os com fatias de porco chashu glaseado, pepino fresco e cebola de rama. Conte com 1 hora para levedar e mais 15 minutos de repouso antes de cerca de 12 minutos a vapor. Prepare o chashu de antemão se ainda não estiver pronto.",
       "animeContext": "Esta receita inspira-se tematicamente em Dragon Ball, Food Wars!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "farina_tipo_00": {

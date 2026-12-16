@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000028",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "status": "published",
   "inspirationTitle": "From Up on Poppy Hill",
   "animeReferences": [
@@ -171,7 +171,7 @@
       },
       "steps": {
         "cook_potatoes": "Peel and cut the potatoes into even chunks. Simmer in salted water until a knife passes through without resistance, then drain very thoroughly and mash while hot. Return briefly to the warm dry pan if needed to steam off excess moisture.",
-        "cook_filling": "Melt butter in a skillet, soften the onion until translucent, then add the ground meat. Brown while breaking it into small crumbs; season with soy sauce, pepper and a small pinch of nutmeg and cook until no pink remains.",
+        "cook_filling": "Melt butter in a skillet, soften the onion until translucent, then add the ground meat. Brown while breaking it into small crumbs; season with soy sauce, pepper and a small pinch of nutmeg. Before serving, check with a food thermometer that the centre of the ground meat reaches at least 71.1°C (160°F); keep cooking if needed.",
         "mix_cool": "Mix the hot dry potato with the cooked meat and onion. Spread the mixture in a shallow tray so it cools quickly; once steam has stopped, refrigerate until cool enough to hold its shape rather than leaving it at room temperature for a long period.",
         "shape": "Divide into eight portions and press each into a compact oval about 2 cm thick. Smooth cracks with damp hands; loose edges can split when they hit the oil.",
         "bread": "Coat each croquette lightly in flour, then beaten egg, then panko. Press just enough to cover completely and chill briefly while the oil heats so the coating sets.",
@@ -234,7 +234,7 @@
       },
       "steps": {
         "cook_potatoes": "Pela le patate e tagliale in pezzi regolari. Lessale in acqua salata finché un coltello entra senza resistenza, poi scolale molto bene e schiacciale ancora calde. Se sono umide, rimettile brevemente nella pentola calda asciutta per far evaporare l’acqua.",
-        "cook_filling": "Sciogli il burro, ammorbidisci la cipolla fino a trasparenza e aggiungi il macinato. Rosola sgranando bene; condisci con soia, pepe e poca noce moscata e prosegui finché non resta carne cruda.",
+        "cook_filling": "Sciogli il burro, ammorbidisci la cipolla fino a trasparenza e aggiungi il macinato. Rosola sgranando bene; condisci con soia, pepe e poca noce moscata. Prima di servire, verifica con un termometro da cucina che il macinato raggiunga almeno 71,1 °C al centro; prosegui la cottura se necessario.",
         "mix_cool": "Mescola patate asciutte, carne e cipolla. Stendi il composto in uno strato basso su una teglia per disperdere rapidamente il calore; quando non fuma più, trasferiscilo in frigorifero finché è abbastanza freddo da mantenere la forma, invece di lasciarlo a lungo a temperatura ambiente.",
         "shape": "Dividi in otto porzioni e forma ovali compatti spessi circa 2 cm. Liscia le crepe con mani umide: bordi sbriciolati possono aprirsi nell’olio.",
         "bread": "Passa ogni crocchetta in poca farina, poi uovo sbattuto e infine panko. Premi solo quanto basta a coprire bene e raffredda brevemente mentre l’olio arriva in temperatura.",
@@ -251,7 +251,7 @@
           "note": null
         },
         "ground_meat": {
-          "name": "Carne picada mixta",
+          "name": "Mezcla de carne picada de vacuno y cerdo",
           "note": null
         },
         "onion": {
@@ -297,7 +297,7 @@
       },
       "steps": {
         "cook_potatoes": "Cuece las patatas en trozos hasta muy tiernas, escurre a fondo y aplasta en caliente; evapora humedad extra en la olla si es necesario.",
-        "cook_filling": "Sofríe cebolla en mantequilla, añade carne y dórala desmenuzando; sazona con soja, pimienta y nuez moscada.",
+        "cook_filling": "Sofríe cebolla en mantequilla, añade carne y dórala desmenuzando; sazona con soja, pimienta y nuez moscada. Antes de servir, comprueba con un termómetro de cocina que el centro de la carne picada alcance al menos 71,1 °C; sigue cocinando si hace falta.",
         "mix_cool": "Mezcla con la patata, extiende en una bandeja para enfriar rápido y refrigera cuando deje de humear hasta que esté firme.",
         "shape": "Forma ocho óvalos compactos de unos 2 cm y alisa grietas.",
         "bread": "Pasa por harina, huevo y panko; enfría brevemente mientras calienta el aceite.",
@@ -360,7 +360,7 @@
       },
       "steps": {
         "cook_potatoes": "Cuisez les pommes de terre en morceaux jusqu’à très tendres, égouttez parfaitement et écrasez à chaud; séchez brièvement dans la casserole si nécessaire.",
-        "cook_filling": "Faites fondre l’oignon au beurre, ajoutez la viande, émiettez et dorez; assaisonnez soja, poivre et muscade.",
+        "cook_filling": "Faites fondre l’oignon au beurre, ajoutez la viande, émiettez et dorez; assaisonnez soja, poivre et muscade. Avant de servir, vérifiez au thermomètre de cuisine que la viande hachée atteint au moins 71,1 °C à cœur ; prolongez la cuisson si nécessaire.",
         "mix_cool": "Mélangez avec la pomme de terre, étalez sur un plateau pour refroidir vite puis réfrigérez dès que la vapeur cesse, jusqu’à tenue suffisante.",
         "shape": "Formez huit ovales compacts d’environ 2 cm et lissez les fissures.",
         "bread": "Passez dans farine, œuf puis panko; refroidissez brièvement pendant que l’huile chauffe.",
@@ -377,7 +377,7 @@
           "note": null
         },
         "ground_meat": {
-          "name": "Gemischtes Hackfleisch",
+          "name": "Hackfleisch/Faschiertes (Rind und Schwein)",
           "note": null
         },
         "onion": {
@@ -423,7 +423,7 @@
       },
       "steps": {
         "cook_potatoes": "Kartoffeln in gleichmäßigen Stücken weich kochen, sehr gut abgießen und heiß stampfen; bei Bedarf kurz im warmen Topf ausdampfen lassen.",
-        "cook_filling": "Zwiebel in Butter glasig braten, Hackfleisch zugeben, fein zerteilen und bräunen; mit Soja, Pfeffer und Muskat würzen.",
+        "cook_filling": "Zwiebel in Butter glasig braten, Hackfleisch zugeben, fein zerteilen und bräunen; mit Soja, Pfeffer und Muskat würzen. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern des Hackfleischs prüfen; bei Bedarf weitergaren.",
         "mix_cool": "Mit Kartoffeln mischen, flach auf einem Blech schnell abkühlen lassen und nach Ende des Dampfens kalt stellen, bis die Masse formbar ist.",
         "shape": "Acht kompakte, etwa 2 cm dicke Ovale formen und Risse glätten.",
         "bread": "Leicht mehlieren, durch Ei ziehen und in Panko wenden; während des Öl-Erhitzens kurz kühlen.",
@@ -440,7 +440,7 @@
           "note": null
         },
         "ground_meat": {
-          "name": "Carne moída mista",
+          "name": "Mistura de carne picada de vaca e porco",
           "note": null
         },
         "onion": {
@@ -486,7 +486,7 @@
       },
       "steps": {
         "cook_potatoes": "Cozinhe as batatas em pedaços até ficarem muito macias, escorra muito bem e amasse ainda quentes; se necessário, seque brevemente na panela.",
-        "cook_filling": "Refogue a cebola na manteiga, junte a carne e doure desfazendo bem; tempere com soja, pimenta e noz-moscada.",
+        "cook_filling": "Refogue a cebola na manteiga, junte a carne e doure desfazendo bem; tempere com soja, pimenta e noz-moscada. Antes de servir, confirme com um termómetro de cozinha que o centro da carne picada atingiu pelo menos 71,1 °C; prolongue a cozedura se necessário.",
         "mix_cool": "Misture com a batata, espalhe em uma bandeja para resfriar rápido e leve à geladeira quando parar de soltar vapor, até ficar firme.",
         "shape": "Modele oito ovais compactos de cerca de 2 cm e alise rachaduras.",
         "bread": "Passe em farinha, ovo e panko; resfrie rapidamente enquanto o óleo aquece.",

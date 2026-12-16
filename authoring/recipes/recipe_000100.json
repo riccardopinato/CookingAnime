@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000100",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Persona 5",
   "animeReferences": [
@@ -146,10 +146,10 @@
       },
       "steps": {
         "step_1": "Slice the onion and cut the meat into thin, bite-sized pieces. Bring a separate pot of water to the boil for the udon noodles.",
-        "step_2": "Meat rosola and onion in casserole for about 3 minutes, until the meat changes color and the onion begins to soften.",
+        "step_2": "Brown the meat and onion in a saucepan for about 3 minutes, until the meat takes on colour and the onion starts to soften.",
         "step_3": "Add the dashi, soy sauce and mirin; simmer gently for 3–4 minutes.",
         "step_4": "Turn off the heat, incorporate the curry roux little by little until it is completely melted, then rekindle over low heat.",
-        "step_5": "Cook another 5 minutes stirring: the broth must veil the spoon but remain fluid enough to wrap the udon.",
+        "step_5": "Cook another 5 minutes stirring: the broth must veil the spoon but remain fluid enough to wrap the udon. Before serving, use a food thermometer to check the thickest pieces reach the safe internal temperature for the cut you are using.",
         "step_6": "Cook the udon noodles in the separate pot of water, drain thoroughly and divide among the bowls.",
         "step_7": "Pour the boiling curry on the udon, complete with spring onion and serve immediately."
       }
@@ -197,7 +197,7 @@
         "step_2": "Rosola carne e cipolla in casseruola per circa 3 minuti, finché la carne cambia colore e la cipolla inizia ad ammorbidirsi.",
         "step_3": "Aggiungi il dashi, salsa di soia e mirin e porta a sobbollore per 3-4 minuti.",
         "step_4": "Spegni il fuoco, incorpora il roux di curry poco alla volta finché è completamente sciolto, poi riaccendi a fuoco basso.",
-        "step_5": "Cuoci altri 5 minuti mescolando: il brodo deve velare il cucchiaio ma restare abbastanza fluido da avvolgi gli udon.",
+        "step_5": "Cuoci altri 5 minuti mescolando: il brodo deve velare il cucchiaio ma restare abbastanza fluido da avvolgi gli udon. Prima di servire, verifica con il termometro che i pezzi più spessi siano cotti alla temperatura al cuore raccomandata per il taglio scelto.",
         "step_6": "Cuoci gli udon nell’acqua separata, scolali accuratamente e distribuiscili nelle ciotole.",
         "step_7": "Versa il curry bollente sugli udon, completa con cipollotto e servi subito."
       }
@@ -242,10 +242,10 @@
       },
       "steps": {
         "step_1": "Corta la cebolla en rodajas y la carne en trozos finos; pon a hervir aparte una olla de agua para los fideos udon.",
-        "step_2": "Rosola carne y cebolla en cazuela durante unos 3 minutos, hasta que la carne cambia de color y la cebolla comienza a suavizarse.",
+        "step_2": "Dora la carne y la cebolla en una cazuela durante unos 3 minutos, hasta que la carne cambie de color y la cebolla empiece a ablandarse.",
         "step_3": "Añade el dashi, salsa de soja y mirin y lleva a hervir durante 3-4 minutos.",
         "step_4": "Apaga el fuego, incorpora el roux del curry poco a poco hasta que se derrite completamente, luego vuelve a encender a fuego bajo.",
-        "step_5": "Cuece otros 5 minutos removiendo: el caldo debe cubrir ligeramente la cuchara, pero seguir lo bastante fluido para envolver los udon.",
+        "step_5": "Cuece otros 5 minutos removiendo: el caldo debe cubrir ligeramente la cuchara, pero seguir lo bastante fluido para envolver los udon. Antes de servir, comprueba con un termómetro que los trozos más gruesos alcancen la temperatura interna segura para el corte utilizado.",
         "step_6": "Cuece los fideos udon en el agua aparte, escúrrelos bien y repártelos entre los cuencos.",
         "step_7": "Vierte el curry bien caliente sobre los udon, añade cebolleta y sirve de inmediato."
       }
@@ -268,7 +268,7 @@
           "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "fettine_sottili_di_maiale_o_manzo": {
-          "name": "Coquillages fins de porc ou de bœuf",
+          "name": "fines tranches de porc ou de bœuf",
           "note": null
         },
         "cipolla_affettata": {
@@ -290,10 +290,10 @@
       },
       "steps": {
         "step_1": "Émince l’oignon et coupe la viande en fines bouchées ; porte séparément une casserole d’eau à ébullition pour les nouilles udon.",
-        "step_2": "Rosola viande et oignon en casserole pendant environ 3 minutes, jusqu'à ce que la viande change de couleur et l'oignon commence à s'adoucir.",
+        "step_2": "Faites revenir la viande et l’oignon dans une casserole environ 3 minutes, jusqu’à ce que la viande se colore et que l’oignon commence à s’attendrir.",
         "step_3": "Ajoute le dashi, la sauce soja et le mirin, puis laisse frémir 3 à 4 minutes.",
         "step_4": "Éteignez le feu, incorporez le roux de curry peu à peu jusqu'à ce qu'il soit complètement dissous, puis rallumez à feu bas.",
-        "step_5": "Poursuis la cuisson 5 minutes en remuant : la sauce doit napper la cuillère tout en restant assez fluide pour enrober les nouilles udon.",
+        "step_5": "Poursuis la cuisson 5 minutes en remuant : la sauce doit napper la cuillère tout en restant assez fluide pour enrober les nouilles udon. Avant de servir, vérifiez au thermomètre que les morceaux les plus épais atteignent la température à cœur recommandée pour la viande choisie.",
         "step_6": "Fais cuire les nouilles udon dans l’eau prévue à part, égoutte-les soigneusement et répartis-les dans les bols.",
         "step_7": "Verse le curry brûlant sur les nouilles udon, ajoute de la cébette et sers sans attendre."
       }
@@ -316,7 +316,7 @@
           "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "fettine_sottili_di_maiale_o_manzo": {
-          "name": "Schweineschmalz oder Rinderschmalz",
+          "name": "dünne Scheiben Schweine- oder Rindfleisch",
           "note": null
         },
         "cipolla_affettata": {
@@ -338,10 +338,10 @@
       },
       "steps": {
         "step_1": "Die Zwiebel in Scheiben und das Fleisch in dünne, mundgerechte Stücke schneiden. Für die Udon-Nudeln in einem separaten Topf Wasser zum Kochen bringen.",
-        "step_2": "Rosola Fleisch und Zwiebel in Kasserolle für ca. 3 Minuten, bis das Fleisch Farbe ändert und die Zwiebel beginnt zu erweichen.",
+        "step_2": "Fleisch und Zwiebel etwa 3 Minuten im Topf anbraten, bis das Fleisch Farbe annimmt und die Zwiebel weich zu werden beginnt.",
         "step_3": "Dashi, Sojasauce und Mirin dazugeben und 3–4 Minuten sanft köcheln lassen.",
         "step_4": "Schalten Sie das Feuer aus, fügen Sie den Curryroux kurz nach und nach ein, bis er vollständig aufgelöst ist, dann zünden Sie es mit niedrigem Feuer wieder an.",
-        "step_5": "Weitere 5 Minuten unter Rühren garen: Die Brühe soll den Löffel leicht überziehen, aber flüssig genug bleiben, um die Udon-Nudeln zu umhüllen.",
+        "step_5": "Weitere 5 Minuten unter Rühren garen: Die Brühe soll den Löffel leicht überziehen, aber flüssig genug bleiben, um die Udon-Nudeln zu umhüllen. Vor dem Servieren mit einem Küchenthermometer prüfen, dass die dicksten Stücke die für das gewählte Fleisch empfohlene Kerntemperatur erreichen.",
         "step_6": "Die Udon-Nudeln im separaten Wasser garen, gründlich abgießen und auf die Schüsseln verteilen.",
         "step_7": "Gießen Sie heißes Curry auf Udon, komplett mit Frühlingszwiebeln und servieren Sie sofort."
       }
@@ -386,10 +386,10 @@
       },
       "steps": {
         "step_1": "Corte a cebola em rodelas e a carne em pedaços finos. Leve uma panela de água separada à fervura para cozinhar os noodles udon.",
-        "step_2": "Rosola de carne e cebola em casserola por cerca de 3 minutos, até que a carne mude de cor e a cebola comece a suavizar.",
+        "step_2": "Doure a carne e a cebola num tacho durante cerca de 3 minutos, até a carne ganhar cor e a cebola começar a amolecer.",
         "step_3": "Adicione o dashi, o molho de soja e o mirin e deixe fervilhar suavemente durante 3 a 4 minutos.",
         "step_4": "Desligue o fogo, incorpore o curry roux pouco a pouco até que seja completamente derretido, em seguida, acenda a fogo baixo.",
-        "step_5": "Cozinhe mais 5 minutos em agitação: o caldo deve velar a colher, mas permanecer fluido o suficiente para envolver o udon.",
+        "step_5": "Cozinhe mais 5 minutos em agitação: o caldo deve velar a colher, mas permanecer fluido o suficiente para envolver o udon. Antes de servir, confirme com um termómetro que os pedaços mais espessos atingem a temperatura interna segura para o corte escolhido.",
         "step_6": "Coza os udon na água separada, escorra-os bem e distribua-os pelas tigelas.",
         "step_7": "Verter o curry fervente no udon, completo com cebola de rama e servir imediatamente."
       }

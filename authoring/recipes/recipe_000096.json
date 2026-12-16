@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000096",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Emiya-san Chi no Kyou no Gohan",
   "animeReferences": [
@@ -122,7 +122,7 @@
       "animeContext": "This recipe is thematically inspired by Emiya-san Chi no Kyou no Gohan, Food Wars!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "vongole_asari": {
-          "name": "fresh asary clams (or veracious clams) and purged clams",
+          "name": "live asari clams or equivalent live clams, purged, from an approved supplier",
           "note": null
         },
         "patata_media_a_cubetti_piccoli": {
@@ -138,7 +138,7 @@
           "note": null
         },
         "pancetta_a_dadini": {
-          "name": "Dice bacon",
+          "name": "diced pancetta",
           "note": null
         },
         "burro_e_1_5_cucchiai_di_farina_1_burro": {
@@ -154,7 +154,7 @@
           "note": null
         },
         "latte_intero_e_100_ml_di_panna_da_cucina_2_panna_da_cucina": {
-          "name": "cream from the kitchen",
+          "name": "cooking cream",
           "note": null
         },
         "sake_o_vino_bianco": {
@@ -169,7 +169,7 @@
         "step_4": "Dust with flour and mix well for 1 minute to toast.",
         "step_5": "Gradually add the liquid of the filtered clams, the milk and the cream and continue to mix until you reach a velvety consistency.",
         "step_6": "Cook for 12 minutes until the potatoes are tender.",
-        "step_7": "Combine the clams open last, black pepper rule and bring to the diner accompanied by bread croutons."
+        "step_7": "Add the opened clams at the end, season with black pepper and serve hot with croutons."
       }
     },
     "it": {
@@ -178,7 +178,7 @@
       "animeContext": "Questa ricetta è ispirata tematicamente a Emiya-san Chi no Kyou no Gohan, Food Wars!. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "vongole_asari": {
-          "name": "vongole asari (o veraci) fresche e spurgate",
+          "name": "vongole asari o veraci vive, spurgate, da un rivenditore autorizzato",
           "note": null
         },
         "patata_media_a_cubetti_piccoli": {
@@ -234,7 +234,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Emiya-san Chi no Kyou no Gohan, Food Wars!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "vongole_asari": {
-          "name": "Almejas asari (o veraces) frescas y purgadas",
+          "name": "almejas asari o similares, vivas y depuradas, de un proveedor autorizado",
           "note": null
         },
         "patata_media_a_cubetti_piccoli": {
@@ -250,7 +250,7 @@
           "note": null
         },
         "pancetta_a_dadini": {
-          "name": "Tocino con dadini",
+          "name": "panceta en dados",
           "note": null
         },
         "burro_e_1_5_cucchiai_di_farina_1_burro": {
@@ -290,7 +290,7 @@
       "animeContext": "Cette recette s'inspire librement de Emiya-san Chi no Kyou no Gohan, Food Wars!. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "vongole_asari": {
-          "name": "palourdes asaires (ou véraces) fraîches et épurées",
+          "name": "palourdes asari ou palourdes équivalentes, vivantes et dégorgées, d’un fournisseur autorisé",
           "note": null
         },
         "patata_media_a_cubetti_piccoli": {
@@ -306,7 +306,7 @@
           "note": null
         },
         "pancetta_a_dadini": {
-          "name": "Poitrine à doigts",
+          "name": "poitrine de porc en petits dés",
           "note": null
         },
         "burro_e_1_5_cucchiai_di_farina_1_burro": {
@@ -333,11 +333,11 @@
       "steps": {
         "step_1": "Ouvrez les palourdes dans une poêle avec du saké et un couvercle à feu vif. Avant cuisson, jetez les palourdes cassées ou qui ne se referment pas au toucher ; après cuisson, jetez celles qui restent fermées. Réfrigérez le jus filtré s'il n'est pas utilisé immédiatement.",
         "step_2": "Sépare les palourdes du bouillon filtré et garde tout de côté.",
-        "step_3": "Dans une casserole, détachez le beurre et roulez le bacon avec l'oignon, la carotte et la pomme de terre pendant 5 minutes.",
+        "step_3": "Faites fondre le beurre dans une casserole, puis faites revenir la poitrine en dés avec l’oignon, la carotte et la pomme de terre pendant 5 minutes.",
         "step_4": "Pulvériser avec de la farine et amalgame bien pendant 1 minute pour griller.",
         "step_5": "Ajoutez progressivement le liquide des palourdes filtrées, le lait et la crème en continuant à mélanger jusqu'à ce qu'une consistance veloutée soit atteinte.",
         "step_6": "Faites cuire pendant 12 minutes jusqu'à ce que les pommes de terre soient tendres.",
-        "step_7": "Combinez les palourdes ouvertes en dernier, règle de poivre noir et apportez au restaurant accompagné de croûtons de pain."
+        "step_7": "Ajoutez les palourdes ouvertes en dernier, assaisonnez de poivre noir et servez chaud avec des croûtons."
       }
     },
     "de": {
@@ -346,7 +346,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Emiya-san Chi no Kyou no Gohan, Food Wars! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "vongole_asari": {
-          "name": "Asäre (oder echte) Muscheln, frisch und gereinigt",
+          "name": "lebende Asari- oder vergleichbare Venusmuscheln, gesäubert, aus zugelassenem Handel",
           "note": null
         },
         "patata_media_a_cubetti_piccoli": {
@@ -362,7 +362,7 @@
           "note": null
         },
         "pancetta_a_dadini": {
-          "name": "Mutternbauch",
+          "name": "gewürfelter Speck",
           "note": null
         },
         "burro_e_1_5_cucchiai_di_farina_1_burro": {
@@ -402,7 +402,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Emiya-san Chi no Kyou no Gohan, Food Wars!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "vongole_asari": {
-          "name": "moluscos asários frescos (ou moluscos verdadeiros) e moluscos purgados",
+          "name": "amêijoas asari ou semelhantes, vivas e depuradas, de um fornecedor autorizado",
           "note": null
         },
         "patata_media_a_cubetti_piccoli": {
@@ -434,7 +434,7 @@
           "note": null
         },
         "latte_intero_e_100_ml_di_panna_da_cucina_2_panna_da_cucina": {
-          "name": "creme da cozinha",
+          "name": "natas para cozinhar",
           "note": null
         },
         "sake_o_vino_bianco": {

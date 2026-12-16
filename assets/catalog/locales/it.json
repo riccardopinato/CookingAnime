@@ -4,7 +4,7 @@
   "recipes": {
     "recipe_000001": {
       "title": "Uova in padella con bacon croccante",
-      "description": "Una colazione rustica in padella con bacon dai bordi croccanti e uova cotte dolcemente nello stesso fondo, così il grasso sciolto insaporisce tutto. Il contrasto ideale è tra bacon ben dorato, albumi completamente rappresi e tuorli ancora morbidi se graditi.",
+      "description": "Una colazione rustica in padella con bacon dai bordi croccanti e uova cotte dolcemente nello stesso fondo, così il grasso sciolto insaporisce tutto. Il contrasto ideale è tra bacon ben dorato, albumi completamente rappresi e tuorli rappresi con uova comuni.",
       "animeContext": "Il riferimento è diretto: ne Il castello errante di Howl, Calcifer cuoce bacon e uova. L’app ricostruisce il piatto in termini culinari pratici, senza riprodurre dialoghi o immagini del film.",
       "ingredientTexts": {
         "smoked_bacon": {
@@ -32,7 +32,7 @@
         "heat_pan": "Scalda una padella in ghisa o dal fondo pesante a fuoco medio e fai sciogliere il burro. Lascia scaldare la padella 1–2 minuti prima del burro: deve spumeggiare dolcemente, non scurire subito.",
         "crisp_bacon": "Sistema il bacon in padella e cuocilo finché i bordi diventano ben dorati e croccanti. Giralo una o due volte e lascia 4–6 minuti perché il grasso si sciolga; abbassa la fiamma se la parte magra scurisce prima che il grasso diventi traslucido.",
         "add_eggs": "Sposta il bacon verso i lati e rompi le uova nello spazio centrale, lasciando i tuorli integri. Se vuoi più controllo, rompi ogni uovo prima in una tazzina e fallo scivolare in padella, così eventuali frammenti di guscio restano fuori.",
-        "finish_eggs": "Abbassa la fiamma e prosegui la cottura finché gli albumi sono rassodati ma i tuorli restano morbidi. Cuoci 3–5 minuti secondo la padella e il punto del tuorlo; copri nell’ultimo minuto se la parte superiore dell’albume resta traslucida.",
+        "finish_eggs": "Abbassa la fiamma e cuoci dolcemente; i 3–5 minuti sono indicativi. Copri nell’ultimo minuto se la parte superiore dell’albume resta traslucida. Con uova comuni, cuoci finché albume e tuorlo sono rappresi. Per un tuorlo cremoso usa solo uova pastorizzate dichiarate adatte a questa preparazione.",
         "season_serve": "Completa con pepe nero e porta subito in tavola con pane casereccio tostato. Lascia la padella fuori dal fuoco solo 30 secondi prima di servire: attese più lunghe continuano a cuocere i tuorli."
       }
     },
@@ -132,7 +132,7 @@
         "simmer_onion": "Riunisci in un padellino dashi, salsa di soia, mirin e zucchero. Aggiungi la cipolla e falla sobbollire finché si ammorbidisce. Mantieni un sobbollore tranquillo per circa 5 minuti: la cipolla deve diventare traslucida e tenera, ma deve restare abbastanza liquido da cuocere l’uovo a vapore.",
         "add_tonkatsu": "Taglia le cotolette fritte a strisce e sistemale sopra la cipolla insaporita. Sistema il tonkatsu con la crosta verso l’alto e lascialo nel fondo solo 30–60 secondi prima dell’uovo: un ammollo più lungo ammorbidisce tutta la panatura.",
         "add_eggs": "Sbatti le uova solo leggermente e versale sulle cotolette, lasciando il composto volutamente poco uniforme. Versa l’uovo a spirale, non in un punto solo, così una parte tocca il brodo e una parte resta sopra la cotoletta.",
-        "steam_finish": "Copri e cuoci per poco tempo: l’uovo deve restare morbido e cremoso, non asciutto. In genere bastano 60–90 secondi coperti; fermati quando la superficie è ancora lucida, perché il calore residuo continua a rapprendere l’uovo.",
+        "steam_finish": "Copri e cuoci dolcemente; 60–90 secondi sono solo indicativi, e la superficie lucida o il calore residuo non dimostrano che l’uovo sia cotto. Prima di servire, verifica con un termometro da cucina almeno 71,1 °C al centro della preparazione con le uova; prosegui la cottura se necessario.",
         "assemble_bowl": "Distribuisci il riso caldo in due ciotole, fai scivolare sopra maiale, uovo e cipolla e completa con piselli o erba cipollina. Usa riso appena cotto e fai scivolare il contenuto della padella possibilmente in un solo blocco, così gli strati restano riconoscibili."
       }
     },
@@ -260,7 +260,7 @@
         },
         "aoki_seaweed": {
           "name": "Aonori (alga verde essiccata)",
-          "note": "terminologia culinaria corretta; ID interno mantenuto stabile"
+          "note": "per guarnire"
         }
       },
       "stepTexts": {
@@ -365,10 +365,10 @@
         }
       },
       "stepTexts": {
-        "cook_rice_filling": "Rosola pollo e cipolla in una padella con poco olio. Aggiungi il riso al vapore e il ketchup, quindi salta tutto finché il riso è caldo e condito in modo uniforme. Cuoci il pollo finché non resta parte cruda prima di aggiungere il riso. Fai soffriggere il ketchup per qualche secondo sulla padella calda prima di mescolarlo, così perde l’acidità cruda e avvolge i chicchi senza ristagnare.",
+        "cook_rice_filling": "Rosola pollo e cipolla in una padella con poco olio. Controlla con un termometro da cucina che il centro del boccone di pollo più spesso raggiunga almeno 74 °C; prosegui la cottura se necessario. Solo allora fai soffriggere brevemente il ketchup nella padella; unisci il riso al vapore e salta finché è caldo e ben condito.",
         "shape_rice": "Compatta il riso condito su un piatto dandogli una forma ovale e ordinata. Modella con il cucchiaio senza comprimere troppo: un po’ d’aria tra i chicchi mantiene il centro morbido.",
         "beat_eggs": "Sbatti le uova con il latte e un pizzico di sale e pepe. Se vuoi un’omelette particolarmente liscia filtra l’uovo sbattuto e lascia riposare un minuto perché le bolle grandi scompaiano.",
-        "cook_omelette": "Sciogli il burro in una padella pulita a fuoco medio-basso e cuoci le uova formando un’omelette morbida e flessibile. Usa fuoco medio-basso e fermati quando la superficie è ancora appena lucida: il calore residuo completerà la cottura fuori dalla padella.",
+        "cook_omelette": "Sciogli il burro in una padella pulita a fuoco medio-basso e forma un’omelette morbida e flessibile. Non fermare la cottura solo perché la superficie è lucida. Prima di servire, verifica con un termometro da cucina almeno 71,1 °C al centro della preparazione con le uova; prosegui la cottura se necessario.",
         "wrap_and_decorate": "Adagia l’omelette sul riso in modo da rivestirlo, poi disegna sopra un cuore o un breve messaggio con il ketchup. Adagia o avvolgi l’omelette subito, mentre è ancora flessibile, poi aggiungi la decorazione di ketchup solo sul piatto, così la superficie resta pulita."
       }
     },
@@ -558,7 +558,7 @@
     },
     "recipe_000013": {
       "title": "Riso al curry giapponese",
-      "description": "Un curry rice giapponese denso con pollo, cipolla, carota e patata, completato con roux da curry e una piccola quantità di mela grattugiata per una dolcezza più rotonda. La salsa deve essere lucida e abbastanza densa da velare il cucchiaio, non brodosa.",
+      "description": "Un curry rice giapponese denso con manzo o maiale, cipolla, carota e patata, completato con roux da curry e una piccola quantità di mela grattugiata per una dolcezza più rotonda. La salsa deve essere lucida e abbastanza densa da velare il cucchiaio, non brodosa.",
       "animeContext": "Il curry è un cibo ricorrente in Persona 5 attraverso il Café Leblanc e il curry caratteristico di Sojiro. La versione dell’app segue la tecnica reale del curry rice giapponese, senza fingere di riprodurre una ricetta segreta fittizia.",
       "ingredientTexts": {
         "beef_or_pork": {
@@ -752,7 +752,7 @@
       "stepTexts": {
         "step_1": "Taglia il pollo a bocconcini da 3–4 cm e marinalo per 20 minuti con salsa di soia, sake, zenzero e aglio. Mantieni i bocconi intorno a 3–4 cm, così cuociono allo stesso ritmo; lascia un po’ di pelle su ogni pezzo perché protegge la carne e diventa molto croccante. Marina in frigorifero, non a temperatura ambiente, e non prolungare troppo: la soia deve insaporire senza rendere l’esterno eccessivamente salato. Scola il liquido in eccesso prima della fecola.",
         "step_2": "Passa ogni bocconcino nella fecola di patate facendola aderire bene. Passa nella fecola subito prima della frittura e premi un po’ di amido nelle pieghe della pelle: piccole zone irregolari e asciutte creano la tipica crosta frastagliata.",
-        "step_3": "Friggi poche porzioni alla volta, così l’olio resta vicino alla temperatura prevista. La prima frittura deve cuocere il pollo con delicatezza senza portare la crosta oltre un dorato chiaro. Friggi a circa 160°C per 4 minuti, scola e lascia riposare 2 minuti. Lascia riposare su una griglia, non sulla carta, per alcuni minuti: l’aria evita che la parte inferiore si ammorbidisca e il calore residuo raggiunge il centro. Alza la temperatura dell’olio e friggi solo finché l’esterno diventa ben dorato e chiaramente croccante, in genere meno di 1–2 minuti. Il pollo deve essere già cotto in sicurezza prima di questa finitura rapida.",
+        "step_3": "Per la prima frittura, cuoci poche porzioni alla volta a circa 160 °C per 4 minuti indicativi, fino a doratura chiara. Scola e lascia riposare 2 minuti su una griglia, non su carta. Controlla con un termometro da cucina che il centro del boccone di pollo più spesso raggiunga almeno 74 °C; prosegui la cottura se necessario.",
         "step_4": "Fai una seconda frittura a circa 180°C per 1 minuto finché è molto croccante e servi con limone. Condisci solo dopo aver assaggiato perché la marinata è già sapida e servi subito con limone, finché la crosta è asciutta e fragile."
       }
     },
@@ -845,10 +845,10 @@
       },
       "stepTexts": {
         "step_1": "Impasta farina, lievito, acqua tiepida e zucchero fino a ottenere un impasto liscio, poi lascia lievitare circa 1 ora fino al raddoppio. Usa acqua tiepida, non calda, per non danneggiare il lievito; prima di impastare il composto deve diventare grezzo ma senza farina asciutta. Impasta finché la superficie diventa liscia ed elastica, non solo seguendo il cronometro. Se si strappa subito quando la tendi, lasciala riposare qualche minuto e lavora ancora. Valuta la prima lievitazione dal volume: l’impasto deve circa raddoppiare e risultare arioso. In un ambiente fresco può servire più dell’ora indicativa.",
-        "step_2": "Mescola il maiale con cavolo tritato e ben strizzato, cipollotto, zenzero, salsa di soia e olio di sesamo. Mescola il ripieno finché il maiale diventa leggermente appiccicoso e compatto, ma tienilo in frigorifero fino alla formatura. Strizza l’acqua in eccesso da cavolo e funghi se sono molto umidi.",
+        "step_2": "Mescola il maiale con il cavolo tritato e strizzato, gli shiitake tritati, il cipollotto, lo zenzero, la salsa di soia e l’olio di sesamo. Se cavolo e funghi sono molto umidi, asciugali prima di unirli. Lavora il ripieno finché è leggermente appiccicoso e compatto e tienilo in frigorifero fino alla formatura.",
         "step_3": "Dividi l’impasto, stendilo in dischi con i bordi più sottili e metti una cucchiaiata di ripieno al centro. Tieni coperte le porzioni che non stai lavorando, così la superficie non forma una pellicola secca difficile da piegare e sigillare. Lascia il centro di ogni disco più spesso del bordo, metti il ripieno al centro e crea le pieghe con la parte sottile verso l’alto. Pizzica bene la chiusura finale, così i succhi restano dentro durante il vapore.",
         "step_4": "Pizzica le pieghe verso il centro per chiudere ogni panino a fagottino. Lascia che i panini formati diventino visibilmente gonfi prima del vapore, ma senza arrivare a un raddoppio completo: una seconda lievitazione eccessiva può farli raggrinzire o collassare.",
-        "step_5": "Cuoci a vapore su quadratini di carta forno per 15–18 minuti e attendi un attimo prima di aprire la vaporiera. Parti con vapore già attivo, tieni il coperchio chiuso durante la cottura e verifica che il ripieno di maiale sia cotto in sicurezza. A fine tempo spegni e aspetta 3–5 minuti prima di aprire gradualmente, così riduci il rischio di collasso."
+        "step_5": "Disponi i panini su quadratini di carta forno, mettili nella vaporiera a vapore già attivo e cuoci con il coperchio chiuso per circa 15–18 minuti. Prima di servire, misura con un termometro da cucina almeno 71,1 °C al centro del ripieno di maiale macinato: prolunga la cottura se necessario. Dopo la cottura spegni, attendi 3–5 minuti e apri gradualmente per evitare che i panini si sgonfino."
       }
     },
     "recipe_000019": {
@@ -1410,7 +1410,7 @@
       },
       "stepTexts": {
         "cook_potatoes": "Pela le patate e tagliale in pezzi regolari. Lessale in acqua salata finché un coltello entra senza resistenza, poi scolale molto bene e schiacciale ancora calde. Se sono umide, rimettile brevemente nella pentola calda asciutta per far evaporare l’acqua.",
-        "cook_filling": "Sciogli il burro, ammorbidisci la cipolla fino a trasparenza e aggiungi il macinato. Rosola sgranando bene; condisci con soia, pepe e poca noce moscata e prosegui finché non resta carne cruda.",
+        "cook_filling": "Sciogli il burro, ammorbidisci la cipolla fino a trasparenza e aggiungi il macinato. Rosola sgranando bene; condisci con soia, pepe e poca noce moscata. Prima di servire, verifica con un termometro da cucina che il macinato raggiunga almeno 71,1 °C al centro; prosegui la cottura se necessario.",
         "mix_cool": "Mescola patate asciutte, carne e cipolla. Stendi il composto in uno strato basso su una teglia per disperdere rapidamente il calore; quando non fuma più, trasferiscilo in frigorifero finché è abbastanza freddo da mantenere la forma, invece di lasciarlo a lungo a temperatura ambiente.",
         "shape": "Dividi in otto porzioni e forma ovali compatti spessi circa 2 cm. Liscia le crepe con mani umide: bordi sbriciolati possono aprirsi nell’olio.",
         "bread": "Passa ogni crocchetta in poca farina, poi uovo sbattuto e infine panko. Premi solo quanto basta a coprire bene e raffredda brevemente mentre l’olio arriva in temperatura.",
@@ -1640,7 +1640,7 @@
         "prep_cabbage_filling": "Sala leggermente il cavolo tritato e lascialo riposare 10 minuti, poi strizzalo molto bene. Mescola con maiale, cipollotto, aglio, zenzero, soia e olio di sesamo, lavorando sempre nello stesso verso finché il ripieno diventa appiccicoso; tienilo freddo.",
         "fold": "Metti circa un cucchiaino di ripieno al centro di ogni disco. Inumidisci solo il bordo, piega e crea le pieghe sul lembo anteriore contro quello posteriore, espellendo l’aria. Copri i gyoza già formati perché non secchino.",
         "brown_bases": "Scalda una padella antiaderente a fuoco medio con olio neutro. Disponi i gyoza con la base piatta verso il basso e cuoci 2–3 minuti, finché il fondo è dorato in modo uniforme.",
-        "steam": "Mescola acqua e amido senza grumi e versa il liquido attorno ai gyoza, non sopra. Copri subito e cuoci 5–6 minuti, finché il maiale è completamente cotto e quasi tutto il liquido è evaporato.",
+        "steam": "Mescola acqua e amido senza grumi e versa il liquido attorno ai gyoza, non sopra. Copri subito e cuoci 5–6 minuti, finché il maiale è completamente cotto e quasi tutto il liquido è evaporato. Prima di servire, verifica con un termometro da cucina che il macinato raggiunga almeno 71,1 °C al centro; prosegui la cottura se necessario.",
         "crisp_wings": "Togli il coperchio e continua a fuoco medio finché l’amido rimasto forma una cialda sottile e dorata. Aggiungi poche gocce d’olio di sesamo sul bordo e cuoci ancora 1–2 minuti, finché il pizzo è croccante e si stacca.",
         "invert_serve": "Stacca il bordo con una spatola sottile, appoggia un piatto grande sulla padella e capovolgi con un gesto deciso, lasciando il pizzo in alto. Servi subito mentre è fragile e croccante."
       }
@@ -2068,7 +2068,7 @@
         "separate_eggs": "Separa tuorli e albumi in ciotole perfettamente pulite e asciutte. Sbatti i tuorli con panna, sale e pepe bianco; anche una piccola traccia di tuorlo o grasso negli albumi rende la montata meno stabile.",
         "whip_whites": "Monta gli albumi fino a picchi sodi e lucidi. Fermati quando la punta resta in piedi con una leggera curva: albumi secchi e granulosi si incorporano male e danno un’omelette ruvida.",
         "fold": "Mescola un terzo degli albumi nei tuorli per alleggerire la base, poi incorpora il resto in due riprese con una spatola larga. Ruota la ciotola e solleva dal fondo finché non restano grandi striature bianche.",
-        "cook_covered": "Sciogli il burro in una padella antiaderente da 20–22 cm a fuoco basso. Versa la massa, livella appena, copri e cuoci circa 5–6 minuti, finché il fondo è dorato e la superficie appena rassodata ed elastica. La fiamma deve restare dolce.",
+        "cook_covered": "Sciogli il burro in una padella antiaderente da 20–22 cm a fuoco basso. Versa la massa, livella appena, copri e cuoci circa 5–6 minuti, finché il fondo è dorato e la superficie appena rassodata ed elastica. La fiamma deve restare dolce. Prima di servire, verifica con un termometro da cucina almeno 71,1 °C al centro della preparazione con le uova; prosegui la cottura se necessario.",
         "fold_serve": "Passa una spatola sotto l’omelette, piegala a metà senza schiacciare l’aria e trasferiscila su un piatto caldo. Versa la salsa di pomodoro attorno, non sopra il centro, completa con erba cipollina e servi subito."
       }
     },
@@ -2590,7 +2590,7 @@
     },
     "recipe_000052": {
       "title": "Kare Pan (Panino al Curry Fritto Croccante)",
-      "description": "Il Kare Pan racchiude un ripieno di curry denso in un involucro lievitato e impanato nel panko. Dopo una prima lievitazione l’impasto viene diviso, farcito e sigillato, quindi i panini vengono fritti fino a ottenere una crosta dorata e croccante. Il curry deve essere ben freddo prima della farcitura: così la chiusura resta compatta e il panko aderisce durante la frittura.",
+      "description": "Il Kare Pan racchiude un ripieno di curry denso in un involucro lievitato e impanato nel panko. Dopo una prima lievitazione l’impasto viene diviso, farcito e sigillato, quindi i panini vengono fritti fino a ottenere una crosta dorata e croccante. Il curry deve essere ben freddo prima della farcitura: così la chiusura resta compatta e il panko aderisce durante la frittura. Prevedi 1 ora di lievitazione, più 15 minuti di riposo dopo la panatura. Il curry deve essere già pronto e ben freddo; la frittura richiede circa 2–3 minuti per lato.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Black Butler (Kuroshitsuji), My Hero Academia. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "farina_00": {
@@ -2712,7 +2712,7 @@
         "step_5": "Lavora leggermente il tuorlo con l'acqua ghiacciata.",
         "step_6": "Unisci la farina tutta in una volta e amalgama pochissimo con le bacchette (la pastella deve rimanere grumosa e freddissima).",
         "step_7": "Scalda abbondante olio a 180°C.",
-        "step_8": "Infarina leggermente i gamberi e le verdure, immergili nella pastella fredda e friggili per circa 2-3 minuti finché la tempura è dorata e croccante.",
+        "step_8": "Infarina leggermente gamberi e verdure e immergili nella pastella fredda. Friggi circa 2–3 minuti, fino a ottenere una crosta dorata e croccante e una pastella completamente cotta. Prima di servire, verifica che la polpa dei gamberi sia soda e opaca; la doratura della pastella da sola non basta.",
         "step_9": "Sistema il riso caldo nelle ciotole (Donburi), irroralo con un cucchiaio di salsa Tentsuyu, adagia sopra i gamberi e le verdure in tempura e aggiungi un altro filo di salsa calda prima di servire."
       }
     },
@@ -2779,7 +2779,7 @@
         "step_6": "Pratica una leggera pressione al centro di ogni hamburger con il pollice (eviterà che gonfi eccessivamente durante la cottura).",
         "step_7": "Scalda un filo d'olio in una padella a fuoco medio.",
         "step_8": "Cuoci gli hamburger per 3 minuti per lato finché dorati.",
-        "step_9": "Aggiungi 2 cucchiai d'acqua nella padella, copri immediatamente con il coperchio e lascia cuocere a vapore a fuoco basso per 6-8 minuti.",
+        "step_9": "Aggiungi 2 cucchiai d’acqua nella padella, copri subito e prosegui a fuoco basso per circa 6–8 minuti. Prima di togliere gli hamburger dalla padella, misura con un termometro da cucina almeno 71,1 °C al cuore del più spesso; continua a cuocerli se serve. Il tempo è indicativo.",
         "step_10": "Trasferisci gli hamburger nei piatti.",
         "step_11": "Nella stessa padella con i succhi della carne, unisci il burro, il ketchup, la salsa tonkatsu, l'acqua e lo zucchero.",
         "step_12": "Fai sobbollire per 2 minuti amalgamando fino a ottenere una salsa lucida e densa.",
@@ -2861,11 +2861,11 @@
           "note": null
         },
         "salmone_fresco_per_sashimi_a_cubetti": {
-          "name": "salmone fresco per sashimi a cubetti",
+          "name": "Salmone a cubetti, espressamente idoneo al consumo crudo",
           "note": null
         },
         "tonno_fresco_a_cubetti": {
-          "name": "tonno fresco a cubetti",
+          "name": "Tonno a cubetti, espressamente idoneo al consumo crudo",
           "note": null
         },
         "gamberi_cotti_sgusciati": {
@@ -2899,7 +2899,7 @@
         "step_3": "Cuoci una frittatina sottilissima in padella, lasciala raffreddare e tagliala a striscioline sottili come tagliolini.",
         "step_4": "Ricopri interamente la superficie del riso con le striscioline di frittata kinshi tamago.",
         "step_5": "Sistema artisticamente a raggiera o a mosaico i cubetti di salmone, tonno, i gamberi e le fettine di cetriolo. Usa salmone e tonno espressamente forniti come idonei al consumo crudo, rispettando le indicazioni del fornitore su abbattimento e refrigerazione; tienili al freddo e assembla solo al momento del servizio. L'aspetto fresco non dimostra la sicurezza del pesce.",
-        "step_6": "Unisci qualche cucchiaio di uova di salmone Ikura luminose al centro, spolvera con semi di sesamo tostati e striscioline di alga nori.",
+        "step_6": "Unisci qualche cucchiaio di uova di salmone Ikura luminose al centro, spolvera con semi di sesamo tostati e striscioline di alga nori. Usa solo ikura espressamente adatte a essere servite senza cottura, rispettando etichetta e conservazione al freddo; se non puoi verificarlo, omettile.",
         "step_7": "Porta in tavola fresco accompagnato da salsa di soia e wasabi."
       }
     },
@@ -3164,8 +3164,8 @@
         "step_2": "Unisci il sake e lo zucchero.",
         "step_3": "Poi incorpora il miso rosso e il miso bianco amalgamando energicamente con un cucchiaio di legno per tostare leggermente il miso senza bruciarlo.",
         "step_4": "Aggiungi lentamente il brodo di pollo caldo, amalgamando bene per sciogli completamente il miso.",
-        "step_5": "Fai sobbollire a fuoco dolce per 10-15 minuti per amalgamare tutti i sapori.",
-        "step_6": "In una padellina separate, salta i germogli di soia con un goccio d'olio di sesamo per 2 minuti mantenendoli croccanti.",
+        "step_5": "Fai sobbollire a fuoco dolce per 10-15 minuti per amalgamare tutti i sapori. Prima di servire, verifica con un termometro da cucina che il macinato raggiunga almeno 71,1 °C al centro; prosegui la cottura se necessario.",
+        "step_6": "In un’altra padellina salta i germogli di soia con un goccio d’olio di sesamo. I 2 minuti sono indicativi: cuocili completamente prima di aggiungerli al ramen.",
         "step_7": "Cuoci in acqua bollente i noodle freschi in abbondante acqua bollente non salata seguendo le istruzioni della confezione (circa 2-3 minuti), poi scolali accuratamente.",
         "step_8": "Sulla base di ciascuna ciotola capiente aggiungi il brodo bollente col miso e la carne.",
         "step_9": "Unisci i noodle scolati facendoli adagia al centro.",
@@ -3249,7 +3249,7 @@
           "note": null
         },
         "polpa_di_granchio_o_surimi_sfilacciato": {
-          "name": "polpa di granchio o Surimi sfilacciato",
+          "name": "polpa di granchio già cotta o surimi sfilacciato",
           "note": null
         },
         "cipollotto_freschi_affettati_finemente": {
@@ -3299,7 +3299,7 @@
         "step_3": "In una ciotola, lavora leggermente le 4 uova con un pizzico di sale, pepe, l'olio di sesamo, la polpa di granchio sfilacciata e metà dei cipollotti.",
         "step_4": "Scalda un filo d'olio abbondante in una padella antiaderente a fuoco vivo.",
         "step_5": "Aggiungi metà della miscela di uova per ciascuna porzione.",
-        "step_6": "Prosegui la cottura per 1 minuto muovendo la padella in modo che la base si rapprenda ma la parte superiore rimanga incredibilmente cremosa e morbida.",
+        "step_6": "Muovi delicatamente la padella mentre l’omelette cuoce e la base si rapprende. Il timer di 1 minuto è indicativo; l’omelette può restare morbida ma non deve rimanere cruda. Prima di servire, verifica con un termometro da cucina almeno 71,1 °C al centro della preparazione con le uova; prosegui la cottura se necessario.",
         "step_7": "Poggia l'omelette dorata sopra una montagna di riso caldo disposta al centro di un piatto fondo.",
         "step_8": "Nappa abbondantemente l'omelette con la salsa agrodolce Ankake ben calda e guarnisci con i cipollotti rimanenti."
       }
@@ -3374,7 +3374,7 @@
         "step_5": "Passa la carne da una mano all'altra sbattendola delicatamente per eliminare eventuali bolle d'aria interne che farebbero rompere la cotoletta durante la cottura.",
         "step_6": "Passa ciascuna cotoletta prima nella farina, poi nell'uovo sbattuto ed infine ricoprila generosamente di Panko pressando leggermente con le dita per far aderire bene le briciole.",
         "step_7": "Scalda abbondante olio per friggere a 170°C.",
-        "step_8": "Friggi le Menchi Katsu per 5-6 minuti per lato a fuoco medio-basso finché la crosta non è scura e dorata e l'interno ben cotto e succoso.",
+        "step_8": "Friggi le menchi katsu a fuoco medio-basso per circa 5–6 minuti per lato, finché la panatura è dorata. Prima di servirle, controlla con un termometro da cucina che il centro della cotoletta più spessa arrivi ad almeno 71,1 °C. Se necessario, prolunga la cottura: doratura e tempo da soli non bastano.",
         "step_9": "Scola su carta assorbente e porta in tavola calde accompagnate da cavolo cappuccio fresco e salsa Tonkatsu."
       }
     },
@@ -3430,7 +3430,7 @@
         "step_3": "Scalda un cucchiaio d'olio di semi in una padella grande a fuoco medio-alto.",
         "step_4": "Cuoci le fettine di maiale per circa 1.5 - 2 minuti per lato finché non sono ben dorate.",
         "step_5": "Aggiungi la salsa allo zenzero direttamente sopra la carne nella padella bollente.",
-        "step_6": "Fai sobbollire per 1 minuto agitando la padella finché la salsa non si riduce diventando una glassa lucida e profumata.",
+        "step_6": "Fai sobbollire per 1 minuto agitando la padella finché la salsa non si riduce diventando una glassa lucida e profumata. Prima di servire verifica almeno 63 °C al cuore della fettina più spessa con un termometro adatto, poi lascia riposare la carne per almeno 3 minuti.",
         "step_7": "Sistema il maiale affiancato da un'abbondante montagna di cavolo cappuccio fresco sminuzzato e maionese Kewpie, servendolo con ciotole di riso bianco ben caldo."
       }
     },
@@ -3491,7 +3491,7 @@
         "step_4": "Rosola sgranando la carne finché non cambia colore ed rilascia i suoi succhi.",
         "step_5": "Unisci il miso, la salsa di soia, il sake e lo zucchero amalgamando per 1 minuto.",
         "step_6": "Aggiungi il brodo di pollo e riporta a bollore.",
-        "step_7": "Unisci le melanzane dorate nella padella, amalgama delicatamente per far assorbire i sapori per 2 minuti.",
+        "step_7": "Unisci le melanzane dorate nella padella, amalgama delicatamente per far assorbire i sapori per 2 minuti. Prima di addensare il fondo, verifica con un termometro che il macinato di maiale abbia raggiunto almeno 71,1 °C.",
         "step_8": "Poi aggiungi a filo l'amido di mais sciolto fino a ottenere un sugo denso e avvolgente.",
         "step_9": "Spolvera con cipollotto fresco e porta in tavola sopra una ciotola di riso caldo."
       }
@@ -3538,7 +3538,7 @@
         "step_5": "Con due spatoline forma un grande anello/vulcano con il cavolo al centro della piastra, lasciando un buco vuoto nel mezzo.",
         "step_6": "Aggiungi delicatamente la pastella liquida al centro del vulcano in due riprese, lasciandola addensare leggermente prima di mescolare tutto insieme.",
         "step_7": "Stendi il composto appiattendolo sulla piastra.",
-        "step_8": "Prosegui la cottura finché la parte inferiore non crea una crosticina scura e croccante.",
+        "step_8": "Prosegui la cottura finché la parte inferiore non crea una crosticina scura e croccante. Cuoci bene anche la pastella al centro e non assaggiarla cruda. Se usi gamberetti, verifica che la polpa sia soda e opaca; per l’eventuale variante di carne, verifica la cottura al cuore adatta al taglio scelto.",
         "step_9": "Si mangia direttamente dalla piastra con piccole spatoline metalliche (Hagashi)!"
       }
     },
@@ -3595,8 +3595,8 @@
       "stepTexts": {
         "step_1": "Lavora i tuorli con lo zucchero e l'amido di mais.",
         "step_2": "Scalda il latte con la vaniglia senza far bollire, poi aggiungilo a filo sui tuorli amalgamando.",
-        "step_3": "Rimetti sul fuoco e fai addensare a fuoco basso amalgamando sempre.",
-        "step_4": "Fai raffreddare coperto con pellicola a contatto.",
+        "step_3": "Rimetti sul fuoco basso, mescolando senza sosta finché la crema si addensa e raggiunge almeno 71,1 °C, verificati con un termometro alimentare.",
+        "step_4": "Trasferisci la crema in un contenitore basso, coprila con pellicola alimentare a contatto e raffreddala rapidamente. Conservala in frigorifero fino alla farcitura.",
         "step_5": "Lavora le uova con lo zucchero e il miele finché non diventano chiare.",
         "step_6": "Sciogli il lievito nell'acqua ed uniscilo alle uova.",
         "step_7": "Setaccia la farina e incorporala delicatamente.",
@@ -3609,7 +3609,7 @@
     },
     "recipe_000069": {
       "title": "Yuzu Cheesecake (Cheesecake Cotta allo Yuzu)",
-      "description": "La Yuzu Cheesecake ha una base di biscotti e burro e un ripieno al formaggio profumato con succo e scorza di yuzu. Dopo la cottura in forno deve raffreddarsi e riposare in frigorifero per assestare la consistenza prima del taglio. La cheesecake deve raffreddarsi prima del riposo in frigorifero: il centro leggermente tremolante si stabilizza senza una cottura eccessiva.",
+      "description": "La Yuzu Cheesecake ha una base di biscotti e burro e un ripieno al formaggio profumato con succo e scorza di yuzu. Dopo la cottura in forno deve raffreddarsi e riposare in frigorifero per assestare la consistenza prima del taglio. La cheesecake deve raffreddarsi prima del riposo in frigorifero: il centro leggermente tremolante si stabilizza senza una cottura eccessiva. Prevedi 15 minuti di frigorifero per la base, circa 45–50 minuti di forno, poi il raffreddamento e almeno 4 ore in frigorifero prima del servizio.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Food Wars! - Shokugeki no Soma, Kaichou wa Maid-sama!. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "biscotti_secco": {
@@ -3656,8 +3656,8 @@
         "step_4": "Unisci l'uovo e amalgama bene.",
         "step_5": "Unisci la panna fresca, il succo e la scorza di Yuzu ed infine la farina setacciata finché il composto non risulta liscio e vellutato.",
         "step_6": "Aggiungi la crema sulla base di biscotto.",
-        "step_7": "Cuoci in forno statico preriscaldato a 160°C per circa 45-50 minuti (il centro deve rimanere leggermente tremolante).",
-        "step_8": "Fai raffreddare a temperatura ambiente e poi riposare in frigo per almeno 4 ore prima di servire decorando con fette sottili di agrumi."
+        "step_7": "Cuoci in forno statico preriscaldato a 160°C per circa 45-50 minuti (il centro deve rimanere leggermente tremolante). Il tempo è indicativo: controlla con un termometro che il ripieno raggiunga almeno 71,1 °C al centro.",
+        "step_8": "Fai raffreddare a temperatura ambiente e poi riposare in frigo per almeno 4 ore prima di servire decorando con fette sottili di agrumi. Non lasciare la cheesecake fuori dal frigorifero per più di 2 ore (1 ora se l’ambiente supera 32 °C)."
       }
     },
     "recipe_000070": {
@@ -3765,8 +3765,8 @@
       "stepTexts": {
         "step_1": "In una padella scalda l'olio di sesamo, rosola l'aglio e lo zenzero tritati.",
         "step_2": "Unisci la carne di maiale macinata e lascia cuocere a fuoco vivo sgranandola con un cucchiaio di legno.",
-        "step_3": "Unisci la pasta piccante, la salsa di soia e lo zucchero.",
-        "step_4": "Cuoci finché la carne diventa dorata e croccante, metti da parte.",
+        "step_3": "Unisci il miso oppure il Doubanjiang piccante, la salsa di soia e lo zucchero.",
+        "step_4": "Cuoci finché il macinato è dorato e verifica con un termometro che abbia raggiunto almeno 71,1 °C prima di tenerlo da parte.",
         "step_5": "Nelle due ciotole da portata da ramen, dividi equamente la pasta di sesamo, la salsa di soia e l'olio piccante Rayu.",
         "step_6": "Amalgama bene sul fondo di ciascuna ciotola.",
         "step_7": "Metti in un pentolino, scalda il brodo di pollo insieme al latte di soia senza farlo bollire forte per evitare che il latte cagli.",
@@ -3995,7 +3995,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "Friggi la cotoletta Tonkatsu in abbondante olio di semi caldo a 170°C fino a perfetta doratura (circa 5-6 minuti).",
+        "step_1": "Friggi le cotolette di maiale impanate in olio di semi a 170 °C per circa 5–6 minuti, finché sono dorate. Segui comunque le istruzioni della confezione e verifica che siano cotte al cuore: doratura e tempo da soli non bastano.",
         "step_2": "Scolala su carta assorbente e tagliala a strisce.",
         "step_3": "Metti in un pentolino fai soffriggere la cipolla e la carota con un filo d'olio.",
         "step_4": "Unisci il brodo Dashi, la salsa di soia e il Mirin.",
@@ -4016,7 +4016,7 @@
           "note": null
         },
         "amido_di_mais": {
-          "name": "amido di mais (Katakuriko)",
+          "name": "amido di mais",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -4104,7 +4104,7 @@
       },
       "stepTexts": {
         "step_1": "In un pentolino, unisci salsa di soia, Mirin, Sake e zucchero.",
-        "step_2": "Fai sobbollire a fuoco basso per 5 minuti finché la salsa si addensa diventando sciropposa e lucida, Se l’anguilla è congelata, scongelala completamente in frigorifero.",
+        "step_2": "Fai sobbollire a fuoco basso per 5 minuti finché la salsa si addensa diventando sciropposa e lucida, Se l’anguilla è congelata, scongelala completamente in frigorifero. Usa soltanto anguilla kabayaki già cotta, e scongelala come indicato sulla confezione (prima rimuovi il sottovuoto se l’etichetta lo prescrive).",
         "step_3": "Adagia i filetti su una teglia rivestita di carta forno.",
         "step_4": "Spennellali con la salsa Tare e scaldali in forno ventilato o sotto il grill a 200°C per 6-8 minuti finché la superficie sobbolle e diventa caramellata.",
         "step_5": "Riempi le ciotole (Donburi) con il riso bianco caldo.",
@@ -4167,30 +4167,30 @@
           "note": null
         },
         "amido_scioglimento": {
-          "name": "amido scioglimento",
+          "name": "amido per addensare la salsa",
           "note": null
         }
       },
       "stepTexts": {
         "step_1": "Asciuga bene i gamberi con carta da cucina.",
         "step_2": "In una ciotola, mescola i gamberi con l'albume, il Sake e l'amido di mais.",
-        "step_3": "Lascia riposare 10 minuti.",
+        "step_3": "Lascia riposare 10 minuti in frigorifero. Non riutilizzare la marinata cruda avanzata.",
         "step_4": "Scalda 2 cucchiai d'olio nel wok e salta i gamberi per 1-2 minuti finché diventano rosa.",
         "step_5": "Rimuovili dal wok e tienili da parte.",
         "step_6": "Nel medesimo wok unisci un filo d'olio, soffriggi a fuoco basso l'aglio, lo zenzero e la pasta piccante Doubanjiang finché sprigionano i loro aromi.",
         "step_7": "Aggiungi il ketchup, il brodo di pollo, la salsa di soia e lo zucchero.",
         "step_8": "Porta a bollore, poi unisci l'amido disciolto in un cucchiaio d'acqua per far addensare la salsa.",
-        "step_9": "Rimetti i gamberi in padella insieme al cipollotto tritato, salta per 1 minuto per avvolgerli completamente nella salsa lucida e piccante.",
+        "step_9": "Rimetti i gamberi in padella insieme al cipollotto tritato, salta per 1 minuto per avvolgerli completamente nella salsa lucida e piccante. Verifica che i gamberi siano cotti anche al centro, con polpa soda e opaca; se serve, prolunga la cottura.",
         "step_10": "Servi subito con riso bianco."
       }
     },
     "recipe_000079": {
       "title": "Kani Cream Korokke (Crocchette Cremose al Granchio)",
-      "description": "Le Kani Cream Korokke racchiudono un ripieno cremoso di granchio, cipolla e besciamella in una panatura croccante. Il composto viene raffreddato prima di formare le crocchette; dopo la frittura si servono calde con salsa tonkatsu. Il cuore cremoso di granchio contrasta con la panatura dorata: dopo la frittura le crocchette si scolano e si servono con tonkatsu.",
+      "description": "Le Kani Cream Korokke racchiudono un ripieno cremoso di granchio, cipolla e besciamella in una panatura croccante. Il composto viene raffreddato prima di formare le crocchette; dopo la frittura si servono calde con salsa tonkatsu. Il cuore cremoso di granchio contrasta con la panatura dorata: dopo la frittura le crocchette si scolano e si servono con tonkatsu. Per poterle modellare, lascia rassodare il ripieno in frigorifero per almeno 1 ora prima della panatura e della frittura.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Isekai Shokudo (Restaurant to Another World), Spy x Family. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "polpa_di_granchio": {
-          "name": "polpa di granchio (o Surimi tritato finemente)",
+          "name": "polpa di granchio cotta (oppure surimi pronto al consumo, tritato fine)",
           "note": null
         },
         "cipolla_tritata_finissimamente": {
@@ -4283,7 +4283,7 @@
         "step_3": "Spolvera generosamente di sale grosso e lascia riposare 10 minuti.",
         "step_4": "Asciuga l'umidità rilasciata dal sale con carta assorbente.",
         "step_5": "Cuoci i pesci su una griglia rovente o sulla piastra del forno a 220°C per circa 6-7 minuti per lato.",
-        "step_6": "Finché la pelle diventa dorata, croccante e si formano leggere bruciacchiature.",
+        "step_6": "Finché la pelle diventa dorata, croccante e si formano leggere bruciacchiature. Con un termometro verifica almeno 63 °C nella parte più spessa della polpa.",
         "step_7": "Sistema i pesci interi su piatti rettangolari allungati.",
         "step_8": "Accompagna con una montagna di Daikon fresco grattugiato leggermente irrorato con un goccio di salsa di soia ed uno spicchio di limone."
       }
@@ -4395,7 +4395,7 @@
         "step_2": "Porta a ebollizione lenta a fuoco medio eliminando costantemente la schiuma in superficie con una schiumarola per ottenere un brodo limpido e ricco.",
         "step_3": "Dopo 20 minuti rimuovi l'alga Kombu, aggiungi il Sake e lascia cuocere il pollo per altri 15 minuti finché la carne diventa tenera e il brodo bianco opalescente.",
         "step_4": "Unisci il cavolo cinese tagliato a pezzi, i funghi Shiitake incisi a stella, i cipollotti e il tofu a cubi.",
-        "step_5": "Cuoci per 8-10 minuti finché le verdure sono tenere.",
+        "step_5": "Cuoci per 8-10 minuti finché le verdure sono tenere. Prima di portare in tavola, controlla con un termometro che il pollo abbia raggiunto almeno 74 °C nel punto più spesso, senza toccare l’osso.",
         "step_6": "Metti la pentola al centro del tavolo.",
         "step_7": "Ciascun commensale preleva pezzi di pollo e verdure intingendoli nella salsa Ponzu fresca."
       }
@@ -4524,7 +4524,7 @@
       },
       "stepTexts": {
         "step_1": "In una ciotola, schiaccia l'uovo sodo con la forchetta; unisci la maionese Kewpie, la cipolla tritata, il succo di limone, sale e pepe.",
-        "step_2": "Amalgama e tieni in fresco.",
+        "step_2": "Amalgama e conserva la salsa in frigorifero fino al momento di usarla.",
         "step_3": "In un pentolino, scalda la salsa di soia, l'aceto di riso e lo zucchero finché lo zucchero si scioglie.",
         "step_4": "Aggiungi la salsa in una pirofila capiente.",
         "step_5": "Taglia il pollo a bocconcini grandi.",
@@ -4627,7 +4627,7 @@
         "step_8": "Unisci 1 cucchiaino d'acqua al fondo della padella e copri immediatamente con un coperchio alto.",
         "step_9": "Cuoci per 5-6 minuti a fuoco minimo.",
         "step_10": "Unisci un secondo strato di pastella sopra i pancake, copri e lascia cuocere altri 2 minuti.",
-        "step_11": "Gira delicatamente i pancake, unisci un altro cucchiaino d'acqua, copri e lascia cuocere per altri 5 minuti.",
+        "step_11": "Gira delicatamente i pancake, unisci un altro cucchiaino d'acqua, copri e lascia cuocere per altri 5 minuti. Il tempo è indicativo: prosegui a fuoco basso se necessario, finché il centro non ha più pastella cruda.",
         "step_12": "Servi subito caldi e soffici spolverati di zucchero a velo e sciroppo d'acero."
       }
     },
@@ -4666,11 +4666,11 @@
         }
       },
       "stepTexts": {
-        "step_1": "In una ciotola, lavora la crema di castagne con il burro morbido e il rum con la frusta elettrica finché diventa vellutata e priva di grumi.",
+        "step_1": "Lavora la crema di castagne con il burro morbido e il rum, oppure con il latte al posto del rum, usando le fruste elettriche fino a ottenere una crema liscia.",
         "step_2": "Passala attraverso un setaccio fine per garantire la fluidità negli spaghetti di crema.",
         "step_3": "Sistema i dischi di pan di spagna o meringa sui piattini.",
         "step_4": "Metti al centro di ciascun disco una castagna sciroppata intera.",
-        "step_5": "Ricopri la castagna creando una montagnola/cupola alta di panna montata utilizzando una spatola.",
+        "step_5": "Monta la panna con lo zucchero a velo previsto per la panna. Ricopri le castagne formando cupolette alte con una spatola.",
         "step_6": "Inserisci la crema di castagne in una sac-à-poche dotata di bocchetta a fori multipli (bocchetta per Mont Blanc/spaghetti).",
         "step_7": "Spremi la crema di castagne tutt'intorno alla cupola di panna montata creando dei fili sovrapposti fino a coprirla interamente.",
         "step_8": "Spolvera la cima con zucchero a velo per simulare la neve e adagia una castagna sciroppata in cima."
@@ -4719,7 +4719,7 @@
         "step_6": "Chiudi con le altre fette di pane.",
         "step_7": "Avvolgi strettamente i sandwich nella pellicola trasparente e segna con un pennarello la linea di taglio diagonale.",
         "step_8": "Lascia riposare in frigo per 20 minuti.",
-        "step_9": "Taglia a metà con un coltello affilato seguendo la linea per mostrare il disegno di frutta."
+        "step_9": "Ricorda la diagonale segnando la posizione, rimuovi la pellicola e taglia il sandwich a metà con un coltello affilato."
       }
     },
     "recipe_000089": {
@@ -4864,7 +4864,7 @@
         "step_4": "Distribuisci sopra pollo, shiitake, carota e aburaage senza mescolare: gli ingredienti cuoceranno a vapore mentre il riso assorbe il condimento.",
         "step_5": "Porta a leggero bollore, copri, abbassa al minimo e cuoci per circa 15 minuti senza sollevare il coperchio; in cuociriso usa il ciclo normale.",
         "step_6": "Spegni e lascia riposare coperto per 10 minuti, così l’umidità si ridistribuisce e i chicchi terminano la cottura.",
-        "step_7": "Sgrana dal basso verso l’alto con una spatola, incorporando delicatamente i condimenti senza schiacciare il riso, e servi caldo."
+        "step_7": "Controlla con un termometro che i pezzi di pollo più grandi raggiungano almeno 74 °C al cuore. Se serve, continua la cottura e ricontrolla. Poi sgrana il riso con una spatola, incorpora delicatamente gli ingredienti e servi caldo."
       }
     },
     "recipe_000092": {
@@ -4910,18 +4910,18 @@
         "step_2": "Taglia pancetta, carota e cipollotto in pezzi sottili e prepara salsa di soia, dashi granulare, pepe e olio di sesamo accanto al wok.",
         "step_3": "Scalda il wok a fuoco alto e rosola la pancetta senza altri grassi finché rilascia parte del suo grasso e prende colore.",
         "step_4": "Aggiungi la carota e saltala per circa 1 minuto, mantenendo il fuoco alto.",
-        "step_5": "Unisci germogli e cipollotto e salta energicamente per circa 2 minuti: i germogli devono ammorbidirsi appena ma conservare mordente.",
+        "step_5": "Aggiungi i germogli di soia e il cipollotto e saltali a fuoco alto, mescolando. Prosegui finché i germogli sono ben cotti e caldi dappertutto, senza affidarti ai soli 2 minuti indicativi.",
         "step_6": "Condisci con salsa di soia e dashi, mescola per pochi secondi e spegni prima che si formi acqua sul fondo.",
         "step_7": "Completa con pepe nero e olio di sesamo e servi immediatamente."
       }
     },
     "recipe_000093": {
       "title": "Katsu Donburi al Formaggio",
-      "description": "Questo Katsu Donburi mette su riso caldo una cotoletta tonkatsu con cipolla e condimento al dashi, quindi la completa con formaggio fuso. La cottura finale deve scaldare la cotoletta senza inzuppare eccessivamente la panatura. Il formaggio fonde sopra la cotoletta mentre l'uovo resta morbido; tutto viene trasferito sul riso senza rompere gli strati.",
+      "description": "Il Katsu Donburi abbina riso caldo, una cotoletta tonkatsu già cotta, cipolla al dashi e formaggio fuso. Scalda la cotoletta senza inzupparne la panatura e cuoci completamente l’uovo comune, come indicato nei passaggi. Per una finitura volutamente morbida, usa solo un uovo pastorizzato dichiarato adatto senza cottura.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Food Wars!, Yuri!!! on ICE. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "cotolette_di_maiale_tonkatsu_gia_pronte_e_affettat": {
-          "name": "cotolette di maiale Tonkatsu già pronte e affettate",
+          "name": "cotolette di maiale tonkatsu già cotte e affettate",
           "note": null
         },
         "riso_bianco_cotto": {
@@ -4962,7 +4962,7 @@
         "step_2": "In un padellino da donburi porta a sobbollire dashi, salsa di soia, mirin e zucchero; aggiungi la cipolla e cuocila 3-4 minuti finché diventa traslucida.",
         "step_3": "Adagia sopra la cipolla una cotoletta affettata senza sommergerla completamente, così la panatura assorbe sapore ma non si disfa.",
         "step_4": "Sbatti appena un uovo lasciando visibili albume e tuorlo e versane circa due terzi attorno e sopra la cotoletta.",
-        "step_5": "Distribuisci metà del formaggio, copri e cuoci 60-90 secondi; aggiungi l’uovo restante e spegni quando è ancora morbido e lucido.",
+        "step_5": "Distribuisci metà del formaggio, copri e cuoci 60–90 secondi. Aggiungi il resto dello stesso uovo e prosegui la cottura: per un uovo comune verifica almeno 71,1 °C al cuore con un termometro. Per lasciarlo volutamente morbido, usa solo uova pastorizzate dichiarate adatte all’uso senza cottura e segui l’etichetta.",
         "step_6": "Fai scivolare con attenzione il contenuto del padellino sul riso caldo senza rompere la cotoletta.",
         "step_7": "Completa con il formaggio residuo o erba cipollina e servi subito, prima che l’uovo perda cremosità."
       }
@@ -5014,7 +5014,7 @@
         "step_2": "Porta il dashi a leggero bollore nel donabe o in una casseruola ampia e sciogli il miso in una ciotola con un mestolo di brodo caldo, poi rimettilo in pentola.",
         "step_3": "Aggiungi patata e carota e cuoci a sobbollore per circa 8-10 minuti, finché iniziano ad ammorbidirsi.",
         "step_4": "Unisci cavolo, tofu e funghi e prosegui per 3-4 minuti.",
-        "step_5": "Adagia il salmone in superficie e cuoci dolcemente altri 6-8 minuti, senza bollire violentemente per non sfaldarlo.",
+        "step_5": "Adagia il salmone in superficie e cuoci dolcemente altri 6-8 minuti, senza bollire violentemente per non sfaldarlo. Verifica almeno 63 °C al cuore del boccone di salmone più spesso e cuoci bene i funghi enoki, se li usi: non aggiungerli crudi al servizio.",
         "step_6": "Assaggia il brodo e correggi con poco miso sciolto a parte se serve; evita di far bollire a lungo dopo l’aggiunta del miso.",
         "step_7": "Spegni, aggiungi il burro al centro e servi il nabe ben caldo direttamente dalla pentola."
       }
@@ -5053,7 +5053,7 @@
           "note": "da incorporare nel brodo; la scorza fresca finale resta una guarnizione separata"
         },
         "guarnizioni_fettine_di_petto_di_pollo_cotto_a_bass": {
-          "name": "petto di pollo cotto a bassa temperatura",
+          "name": "petto di pollo già completamente cotto",
           "note": null
         },
         "germogli_di_bambu": {
@@ -5061,7 +5061,7 @@
           "note": null
         },
         "uovo_sodo_barzotto": {
-          "name": "uovo sodo barzotto",
+          "name": "uovo sodo (per il tuorlo morbido, solo pastorizzato idoneo secondo etichetta)",
           "note": null
         },
         "scorza_di_yuzu_fresca": {
@@ -5070,9 +5070,9 @@
         }
       },
       "stepTexts": {
-        "step_1": "Prepara in anticipo pollo, menma, uovo barzotto e scorza di yuzu; porta a bollore una pentola separata d’acqua per i noodles.",
+        "step_1": "Tieni pronti il pollo già cotto, il menma, la scorza e un uovo con albume e tuorlo sodi. Per una finitura barzotta, usa soltanto un uovo pastorizzato dichiarato adatto senza cottura. Porta a bollore una pentola d’acqua separata per i noodles.",
         "step_2": "Scalda il brodo di pollo filtrato con sale e sake fino a un leggero sobbollore e assaggia: deve risultare limpido, sapido ma non aggressivo.",
-        "step_3": "Spegni il fuoco e incorpora succo di yuzu e olio di sesamo solo all’ultimo, per preservare gli aromi agrumati.",
+        "step_3": "Spegni il fuoco e incorpora succo di yuzu e olio di sesamo solo all’ultimo, per preservare gli aromi agrumati. Aggiungi anche la scorza grattugiata riservata al brodo; tieni a parte quella per guarnire.",
         "step_4": "Cuoci i noodles nell’acqua bollente secondo lo spessore, scolandoli quando sono ancora elastici; scuotili bene per eliminare l’acqua in eccesso.",
         "step_5": "Distribuisci i noodles nelle ciotole preriscaldate e versa subito il brodo allo yuzu.",
         "step_6": "Aggiungi pollo, menma e mezzo uovo lasciando una parte dei noodles visibile.",
@@ -5085,7 +5085,7 @@
       "animeContext": "Questa ricetta è ispirata tematicamente a Emiya-san Chi no Kyou no Gohan, Food Wars!. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "vongole_asari": {
-          "name": "vongole asari (o veraci) fresche e spurgate",
+          "name": "vongole asari o veraci vive, spurgate, da un rivenditore autorizzato",
           "note": null
         },
         "patata_media_a_cubetti_piccoli": {
@@ -5175,7 +5175,7 @@
         "step_3": "Sbatti il tuorlo nell’acqua ghiacciata e incorpora la farina con poche mescolate: la pastella deve restare fredda e leggermente grumosa.",
         "step_4": "Versa solo la quantità di pastella necessaria a legare verdure e gamberi, senza trasformare il composto in un impasto pesante.",
         "step_5": "Forma piccoli mucchietti su una schiumarola o tra due cucchiai e falli scivolare delicatamente nell’olio.",
-        "step_6": "Friggi pochi kakiage alla volta per 2-3 minuti per lato, girandoli una sola volta, finché sono dorati e leggeri.",
+        "step_6": "Friggi pochi kakiage alla volta per 2-3 minuti per lato, girandoli una sola volta, finché sono dorati e leggeri. La pastella deve essere cotta anche al centro; se hai aggiunto gamberetti, la loro polpa deve essere soda e opaca.",
         "step_7": "Scola su griglia, sala subito e servi caldo con tentsuyu o sale al matcha."
       }
     },
@@ -5222,7 +5222,7 @@
         "step_2": "Cuoci per 6-7 minuti finché la pelle diventa dorata e croccante, poi gira il pollo e lascia cuocere per altri 4 minuti.",
         "step_3": "Rimuovi il grasso in eccesso dalla padella con carta da cucina.",
         "step_4": "Miscela gli ingredienti della salsa teriyaki e aggiungila nella padella col pollo.",
-        "step_5": "Fai sobbollire la salsa finché si riduce diventando lucida e glassata, nappando continuamente il pollo.",
+        "step_5": "Fai sobbollire la salsa e nappaci il pollo finché diventa una glassa lucida. Prima di togliere il pollo dalla padella, controlla almeno 74 °C nel punto più spesso.",
         "step_6": "Taglia il pollo a strisce, adagialo sul riso caldo, aggiungi sopra la salsa caramellata e completa con sesamo e cipollotto."
       }
     },
@@ -5244,7 +5244,7 @@
           "note": null
         },
         "farina_di_soia_tostata": {
-          "name": "farina di soia tostataaa (kinako) miscelata con 1 cucchiaino di zucchero",
+          "name": "farina di soia tostata (kinako), miscelata con 1 cucchiaino di zucchero",
           "note": null
         }
       },
@@ -5301,7 +5301,7 @@
         "step_2": "Rosola carne e cipolla in casseruola per circa 3 minuti, finché la carne cambia colore e la cipolla inizia ad ammorbidirsi.",
         "step_3": "Aggiungi il dashi, salsa di soia e mirin e porta a sobbollore per 3-4 minuti.",
         "step_4": "Spegni il fuoco, incorpora il roux di curry poco alla volta finché è completamente sciolto, poi riaccendi a fuoco basso.",
-        "step_5": "Cuoci altri 5 minuti mescolando: il brodo deve velare il cucchiaio ma restare abbastanza fluido da avvolgi gli udon.",
+        "step_5": "Cuoci altri 5 minuti mescolando: il brodo deve velare il cucchiaio ma restare abbastanza fluido da avvolgi gli udon. Prima di servire, verifica con il termometro che i pezzi più spessi siano cotti alla temperatura al cuore raccomandata per il taglio scelto.",
         "step_6": "Cuoci gli udon nell’acqua separata, scolali accuratamente e distribuiscili nelle ciotole.",
         "step_7": "Versa il curry bollente sugli udon, completa con cipollotto e servi subito."
       }
@@ -5382,7 +5382,7 @@
         "step_3": "Ungi una padella rettangolare (makiyakinabe) con carta assorbente imbevuta d'olio a fuoco medio-basso.",
         "step_4": "Aggiungi un sottile strato di uovo, fai rapprendere leggermente e arrotolalo verso di te.",
         "step_5": "Sposta il rotolino sul fondo, ungi di nuovo la padella e aggiungi un altro strato facendo fluire l'uovo sotto il rotolo.",
-        "step_6": "Ripeti l'operazione per 4-5 volte finché il rotolo diventa alto e stratificato.",
+        "step_6": "Ripeti l'operazione per 4-5 volte finché il rotolo diventa alto e stratificato. Prima di togliere il rotolo dal fuoco, verifica con un termometro che la parte più spessa raggiunga almeno 71,1 °C.",
         "step_7": "Modella con una stuoietta di bambù, taglia a fette spesse e porta in tavola con daikon grattugiato e salsa di soia."
       }
     },
@@ -5475,7 +5475,7 @@
       "stepTexts": {
         "step_1": "Taglia la zucca a pezzi e cuocila al vapore per circa 15 minuti, finché diventa tenera.",
         "step_2": "Poi schiacciala con uno schiacciapatate tenendo la buccia ed eliminando l'umidità in eccesso.",
-        "step_3": "Rosola la cipolla e la carne macinata nel burro finché ben cotte e insaporite con sale e pepe.",
+        "step_3": "Rosola la cipolla e la carne macinata nel burro. Verifica almeno 71,1 °C nel macinato con un termometro, quindi condisci con sale e pepe.",
         "step_4": "Unisci la carne alla purea di zucca, amalgama bene e lascia raffreddare l'impasto.",
         "step_5": "Forma 6 crocchette ovali e schiacciate.",
         "step_6": "Passa ciascuna crocchetta nella farina, poi nell'uovo sbattuto e infine nel panko premendo bene.",
@@ -5537,7 +5537,7 @@
         "step_4": "Cuoci in forno statico a 180-190°C per circa 60-75 minuti, girando i cartocci a metà cottura.",
         "step_5": "Verifica infilando uno stecchino nel punto più spesso: deve entrare senza resistenza e la polpa deve risultare morbida fino al centro.",
         "step_6": "Lascia riposare chiuse nel cartoccio per 5-10 minuti, così il vapore completa la cottura.",
-        "step_7": "Apri, dividi a metà e servi calde; il sale è facoltativo e va aggiunto solo al servizio."
+        "step_7": "Apri, dividi a metà e servi calde; il sale è facoltativo e va aggiunto solo al servizio. Per gli avanzi, apri il cartoccio e metti le patate in frigorifero senza lasciarle a temperatura ambiente avvolte nell’alluminio."
       }
     },
     "recipe_000107": {
@@ -5546,7 +5546,7 @@
       "animeContext": "Questa ricetta è ispirata tematicamente a Food Wars!, Dagashi Kashi. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "spesse_di_pane_per_toast_giapponese_shokupan": {
-          "name": "spesse di pane per toast giapponese Shokupan",
+          "name": "fette spesse di pane giapponese Shokupan",
           "note": null
         },
         "burro_di_ottima_qualita_a_temperatura_ambiente": {
@@ -5631,10 +5631,10 @@
         "step_2": "Sbollenta le ossa 10 minuti, scolale e sciacquale accuratamente; pulisci anche la pentola prima di iniziare il brodo vero e proprio.",
         "step_3": "Copri le ossa con acqua fresca, aggiungi aglio e zenzero e porta a ebollizione vigorosa; schiuma i coaguli scuri nelle prime fasi.",
         "step_4": "Mantieni un bollore deciso per almeno 5-6 ore, rabboccando con acqua bollente quando serve: grasso e collagene devono emulsionarsi fino a rendere il brodo opaco e corposo.",
-        "step_5": "Filtra il brodo, rimettilo sul fuoco e regola la concentrazione; prepara a parte tare, chashu, uova, germogli, cipollotto, nori e olio mayu.",
+        "step_5": "Filtra il brodo, rimettilo sul fuoco e regola la concentrazione; prepara a parte tare, chashu, uova, germogli, cipollotto, nori e olio mayu. Cuoci completamente i germogli di soia a parte prima di usarli come guarnizione.",
         "step_6": "Porta a bollore una pentola separata d’acqua e cuoci i noodles freschi per il tempo indicato, in genere 1-2 minuti; scolali molto bene.",
         "step_7": "Metti il tare sul fondo delle ciotole preriscaldate, versa il brodo tonkotsu bollente e mescola.",
-        "step_8": "Aggiungi i noodles e completa subito con chashu, mezzo ajitama, germogli, cipollotto, nori e poche gocce di mayu."
+        "step_8": "Aggiungi i noodles e completa subito con chashu, mezzo ajitama, germogli ben cotti, cipollotto, nori e poche gocce di mayu."
       }
     },
     "recipe_000109": {
@@ -5675,7 +5675,7 @@
     },
     "recipe_000110": {
       "title": "Motsunabe (Stufato di Frattaglie e Porri di Fukuoka)",
-      "description": "Il Motsunabe cuoce trippa o altre frattaglie pulite insieme a cavolo, porri cinesi e aromi in un brodo saporito. La preparazione delle frattaglie richiede particolare attenzione prima della cottura; le verdure si aggiungono per tempo in modo da rimanere riconoscibili. Il nira si aggiunge negli ultimi minuti di cottura delle frattaglie, che richiedono pulizia accurata prima di entrare nel brodo.",
+      "description": "Il Motsunabe riunisce trippa o altre frattaglie già pulite e precotte, cavolo e tofu in un brodo saporito. Le frattaglie si scaldano seguendo le istruzioni della confezione; negli ultimi minuti si aggiunge il nira.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Food Wars!, Golden Kamuy. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "trippa_o_frattaglie_di_manzo_maiale_pulite": {
@@ -5712,7 +5712,7 @@
         "step_2": "Sbollentale per circa 1 minuto, scolale e sciacquale: questa fase elimina impurità e parte dell’odore senza sciogli troppo il grasso.",
         "step_3": "Prepara il brodo con dashi, aglio, peperoncino e miso oppure salsa di soia, mantenendolo saporito perché cavolo e tofu lo diluiranno.",
         "step_4": "Sistema il cavolo sul fondo del nabe, aggiungi tofu e frattaglie e versa il brodo fino a coprire parzialmente gli ingredienti.",
-        "step_5": "Porta a sobbollore e cuoci le frattaglie per circa 10-15 minuti, finché diventano gonfie e tenere.",
+        "step_5": "Porta a sobbollore e riscalda bene le frattaglie già precotte secondo le indicazioni della confezione; considera 10–15 minuti indicativi.",
         "step_6": "Aggiungi il nira tagliato in bastoncini negli ultimi minuti, senza mescolare eccessivamente.",
         "step_7": "Assaggia il brodo, regola il miso o la soia e servi il nabe bollente direttamente dalla pentola."
       }
@@ -5723,7 +5723,7 @@
       "animeContext": "Questa ricetta è ispirata tematicamente a Emiya-san Chi no Kyou no Gohan, Cooking Papa. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "sgombro_fresco": {
-          "name": "sgombro fresco",
+          "name": "filetti di sgombro fresco",
           "note": null
         },
         "miso": {
@@ -5757,7 +5757,7 @@
         "step_3": "Porta il liquido a bollore e aggiungi metà dello zenzero.",
         "step_4": "Sistema lo sgombro con la pelle rivolta verso l’alto, copri con un otoshibuta o con carta forno forata e cuoci a fuoco medio-basso per circa 8-10 minuti.",
         "step_5": "Preleva un mestolo del fondo, scioglici il miso e rimettilo in padella senza farlo bollire violentemente.",
-        "step_6": "Continua a nappare i filetti con il fondo per 3-5 minuti, finché la salsa diventa lucida e leggermente densa.",
+        "step_6": "Continua a nappare i filetti con il fondo per 3-5 minuti, finché la salsa diventa lucida e leggermente densa. Prima di servire verifica almeno 63 °C al cuore del filetto più spesso con un termometro.",
         "step_7": "Completa con lo zenzero rimasto e servi subito, con la pelle integra e la carne ancora succosa."
       }
     },
@@ -5796,7 +5796,7 @@
         "step_2": "Se usi fette invece di cubetti, dorale rapidamente su entrambi i lati o passale con il cannello per ottenere una superficie più aromatica.",
         "step_3": "Distribuisci il riso molto caldo nelle ciotole e condiscilo con parte della salsa di brasatura.",
         "step_4": "Disponi il chashu sopra il riso senza ammucchiarlo, in modo che ogni boccone riceva carne e salsa.",
-        "step_5": "Taglia l’ajitama a metà e aggiungilo alla ciotola.",
+        "step_5": "Taglia l’ajitama a metà e metti mezzo uovo in ciascuna ciotola.",
         "step_6": "Completa con cipollotto affettato e, se prevista, una piccola quantità di maionese Kewpie.",
         "step_7": "Servi immediatamente, prima che il grasso del chashu si raffreddi e si rapprenda."
       }
@@ -6197,7 +6197,7 @@
         "step_2": "Scalda una padella ampia, rosola il maiale e aggiungi carota, cavolo e gli eventuali germogli; salta finché le verdure iniziano ad ammorbidirsi.",
         "step_3": "Aggiungi i noodles e qualche cucchiaio d’acqua, copri per 1-2 minuti e poi separali completamente.",
         "step_4": "Condisci con salsa yakisoba e salta finché il fondo è asciutto e i noodles risultano ben rivestiti; metti da parte al caldo.",
-        "step_5": "Sbatti le uova con il latte e un pizzico di sale, poi cuoci in una padella pulita una frittatina sottile ancora morbida al centro.",
+        "step_5": "Sbatti le uova con il latte e un pizzico di sale. In una padella pulita, cuoci una frittatina sottile finché è rappresa e raggiunge almeno 71,1 °C al centro; farciscila finché è ancora flessibile.",
         "step_6": "Metti una porzione di yakisoba al centro dell’omelette, ripiega i bordi e rovescia sul piatto con la chiusura verso il basso.",
         "step_7": "Completa con salsa yakisoba, maionese Kewpie e aonori; aggiungi beni shoga o katsuobushi se previsti.",
         "step_8": "Servi immediatamente, prima che l’omelette si asciughi."
@@ -6309,10 +6309,10 @@
       "stepTexts": {
         "step_1": "Se il riso cotto è molto amidaceo, sciacqualo rapidamente sotto acqua fredda e scolalo: lo zosui resterà più leggero.",
         "step_2": "Taglia il pollo in striscioline sottili e porta il dashi a leggero bollore con salsa di soia e mirin.",
-        "step_3": "Aggiungi il pollo e cuoci per circa 4-5 minuti, o finché è ben cotto, rimuovendo l'eventuale schiuma.",
+        "step_3": "Aggiungi il pollo e cuocilo per circa 4–5 minuti, togliendo l’eventuale schiuma. Con un termometro verifica che le striscioline più spesse raggiungano almeno 74 °C al cuore. Prosegui la cottura se necessario.",
         "step_4": "Unisci il riso e fai sobbollire per altri 4-5 minuti, mescolando delicatamente per non rompere i chicchi.",
         "step_5": "Sbatti leggermente l'uovo senza renderlo completamente omogeneo e versalo a filo sulla superficie.",
-        "step_6": "Spegni il fuoco, copri per circa 1 minuto e lascia che l'uovo termini la cottura con il calore residuo.",
+        "step_6": "Copri e cuoci a fuoco basso per circa 1 minuto, finché i fili d’uovo sono completamente rappresi. Se resta uovo liquido, continua a cuocere dolcemente: il timer è indicativo.",
         "step_7": "Completa con il cipollotto previsto dalla ricetta e servi subito, quando il riso è morbido ma non sfatto."
       }
     },
@@ -6435,7 +6435,7 @@
     },
     "recipe_000127": {
       "title": "Mizumochi / Raindrop Cake (Mochi d'Acqua Trasparente)",
-      "description": "Il Mizumochi, o Raindrop Cake, è una gelatina d’acqua molto delicata addensata con agar-agar e modellata in forme trasparenti. Dopo il rassodamento si serve subito con kinako e kuromitsu aggiunti a lato per non nasconderne l’aspetto. La gelatina trasparente deve rassodarsi completamente in frigorifero prima di essere sformata, con kinako e kuromitsu serviti a lato.",
+      "description": "Il Mizumochi, o Raindrop Cake, è una gelatina d’acqua molto delicata addensata con agar-agar e modellata in forme trasparenti. Dopo il rassodamento si serve subito con kinako e kuromitsu aggiunti a lato per non nasconderne l’aspetto. La gelatina trasparente deve rassodarsi completamente in frigorifero prima di essere sformata, con kinako e kuromitsu serviti a lato. Dopo aver sciolto l’agar sul fuoco e lasciato intiepidire, calcola circa 2–4 ore in frigorifero; sforma solo quando la gelatina è completamente rassodata.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Food Wars!, Demon Slayer. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "mochi_d_acqua_acqua_minerale_a_basso_residuo_fisso_1": {
@@ -6611,7 +6611,7 @@
         "step_1": "Pulisci i gamberi lasciando la coda, elimina il filo intestinale e pratica piccoli tagli sul ventre per mantenerli dritti in frittura.",
         "step_2": "Prepara il brodo portando dashi, salsa di soia chiara e mirin a leggero sobbollore; tienilo caldo senza farlo ridurre troppo.",
         "step_3": "Mescola velocemente farina da tempura e acqua ghiacciata, lasciando qualche piccolo grumo e mantenendo la pastella fredda.",
-        "step_4": "Porta l’olio a circa 170°C, passa i gamberi nella pastella e friggili pochi alla volta per circa 2 minuti, finché sono leggeri e croccanti.",
+        "step_4": "Porta l’olio a circa 170 °C. Passa i gamberi nella pastella e friggili pochi alla volta per circa 2 minuti. Prosegui se necessario finché la pastella è croccante e la polpa dei gamberi è soda e opaca.",
         "step_5": "Scola la tempura su griglia senza coprirla.",
         "step_6": "Cuoci gli udon in acqua separata, scolali bene e distribuiscili nelle ciotole.",
         "step_7": "Versa il brodo bollente sugli udon e aggiungi cipollotto.",
@@ -6636,7 +6636,7 @@
           "note": null
         },
         "uovo_sodo_o_uovo_cotto_a_bassa_temperatura": {
-          "name": "uovo sodo o uovo cotto a bassa temperatura (Onsen Tamago)",
+          "name": "Uovo sodo o onsen tamago pronto al consumo, conservato in frigorifero",
           "note": null
         },
         "salsa_mentsuyu_concentrata": {
@@ -6749,11 +6749,11 @@
         }
       },
       "stepTexts": {
-        "step_1": "Arrotola la sovracoscia di pollo con la pelle all'esterno e legala strettamente con spaghetto da cucina.",
+        "step_1": "Arrotola la sovracoscia di pollo disossata con la pelle all’esterno. Legala strettamente con spago da cucina.",
         "step_2": "Metti in un pentolino, rosola il rotolo di pollo su tutti i lati.",
         "step_3": "Unisci salsa di soia, sake, mirin, zucchero, zenzero e aglio.",
         "step_4": "Copri e lascia cuocere a fuoco basso per 15-20 minuti girando il pollo di tanto in tanto finché la salsa si addensa e glassa la carne. Prima di affettare il rotolo di pollo, verifica con un termometro che il centro abbia raggiunto almeno 74 °C; prolunga la cottura se necessario. Usa spago da cucina, non spaghetti alimentari.",
-        "step_5": "Lascia raffreddare il pollo e affettalo a dischi d'oro.",
+        "step_5": "Lascia riposare brevemente il rotolo cotto. Togli lo spago da cucina e taglialo a rondelle.",
         "step_6": "Scalda il brodo di pollo e regolalo di sapore con 2 cucchiai della glassa di cottura del pollo.",
         "step_7": "Cuoci i noodles per ramen, scolali nella ciotola, aggiungi il brodo e guarnisci con le fette di Tori Chashu, uovo marinato a metà e cipollotto."
       }
@@ -6794,7 +6794,7 @@
       },
       "stepTexts": {
         "step_1": "Prepara il riso giapponese e servilo ben caldo, poi lascialo riposare un minuto nella ciotola per disperdere il vapore più intenso.",
-        "step_2": "Scola bene gli shirasu e controlla che non ci sia liquido in eccesso; se sono molto salati, assaggiali prima di aggiungere altra salsa di soia.",
+        "step_2": "Scola bene gli shirasu già cotti. Assaggiali per valutarne la sapidità prima di aggiungere altra salsa di soia.",
         "step_3": "Prepara le guarnizioni prima dell’assemblaggio: grattugia lo zenzero, affetta finemente il cipollotto e taglia il nori a striscioline.",
         "step_4": "Distribuisci i bianchetti in modo uniforme sopra il riso senza comprimerli.",
         "step_5": "Crea un incavo al centro e adagia delicatamente il tuorlo da uovo pastorizzato idoneo al consumo senza cottura; evita di usare un tuorlo crudo non pastorizzato.",
@@ -7077,7 +7077,7 @@
     },
     "recipe_000141": {
       "title": "Kurogoma Pudding (Budino al Sesamo Nero)",
-      "description": "Il Kurogoma Pudding è un budino morbido di latte, panna e pasta di sesamo nero, rassodato con gelatina. Il composto viene scaldato senza bollire, filtrato e lasciato riposare in frigorifero, poi guarnito con sesamo tostato. Il composto al sesamo nero viene filtrato prima di rassodare nei bicchierini, che si decorano con panna e semi tostati.",
+      "description": "Il Kurogoma Pudding è un budino morbido di latte, panna e pasta di sesamo nero, rassodato con gelatina. Il composto viene scaldato senza bollire, filtrato e lasciato riposare in frigorifero, poi guarnito con sesamo tostato. Il composto al sesamo nero viene filtrato prima di rassodare nei bicchierini, che si decorano con panna e semi tostati. Lascia in ammollo la gelatina per circa 10 minuti; scalda il composto senza bollire e, dopo averlo lasciato intiepidire, fallo rassodare in frigorifero per almeno 3 ore.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Gintama, Saiki K.. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "pasta_di_sesamo_nero": {
@@ -7238,7 +7238,7 @@
         "step_4": "Incorpora la meringa alla crema in due riprese, con movimenti delicati dal basso verso l’alto.",
         "step_5": "Riempi i gusci creando una piccola cupola e liscia la superficie.",
         "step_6": "Spennella con poco tuorlo o latte se desideri una doratura più intensa.",
-        "step_7": "Cuoci a 200°C per circa 10-12 minuti, finché la superficie è dorata ma il centro rimane soffice.",
+        "step_7": "Cuoci a 200 °C per circa 10–12 minuti, finché la superficie è dorata e il ripieno è cotto ma cremoso. Controlla che raggiunga almeno 71,1 °C al cuore: il tempo è indicativo.",
         "step_8": "Lascia intiepidire qualche minuto prima di servire, evitando di cuocerle oltre il punto in cui il ripieno perde cremosità."
       }
     },
@@ -7407,13 +7407,13 @@
       },
       "stepTexts": {
         "step_1": "In una padella scalda l'olio di sesamo e soffriggi aglio e zenzero.",
-        "step_2": "Aggiungi la carne macinata di maiale e rosola finché croccante.",
+        "step_2": "Aggiungi il maiale macinato, sgranalo e fallo rosolare fino a raggiungere almeno 71,1 °C, verificati con un termometro alimentare.",
         "step_3": "Insaporisci con 1 cucchiaio di salsa di soia e TobanDjan.",
         "step_4": "In un mortaio o ciotola, emulsiona la pasta di sesamo nero con il sesamo tostato pestato, 1 cucchiaio di salsa di soia e un mestolo di brodo caldo fino a ottenere una crema liscia.",
         "step_5": "Scalda il restante brodo di pollo e unisci la base al sesamo nero, amalgamando energicamente con una frusta per distribuire il sesamo in modo uniforme.",
         "step_6": "Cuoci i noodles per ramen in abbondante acqua bollente non salata per 2 minuti, poi scola accuratamente.",
         "step_7": "Aggiungi il brodo nero e profumato nelle ciotole, adagia i noodles al centro.",
-        "step_8": "Disponi sopra la carne di maiale rosolata, le uova marinate divise a metà, germogli di soia e abbondante cipollotto."
+        "step_8": "Completa con il maiale cotto, le uova marinate divise a metà, i germogli di soia ben cotti e abbondante cipollotto."
       }
     },
     "recipe_000148": {
@@ -7461,7 +7461,7 @@
         "step_4": "Cuoci a fuoco basso per 3-4 minuti finché la salsa si addensa leggermente.",
         "step_5": "Scalda molto bene una piastra o una bistecchiera a fuoco vivo.",
         "step_6": "Griglia i calamari ed i tentacoli per 2-3 minuti per lato.",
-        "step_7": "Spennella abbondantemente i calamari con la salsa Teriyaki negli ultimi 2 minuti di cottura, rigirandoli finché la superficie risulta lucida e caramellata.",
+        "step_7": "Spennella i calamari con la salsa teriyaki negli ultimi 2 minuti, girandoli finché sono lucidi e caramellati. Cuoci i calamari fino al centro. Se vuoi servire altra salsa, mettila da parte prima di spennellare e usa un utensile pulito.",
         "step_8": "Taglia il calamaro a fette seguendo le incisioni già praticate.",
         "step_9": "Servi con maionese Kewpie a parte e una spolverata di Shichimi Togarashi."
       }
@@ -7476,7 +7476,7 @@
           "note": null
         },
         "polpa_di_granchio_fresca_o_in_scatola_scolata": {
-          "name": "polpa di granchio fresca o in scatola scolata",
+          "name": "Polpa di granchio già cotta, fresca oppure in scatola e scolata",
           "note": null
         },
         "uovo_sbattute": {
@@ -7514,7 +7514,7 @@
         "step_3": "Soffriggi aglio e metà del cipollotto.",
         "step_4": "Aggiungi le uova sbattute e mescola rapidamente per creare strapazzate soffici.",
         "step_5": "Aggiungi immediatamente il riso nel wok e saltalo a fuoco fortissimo per 3-4 minuti, sgranando costantemente con la spatola.",
-        "step_6": "Aggiungi la polpa di granchio sfibrata e mescola delicatamente per amalgamare senza sfaldare eccessivamente la polpa.",
+        "step_6": "Incorpora delicatamente la polpa di granchio già cotta e sgranata, senza sfaldarla troppo. Scalda finché il piatto è ben fumante in ogni parte.",
         "step_7": "Aggiungi la salsa di soia lungo il bordo arroventato del wok per farla caramellare prima di incorporarla al riso.",
         "step_8": "Regola di sale e abbondante pepe bianco.",
         "step_9": "Unisci il resto del cipollotto fresco e servi ben caldo."
@@ -7577,7 +7577,7 @@
     },
     "recipe_000151": {
       "title": "Chashu Bun (Panino al Vapore Farcito con Maiale Brasato)",
-      "description": "I Chashu Bun sono panini soffici di impasto lievitato, modellati a conchiglia e cotti al vapore. Dopo la cottura vengono aperti e farciti con fettine di maiale chashu glassato, cetriolo e cipollotto. I panini a vapore riposano prima della cottura, poi vengono aperti e riempiti con chashu glassato, cetriolo e cipollotto.",
+      "description": "I Chashu Bun sono panini soffici di impasto lievitato, modellati a conchiglia e cotti al vapore. Dopo la cottura vengono aperti e farciti con fettine di maiale chashu glassato, cetriolo e cipollotto. I panini a vapore riposano prima della cottura, poi vengono aperti e riempiti con chashu glassato, cetriolo e cipollotto. Prevedi 1 ora di lievitazione e altri 15 minuti di riposo prima di circa 12 minuti di cottura al vapore. Prepara il chashu in anticipo se non lo hai già pronto.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Dragon Ball, Food Wars!. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "farina_tipo_00": {
@@ -7656,7 +7656,7 @@
         },
         "uovo_fresche": {
           "name": "uova fresche",
-          "note": null
+          "note": "Per il tuorlo morbido usa solo uova pastorizzate idonee al consumo senza cottura. Con uova comuni cuoci completamente albume e tuorlo."
         },
         "formaggio_gouda_o_mozzarella_per_pizza_grattugiata": {
           "name": "formaggio Gouda o Mozzarella per pizza grattugiata",
@@ -7677,7 +7677,7 @@
         "step_3": "Crea un incavo al centro di ogni pirofila e rompi delicatamente un uovo all’interno.",
         "step_4": "Distribuisci il formaggio intorno all’uovo e completa con una sottile spolverata di panko.",
         "step_5": "Inforna per circa 10-12 minuti, finché il formaggio è fuso e dorato e l’albume risulta rappreso.",
-        "step_6": "Controlla il tuorlo in base al risultato desiderato: per mantenerlo morbido evita di prolungare inutilmente la cottura.",
+        "step_6": "Con uova comuni prosegui la cottura finché albume e tuorlo sono sodi. Per il tuorlo più morbido usa solo uova pastorizzate idonee al consumo senza cottura e segui le indicazioni in confezione. I tempi sono indicativi.",
         "step_7": "Completa con prezzemolo e servi subito direttamente nella pirofila, facendo attenzione alla temperatura del recipiente."
       }
     },
@@ -7699,7 +7699,7 @@
           "note": null
         },
         "amido_di_mais": {
-          "name": "amido di mais (Katakuriko)",
+          "name": "amido di mais",
           "note": null
         },
         "uovo": {
@@ -7846,7 +7846,7 @@
         "step_4": "Porta a bollore, adagia il Daikon e il pesce.",
         "step_5": "Copri con un Otoshibuta (coperchio cadente) e cuoci a fuoco basso per 20 minuti.",
         "step_6": "Unisci la salsa di soia negli ultimi 10 minuti riducendo il liquido finché denso e lucido.",
-        "step_7": "Servi il pesce e il Daikon ben impregnati del fondo di cottura scuro e saporito."
+        "step_7": "Verifica che il pesce sia cotto al cuore. Servi ricciola e daikon ben insaporiti nel fondo di cottura scuro."
       }
     },
     "recipe_000156": {
@@ -8053,7 +8053,7 @@
     },
     "recipe_000160": {
       "title": "Coffee Jelly (Gelato e Gelatina al Caffè con Panna)",
-      "description": "La Coffee Jelly è una gelatina al caffè zuccherato lasciata rassodare in frigorifero e servita a cubetti. La consistenza può essere ottenuta con gelatina oppure agar seguendo metodi di attivazione diversi; si completa con panna e gelato alla vaniglia. La gelatina al caffè viene tagliata a cubetti e servita fredda con panna e gelato alla vaniglia soltanto alla fine.",
+      "description": "La Coffee Jelly è una gelatina al caffè zuccherato lasciata rassodare in frigorifero e servita a cubetti. La consistenza può essere ottenuta con gelatina oppure agar seguendo metodi di attivazione diversi; si completa con panna e gelato alla vaniglia. La gelatina al caffè viene tagliata a cubetti e servita fredda con panna e gelato alla vaniglia soltanto alla fine. Il riscaldamento e l’attivazione del gelificante sono distinti dal rassodamento: dopo la preparazione metti in frigorifero per almeno 2 ore.",
       "animeContext": "Questa ricetta è ispirata tematicamente a The Disastrous Life of Saiki K., K-On!. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "caffe_espresso_lungo_o_americano_zuccherato": {
@@ -8144,7 +8144,7 @@
     },
     "recipe_000162": {
       "title": "Yuzu Sorbet (Sorbetto Rinfrescante all'Agrume Yuzu)",
-      "description": "Il sorbetto allo yuzu si prepara da uno sciroppo di acqua, zucchero e succo dell’agrume, lasciato raffreddare prima del congelamento. La ricetta prevede l’impiego di albume pastorizzato per alleggerire la consistenza: non sostituirlo con albume crudo non pastorizzato. L'albume previsto è pastorizzato e si incorpora durante il congelamento; le successive mescolate rompono i cristalli del sorbetto allo yuzu.",
+      "description": "Il sorbetto allo yuzu si prepara da uno sciroppo di acqua, zucchero e succo dell’agrume, lasciato raffreddare prima del congelamento. La ricetta prevede l’impiego di albume pastorizzato per alleggerire la consistenza: non sostituirlo con albume crudo non pastorizzato. L'albume previsto è pastorizzato e si incorpora durante il congelamento; le successive mescolate rompono i cristalli del sorbetto allo yuzu. Organizza il congelamento in due fasi: 1 ora prima di aggiungere l’albume pastorizzato e altre 3 ore dopo, mescolando ogni 45 minuti. Non sono ore di preparazione attiva.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Food Wars!, Kaguya-sama: Love is War. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredientTexts": {
         "succo_di_yuzu_fresco_o_100_puro_imbottigliato": {

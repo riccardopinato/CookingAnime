@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000052",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Black Butler (Kuroshitsuji)",
   "animeReferences": [
@@ -142,7 +142,7 @@
   "locales": {
     "en": {
       "title": "Kare Pan — crispy fried Japanese curry buns",
-      "description": "The Kare Pan contains a thick curry filling in a leavened and breaded wrap in the panko. After a first leavening the dough is divided, stuffed and sealed, then the sandwiches are fried until they get a golden crust and crunchy. The curry must be cold before filling: so the closure remains compact and the panko adheres during frying.",
+      "description": "The Kare Pan contains a thick curry filling in a leavened and breaded wrap in the panko. After a first leavening the dough is divided, stuffed and sealed, then the sandwiches are fried until they get a golden crust and crunchy. The curry must be cold before filling: so the closure remains compact and the panko adheres during frying. Allow 1 hour for rising and 15 minutes of resting after breading. Have the cooked curry chilled in advance; frying takes about 2–3 minutes per side.",
       "animeContext": "This recipe is thematically inspired by Black Butler (Kuroshitsuji), My Hero Academia. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "farina_00": {
@@ -174,7 +174,7 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "egg beaten",
+          "name": "beaten egg",
           "note": null
         },
         "panko": {
@@ -204,7 +204,7 @@
     },
     "it": {
       "title": "Kare Pan (Panino al Curry Fritto Croccante)",
-      "description": "Il Kare Pan racchiude un ripieno di curry denso in un involucro lievitato e impanato nel panko. Dopo una prima lievitazione l’impasto viene diviso, farcito e sigillato, quindi i panini vengono fritti fino a ottenere una crosta dorata e croccante. Il curry deve essere ben freddo prima della farcitura: così la chiusura resta compatta e il panko aderisce durante la frittura.",
+      "description": "Il Kare Pan racchiude un ripieno di curry denso in un involucro lievitato e impanato nel panko. Dopo una prima lievitazione l’impasto viene diviso, farcito e sigillato, quindi i panini vengono fritti fino a ottenere una crosta dorata e croccante. Il curry deve essere ben freddo prima della farcitura: così la chiusura resta compatta e il panko aderisce durante la frittura. Prevedi 1 ora di lievitazione, più 15 minuti di riposo dopo la panatura. Il curry deve essere già pronto e ben freddo; la frittura richiede circa 2–3 minuti per lato.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Black Butler (Kuroshitsuji), My Hero Academia. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "farina_00": {
@@ -266,7 +266,7 @@
     },
     "es": {
       "title": "Kare pan — bollitos fritos crujientes rellenos de curry",
-      "description": "El Kare Pan encierra un relleno de curry denso en una envoltura leudada y empanada en el panko. Después de una primera levadura la masa se divide, rellena y sella, luego los sándwiches se fríen hasta obtener una corteza dorada y crujiente. El curry debe ser muy frío antes del relleno: así el cierre permanece compacto y el panko se adhiere durante la fritura.",
+      "description": "El Kare Pan encierra un relleno de curry denso en una envoltura leudada y empanada en el panko. Después de una primera levadura la masa se divide, rellena y sella, luego los sándwiches se fríen hasta obtener una corteza dorada y crujiente. El curry debe ser muy frío antes del relleno: así el cierre permanece compacto y el panko se adhiere durante la fritura. Calcula 1 hora de levado y 15 minutos de reposo tras el empanado. Ten listo y bien frío el curry cocinado; la fritura tarda unos 2–3 minutos por lado.",
       "animeContext": "Esta receta está inspirada temáticamente en Black Butler (Kuroshitsuji), My Hero Academia. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "farina_00": {
@@ -328,7 +328,7 @@
     },
     "fr": {
       "title": "Kare pan — petits pains frits croustillants au curry",
-      "description": "Le Kare Pan contient une farce de curry dense dans une enveloppe levée et panquée dans le panko. Après une première levure, le mélange est divisé, farci et scellé, puis les sandwichs sont frits jusqu'à obtenir une croûte dorée et croustillante. Le curry doit être bien froid avant la farce: ainsi la fermeture reste compacte et le panko adhère pendant la friture.",
+      "description": "Le Kare Pan contient une farce de curry dense dans une enveloppe levée et panquée dans le panko. Après une première levure, le mélange est divisé, farci et scellé, puis les sandwichs sont frits jusqu'à obtenir une croûte dorée et croustillante. Le curry doit être bien froid avant la farce: ainsi la fermeture reste compacte et le panko adhère pendant la friture. Prévoyez 1 heure de levée puis 15 minutes de repos après la panure. Le curry doit être cuit et bien froid à l’avance ; comptez 2 à 3 minutes de friture par face.",
       "animeContext": "Cette recette s'inspire librement de Black Butler (Kuroshitsuji), My Hero Academia. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "farina_00": {
@@ -360,11 +360,11 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "Oeuf claqué",
+          "name": "œuf battu",
           "note": null
         },
         "panko": {
-          "name": "Panko (chapelure japonais)",
+          "name": "panko (chapelure japonaise)",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -390,7 +390,7 @@
     },
     "de": {
       "title": "Kare Pan – knusprig frittierte Brötchen mit Curryfüllung",
-      "description": "Der Kare Pan enthält eine Füllung von dichtem Curry in einem gesäuerten und im Panko gepanzerten Hülle. Nach einer ersten Hefe wird der Teig geteilt, gefüllt und versiegelt, so dass die Sandwiches gebraten werden, bis eine goldene und knusprige Kruste erhalten. Curry muss vor dem Füllen sehr kalt sein: so bleibt der Verschluss kompakte und der Panko hält beim Braten fest.",
+      "description": "Der Kare Pan enthält eine Füllung von dichtem Curry in einem gesäuerten und im Panko gepanzerten Hülle. Nach einer ersten Hefe wird der Teig geteilt, gefüllt und versiegelt, so dass die Sandwiches gebraten werden, bis eine goldene und knusprige Kruste erhalten. Curry muss vor dem Füllen sehr kalt sein: so bleibt der Verschluss kompakte und der Panko hält beim Braten fest. 1 Stunde Gehzeit und nach dem Panieren 15 Minuten Ruhezeit einplanen. Das vorgekochte Curry vorher gut kühlen; etwa 2–3 Minuten je Seite frittieren.",
       "animeContext": "Dieses Rezept ist thematisch von Black Butler (Kuroshitsuji), My Hero Academia inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "farina_00": {
@@ -422,11 +422,11 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "Eier, die geschlagen wurden",
+          "name": "verquirltes Ei",
           "note": null
         },
         "panko": {
-          "name": "Panko (Japanischer Pony)",
+          "name": "Panko (japanisches Paniermehl)",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -452,7 +452,7 @@
     },
     "pt": {
       "title": "Kare pan — pãezinhos fritos e estaladiços recheados com caril",
-      "description": "O Pan de Kare contém um recheio de curry espesso em um envoltório fermentado e pão no panko. Depois de um primeiro fermento a massa é dividida, recheada e selada, então os sanduíches são fritos até que recebam uma crosta dourada e crocante. O curry deve estar frio antes do preenchimento: para que o fechamento permaneça compacto e o panko adere durante a fritura.",
+      "description": "O Pan de Kare contém um recheio de curry espesso em um envoltório fermentado e pão no panko. Depois de um primeiro fermento a massa é dividida, recheada e selada, então os sanduíches são fritos até que recebam uma crosta dourada e crocante. O curry deve estar frio antes do preenchimento: para que o fechamento permaneça compacto e o panko adere durante a fritura. Conte com 1 hora para levedar e 15 minutos de repouso depois de panar. Tenha o caril cozinhado e bem frio de antemão; frite cerca de 2–3 minutos de cada lado.",
       "animeContext": "Esta receita inspira-se tematicamente em Black Butler (Kuroshitsuji), My Hero Academia. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "farina_00": {
@@ -488,7 +488,7 @@
           "note": null
         },
         "panko": {
-          "name": "panko (Pão japonês)",
+          "name": "panko (pão ralado japonês)",
           "note": null
         },
         "olio_di_semi_per_friggere": {

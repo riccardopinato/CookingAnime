@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000067",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "K-On!",
   "animeReferences": [
@@ -119,7 +119,7 @@
           "note": null
         },
         "frutti_di_mare": {
-          "name": "seafood (gamberetti/calamari) or pork in pieces",
+          "name": "shrimp or squid, or diced pork",
           "note": null
         },
         "tenkasu_1_tenkasu_palline_di_pastella_fritta": {
@@ -150,8 +150,8 @@
         "step_4": "Stir-fry the ingredients for 3 minutes.",
         "step_5": "Use two small spatulas to arrange the cabbage mixture into a wide ring on the griddle, leaving an empty space in the middle.",
         "step_6": "Gently add the liquid batter to the center of the volcano in two shots, allowing it to thicken slightly before mixing all together.",
-        "step_7": "Spread the mixture on the plate.",
-        "step_8": "Continue cooking until the lower part creates a dark and crunchy crust.",
+        "step_7": "Spread the mixture into a thin layer on the hot griddle.",
+        "step_8": "Continue cooking until the lower part creates a dark and crunchy crust. Cook the batter through and do not taste it raw. If using shrimp, check that the flesh is firm and opaque. For any meat variation, check the internal doneness appropriate to the cut.",
         "step_9": "Eat the monjayaki straight from the hot griddle using small metal spatulas called hagashi; take care to avoid burns."
       }
     },
@@ -197,7 +197,7 @@
         "step_5": "Con due spatoline forma un grande anello/vulcano con il cavolo al centro della piastra, lasciando un buco vuoto nel mezzo.",
         "step_6": "Aggiungi delicatamente la pastella liquida al centro del vulcano in due riprese, lasciandola addensare leggermente prima di mescolare tutto insieme.",
         "step_7": "Stendi il composto appiattendolo sulla piastra.",
-        "step_8": "Prosegui la cottura finché la parte inferiore non crea una crosticina scura e croccante.",
+        "step_8": "Prosegui la cottura finché la parte inferiore non crea una crosticina scura e croccante. Cuoci bene anche la pastella al centro e non assaggiarla cruda. Se usi gamberetti, verifica che la polpa sia soda e opaca; per l’eventuale variante di carne, verifica la cottura al cuore adatta al taglio scelto.",
         "step_9": "Si mangia direttamente dalla piastra con piccole spatoline metalliche (Hagashi)!"
       }
     },
@@ -207,11 +207,11 @@
       "animeContext": "Esta receta está inspirada temáticamente en K-On!, March Comes in Like a Lion. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "cavolo_cappuccio_tagliato_finissimo": {
-          "name": "col de capucha cortada muy fina",
+          "name": "repollo cortado muy fino",
           "note": null
         },
         "frutti_di_mare": {
-          "name": "Mariscos (gamberitos/calamares) o carne de cerdo cortada",
+          "name": "gambas o calamares, o cerdo cortado en trozos",
           "note": null
         },
         "tenkasu_1_tenkasu_palline_di_pastella_fritta": {
@@ -242,8 +242,8 @@
         "step_4": "Saltea los ingredientes durante 3 minutos.",
         "step_5": "Con dos espátulas pequeñas forma un anillo amplio con la mezcla de col, dejando un hueco en el centro de la plancha.",
         "step_6": "Añade suavemente la masa líquida al centro del volcán en dos tomas, dejándola espesar ligeramente antes de mezclarlo todo juntos.",
-        "step_7": "Extiende el compuesto aplanado sobre la placa.",
-        "step_8": "Sigue cocinando hasta que la parte inferior cree una corteza oscura y crujiente.",
+        "step_7": "Extiende la mezcla en una capa fina sobre la plancha caliente.",
+        "step_8": "Sigue cocinando hasta que la parte inferior cree una corteza oscura y crujiente. Cuece bien la masa en el centro y no la pruebes cruda. Si usas gambas, comprueba que la carne esté firme y opaca; si optas por carne, comprueba la cocción interior adecuada para el corte.",
         "step_9": "Come el monjayaki directamente de la plancha con espátulas metálicas pequeñas llamadas hagashi, con cuidado de no quemarte."
       }
     },
@@ -257,7 +257,7 @@
           "note": null
         },
         "frutti_di_mare": {
-          "name": "Fruits de mer (gamberetti/calmars) ou viande de porc en morceaux",
+          "name": "crevettes ou calamars, ou porc en morceaux",
           "note": null
         },
         "tenkasu_1_tenkasu_palline_di_pastella_fritta": {
@@ -288,8 +288,8 @@
         "step_4": "Faites sauter les ingrédients pendant 3 minutes.",
         "step_5": "Avec deux petites spatules, formez un large anneau de chou sur la plaque en laissant un creux au centre.",
         "step_6": "Ajoutez délicatement la pâte liquide au centre du volcan en deux prises, la laissant épaissir légèrement avant de mélanger tout cela ensemble.",
-        "step_7": "Éteins le composé en le frottant sur la plaque.",
-        "step_8": "Continuez la cuisson jusqu'à ce que la partie inférieure crée une croûte foncée et croustillante.",
+        "step_7": "Étalez la préparation en fine couche sur la plaque de cuisson chaude.",
+        "step_8": "Continuez la cuisson jusqu'à ce que la partie inférieure crée une croûte foncée et croustillante. Cuisez la pâte à cœur sans la goûter crue. Si vous utilisez des crevettes, vérifiez que leur chair est ferme et opaque. Si vous prenez de la viande, vérifiez la cuisson à cœur recommandée pour le morceau.",
         "step_9": "Dégustez directement sur la plaque avec de petites spatules métalliques appelées hagashi, en prenant garde aux brûlures."
       }
     },
@@ -299,15 +299,15 @@
       "animeContext": "Dieses Rezept ist thematisch von K-On!, March Comes in Like a Lion inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "cavolo_cappuccio_tagliato_finissimo": {
-          "name": "Kohl-Kappe geschnitten sehr fein",
+          "name": "sehr fein geschnittener Weißkohl",
           "note": null
         },
         "frutti_di_mare": {
-          "name": "Meeresfrüchte (Gamberetti/Calamari) oder Schweinefleisch in Stücken",
+          "name": "Garnelen oder Tintenfisch, alternativ gewürfeltes Schweinefleisch",
           "note": null
         },
         "tenkasu_1_tenkasu_palline_di_pastella_fritta": {
-          "name": "Tenkasu (Frittenpastillen)",
+          "name": "Tenkasu (frittierte Tempurateigstückchen)",
           "note": null
         },
         "tenkasu_2_katsuobushi": {
@@ -334,8 +334,8 @@
         "step_4": "Die Zutaten 3 Minuten unter Rühren anbraten.",
         "step_5": "Mit zwei kleinen Spachteln die Kohlmischung zu einem breiten Ring formen und in der Mitte eine freie Fläche lassen.",
         "step_6": "Fügen Sie den flüssigen Teig vorsichtig in die Mitte des Vulkans in zwei Drehungen, so dass es leicht verdichten, bevor Sie alles zusammen mischen.",
-        "step_7": "Legen Sie die flache Verbindung auf die Platte.",
-        "step_8": "Kochen Sie weiter, bis die Unterseite ein dunkles und knuspriges Crosticin erzeugt.",
+        "step_7": "Die Mischung auf der heißen Grillplatte flach verstreichen.",
+        "step_8": "Kochen Sie weiter, bis die Unterseite ein dunkles und knuspriges Crosticin erzeugt. Den Teig vollständig durchgaren und nicht roh probieren. Bei Garnelen muss das Fleisch fest und undurchsichtig sein. Bei einer Fleischvariante den für das gewählte Stück passenden Gargrad im Kern prüfen.",
         "step_9": "Monjayaki direkt von der heißen Platte mit kleinen Metallspachteln (Hagashi) essen; dabei auf Verbrennungsgefahr achten."
       }
     },
@@ -349,11 +349,11 @@
           "note": null
         },
         "frutti_di_mare": {
-          "name": "marisco (gamberetti/calamari) ou porco em pedaços",
+          "name": "camarões ou lulas, ou carne de porco em pedaços",
           "note": null
         },
         "tenkasu_1_tenkasu_palline_di_pastella_fritta": {
-          "name": "tenkasu (bolas de bateria fritas)",
+          "name": "tenkasu (pedacinhos de massa de tempura frita)",
           "note": null
         },
         "tenkasu_2_katsuobushi": {
@@ -380,8 +380,8 @@
         "step_4": "Salteia os ingredientes durante 3 minutos.",
         "step_5": "Com duas pequenas espátulas, forma um anel largo com a mistura de couve e deixa um espaço vazio no centro.",
         "step_6": "Adicione suavemente a massa líquida ao centro do vulcão em dois tiros, permitindo que se espesse ligeiramente antes de misturar todos juntos.",
-        "step_7": "Espalhe a mistura na placa.",
-        "step_8": "Continue cozindo até que a parte inferior crie uma crosta escura e crocante.",
+        "step_7": "Espalhe a mistura numa camada fina sobre a chapa quente.",
+        "step_8": "Continue cozindo até que a parte inferior crie uma crosta escura e crocante. Cozinhe bem a massa até ao centro e não a prove crua. Se usar camarão, confirme que a polpa está firme e opaca. Se usar carne, verifique a cozedura no centro adequada ao corte.",
         "step_9": "Come o monjayaki diretamente da chapa com pequenas espátulas metálicas chamadas hagashi, tendo cuidado para evitar queimaduras."
       }
     }

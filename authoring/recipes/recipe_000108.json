@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000108",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Food Wars! (Shokugeki no Soma)",
   "animeReferences": [
@@ -140,7 +140,7 @@
           "note": null
         },
         "brodo_acqua_fredda_piu_acqua_bollente_per_i_rabbocchi_2": {
-          "name": "cold water, plus boiling water for rackets",
+          "name": "cold water, plus boiling water for topping up",
           "note": null
         },
         "brodo_zenzero_fresco_a_fette_3": {
@@ -156,7 +156,7 @@
           "note": null
         },
         "tare_tare_di_miso_o_salsa_di_soia_6": {
-          "name": "miso or soy sauce",
+          "name": "miso or soy-based tare seasoning",
           "note": null
         },
         "topping_chashu_7": {
@@ -187,12 +187,12 @@
       "steps": {
         "step_1": "Rinse the pig bones and leave them in cold water for 15-30 minutes, changing the water several times to remove blood and impurities.",
         "step_2": "Boil the bones 10 minutes, drain and rinse thoroughly; also clean the pot before starting the actual broth.",
-        "step_3": "Cover the bones with fresh water, add garlic and ginger and bring to a vigorous boiling; foam the dark clots in the early stages.",
+        "step_3": "Cover the bones with fresh water, add garlic and ginger and bring to a rolling boil. Skim off the dark foam that rises at the start.",
         "step_4": "Maintain a vigorous boil for at least 5–6 hours and top up with boiling water when needed. The fat and collagen should emulsify until the broth is opaque and full-bodied.",
-        "step_5": "Strain the broth, return it to the heat and adjust its concentration. Separately, prepare the tare, chashu, eggs, sprouts, sliced spring onion, nori and mayu (black garlic oil).",
+        "step_5": "Strain the broth, return it to the heat and adjust its concentration. Separately, prepare the tare, chashu, eggs, sprouts, sliced spring onion, nori and mayu (black garlic oil). Cook the soy sprouts thoroughly in a separate pan before using them as a topping.",
         "step_6": "Bring to a boil a separate pot of water and cook the fresh noodles for the indicated time, usually 1-2 minutes; drain them very well.",
-        "step_7": "Place the torre on the bottom of the preheated bowls, pour the boiling tonkotsu broth and mix.",
-        "step_8": "Add the noodles and immediately finish with chashu, half a marinated ajitama egg, sprouts, spring onion, nori and a few drops of mayu."
+        "step_7": "Put the tare into the preheated bowls, pour in the hot tonkotsu broth and stir.",
+        "step_8": "Add the noodles and immediately finish with chashu, half a marinated ajitama egg, fully cooked sprouts, spring onion, nori and a few drops of mayu."
       }
     },
     "it": {
@@ -254,10 +254,10 @@
         "step_2": "Sbollenta le ossa 10 minuti, scolale e sciacquale accuratamente; pulisci anche la pentola prima di iniziare il brodo vero e proprio.",
         "step_3": "Copri le ossa con acqua fresca, aggiungi aglio e zenzero e porta a ebollizione vigorosa; schiuma i coaguli scuri nelle prime fasi.",
         "step_4": "Mantieni un bollore deciso per almeno 5-6 ore, rabboccando con acqua bollente quando serve: grasso e collagene devono emulsionarsi fino a rendere il brodo opaco e corposo.",
-        "step_5": "Filtra il brodo, rimettilo sul fuoco e regola la concentrazione; prepara a parte tare, chashu, uova, germogli, cipollotto, nori e olio mayu.",
+        "step_5": "Filtra il brodo, rimettilo sul fuoco e regola la concentrazione; prepara a parte tare, chashu, uova, germogli, cipollotto, nori e olio mayu. Cuoci completamente i germogli di soia a parte prima di usarli come guarnizione.",
         "step_6": "Porta a bollore una pentola separata d’acqua e cuoci i noodles freschi per il tempo indicato, in genere 1-2 minuti; scolali molto bene.",
         "step_7": "Metti il tare sul fondo delle ciotole preriscaldate, versa il brodo tonkotsu bollente e mescola.",
-        "step_8": "Aggiungi i noodles e completa subito con chashu, mezzo ajitama, germogli, cipollotto, nori e poche gocce di mayu."
+        "step_8": "Aggiungi i noodles e completa subito con chashu, mezzo ajitama, germogli ben cotti, cipollotto, nori e poche gocce di mayu."
       }
     },
     "es": {
@@ -270,7 +270,7 @@
           "note": null
         },
         "brodo_acqua_fredda_piu_acqua_bollente_per_i_rabbocchi_2": {
-          "name": "agua fría, más agua hirviendo para los rabos",
+          "name": "agua fría, más agua hirviendo para reponer el líquido",
           "note": null
         },
         "brodo_zenzero_fresco_a_fette_3": {
@@ -286,7 +286,7 @@
           "note": null
         },
         "tare_tare_di_miso_o_salsa_di_soia_6": {
-          "name": "miso o salsa de soja",
+          "name": "salsa tare de miso o de soja",
           "note": null
         },
         "topping_chashu_7": {
@@ -319,10 +319,10 @@
         "step_2": "Hervir los huesos 10 minutos, escurrir y enjuagar cuidadosamente; también limpiar la olla antes de empezar el caldo real.",
         "step_3": "Cubre los huesos con agua fresca, añade ajo y jengibre y lleva a ebullición vigoroso; espuma los coágulos oscuros en las primeras fases.",
         "step_4": "Mantén un hervor vivo durante al menos 5–6 horas y añade más agua hirviendo cuando haga falta. La grasa y el colágeno deben emulsionarse hasta que el caldo quede opaco y con cuerpo.",
-        "step_5": "Cuela el caldo, vuelve a ponerlo al fuego y ajusta su concentración. Prepara aparte el tare, el chashu, los huevos, los brotes, la cebolleta cortada, el nori y el mayu (aceite de ajo negro).",
+        "step_5": "Cuela el caldo, vuelve a ponerlo al fuego y ajusta su concentración. Prepara aparte el tare, el chashu, los huevos, los brotes, la cebolleta cortada, el nori y el mayu (aceite de ajo negro). Cocina por completo los brotes de soja aparte antes de usarlos como guarnición.",
         "step_6": "Lleva a hervir una olla separada de agua y cocina los fideos frescos para el tiempo indicado, generalmente 1-2 minutos; escólelos muy bien.",
-        "step_7": "Ponga el tarro en el fondo de los cuencos precalentados, vierta el caldo tónkotsu caliente y revuelva.",
-        "step_8": "Añade los fideos y termina enseguida con chashu, medio huevo marinado ajitama, brotes, cebolleta, nori y unas gotas de mayu."
+        "step_7": "Pon el tare en el fondo de los cuencos precalentados, vierte el caldo tonkotsu caliente y remueve.",
+        "step_8": "Añade los fideos y termina enseguida con chashu, medio huevo marinado ajitama, brotes bien cocidos, cebolleta, nori y unas gotas de mayu."
       }
     },
     "fr": {
@@ -331,11 +331,11 @@
       "animeContext": "Cette recette s'inspire librement de Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {
-          "name": "os de porc mélangés (cous, fémurs ou noies)",
+          "name": "os de porc variés (cou, fémur ou articulations)",
           "note": null
         },
         "brodo_acqua_fredda_piu_acqua_bollente_per_i_rabbocchi_2": {
-          "name": "l'eau froide, plus l'eau bouillante pour les broussailles",
+          "name": "eau froide, plus de l’eau bouillante pour compléter au besoin",
           "note": null
         },
         "brodo_zenzero_fresco_a_fette_3": {
@@ -351,7 +351,7 @@
           "note": null
         },
         "tare_tare_di_miso_o_salsa_di_soia_6": {
-          "name": "de miso ou de sauce de soja",
+          "name": "assaisonnement tare au miso ou à la sauce soja",
           "note": null
         },
         "topping_chashu_7": {
@@ -381,13 +381,13 @@
       },
       "steps": {
         "step_1": "Rincer les os de porc et les laisser dans l'eau froide pendant 15-30 minutes, en changeant l'eau plusieurs fois pour éliminer le sang et les impuretés.",
-        "step_2": "Débolitez les os 10 minutes, écoliez-les et rincez-les soigneusement; nettoyez également la casserole avant de commencer le bouillon proprement dit.",
-        "step_3": "Couvrez les os avec de l'eau fraîche, ajoutez de l'ail et du gingembre et éblouissez vigoureusement; moussez les caillots foncés au début.",
+        "step_2": "Faites blanchir les os 10 minutes, puis égouttez-les et rincez-les soigneusement. Nettoyez la casserole avant de préparer le bouillon.",
+        "step_3": "Couvrez les os d’eau fraîche, ajoutez l’ail et le gingembre et portez à forte ébullition. Écumez les dépôts foncés au début de la cuisson.",
         "step_4": "Maintenez une forte ébullition pendant au moins 5 à 6 heures en rajoutant de l’eau bouillante au besoin. La graisse et le collagène doivent s’émulsionner jusqu’à ce que le bouillon soit opaque et corsé.",
-        "step_5": "Filtrez le bouillon, remettez-le à chauffer et ajustez sa concentration. Préparez séparément le tare, le chashu, les œufs, les pousses, la cébette émincée, le nori et le mayu (huile à l'ail noir).",
+        "step_5": "Filtrez le bouillon, remettez-le à chauffer et ajustez sa concentration. Préparez séparément le tare, le chashu, les œufs, les pousses, la cébette émincée, le nori et le mayu (huile à l'ail noir). Faites cuire complètement les pousses de soja à part avant de les utiliser en garniture.",
         "step_6": "Porte une casserole d’eau séparée à ébullition et fais cuire les nouilles fraîches pendant le temps indiqué, généralement 1 à 2 minutes. Égoutte-les soigneusement.",
         "step_7": "Dépose le tare au fond des bols préchauffés, verse le bouillon tonkotsu brûlant et mélange.",
-        "step_8": "Ajoutez les nouilles et garnissez aussitôt de chashu, d'un demi-œuf mariné ajitama, de pousses, de cébette, de nori et de quelques gouttes de mayu."
+        "step_8": "Ajoutez les nouilles et garnissez aussitôt de chashu, d'un demi-œuf mariné ajitama, de pousses bien cuites, de cébette, de nori et de quelques gouttes de mayu."
       }
     },
     "de": {
@@ -400,7 +400,7 @@
           "note": null
         },
         "brodo_acqua_fredda_piu_acqua_bollente_per_i_rabbocchi_2": {
-          "name": "Kaltes Wasser, mehr kochendes Wasser für die Rabbeer",
+          "name": "kaltes Wasser und zusätzlich kochendes Wasser zum Nachfüllen",
           "note": null
         },
         "brodo_zenzero_fresco_a_fette_3": {
@@ -416,7 +416,7 @@
           "note": null
         },
         "tare_tare_di_miso_o_salsa_di_soia_6": {
-          "name": "Miso oder Sojasoße",
+          "name": "Tare-Würzsauce auf Miso- oder Sojabasis",
           "note": null
         },
         "topping_chashu_7": {
@@ -446,13 +446,13 @@
       },
       "steps": {
         "step_1": "Spülen Sie die Schweineknochen und lassen Sie sie 15-30 Minuten in kaltem Wasser, indem Sie das Wasser mehrmals ändern, um Blut und Verunreinigungen zu beseitigen.",
-        "step_2": "Bläse die Knochen 10 Minuten, schäle und spüle sie gründlich; wische auch den Topf, bevor du die richtige Brühe beginnst.",
-        "step_3": "Bedecken Sie die Knochen mit frischem Wasser, fügen Sie Knoblauch und Ingwer hinzu und führen zu starkem Siede; Schaum die dunklen Gerinnsel in den frühen Stadien.",
+        "step_2": "Die Knochen 10 Minuten blanchieren, abgießen und sorgfältig abspülen. Den Topf reinigen, bevor die eigentliche Brühe angesetzt wird.",
+        "step_3": "Die Knochen mit frischem Wasser bedecken, Knoblauch und Ingwer zugeben und kräftig aufkochen. Den dunklen Schaum zu Beginn abschöpfen.",
         "step_4": "Die Brühe mindestens 5–6 Stunden kräftig kochen lassen und bei Bedarf kochendes Wasser nachgießen. Fett und Kollagen sollen sich verbinden, bis die Brühe trüb und vollmundig ist.",
-        "step_5": "Die Brühe abseihen, erneut erhitzen und die Konzentration anpassen. Tare, Chashu, Eier, Sprossen, geschnittene Frühlingszwiebel, Nori und Mayu (schwarzes Knoblauchöl) separat bereitstellen.",
-        "step_6": "Bringen Sie einen separaten Topf mit Wasser und kochen Sie frische Nudeln für die angegebene Zeit, in der Regel 1-2 Minuten; Schlitten sehr gut.",
-        "step_7": "Legen Sie den Sarg auf den Boden der vorgewärmten Schalen, gießen Sie die kochende Tonkotsu-Brühe und mischen.",
-        "step_8": "Die Nudeln hinzufügen und sofort mit Chashu, einem halben marinierten Ajitama-Ei, Sprossen, Frühlingszwiebel, Nori und einigen Tropfen Mayu garnieren."
+        "step_5": "Die Brühe abseihen, erneut erhitzen und die Konzentration anpassen. Tare, Chashu, Eier, Sprossen, geschnittene Frühlingszwiebel, Nori und Mayu (schwarzes Knoblauchöl) separat bereitstellen. Die Sojasprossen separat vollständig durchgaren, bevor sie als Topping verwendet werden.",
+        "step_6": "Wasser in einem separaten Topf aufkochen, die frischen Nudeln nach Packungsangabe meist 1–2 Minuten garen und gründlich abgießen.",
+        "step_7": "Das Tare in die vorgewärmten Schüsseln geben, die heiße Tonkotsu-Brühe darüber gießen und umrühren.",
+        "step_8": "Die Nudeln hinzufügen und sofort mit Chashu, einem halben marinierten Ajitama-Ei, durchgegarten Sprossen, Frühlingszwiebel, Nori und einigen Tropfen Mayu garnieren."
       }
     },
     "pt": {
@@ -461,11 +461,11 @@
       "animeContext": "Esta receita inspira-se tematicamente em Food Wars! (Shokugeki no Soma), Ramen Daisuki Koizumi-san. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "brodo_ossa_di_maiale_miste_collo_femore_o_nocche_1": {
-          "name": "ossos mistos de porco (coco, fêmur ou nódoa)",
+          "name": "ossos variados de porco (pescoço, fémur ou articulações)",
           "note": null
         },
         "brodo_acqua_fredda_piu_acqua_bollente_per_i_rabbocchi_2": {
-          "name": "água fria, mais água fervente para raquetes",
+          "name": "água fria e água a ferver para acrescentar quando necessário",
           "note": null
         },
         "brodo_zenzero_fresco_a_fette_3": {
@@ -481,7 +481,7 @@
           "note": null
         },
         "tare_tare_di_miso_o_salsa_di_soia_6": {
-          "name": "miso ou molho de soja",
+          "name": "tempero tare de miso ou à base de molho de soja",
           "note": null
         },
         "topping_chashu_7": {
@@ -505,19 +505,19 @@
           "note": null
         },
         "topping_olio_mayu_12": {
-          "name": "Óleo de maio",
+          "name": "óleo mayu (óleo de alho negro)",
           "note": null
         }
       },
       "steps": {
         "step_1": "Enxague os ossos de porco e deixe- os em água fria por 15-30 minutos, mudando a água várias vezes para remover sangue e impurezas.",
         "step_2": "Ferva os ossos 10 minutos, escorra e lave bem; também limpe o pote antes de iniciar o caldo real.",
-        "step_3": "Cobrir os ossos com água fresca, adicionar alho e gengibre e levar a uma ebulição vigorosa; espume os coágulos escuros nos estágios iniciais.",
+        "step_3": "Cubra os ossos com água fresca, junte o alho e o gengibre e leve a ferver em força. Retire a espuma escura que subir no início.",
         "step_4": "Mantenha uma fervura forte durante pelo menos 5–6 horas e acrescente água a ferver sempre que necessário. A gordura e o colagénio devem emulsionar até o caldo ficar opaco e encorpado.",
-        "step_5": "Coa o caldo, volta a aquecê-lo e ajusta a concentração. Prepara à parte o tare, o chashu, os ovos, os rebentos, a cebola de rama cortada, o nori e o mayu (óleo de alho negro).",
+        "step_5": "Coa o caldo, volta a aquecê-lo e ajusta a concentração. Prepara à parte o tare, o chashu, os ovos, os rebentos, a cebola de rama cortada, o nori e o mayu (óleo de alho negro). Cozinhe completamente os rebentos de soja à parte antes de os usar na guarnição.",
         "step_6": "Traga para ferver uma panela separada de água e cozinhe os macarrão frescos para o tempo indicado, geralmente 1-2 minutos; escorra-os muito bem.",
-        "step_7": "Coloque o torro no fundo das tigelas pré- aquecidas, verter o caldo de tonkotsu fervente e misturar.",
-        "step_8": "Junta a massa e termina logo com chashu, meio ovo marinado ajitama, rebentos, cebola de rama, nori e algumas gotas de mayu."
+        "step_7": "Ponha o tare no fundo das tigelas aquecidas, junte o caldo tonkotsu quente e mexa.",
+        "step_8": "Junta a massa e termina logo com chashu, meio ovo marinado ajitama, rebentos bem cozidos, cebola de rama, nori e algumas gotas de mayu."
       }
     }
   }

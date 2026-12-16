@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000093",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -113,11 +113,11 @@
   "locales": {
     "en": {
       "title": "Cheesy Katsudon — breaded cutlet and cheese rice bowl",
-      "description": "This Katsu Donburi puts on hot rice a tonkatsu schnitzel with onion and dishi sauce, then complete it with melted cheese. The final cooking must heat the schnitzel without overly soaking the breading. The cheese melts over the cutlet while the egg remains soft; everything is transferred on the rice without breaking the layers.",
+      "description": "This katsu donburi combines hot rice with a cooked tonkatsu cutlet, dashi-seasoned onion and melted cheese. Heat the cutlet without soaking the coating and cook ordinary eggs through as directed in the steps. For a deliberately soft finish, use only a pasteurized egg labelled suitable without cooking.",
       "animeContext": "This recipe is thematically inspired by Food Wars!, Yuri!!! on ICE. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "cotolette_di_maiale_tonkatsu_gia_pronte_e_affettat": {
-          "name": "Tonkatsu pork cutlets already ready and sliced",
+          "name": "fully cooked tonkatsu pork cutlets, sliced",
           "note": null
         },
         "riso_bianco_cotto": {
@@ -158,18 +158,18 @@
         "step_2": "In a small donburi pan, bring the dashi, soy sauce, mirin and sugar to a simmer. Add the onion and cook for 3–4 minutes, until translucent.",
         "step_3": "Arrange over the onion a sliced cutlet without submerging it completely, so the breading absorbs flavor but does not dissolve.",
         "step_4": "Just beat an egg leaving visible egg white and yolk and pour about two thirds around and over the cutlet.",
-        "step_5": "Distribute half of the cheese, cover and cook 60-90 seconds; add the remaining egg and turn off when it is still soft and shiny.",
-        "step_6": "Carefully slide the contents of the pan onto the hot rice without breaking the schooner.",
+        "step_5": "Add half the cheese, cover and cook for 60–90 seconds. Add the rest of the same egg and keep cooking: for an ordinary egg, use a food thermometer to check at least 71.1°C (160°F) in the centre. For a deliberately soft finish, use only pasteurized eggs labelled suitable for use without cooking and follow the package directions.",
+        "step_6": "Slide the contents of the small pan over the hot rice without breaking apart the cutlet.",
         "step_7": "Complete with residual cheese or chives and serve immediately, before the egg loses creaminess."
       }
     },
     "it": {
       "title": "Katsu Donburi al Formaggio",
-      "description": "Questo Katsu Donburi mette su riso caldo una cotoletta tonkatsu con cipolla e condimento al dashi, quindi la completa con formaggio fuso. La cottura finale deve scaldare la cotoletta senza inzuppare eccessivamente la panatura. Il formaggio fonde sopra la cotoletta mentre l'uovo resta morbido; tutto viene trasferito sul riso senza rompere gli strati.",
+      "description": "Il Katsu Donburi abbina riso caldo, una cotoletta tonkatsu già cotta, cipolla al dashi e formaggio fuso. Scalda la cotoletta senza inzupparne la panatura e cuoci completamente l’uovo comune, come indicato nei passaggi. Per una finitura volutamente morbida, usa solo un uovo pastorizzato dichiarato adatto senza cottura.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Food Wars!, Yuri!!! on ICE. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "cotolette_di_maiale_tonkatsu_gia_pronte_e_affettat": {
-          "name": "cotolette di maiale Tonkatsu già pronte e affettate",
+          "name": "cotolette di maiale tonkatsu già cotte e affettate",
           "note": null
         },
         "riso_bianco_cotto": {
@@ -210,18 +210,18 @@
         "step_2": "In un padellino da donburi porta a sobbollire dashi, salsa di soia, mirin e zucchero; aggiungi la cipolla e cuocila 3-4 minuti finché diventa traslucida.",
         "step_3": "Adagia sopra la cipolla una cotoletta affettata senza sommergerla completamente, così la panatura assorbe sapore ma non si disfa.",
         "step_4": "Sbatti appena un uovo lasciando visibili albume e tuorlo e versane circa due terzi attorno e sopra la cotoletta.",
-        "step_5": "Distribuisci metà del formaggio, copri e cuoci 60-90 secondi; aggiungi l’uovo restante e spegni quando è ancora morbido e lucido.",
+        "step_5": "Distribuisci metà del formaggio, copri e cuoci 60–90 secondi. Aggiungi il resto dello stesso uovo e prosegui la cottura: per un uovo comune verifica almeno 71,1 °C al cuore con un termometro. Per lasciarlo volutamente morbido, usa solo uova pastorizzate dichiarate adatte all’uso senza cottura e segui l’etichetta.",
         "step_6": "Fai scivolare con attenzione il contenuto del padellino sul riso caldo senza rompere la cotoletta.",
         "step_7": "Completa con il formaggio residuo o erba cipollina e servi subito, prima che l’uovo perda cremosità."
       }
     },
     "es": {
       "title": "Katsudon con queso — arroz con filete empanado y queso",
-      "description": "Este Katsu Donburi pone sobre arroz caliente una chuleta tonkatsu con cebolla y condimento al dashi, luego la completa con queso fundido. La cocción final debe calentar la chuleta sin empapar excesivamente el panatura. El queso se funde sobre la chuleta mientras el huevo permanece suave; todo se transfiere sobre el arroz sin romper las capas.",
+      "description": "Este katsudon combina arroz caliente, un filete tonkatsu ya cocinado, cebolla al dashi y queso fundido. Calienta el filete sin empapar el empanado y cocina completamente el huevo común, como se indica en los pasos. Para un acabado cremoso, usa solo un huevo pasteurizado etiquetado como apto sin cocción.",
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Yuri!!! on ICE. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "cotolette_di_maiale_tonkatsu_gia_pronte_e_affettat": {
-          "name": "Mechas de cerdo Tonkatsu ya preparadas y cortadas",
+          "name": "filetes de cerdo tonkatsu ya cocinados y en tiras",
           "note": null
         },
         "riso_bianco_cotto": {
@@ -263,17 +263,17 @@
         "step_3": "Coloca la chuleta cortada en tiras sobre la cebolla sin sumergirla del todo, para que el empanado absorba el sabor sin deshacerse.",
         "step_4": "Bate ligeramente un huevo, dejando todavía visibles la clara y la yema, y vierte unos dos tercios alrededor de la chuleta.",
         "step_5": "Reparte la mitad del queso, tapa y cocina 60–90 segundos; añade el resto del huevo y apaga cuando esté cuajado al punto deseado.",
-        "step_6": "Desliza con cuidado el contenido de la sartén pequeña sobre el arroz caliente sin romper la chuleta.",
+        "step_6": "Con huevos comunes, sigue cocinando hasta medir al menos 71,1 °C en el centro con un termómetro. Para un acabado deliberadamente cremoso, usa solo huevos pasteurizados expresamente aptos para preparaciones sin cocción. Desliza con cuidado el contenido de la sartén pequeña sobre el arroz caliente sin romper la chuleta.",
         "step_7": "Completa con queso residual o cebollina y sirve inmediatamente, antes de que el huevo pierda cremosidad."
       }
     },
     "fr": {
       "title": "Katsudon au fromage — bol de riz à l’escalope panée",
-      "description": "Ce Katsu Donburi met sur riz chaud une côtelette tonkatsu avec oignon et condiment au dashi, puis la complète avec fromage fondu. La cuisson finale doit chauffer la côtelle sans tremper excessivement la panure. Le fromage fond sur la côtelette pendant que l'œuf reste doux; tout est transféré sur le riz sans briser les couches.",
+      "description": "Ce katsudon associe du riz chaud, une escalope tonkatsu déjà cuite, de l’oignon au dashi et du fromage fondu. Réchauffez l’escalope sans détremper la panure et cuisez complètement un œuf ordinaire, comme indiqué dans la recette. Pour garder l’œuf volontairement peu cuit, utilisez uniquement un œuf pasteurisé étiqueté pour un usage sans cuisson.",
       "animeContext": "Cette recette s'inspire librement de Food Wars!, Yuri!!! on ICE. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "cotolette_di_maiale_tonkatsu_gia_pronte_e_affettat": {
-          "name": "côtelettes de porc Tonkatsu déjà prêtes et coupées",
+          "name": "escalopes de porc tonkatsu déjà cuites et tranchées",
           "note": null
         },
         "riso_bianco_cotto": {
@@ -314,18 +314,18 @@
         "step_2": "Dans une petite poêle à donburi, porte le dashi, la sauce soja, le mirin et le sucre à léger frémissement. Ajoute l’oignon et laisse cuire 3 à 4 minutes, jusqu’à ce qu’il soit translucide.",
         "step_3": "Adagia au-dessus de l'oignon une côtelette coupée sans la submerger complètement, de sorte que la panure absorbe le goût mais ne se défaire pas.",
         "step_4": "Battre juste un œuf en laissant des blancs et des jaunes d'œufs visibles et verser environ les deux tiers autour et au-dessus de la côtelette.",
-        "step_5": "Distribuez la moitié du fromage, couvrez et faites cuire 60-90 secondes; ajoutez le reste de l'œuf et éteignez quand il est encore doux et brillant.",
-        "step_6": "Faites glisser soigneusement le contenu du padellin sur le riz chaud sans casser la côtelette.",
+        "step_5": "Répartissez la moitié du fromage, couvrez et faites cuire 60 à 90 secondes. Ajoutez le reste du même œuf et poursuivez la cuisson : pour un œuf ordinaire, vérifiez au thermomètre qu’il atteint au moins 71,1 °C à cœur. Pour le garder volontairement peu cuit, utilisez uniquement un œuf pasteurisé étiqueté pour un usage sans cuisson et suivez les indications.",
+        "step_6": "Faites glisser le contenu de la petite poêle sur le riz chaud, sans briser l’escalope.",
         "step_7": "Complétez avec le fromage résiduel ou ciboulette et servez immédiatement, avant que l'œuf perde crémosité."
       }
     },
     "de": {
       "title": "Käse-Katsudon – Reisschale mit paniertem Schnitzel",
-      "description": "Dieses Katsu Donburi setzt eine Tonkatsu-Scheune mit Zwiebeln und Dashi-Würzmittel auf warmen Reis, dann komplett mit geschmolzenem Käse. Das letzte Kochen muss die Schüssel erwärmen, ohne die Panade übermäßig zu befeuchten. Der Käse verschmilzt über der Schüssel, während das Ei weich bleibt; alles wird auf den Reis übertragen, ohne die Schichten zu brechen.",
+      "description": "Dieses Katsu-Donburi besteht aus heißem Reis, einem gegarten Tonkatsu-Schnitzel, Dashi-Zwiebeln und geschmolzenem Käse. Das Schnitzel erwärmen, ohne die Panade durchzuweichen, und gewöhnliches Ei nach Anleitung vollständig garen. Für ein bewusst weiches Ergebnis nur ein pasteurisiertes, laut Packung ohne Garen geeignetes Ei verwenden.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Yuri!!! on ICE inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "cotolette_di_maiale_tonkatsu_gia_pronte_e_affettat": {
-          "name": "Schweinekoteletts Tonkatsu bereits bereit und aufgeschnitten",
+          "name": "durchgegarte Tonkatsu-Schweineschnitzel in Streifen",
           "note": null
         },
         "riso_bianco_cotto": {
@@ -338,7 +338,7 @@
         },
         "uovo_grandi": {
           "name": "Großeier",
-          "note": null
+          "note": "Bei herkömmlichen Eiern weitergaren, bis ein Küchenthermometer im Kern mindestens 71,1 °C anzeigt. Für eine bewusst cremige Variante nur pasteurisierte, ausdrücklich für den Verzehr ohne Garen geeignete Eier verwenden."
         },
         "formaggio_mozzarella_o_edam_grattugiato": {
           "name": "Mozzarella-Käse oder Edam-Käse",
@@ -373,11 +373,11 @@
     },
     "pt": {
       "title": "Katsudon com queijo — tigela de arroz com panado crocante",
-      "description": "Este Katsu Donburi coloca em arroz quente um schnitzel tonkatsu com cebola e molho de prato, em seguida, completá- lo com queijo derretido. O cozimento final deve aquecer o schnitzel sem encharcar demais o pão. O queijo derrete sobre a talha enquanto o ovo permanece macio; tudo é transferido no arroz sem quebrar as camadas.",
+      "description": "Este katsudon junta arroz quente, um panado de porco tonkatsu já cozinhado, cebola com dashi e queijo derretido. Aqueça o panado sem encharcar a crosta e cozinhe completamente o ovo comum, como indicam os passos. Para uma finalização de propósito cremosa, use apenas um ovo pasteurizado indicado para utilização sem cozedura.",
       "animeContext": "Esta receita inspira-se tematicamente em Food Wars!, Yuri!!! on ICE. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "cotolette_di_maiale_tonkatsu_gia_pronte_e_affettat": {
-          "name": "Cortetas de porco Tonkatsu já prontas e cortadas",
+          "name": "panados de porco tonkatsu já cozinhados e cortados em tiras",
           "note": null
         },
         "riso_bianco_cotto": {
@@ -418,7 +418,7 @@
         "step_2": "Numa frigideira pequena, leve o dashi, o molho de soja, o mirin e o açúcar a ferver suavemente; junte a cebola e cozinhe durante 3–4 minutos, até ficar translúcida.",
         "step_3": "Coloque a costeleta tonkatsu cortada sobre a cebola sem a mergulhar totalmente no caldo, para que a panagem mantenha alguma textura.",
         "step_4": "Apenas bata um ovo deixando clara de ovo visível e gema e despeje cerca de dois terços ao redor e sobre a cutleta.",
-        "step_5": "Distribua metade do queijo, cobre e cozinhe 60- 90 segundos; adicione o ovo restante e desligue quando ainda estiver macio e brilhante.",
+        "step_5": "Espalhe metade do queijo, tape e cozinhe 60–90 segundos. Junte o resto do mesmo ovo e continue a cozinhar: se usar ovo comum, confirme pelo menos 71,1 °C no centro com um termómetro. Para ficar de propósito mais cremoso, use apenas ovo pasteurizado indicado no rótulo como adequado sem cozedura e siga as instruções.",
         "step_6": "Deslize cuidadosamente o conteúdo da frigideira sobre o arroz quente, sem partir a costeleta.",
         "step_7": "Complete com queijo residual ou cebola e sirva imediatamente, antes que o ovo perca cremosidade."
       }

@@ -4,7 +4,7 @@
   "recipes": {
     "recipe_000001": {
       "title": "Pfanneneier mit knusprigem Bacon",
-      "description": "Rustikales Pfannenfrühstück mit knusprigem Bacon und sanft gegarten Eiern im gleichen Bratfett. Ideal sind gebräunte Ränder, festes Eiweiß und nach Wunsch weiches Eigelb.",
+      "description": "Rustikales Pfannenfrühstück mit knusprigem Bacon und sanft gegarten Eiern im gleichen Bratfett. Ideal sind gebräunte Ränder, festes Eiweiß und bei gewöhnlichen Eiern festes Eigelb.",
       "animeContext": "Der Bezug ist direkt: Calcifer brät Bacon und Eier in Howl's Moving Castle. Die App rekonstruiert das Gericht kulinarisch, ohne Dialoge oder Filmbilder zu übernehmen.",
       "ingredientTexts": {
         "smoked_bacon": {
@@ -32,7 +32,7 @@
         "heat_pan": "Eine gusseiserne oder schwere Pfanne bei mittlerer Hitze erwärmen und die Butter schmelzen. Die Pfanne 1–2 Minuten vorheizen; die Butter soll sanft schäumen, nicht sofort bräunen.",
         "crisp_bacon": "Den Bacon braten, bis die Ränder goldbraun und knusprig sind. Ein- bis zweimal wenden und 4–6 Minuten Fett auslassen; Hitze senken, wenn das magere Fleisch zu schnell dunkel wird.",
         "add_eggs": "Den Bacon an den Rand schieben und die Eier in die freie Mitte schlagen, ohne die Eigelbe zu verletzen. Eier zuerst einzeln in eine Tasse schlagen und dann in die Pfanne gleiten lassen.",
-        "finish_eggs": "Die Hitze reduzieren und sanft garen, bis das Eiweiß gestockt ist und die Eigelbe weich bleiben. Je nach Eigelb 3–5 Minuten garen; bei noch glasigem Eiweiß die letzte Minute abdecken.",
+        "finish_eggs": "Die Hitze reduzieren und sanft garen; 3–5 Minuten sind nur ein Richtwert. Bei noch glasigem Eiweiß die letzte Minute abdecken. Herkömmliche Eier garen, bis Eiweiß und Eigelb fest sind. Für ein weiches Eigelb nur pasteurisierte, ausdrücklich dafür geeignete Eier verwenden.",
         "season_serve": "Mit schwarzem Pfeffer würzen und sofort mit geröstetem Sauerteigbrot servieren. Nur 30 Sekunden vom Herd ruhen lassen; längeres Warten gart das Eigelb weiter."
       }
     },
@@ -132,7 +132,7 @@
         "simmer_onion": "Dashi, Sojasauce, Mirin und Zucker in einer kleinen Pfanne erhitzen. Die Zwiebel hinzufügen und weich köcheln lassen. Etwa 5 Minuten sanft köcheln; die Zwiebel soll weich werden und genug Flüssigkeit für das Ei bleiben.",
         "add_tonkatsu": "Die frittierten Koteletts in Streifen schneiden und auf die Zwiebeln legen. Tonkatsu mit Kruste nach oben nur 30–60 Sekunden mitsimmern, bevor das Ei kommt, damit Panko nicht ganz weich wird.",
         "add_eggs": "Die Eier nur leicht verquirlen und über das Fleisch gießen, sodass Eiweiß und Eigelb nicht völlig vermischt sind. Ei spiralförmig eingießen, damit ein Teil in die Brühe und ein Teil auf das Katsu gelangt.",
-        "steam_finish": "Abdecken und nur kurz garen, damit das Ei weich und cremig bleibt. Meist reichen 60–90 Sekunden abgedeckt; bei noch glänzender Oberfläche stoppen, da Restwärme weiter stockt.",
+        "steam_finish": "Abdecken und sanft garen; 60–90 Sekunden sind nur ein Richtwert. Glanz und Restwärme zeigen nicht zuverlässig an, ob das Ei durchgegart ist. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern der Eierspeise prüfen; bei Bedarf weitergaren.",
         "assemble_bowl": "Heißen Reis auf zwei Schalen verteilen, Schweinefleisch und Ei daraufgeben und mit Erbsen oder Schnittlauch abschließen. Frisch gedämpften Reis verwenden und den Pfanneninhalt möglichst in einem Stück auflegen."
       }
     },
@@ -260,7 +260,7 @@
         },
         "aoki_seaweed": {
           "name": "Aonori (getrocknete Grünalge)",
-          "note": "korrigierter kulinarischer Begriff; stabile interne ID beibehalten"
+          "note": "zum Garnieren"
         }
       },
       "stepTexts": {
@@ -365,10 +365,10 @@
         }
       },
       "stepTexts": {
-        "cook_rice_filling": "Hähnchen und Zwiebel in wenig Öl anbraten. Reis und Ketchup hinzufügen und schwenken, bis alles heiß und gleichmäßig gewürzt ist. Huhn vollständig garen und Ketchup kurz direkt in der heißen Pfanne anrösten, bevor der Reis gemischt wird.",
+        "cook_rice_filling": "Hähnchen und Zwiebel in wenig Öl anbraten. Mit einem Küchenthermometer mindestens 74 °C im dicksten Hähnchenstück prüfen; bei Bedarf weitergaren. Erst dann den Ketchup kurz in der heißen Pfanne anrösten. Den gegarten Reis dazugeben und schwenken, bis er heiß und gleichmäßig gewürzt ist.",
         "shape_rice": "Den gewürzten Reis als kompakten ovalen Hügel auf einem Teller formen. Mit dem Löffel formen, nicht stark zusammendrücken, damit der Reis locker bleibt.",
         "beat_eggs": "Eier mit Milch sowie etwas Salz und Pfeffer verquirlen. Für besonders glattes Omelett die Eier passieren und große Blasen eine Minute setzen lassen.",
-        "cook_omelette": "Butter in einer sauberen Pfanne bei mittlerer bis niedriger Hitze schmelzen und ein weiches, biegsames Omelett garen. Bei mittlerer bis niedriger Hitze garen und abnehmen, wenn die Oberfläche noch leicht glänzt.",
+        "cook_omelette": "Butter in einer sauberen Pfanne bei mittlerer bis niedriger Hitze schmelzen und ein weiches, biegsames Omelett garen. Nicht allein nach dem Glanz der Oberfläche urteilen. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern der Eierspeise prüfen; bei Bedarf weitergaren.",
         "wrap_and_decorate": "Das Omelett über den Reis legen und oben mit Ketchup ein Herz oder eine kurze Nachricht zeichnen. Omelett noch flexibel auflegen und erst nach dem Anrichten mit Ketchup dekorieren."
       }
     },
@@ -558,7 +558,7 @@
     },
     "recipe_000013": {
       "title": "Japanisches Curry mit Reis",
-      "description": "Dickes japanisches Curry mit Huhn, Zwiebel, Karotte und Kartoffel, Curry-Roux und etwas geriebenem Apfel für runde Süße. Die Sauce soll glänzend und löffelbeschichtend sein.",
+      "description": "Dickes japanisches Curry mit Rind- oder Schweinefleisch, Zwiebel, Karotte und Kartoffel, Curry-Roux und etwas geriebenem Apfel für runde Süße. Die Sauce soll glänzend und löffelbeschichtend sein.",
       "animeContext": "Curry ist in Persona 5 über Café Leblanc und Sojiros Curry wiederkehrend. Die App folgt realer japanischer Curry-Technik.",
       "ingredientTexts": {
         "beef_or_pork": {
@@ -708,7 +708,7 @@
         "step_1": "Kartoffeln und Karotte unregelmäßig schneiden und die Zwiebel in Scheiben schneiden. Kartoffeln groß und gleichmäßig schneiden; kleine Stücke zerfallen vor der Reduktion.",
         "step_2": "Dünnes Rindfleisch anbraten, dann Zwiebel, Kartoffeln und Karotte zugeben. Dünne Fleischscheiben nur schnell anbräunen, nicht vollständig garen; sie garen später weiter. Überschüssiges Fett abgießen.",
         "step_3": "Dashi, Sojasauce, Mirin und Zucker zugeben und sanft köcheln lassen. Kurz aufkochen, abschäumen und sofort sanft köcheln; starkes Kochen zerbricht die Kartoffeln.",
-        "step_4": "Mit einem Fall-Deckel abdecken und etwa 20 Minuten köcheln lassen. Abgedeckt 15–20 Minuten vom Herd ruhen lassen und sanft wieder erwärmen; so nehmen die Kartoffeln Würze auf. Die grünen Bohnen in den letzten 2–3 Minuten zugeben, damit sie grün und gerade eben gar bleiben."
+        "step_4": "Mit einem direkt auf dem Gargut aufliegenden Deckel (Otoshibuta) abdecken und etwa 20 Minuten köcheln lassen. Abgedeckt 15–20 Minuten vom Herd ruhen lassen und sanft wieder erwärmen; so nehmen die Kartoffeln Würze auf. Die grünen Bohnen in den letzten 2–3 Minuten zugeben, damit sie grün und gerade eben gar bleiben."
       }
     },
     "recipe_000016": {
@@ -752,7 +752,7 @@
       "stepTexts": {
         "step_1": "Hähnchen in 3–4-cm-Stücke schneiden und 20 Minuten mit Sojasauce, Sake, Ingwer und Knoblauch marinieren. Stücke etwa 3–4 cm groß schneiden und etwas Haut dranlassen, damit alles gleichmäßig gart. Im Kühlschrank marinieren und nicht zu lange; überschüssige Flüssigkeit vor dem Panieren abtropfen lassen.",
         "step_2": "Jedes Stück großzügig in Kartoffelstärke wenden. Direkt vor dem Frittieren Stärke auftragen und in Hautfalten drücken, damit die typische unregelmäßige Kruste entsteht.",
-        "step_3": "In kleinen Portionen frittieren, damit die Temperatur stabil bleibt; die erste Runde soll garen, aber nur hell bräunen. Bei etwa 160°C 4 Minuten frittieren, abtropfen lassen und 2 Minuten ruhen lassen. Auf einem Gitter statt Papier ruhen lassen, damit kein Dampf die Unterseite weich macht. Öltemperatur erhöhen und nur 1–2 Minuten tief goldbraun nachfrittieren; das Huhn muss bereits sicher gar sein.",
+        "step_3": "Für den ersten Frittiergang kleine Portionen bei etwa 160 °C rund 4 Minuten hellgolden frittieren. Abtropfen lassen und 2 Minuten auf einem Gitter statt auf Papier ruhen lassen. Mit einem Küchenthermometer mindestens 74 °C im dicksten Hähnchenstück prüfen; bei Bedarf weitergaren.",
         "step_4": "Noch einmal bei etwa 180°C 1 Minute frittieren und mit Zitrone servieren. Vor zusätzlichem Salzen probieren und sofort mit Zitrone servieren, solange die Kruste trocken ist."
       }
     },
@@ -845,10 +845,10 @@
       },
       "stepTexts": {
         "step_1": "Mehl, Hefe, lauwarmes Wasser und Zucker kneten und etwa 1 Stunde gehen lassen. Lauwarmes, nicht heißes Wasser verwenden, damit die Hefe aktiv bleibt; vor dem Kneten kein trockenes Mehl mehr sichtbar. Kneten, bis der Teig glatt und elastisch ist; bei sofortigem Reißen kurz ruhen lassen und weiterkneten. Die Gare nach Volumen beurteilen: der Teig soll sich etwa verdoppeln und luftig wirken; in kühler Umgebung dauert es länger.",
-        "step_2": "Schweinehack mit ausgedrücktem Kohl, Frühlingszwiebel, Ingwer, Sojasauce und Sesamöl mischen. Füllung mischen, bis das Fleisch leicht klebrig wird, und kalt halten; überschüssiges Wasser aus Kohl und Pilzen entfernen.",
+        "step_2": "Das Schweinehack mit gehacktem, ausgedrücktem Kohl, gehackten Shiitake, Frühlingszwiebel, Ingwer, Sojasauce und Sesamöl mischen. Überschüssige Feuchtigkeit aus Kohl und Pilzen vorher entfernen. Die Füllung mischen, bis sie leicht klebrig ist und zusammenhält, und bis zum Formen im Kühlschrank aufbewahren.",
         "step_3": "Teig teilen, zu Scheiben mit dünneren Rändern ausrollen und füllen. Nicht bearbeitete Portionen abdecken, damit die Oberfläche nicht austrocknet. Mitte dicker als Rand lassen, füllen und den dünnen Rand nach oben falten; Öffnung fest schließen.",
         "step_4": "Die Ränder in Falten zur Mitte ziehen und die Brötchen schließen. Geformte Buns sichtbar aufgehen lassen, aber nicht vollständig verdoppeln; Übergare kann sie zusammenfallen lassen.",
-        "step_5": "Auf Backpapier 15–18 Minuten dämpfen und vor dem Öffnen kurz warten. Mit aktivem Dampf starten, Deckel geschlossen halten und sichere Fleischgarung prüfen. Danach 3–5 Minuten warten und langsam öffnen."
+        "step_5": "Die Brötchen auf Backpapierquadrate setzen und bei bereits aktivem Dampf zugedeckt etwa 15–18 Minuten dämpfen. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern der Schweinehackfüllung messen; bei Bedarf länger dämpfen. Dann ausschalten, 3–5 Minuten warten und den Deckel langsam öffnen, damit sie nicht zusammenfallen."
       }
     },
     "recipe_000019": {
@@ -1234,7 +1234,7 @@
       "stepTexts": {
         "make_dressing": "Zucker im Reisessig lösen, Sojasauce, Wasser und Sesamöl zugeben und mindestens 5 Minuten kalt stellen.",
         "make_kinshi": "Ei mit Salz verquirlen, als sehr dünne Schicht bei mittlerer bis niedriger Hitze stocken lassen, abkühlen, aufrollen und fein schneiden.",
-        "prep_toppings": "Gurke und Schinken in Julienne schneiden, Tomaten teilen, Surimi zupfen und Sprossen kurz blanchieren. Alles kalt und gut abgetropft halten.",
+        "prep_toppings": "Gurke und Kochschinken oder vorbereitetes Chashu in Julienne schneiden, Tomaten teilen, Surimi zupfen und Sprossen kurz blanchieren. Alles kalt und gut abgetropft halten.",
         "cook_chill_noodles": "Ramen 2–3 Minuten oder nach Packung garen. Sofort abgießen, unter kaltem Wasser Stärke abspülen, in Eiswasser kühlen und sehr gut abtropfen.",
         "plate": "Kalte Nudeln anrichten und die Beläge in getrennten farbigen Bereichen verteilen.",
         "dress_serve": "Kaltes Dressing erst direkt vor dem Essen angießen, etwas Karashi dazugeben, am Tisch mischen und sofort servieren."
@@ -1364,7 +1364,7 @@
           "note": null
         },
         "ground_meat": {
-          "name": "Gemischtes Hackfleisch",
+          "name": "Hackfleisch/Faschiertes (Rind und Schwein)",
           "note": null
         },
         "onion": {
@@ -1410,7 +1410,7 @@
       },
       "stepTexts": {
         "cook_potatoes": "Kartoffeln in gleichmäßigen Stücken weich kochen, sehr gut abgießen und heiß stampfen; bei Bedarf kurz im warmen Topf ausdampfen lassen.",
-        "cook_filling": "Zwiebel in Butter glasig braten, Hackfleisch zugeben, fein zerteilen und bräunen; mit Soja, Pfeffer und Muskat würzen.",
+        "cook_filling": "Zwiebel in Butter glasig braten, Hackfleisch zugeben, fein zerteilen und bräunen; mit Soja, Pfeffer und Muskat würzen. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern des Hackfleischs prüfen; bei Bedarf weitergaren.",
         "mix_cool": "Mit Kartoffeln mischen, flach auf einem Blech schnell abkühlen lassen und nach Ende des Dampfens kalt stellen, bis die Masse formbar ist.",
         "shape": "Acht kompakte, etwa 2 cm dicke Ovale formen und Risse glätten.",
         "bread": "Leicht mehlieren, durch Ei ziehen und in Panko wenden; während des Öl-Erhitzens kurz kühlen.",
@@ -1640,7 +1640,7 @@
         "prep_cabbage_filling": "Kohl 10 Minuten leicht salzen und sehr gut ausdrücken. Mit Schweinehack, Frühlingszwiebel, Knoblauch, Ingwer, Soja und Sesamöl klebrig rühren; kalt halten.",
         "fold": "Je einen Teelöffel Füllung auflegen, Rand befeuchten, falten und ohne Luft einschließen. Fertige Gyoza abdecken.",
         "brown_bases": "Gyoza 2–3 Minuten mit der flachen Seite in geölter Antihaftpfanne goldbraun braten.",
-        "steam": "Wasser und Stärke glatt mischen, ringsum eingießen, abdecken und 5–6 Minuten dämpfen, bis das Fleisch gar und fast alle Flüssigkeit verdampft ist.",
+        "steam": "Wasser und Stärke glatt mischen, ringsum eingießen, abdecken und 5–6 Minuten dämpfen, bis das Fleisch gar und fast alle Flüssigkeit verdampft ist. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern des Hackfleischs prüfen; bei Bedarf weitergaren.",
         "crisp_wings": "Deckel abnehmen und die Stärkemischung zu einer dünnen goldenen Kruste trocknen lassen; wenig Sesamöl zugeben und 1–2 Minuten knusprig werden lassen.",
         "invert_serve": "Rand lösen und auf einen großen Teller stürzen. Sofort servieren."
       }
@@ -1924,7 +1924,7 @@
         "shave": "Eis mit wenig Druck direkt in kalte Schalen hobeln und die Schale drehen.",
         "shape": "Locker zu einem hohen Hügel aufbauen und nicht pressen; Luft sorgt für die weiche Textur.",
         "syrup": "Sirup in mehreren Durchgängen verteilen, damit er eindringt, ohne das Eis zusammenfallen zu lassen.",
-        "finish": "Mit Kondensmilch und optional Anko sowie Shiratama abschließen und sofort servieren."
+        "finish": "Mit Kondensmilch und optional Anko und bereits gegarten Shiratama abschließen und sofort servieren."
       }
     },
     "recipe_000039": {
@@ -1960,7 +1960,7 @@
       "stepTexts": {
         "prep_berries": "Die Erdbeeren kurz waschen, den Stielansatz entfernen und sorgfältig trocknen, da das Anko sonst abrutscht. Das Anko in sechs Portionen zu je 25 g teilen und jede Erdbeere damit umhüllen; die Spitze bleibt sichtbar.",
         "mix_mochi": "Shiratamako, Zucker und Wasser klumpenfrei in mikrowellenfester Schüssel verrühren.",
-        "microwave": "Locker abdecken, 90 Sekunden bei 600 W garen, rühren und weitere 60–90 Sekunden bis glänzend, durchsichtig und elastisch erhitzen.",
+        "microwave": "Locker abdecken, 90 Sekunden bei 600 W garen, rühren und weitere 60–90 Sekunden bis glänzend, durchsichtig und elastisch erhitzen. Die Masse ist extrem heiß.",
         "dust_divide": "Auf reichlich Stärke geben, nur bis handhabbar abkühlen und warm in sechs Teile teilen.",
         "wrap": "Zu Scheiben drücken, Beere mit Spitze nach unten einsetzen, Mochi herumziehen und ohne Reißen verschließen.",
         "finish_store": "Überschüssige Stärke entfernen und am besten am selben Tag essen; lange Kühlung macht Mochi hart."
@@ -2068,7 +2068,7 @@
         "separate_eggs": "Eiweiß und Eigelb in absolut saubere Schüsseln trennen. Eigelb mit Sahne, Salz und Pfeffer verquirlen.",
         "whip_whites": "Eiweiß zu festen glänzenden Spitzen schlagen, ohne es trocken werden zu lassen.",
         "fold": "Ein Drittel unter die Eigelbmasse rühren, Rest vorsichtig unterheben.",
-        "cook_covered": "Butter in einer beschichteten Pfanne mit 20–22 cm Durchmesser bei niedriger Hitze schmelzen. Die Masse hineingeben, leicht glatt streichen, abdecken und etwa 5–6 Minuten garen, bis der Boden goldbraun und die Oberfläche gerade gestockt und elastisch ist. Die Hitze niedrig halten.",
+        "cook_covered": "Butter in einer beschichteten Pfanne mit 20–22 cm Durchmesser bei niedriger Hitze schmelzen. Die Masse hineingeben, leicht glatt streichen, abdecken und etwa 5–6 Minuten garen, bis der Boden goldbraun und die Oberfläche gerade gestockt und elastisch ist. Die Hitze niedrig halten. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern der Eierspeise prüfen; bei Bedarf weitergaren.",
         "fold_serve": "Ohne Druck zusammenklappen, auf warmen Teller geben und Tomatensauce ringsum anrichten. Schnittlauch darüber."
       }
     },
@@ -2148,7 +2148,7 @@
         "stir_fry_proteins": "Schwein, Garnelen und Tintenfisch 2–3 Minuten bei hoher Hitze anbraten, ohne vollständig durchzugaren.",
         "stir_fry_veg": "Karotte, Kohl, Shiitake und Kamaboko 2–3 Minuten mitbraten, dabei Biss erhalten.",
         "simmer_soup": "Brühe angießen, kräftig köcheln, Sprossen zugeben und etwa 2 Minuten garen.",
-        "add_noodles": "Nudeln direkt in den Wok geben und 3–4 Minuten oder nach Packung köcheln. Sofort servieren."
+        "add_noodles": "Nudeln direkt in den Wok geben und 3–4 Minuten oder nach Packung köcheln. Die Meeresfrüchte fertig garen, dann auf die Schalen verteilen und sofort servieren."
       }
     },
     "recipe_000043": {
@@ -2180,7 +2180,7 @@
       "stepTexts": {
         "rehydrate_wakame": "Wakame etwa 5 Minuten einweichen, gut abtropfen und sanft ausdrücken.",
         "heat_dashi": "Dashi sanft erhitzen und vor dem Würzen probieren; Misopasten unterscheiden sich stark im Salzgehalt.",
-        "warm_tofu": "Die Hitze reduzieren und den Tofu in 1–1,5 cm große Würfel schneiden. Etwa 2 Minuten ohne starkes Kochen erwärmen, damit die Würfel nicht zerfallen.",
+        "warm_tofu": "Die Hitze reduzieren und den in 1–1,5 cm große Würfel geschnittenen Tofu in die Brühe geben. Etwa 2 Minuten ohne starkes Kochen erwärmen, damit die Würfel nicht zerfallen.",
         "dissolve_miso": "Hitze ausschalten, Miso mit etwas heißem Dashi lösen und einrühren. Nach Geschmack dosieren; starkes Kochen mindert frisches Aroma und Geschmack.",
         "finish": "Wakame und Frühlingszwiebel zugeben, falls nötig sanft erwärmen und servieren."
       }
@@ -2224,7 +2224,7 @@
         }
       },
       "stepTexts": {
-        "make_caramel": "Zucker und kaltes Wasser ohne Rühren tief bernsteinfarben karamellisieren. Vom Herd nehmen, vorsichtig heißes Wasser zugeben und auf Förmchen verteilen.",
+        "make_caramel": "Zucker und kaltes Wasser ohne Rühren tief bernsteinfarben karamellisieren. Vom Herd nehmen, vorsichtig heißes Wasser zugeben. Das Gesicht fernhalten: Beim Zugeben des heißen Wassers spritzt der Karamell. Auf die Förmchen verteilen.",
         "warm_milk": "Milch, Zucker und Vanille bis zum Dampfen erhitzen, nicht kochen.",
         "mix_eggs": "Eier und Eigelb sanft verrühren, ohne Schaum zu erzeugen.",
         "temper_filter": "Heiße Milch langsam einrühren, zweimal passieren und über Karamell verteilen. Abdecken.",
@@ -2427,7 +2427,7 @@
         "prep_fillings": "Huhn und Shiitake klein schneiden. Huhn und bei großen Garnelen auch diese kurz blanchieren oder anbraten; sanfter Dampf soll nur fertig garen.",
         "mix_seasoned_dashi": "Lauwarmes Dashi mit Usukuchi, Mirin und Salz würzen; nicht heiß verwenden.",
         "mix_eggs": "Eier sanft ohne Luft verrühren. Etwa 100 ml Ei mit rund 250 ml Dashi verwenden.",
-        "strain_fill": "Mischen, fein passieren, Einlagen verteilen, Eierbrühe angießen und Blasen entfernen.",
+        "strain_fill": "Mischen und durch ein feines Sieb passieren. Einlagen auf zwei hitzebeständige Tassen verteilen, zu etwa drei Vierteln mit der Eierbrühe füllen und Blasen entfernen.",
         "steam": "Abdecken, 2 Minuten kräftiger und dann 10–12 Minuten sehr sanfter Dampf.",
         "check_finish": "Die Creme soll glatt gestockt sein und in der Mitte leicht wackeln. Am dünnen Stäbchen soll klare Brühe statt flüssigem Ei austreten. Das ist nur ein Hinweis auf die Konsistenz. Vor dem Servieren mit einem Küchenthermometer im dicksten Hähnchenstück und in der Mitte der Creme jeweils mindestens 74 °C messen. Falls eine Stelle darunter liegt, sanft weiterdämpfen und erneut messen."
       }
@@ -2461,8 +2461,8 @@
       "stepTexts": {
         "prep_leaves_filling": "Nur für Lebensmittel verkaufte Kashiwa-Blätter verwenden, keine gesammelten Eichenblätter. Nach Packung spülen/vorbereiten und acht 25-g-Anko-Kugeln formen.",
         "mix_dough": "Joshinko und Zucker mischen, fast das gesamte Wasser schrittweise bis zu einem dicken glatten Teig einarbeiten; etwas zurückhalten.",
-        "cook_mochi": "In Mikrowellenintervallen unter Rühren insgesamt etwa 3–4 Minuten vollständig garen, bis sehr heiß und leicht durchscheinend; Packungshinweise beachten.",
-        "knead": "Mit feuchtem Spatel und später nassen Händen glatt, glänzend und formbar kneten, nicht überarbeiten.",
+        "cook_mochi": "Locker abdecken, nicht fest verschließen. In Mikrowellenintervallen unter Rühren insgesamt etwa 3–4 Minuten vollständig garen, bis sehr heiß und leicht durchscheinend; Packungshinweise beachten.",
+        "knead": "Mit feuchtem Spatel und später mit feuchten Händen erst bei sicherer Berührtemperatur glatt, glänzend und formbar kneten, nicht überarbeiten.",
         "shape_fill": "In acht Teile teilen, oval drücken, Anko einlegen und halbmondförmig schließen.",
         "wrap_serve": "In vorbereitetes Kashiwa-Blatt wickeln. Das Blatt duftet, wird aber nicht gegessen. Am besten am selben Tag servieren."
       }
@@ -2590,7 +2590,7 @@
     },
     "recipe_000052": {
       "title": "Kare Pan – knusprig frittierte Brötchen mit Curryfüllung",
-      "description": "Der Kare Pan enthält eine Füllung von dichtem Curry in einem gesäuerten und im Panko gepanzerten Hülle. Nach einer ersten Hefe wird der Teig geteilt, gefüllt und versiegelt, so dass die Sandwiches gebraten werden, bis eine goldene und knusprige Kruste erhalten. Curry muss vor dem Füllen sehr kalt sein: so bleibt der Verschluss kompakte und der Panko hält beim Braten fest.",
+      "description": "Der Kare Pan enthält eine Füllung von dichtem Curry in einem gesäuerten und im Panko gepanzerten Hülle. Nach einer ersten Hefe wird der Teig geteilt, gefüllt und versiegelt, so dass die Sandwiches gebraten werden, bis eine goldene und knusprige Kruste erhalten. Curry muss vor dem Füllen sehr kalt sein: so bleibt der Verschluss kompakte und der Panko hält beim Braten fest. 1 Stunde Gehzeit und nach dem Panieren 15 Minuten Ruhezeit einplanen. Das vorgekochte Curry vorher gut kühlen; etwa 2–3 Minuten je Seite frittieren.",
       "animeContext": "Dieses Rezept ist thematisch von Black Butler (Kuroshitsuji), My Hero Academia inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "farina_00": {
@@ -2622,11 +2622,11 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "Eier, die geschlagen wurden",
+          "name": "verquirltes Ei",
           "note": null
         },
         "panko": {
-          "name": "Panko (Japanischer Pony)",
+          "name": "Panko (japanisches Paniermehl)",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -2712,7 +2712,7 @@
         "step_5": "Der Eigelb wird leicht mit eiskaltem Wasser bearbeitet.",
         "step_6": "Kombinieren Sie das Mehl auf einmal und nur sehr wenig Amalgam mit den Stäben (der Teig muss klumpig und sehr kalt bleiben).",
         "step_7": "Erhitzt reichlich Öl bei 180°C.",
-        "step_8": "Shrimps und Gemüse leicht verdünnen, in den kalten Teig eintauchen und für ca. 2-3 Minuten braten, bis die Tempura goldig und knusprig ist.",
+        "step_8": "Garnelen und Gemüse leicht mehlieren und in den kalten Teig tauchen. Etwa 2–3 Minuten frittieren, bis die Hülle goldbraun, knusprig und durchgegart ist. Vor dem Servieren prüfen, dass das Garnelenfleisch fest und undurchsichtig ist; eine goldbraune Hülle allein genügt nicht.",
         "step_9": "Den heißen Reis auf Donburi-Schalen verteilen und mit einem Löffel Tentsuyu beträufeln. Die frisch frittierten Garnelen und das Gemüse darauflegen, etwas warme Sauce ergänzen und sofort servieren."
       }
     },
@@ -2779,10 +2779,10 @@
         "step_6": "Üben Sie einen leichten Druck in der Mitte jedes Hamburger mit Ihrem Daumen (es wird vermeiden, dass es übermäßig während des Kochens geschwollen).",
         "step_7": "Erhitzt einen Ölfaden in einer Pfanne mit mittlerem Feuer.",
         "step_8": "Kochen Sie die Burger für 3 Minuten pro Seite, bis Sie golden sind.",
-        "step_9": "Fügen Sie 2 Esslöffel Wasser in die Pfanne, decken Sie sofort mit dem Deckel und lassen Sie 6-8 Minuten mit Dampf in niedrigem Feuer kochen.",
+        "step_9": "2 Esslöffel Wasser in die Pfanne geben, sofort abdecken und bei schwacher Hitze etwa 6–8 Minuten weitergaren. Vor dem Herausnehmen mit einem Küchenthermometer mindestens 71,1 °C im Kern der dicksten Frikadelle messen. Bei Bedarf länger garen; die Zeit ist nur ein Richtwert.",
         "step_10": "Bring die Burger ins Geschirr.",
         "step_11": "In der gleichen Pfanne mit Fleischsäften, mischen Sie Butter, Ketchup, Tonkatsu-Sauce, Wasser und Zucker.",
-        "step_12": "Lassen Sie sich für 2 Minuten mischen, bis Sie eine glänzende und dicke Soße erhalten.",
+        "step_12": "Die Sauce unter Rühren 2 Minuten sanft köcheln lassen, bis sie glänzt und eindickt.",
         "step_13": "Füge die heiße Soße über die Hambagu hinzu und bringe sie mit Reis oder Gemüse auf den Tisch."
       }
     },
@@ -2816,7 +2816,7 @@
           "note": null
         },
         "tofu_rigido_a_cubetti": {
-          "name": "Kubikmeter-Tofu",
+          "name": "fester Tofu in Würfeln",
           "note": null
         },
         "cipollotto_fresco_affettato": {
@@ -2845,7 +2845,7 @@
     },
     "recipe_000056": {
       "title": "Chirashizushi – festlicher Sushi-Reis mit Fisch und Gemüse",
-      "description": "Das Chirashizushi verfügt über gewürzten Sushi-Reis, der ein Mosaik aus Frittata-Streifen, Fisch, Garnelen, Gurke und Lachseier enthält. Die Zubereitung ist vor allem eine zarte Montage; die Meereszutaten, die roh serviert werden sollen, erfordern eine spezifische Überprüfung der Eignung und Haltbarkeit.",
+      "description": "Chirashizushi ist ein Mosaik aus dünnen Omelettstreifen, Fisch, gegarten Garnelen, Gurke und Lachsrogen auf gewürztem, etwas abgekühltem Sushi-Reis. Die Zutaten behutsam und erst kurz vor dem Servieren anrichten. Rohe Meeresprodukte nur verwenden, wenn sie ausdrücklich dafür geeignet sind, und nach den Vorgaben des Lieferanten kalt halten.",
       "animeContext": "Dieses Rezept ist thematisch von Fruits Basket, Kimi ni Todoke inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "riso_per_sushi_cotto_e_condito_con_aceto_di_riso": {
@@ -2861,19 +2861,19 @@
           "note": null
         },
         "salmone_fresco_per_sashimi_a_cubetti": {
-          "name": "frischer Lachs für Sashimi in Würfeln",
+          "name": "Gewürfelter Lachs, ausdrücklich für den Rohverzehr geeignet",
           "note": null
         },
         "tonno_fresco_a_cubetti": {
-          "name": "Frischer Kubus-Thunfisch",
+          "name": "Gewürfelter Thunfisch, ausdrücklich für den Rohverzehr geeignet",
           "note": null
         },
         "gamberi_cotti_sgusciati": {
-          "name": "Garnelen, geschält",
+          "name": "Gegarte, geschälte Garnelen",
           "note": null
         },
         "uovo": {
-          "name": "Ei (für die Herstellung von dünnem Frittatin kinshi Tamago)",
+          "name": "Eier für ein dünnes Kinshi-Tamago-Omelett",
           "note": null
         },
         "cetriolo_giapponese_a_fettine_sottili": {
@@ -2889,7 +2889,7 @@
           "note": null
         },
         "semi_di_sesamo_tostati_e_striscioline_di_alga_nori_2_striscioline_di_alga_nori": {
-          "name": "Alga nori-Kristalle",
+          "name": "Dünne Nori-Streifen",
           "note": null
         }
       },
@@ -2899,7 +2899,7 @@
         "step_3": "In einer leicht geölten Pfanne ein sehr dünnes Omelett ausbacken, abkühlen lassen und in feine Streifen (Kinshi Tamago) schneiden.",
         "step_4": "Die Reisoberfläche vollständig mit den Omelettstreifen bedecken.",
         "step_5": "Lachs- und Thunfischwürfel, gegarte geschälte Garnelen und dünne Gurkenscheiben dekorativ auf dem Reis anrichten. Nur Lachs und Thunfisch verwenden, die vom Lieferanten ausdrücklich für den Rohverzehr freigegeben sind; dessen Vorgaben zum Gefrieren und Kühlen einhalten. Bis zum Anrichten kalt lagern: frisches Aussehen ist kein Sicherheitsnachweis.",
-        "step_6": "Etwas Lachsrogen (Ikura) in die Mitte geben und mit geröstetem Sesam und feinen Noristreifen bestreuen.",
+        "step_6": "Etwas Lachsrogen (Ikura) in die Mitte geben und mit geröstetem Sesam und feinen Noristreifen bestreuen. Nur Ikura verwenden, die ausdrücklich ohne Garen verzehrfertig sind, dabei Etikett beachten und kühl halten; sonst weglassen.",
         "step_7": "Kühl servieren, dazu Sojasauce und Wasabi reichen."
       }
     },
@@ -2909,7 +2909,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Gintama, Samurai Champloo inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "farina_di_riso_glutinoso": {
-          "name": "Reismehl, glutinös (Shiratamako oder Mochiko)",
+          "name": "Klebreismehl (Shiratamako oder Mochiko)",
           "note": null
         },
         "90ml_di_acqua_tiepida": {
@@ -2964,7 +2964,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer (Kimetsu no Yaiba), Clannad inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "farina_di_riso_glutinoso": {
-          "name": "Reismehl, glutinös (Shiratamako)",
+          "name": "Klebreismehl (Shiratamako)",
           "note": null
         },
         "tofu_di_seta": {
@@ -2972,7 +2972,7 @@
           "note": null
         },
         "zucchero_a_velo": {
-          "name": "Schleierzucker",
+          "name": "Puderzucker",
           "note": null
         },
         "polvere_di_te_matcha": {
@@ -3058,7 +3058,7 @@
           "note": null
         },
         "zucchero_semolato": {
-          "name": "Semolatzucker",
+          "name": "Kristallzucker",
           "note": null
         },
         "farina_per_pane_o_farina_00_setacciata": {
@@ -3164,8 +3164,8 @@
         "step_2": "Verbinden Sie den Sake und den Zucker.",
         "step_3": "Dann enthält er den roten Miso und den weißen Miso, der kräftig mit einem Holzlöffel vermengt wird, um den Miso leicht zu rösten, ohne ihn zu verbrennen.",
         "step_4": "Fügen Sie die warme Hühnerbrühe langsam hinzu und mischen Sie sie gut, um das Miso vollständig loszuwerden.",
-        "step_5": "Machen Sie 10-15 Minuten mit süßem Feuer, um alle Aromen zu vermischen.",
-        "step_6": "In einer separaten Pfanne springt die Sojasprossen mit einem Tropfen Sesamöl für 2 Minuten und hält sie knusprig.",
+        "step_5": "Bei schwacher Hitze 10–15 Minuten köcheln lassen, damit sich die Aromen verbinden. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern des Hackfleischs prüfen; bei Bedarf weitergaren.",
+        "step_6": "Sojasprossen in einer separaten Pfanne mit etwas Sesamöl anbraten. Die 2 Minuten sind ein Richtwert: Sprossen vor der Zugabe zum Ramen gründlich durchgaren.",
         "step_7": "Kochen Sie in kochendem Wasser die frischen Nudeln in reichlich heißem, ungesalzenem Wasser nach den Anweisungen der Packung (ca. 2-3 Minuten), dann spülen Sie sie gründlich.",
         "step_8": "Basierend auf jeder großen Schüssel fügen Sie die kochende Brühe mit Miso und Fleisch.",
         "step_9": "Kombinieren Sie die Noodles, indem Sie sie in der Mitte zaubern.",
@@ -3179,7 +3179,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Yuru Camp△, Emiya-san Chi no Kyou no Gohan inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "fette_sottili_di_pancia_di_maiale": {
-          "name": "dünne Scheiben von Schweinebauch (oder Lonza)",
+          "name": "dünne Scheiben von Schweinebauch (oder Schweinerücken)",
           "note": null
         },
         "cavolo_cinese": {
@@ -3230,7 +3230,7 @@
         "step_4": "In einem Topf, Terrakotta (oder große Kasserolle), System strahlt die Blätter der chinesischen Kohl, Tofu, Pilze Enoki und Shiitake.",
         "step_5": "In der Mitte platziert die Schweinebauchscheiben leicht gerollt.",
         "step_6": "Die restliche Dashi-Brühe und die Mischung mit schwarzem Sesam über die Zutaten gießen.",
-        "step_7": "Bedecken Sie mit dem Deckel und führen Sie zum Stempel bei mittlerer Hitze.",
+        "step_7": "Den Topf abdecken und bei mittlerer Hitze zum Kochen bringen.",
         "step_8": "Das Kochen dauert etwa 10-12 Minuten, bis das Fleisch vollständig gekocht ist und das Gemüse nicht zart, sondern duftend ist.",
         "step_9": "Bringen Sie ihn direkt auf den Tisch und halten Sie den Topf warm!"
       }
@@ -3249,7 +3249,7 @@
           "note": null
         },
         "polpa_di_granchio_o_surimi_sfilacciato": {
-          "name": "Krabbenfleisch oder Surimi",
+          "name": "gegartes, zerpflücktes Krabbenfleisch oder Surimi",
           "note": null
         },
         "cipollotto_freschi_affettati_finemente": {
@@ -3299,7 +3299,7 @@
         "step_3": "In einer Schüssel die vier Eier leicht mit etwas Salz und Pfeffer, Sesamöl, zerpflücktem Krabbenfleisch und der Hälfte der fein geschnittenen Frühlingszwiebeln verquirlen.",
         "step_4": "Erhitzen Sie einen reichlichen Ölfaden in einer Pfanne, die bei lebendigem Feuer brennt.",
         "step_5": "Fügen Sie die Hälfte der Eiermischung für jede Portion hinzu.",
-        "step_6": "Fahren Sie mit dem Kochen für 1 Minute, indem Sie die Pfanne bewegen, so dass die Basis repräsentiert, aber die Oberseite bleibt unglaublich cremig und weich.",
+        "step_6": "Die Pfanne sanft bewegen, während das Omelett stockt. Die 1 Minute ist nur ein Richtwert: Das Omelett darf zart bleiben, aber nicht roh. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern der Eierspeise prüfen; bei Bedarf weitergaren.",
         "step_7": "Legen Sie das goldene Omelette über einen Berg warmen Reis in der Mitte eines Bodentellers.",
         "step_8": "Das Omelett großzügig mit der heißen süß-sauren Ankake-Sauce überziehen und mit den restlichen Frühlingszwiebeln garnieren."
       }
@@ -3322,7 +3322,7 @@
           "note": null
         },
         "pangrattato": {
-          "name": "Pangratat",
+          "name": "Semmelbrösel",
           "note": null
         },
         "latte": {
@@ -3346,11 +3346,11 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "Eier, die geschlagen wurden",
+          "name": "verquirltes Ei",
           "note": null
         },
         "panko": {
-          "name": "Panko (Japanischer Pony)",
+          "name": "Panko (japanisches Paniermehl)",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -3358,7 +3358,7 @@
           "note": null
         },
         "cavolo_cappuccio_affettato_sottilissimo_e_salsa_to_1_cavolo_cappuccio_affettato": {
-          "name": "Grünkohl, dünn geschnitten",
+          "name": "Weißkohl, sehr fein geschnitten",
           "note": null
         },
         "cavolo_cappuccio_affettato_sottilissimo_e_salsa_to_2_salsa_tonkatsu_per_servire": {
@@ -3373,19 +3373,19 @@
         "step_4": "Teilen Sie den Teig in 4 ovale Portionen.",
         "step_5": "Das Fleisch wird von einer Hand in die andere geschüttet, um jede innere Luftblase zu entfernen, die beim Kochen die Schüssel zerbricht.",
         "step_6": "Gehen Sie jede Schüssel zuerst in Mehl, dann in das zerstoßene Ei, und dann füllen Sie großzügig mit Panko, indem Sie leicht mit den Fingern drücken, um die Krümel gut zu haften.",
-        "step_7": "Erhitzt reichlich Öl, um bei 170 °C zu braten.",
-        "step_8": "Frittieren Sie die Menchi Katsu für 5-6 Minuten pro Seite bei mittlerer bis niedriger Hitze, bis die Kruste dunkel und goldig ist und das Innere gut gekocht und saftig.",
+        "step_7": "Reichlich Frittieröl auf 170 °C erhitzen.",
+        "step_8": "Die Menchi Katsu bei mittlerer bis niedriger Hitze etwa 5–6 Minuten pro Seite frittieren, bis die Panade goldbraun ist. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern des dicksten Stücks messen. Bei Bedarf länger garen; Farbe und Zeit allein reichen nicht aus.",
         "step_9": "Die Menchi Katsu auf Küchenpapier abtropfen lassen und heiß mit frischem Kohl und Tonkatsu-Sauce servieren."
       }
     },
     "recipe_000065": {
       "title": "Shogayaki – Schweinelende mit Ingwer",
-      "description": "Im Shogayaki werden die dünnen Schweinescheiben leicht in die Pfanne gerührt und mit einer Soße aus Ingwer, Soja, Mirin und Sake bekleidet. Der Würz wird in wenigen Augenblicken reduziert, bis das Fleisch mit fein geschnittenem Kohl serviert wird. Der Ingwer kommt in die Soße, bevor er in die Pfanne gebacken wird; frischer Kohl und heißer Reis begleiten die glasierten Scheiben.",
+      "description": "Dünne Schweinefleischscheiben leicht mit Mehl bestäuben, in der Pfanne anbraten und mit einer Sauce aus Ingwer, Soja, Mirin und Sake glasieren. Die Sauce kurz einkochen und das Fleisch zu fein geschnittenem frischem Weißkohl und warmem Reis servieren.",
       "animeContext": "Dieses Rezept ist thematisch von Cooking Papa, Food Wars! - Shokugeki no Soma inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "fettine_sottili_di_lombata_o_pancia_di_maiale": {
           "name": "dünne Scheiben aus Kotelettstränge oder Schweinebauch",
-          "note": null
+          "note": "Diese dünnen Scheiben aus einem ganzen Schweinefleischstück vor dem Servieren mit einem Küchenthermometer bei mindestens 63 °C im Kern prüfen und nach dem Garen mindestens 3 Minuten ruhen lassen."
         },
         "farina": {
           "name": "Mehl (um leicht zu stauben)",
@@ -3416,7 +3416,7 @@
           "note": null
         },
         "cavolo_cappuccio_grattugiato_e_maionese_giapponese_1_cavolo_cappuccio_grattugiat": {
-          "name": "Grünkohl, gerieben",
+          "name": "Weißkohl, fein gehobelt",
           "note": null
         },
         "cavolo_cappuccio_grattugiato_e_maionese_giapponese_2_maionese_giapponese_kewpie": {
@@ -3440,7 +3440,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Food Wars! - Shokugeki no Soma, Cooking Master Boy inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "melanzana_perline_o_giapponesi": {
-          "name": "Aubergine Perlen oder Japaner (mit 5 cm Stöcke geschnitten)",
+          "name": "schmale Perline- oder japanische Auberginen (in 5 cm lange Stifte geschnitten)",
           "note": null
         },
         "carne_macinata_di_maiale": {
@@ -3448,7 +3448,7 @@
           "note": null
         },
         "d_aglio_e_1_cm_di_zenzero_tritati_1_spicchio_spicchio_d_aglio": {
-          "name": "Knoblauchzehen",
+          "name": "Knoblauchzehe",
           "note": null
         },
         "d_aglio_e_1_cm_di_zenzero_tritati_2_cm_di_zenzero_tritati": {
@@ -3490,9 +3490,9 @@
         "step_3": "In derselben Pfanne mischen Sie Knoblauch, Ingwer und Hackfleisch.",
         "step_4": "Röst das Fleisch, bis es seine Farbe ändert und seine Säfte freisetzt.",
         "step_5": "Kombinieren Sie Miso, Sojasauce, Sake und Zucker 1 Minute lang.",
-        "step_6": "Fügen Sie die Hühnerbrühe hinzu und kreuzen Sie wieder an.",
-        "step_7": "Kombinieren Sie die goldenen Auberginen in der Pfanne, mischen Sie sie sanft, um die Aromen für 2 Minuten zu absorbieren.",
-        "step_8": "Dann fügen Sie geschmolzene Maisstärke mit Faden hinzu, bis Sie eine dicke, wickelnde Soße erhalten.",
+        "step_6": "Die Hühnerbrühe zugeben und wieder aufkochen lassen.",
+        "step_7": "Kombinieren Sie die goldenen Auberginen in der Pfanne, mischen Sie sie sanft, um die Aromen für 2 Minuten zu absorbieren. Vor dem Andicken der Sauce mit dem Küchenthermometer prüfen, dass das Schweinehack mindestens 71,1 °C erreicht hat.",
+        "step_8": "Die in Wasser gelöste Maisstärke in einem dünnen Strahl einrühren, bis die Sauce sämig wird.",
         "step_9": "Staub mit frischen Frühlingszwiebeln und bringt auf den Tisch auf eine Schüssel mit heißem Reis."
       }
     },
@@ -3502,15 +3502,15 @@
       "animeContext": "Dieses Rezept ist thematisch von K-On!, March Comes in Like a Lion inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "cavolo_cappuccio_tagliato_finissimo": {
-          "name": "Kohl-Kappe geschnitten sehr fein",
+          "name": "sehr fein geschnittener Weißkohl",
           "note": null
         },
         "frutti_di_mare": {
-          "name": "Meeresfrüchte (Gamberetti/Calamari) oder Schweinefleisch in Stücken",
+          "name": "Garnelen oder Tintenfisch, alternativ gewürfeltes Schweinefleisch",
           "note": null
         },
         "tenkasu_1_tenkasu_palline_di_pastella_fritta": {
-          "name": "Tenkasu (Frittenpastillen)",
+          "name": "Tenkasu (frittierte Tempurateigstückchen)",
           "note": null
         },
         "tenkasu_2_katsuobushi": {
@@ -3537,8 +3537,8 @@
         "step_4": "Die Zutaten 3 Minuten unter Rühren anbraten.",
         "step_5": "Mit zwei kleinen Spachteln die Kohlmischung zu einem breiten Ring formen und in der Mitte eine freie Fläche lassen.",
         "step_6": "Fügen Sie den flüssigen Teig vorsichtig in die Mitte des Vulkans in zwei Drehungen, so dass es leicht verdichten, bevor Sie alles zusammen mischen.",
-        "step_7": "Legen Sie die flache Verbindung auf die Platte.",
-        "step_8": "Kochen Sie weiter, bis die Unterseite ein dunkles und knuspriges Crosticin erzeugt.",
+        "step_7": "Die Mischung auf der heißen Grillplatte flach verstreichen.",
+        "step_8": "Kochen Sie weiter, bis die Unterseite ein dunkles und knuspriges Crosticin erzeugt. Den Teig vollständig durchgaren und nicht roh probieren. Bei Garnelen muss das Fleisch fest und undurchsichtig sein. Bei einer Fleischvariante den für das gewählte Stück passenden Gargrad im Kern prüfen.",
         "step_9": "Monjayaki direkt von der heißen Platte mit kleinen Metallspachteln (Hagashi) essen; dabei auf Verbrennungsgefahr achten."
       }
     },
@@ -3564,7 +3564,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "Kuchenhefe",
+          "name": "Backpulver",
           "note": null
         },
         "3_cucchiai_d_acqua": {
@@ -3596,9 +3596,9 @@
         "step_1": "Die Eigelb werden mit Zucker und Maisstärke bearbeitet.",
         "step_2": "Die Milch mit Vanille erwärmen, ohne sie aufzukochen, und unter ständigem Rühren langsam zur Eigelbmischung gießen.",
         "step_3": "Die Mischung wieder auf den Herd stellen und bei niedriger Hitze unter ständigem Rühren eindicken lassen.",
-        "step_4": "Lassen Sie es mit Kontaktfilm bedeckt abkühlen.",
+        "step_4": "Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern der Eierspeise prüfen; bei Bedarf weitergaren. Die Creme in einen flachen Behälter geben, direkt auf der Oberfläche mit lebensmittelechter Folie abdecken und zügig abkühlen. Bis zum Füllen im Kühlschrank aufbewahren.",
         "step_5": "Er arbeitet seine Eier mit Zucker und Honig, bis sie klar sind.",
-        "step_6": "Lösen Sie die Hefe im Wasser und fügen Sie sie mit den Eiern.",
+        "step_6": "Das Backpulver mit dem Wasser verrühren und zur Eimischung geben.",
         "step_7": "Sie sieben das Mehl und geben es vorsichtig ein.",
         "step_8": "Den Teig 15 Minuten im Kühlschrank ausruhen lassen.",
         "step_9": "Erhitzen Sie eine leicht mit Öl fettige und saubere Pfanne mit absorbierendem Papier.",
@@ -3609,7 +3609,7 @@
     },
     "recipe_000069": {
       "title": "Gebackener Yuzu-Käsekuchen",
-      "description": "Yuzu Cheesecake hat eine Basis von Keksen und Butter und eine Füllung mit Käse duftend mit Yuzu-Saft und Schale. Nach dem Backen im Ofen muss er sich abkühlen und im Kühlschrank ruhen, um die Konsistenz vor dem Schneiden zu beruhigen. Der Cheesecake muss vor der Ruhe im Kühlschrank abkühlen: das leicht zitternde Zentrum stabilisiert sich ohne übermäßiges Kochen.",
+      "description": "Yuzu Cheesecake hat eine Basis von Keksen und Butter und eine Füllung mit Käse duftend mit Yuzu-Saft und Schale. Nach dem Backen im Ofen muss er sich abkühlen und im Kühlschrank ruhen, um die Konsistenz vor dem Schneiden zu beruhigen. Der Cheesecake muss vor der Ruhe im Kühlschrank abkühlen: das leicht zitternde Zentrum stabilisiert sich ohne übermäßiges Kochen. Für den Boden 15 Minuten Kühlzeit, danach etwa 45–50 Minuten im Ofen, Abkühlen und vor dem Servieren mindestens 4 Stunden im Kühlschrank einplanen.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars! - Shokugeki no Soma, Kaichou wa Maid-sama! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "biscotti_secco": {
@@ -3621,7 +3621,7 @@
           "note": null
         },
         "formaggio_spalmabile": {
-          "name": "Käse (Typ Philadelphia) geschmeidig gemacht",
+          "name": "Frischkäse (Philadelphia-Art), weich",
           "note": null
         },
         "panna_fresca": {
@@ -3656,8 +3656,8 @@
         "step_4": "Das Ei zugeben und gründlich unterrühren.",
         "step_5": "Kombinieren Sie die frische Sahne, den Saft und die Schale von Yuzu und schließlich das gesiebte Mehl, bis die Mischung glatt und samtig ist.",
         "step_6": "Fügen Sie die Creme auf Keksbasis hinzu.",
-        "step_7": "Kochen Sie im vorgeheizten statischen Ofen bei 160 °C für ca. 45-50 Minuten (die Mitte sollte leicht zittern).",
-        "step_8": "Lassen Sie es auf Raumtemperatur abkühlen und dann mindestens 4 Stunden im Kühlschrank ruhen, bevor Sie mit dünnen Scheiben von Zitrusfrüchten servieren."
+        "step_7": "Kochen Sie im vorgeheizten statischen Ofen bei 160 °C für ca. 45-50 Minuten (die Mitte sollte leicht zittern). Die Zeit ist nur ein Richtwert: Im Kern der Füllung mit einem Küchenthermometer mindestens 71,1 °C prüfen.",
+        "step_8": "Lassen Sie es auf Raumtemperatur abkühlen und dann mindestens 4 Stunden im Kühlschrank ruhen, bevor Sie mit dünnen Scheiben von Zitrusfrüchten servieren. Den Käsekuchen höchstens 2 Stunden ungekühlt lassen, bei Raumtemperaturen über 32 °C höchstens 1 Stunde."
       }
     },
     "recipe_000070": {
@@ -3688,7 +3688,7 @@
       },
       "stepTexts": {
         "step_1": "Amalgame glutinöser Reis mit Wasser, Zucker und einem kleinen Tropfen rosa Lebensmittelfarbstoff.",
-        "step_2": "Kochen Sie 6 Minuten lang im Dampf oder in der überdachten Mikrowelle, bis der Reis zart und klebrig ist.",
+        "step_2": "Den Reis dämpfen oder etwa 6 Minuten zugedeckt in einem mikrowellengeeigneten Gefäß garen, bis er weich und klebrig ist.",
         "step_3": "Den heißen Reis mit einem Stößel leicht zerdrücken und durchmischen, sodass die Körner noch erkennbar bleiben (Kansai-Stil).",
         "step_4": "Teilen Sie den rosa Reis in 6 gleiche Portionen.",
         "step_5": "Mit den befeuchteten Händen lege eine Portion Reis auf die Handfläche, lege einen Anko-Ball in die Mitte und wickle den Reis um ihn herum und versiegele ihn perfekt.",
@@ -3754,7 +3754,7 @@
           "note": null
         },
         "bok_choy": {
-          "name": "Bok choy (chinesischer Kohl) geschlitzt",
+          "name": "Pak Choi (blanchiert)",
           "note": null
         },
         "cipollotto_fresco_tritato": {
@@ -3764,15 +3764,15 @@
       },
       "stepTexts": {
         "step_1": "In einer Pfanne erwärmt das Sesamöl, rostet Knoblauch und gemahlenen Ingwer.",
-        "step_2": "Vermischen Sie das gemahlene Schweinefleisch und lassen Sie es mit einem Löffel aus Holz mit lebendigem Feuer kochen.",
-        "step_3": "Kombinieren Sie die würzige Pasta, Sojasoße und Zucker.",
-        "step_4": "Kochen Sie, bis das Fleisch goldig und knusprig wird, legen Sie es beiseite.",
+        "step_2": "Das Schweinehack bei starker Hitze anbraten und mit einem Holzlöffel zerteilen.",
+        "step_3": "Miso oder scharfes Doubanjiang, Sojasauce und Zucker zugeben.",
+        "step_4": "Das Hackfleisch anbraten und vor dem Beiseitestellen mit dem Küchenthermometer mindestens 71,1 °C prüfen.",
         "step_5": "Die Sesampaste, Sojasauce und das scharfe Rayu-Öl gleichmäßig auf zwei vorgewärmte Ramen-Schalen verteilen.",
         "step_6": "Vermischen Sie sich gut am Boden jeder Schüssel.",
-        "step_7": "Legen Sie die Hühnerbrühe in einen Topf, erwärmen Sie die Hühnerbrühe zusammen mit Sojamilch, ohne es stark kochen zu lassen, um zu verhindern, dass die Milch fällt.",
+        "step_7": "Hühnerbrühe und Sojamilch im Topf erhitzen, aber nicht stark kochen lassen, damit die Sojamilch nicht ausflockt.",
         "step_8": "Die heiße Brühe in die Schüsseln geben und die Sesampaste am Boden mit einem Schneebesen gründlich darin auflösen.",
         "step_9": "Die Ramen-Nudeln 2 Minuten in kochendem Wasser garen, gründlich abgießen und in die Brühe geben.",
-        "step_10": "Grillen Sie in die Mitte mit einem großzügigen Esslöffel würziges Fleisch, Bok-choy-Blatt und einem frisch gehackten fein geschnittene Frühlingszwiebeln."
+        "step_10": "Jede Schale mit einem großzügigen Löffel würzigem Hackfleisch, blanchierten Pak-Choi-Blättern und etwas gehackter Frühlingszwiebel garnieren."
       }
     },
     "recipe_000072": {
@@ -3781,7 +3781,7 @@
       "animeContext": "Dieses Rezept ist thematisch von My Hero Academia, Food Wars! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "noodles_precotti_per_yakisoba": {
-          "name": "Vorgebackene Nudeln für Yakisoba (Mushi Chukamen)",
+          "name": "vorgegarte Yakisoba-Nudeln (Mushi Chukamen)",
           "note": null
         },
         "pancia_di_maiale_a_fette_sottili": {
@@ -3789,7 +3789,7 @@
           "note": null
         },
         "cavolo_cappuccio_tagliato_a_listarelle": {
-          "name": "Kohlrabi, in Streifen geschnitten",
+          "name": "Weißkohl, in feine Streifen geschnitten",
           "note": null
         },
         "carota_tagliata_a_julienne": {
@@ -3821,11 +3821,11 @@
           "note": null
         },
         "aoni": {
-          "name": "Aonoren (Algenpulver)",
+          "name": "Aonori (Algenpulver)",
           "note": null
         },
         "beni_shoga": {
-          "name": "Waren Shoga (roter Zenzer in Essig)",
+          "name": "Beni Shoga (rot eingelegter Ingwer)",
           "note": null
         },
         "katsuobushi": {
@@ -3839,10 +3839,10 @@
         "step_3": "Kochen Sie den Schweinebauch in Stücke, bis er leicht knusprig wird.",
         "step_4": "Bring die Zwiebel, die Karotten und die Kohlkappe zusammen.",
         "step_5": "Das Gemüse bei hoher Hitze 3–4 Minuten unter Rühren anbraten, sodass es bissfest bleibt.",
-        "step_6": "Spülen Sie die Nudeln unter heißem Wasser, um sie zu entschärfen, dann mischen Sie sie in die Pfanne zusammen mit 2 Esslöffel Wasser.",
+        "step_6": "Die Nudeln unter heißem Wasser abspülen, damit sie sich voneinander lösen, und mit 2 Esslöffeln Wasser in die Pfanne geben.",
         "step_7": "Bedecken Sie mit einem Deckel für 1 Minute, um es zu verdampfen.",
         "step_8": "Fügen Sie die zubereitete Yakisoba-Sauce über Nudeln und Gemüse hinzu.",
-        "step_9": "Springen Sie und Amalgam kräftig bei hohem Fokus für 2 Minuten, bis die Soße leicht süß wird.",
+        "step_9": "Bei starker Hitze 2 Minuten kräftig durchschwenken, bis die Sauce leicht karamellisiert.",
         "step_10": "Heiß servieren und mit Aonori, Beni Shoga und Katsuobushi-Flocken garnieren."
       }
     },
@@ -3856,7 +3856,7 @@
           "note": null
         },
         "fettine_di_zenzero_fresco": {
-          "name": "Ingwerschnecken, frisch",
+          "name": "Scheiben frischer Ingwer",
           "note": null
         },
         "cipollotto": {
@@ -3895,8 +3895,8 @@
         "step_4": "Schütte es aus und spüle es unter warmem Wasser aus.",
         "step_5": "In den sauberen Topf fügen Sie 400ml Wasser hinzu, Sake, Mirin, Sojasauce und Zucker, führt zum Kochen.",
         "step_6": "Kombinieren Sie die gekochten Schweinewürfel, decken Sie sie mit einem Otoshibuta (oder einer Backpapierscheibe) und lassen Sie sie 40 Minuten lang mit sehr geringem Feuer kochen, bis das Fleisch unglaublich zart und weich ist.",
-        "step_7": "Kombinieren Sie die gekochten Eier, die in den letzten 15 Minuten im Topf geschält wurden, um sie im braunen Boden zu würzen.",
-        "step_8": "Machen Sie die Würfel des sehr zarten Schweins und das Ei in der Mitte in den Platten geschnitten, nappa mit dem kleinen Kochfeld und begleitet mit einer Prise Senf Karashi."
+        "step_7": "Die bereits hart gekochten, geschälten Eier in den letzten 15 Minuten in den Sud geben, damit sie den Geschmack aufnehmen.",
+        "step_8": "Das zarte Schweinefleisch und die halbierten Eier in tiefen Tellern anrichten, mit dem eingekochten Sud übergießen und etwas Karashi-Senf dazugeben."
       }
     },
     "recipe_000074": {
@@ -3937,7 +3937,7 @@
           "note": null
         },
         "fagottini_di_tofu_fritto_con_mochi": {
-          "name": "Tofu-Fagottini, gebraten mit Mochi (Kinchaku)",
+          "name": "frittierte Tofutaschen mit Mochi-Füllung (Kinchaku)",
           "note": null
         }
       },
@@ -3958,7 +3958,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Persona 5, Jujutsu Kaisen inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "cotolette_tonkatsu_di_maiale_pronte_e_impanate_nel": {
-          "name": "Schweine-Tonkatsu-Cotolette bereit und im Panko gepanzert",
+          "name": "Schweineschnitzel für Tonkatsu, mit Panko paniert",
           "note": null
         },
         "noodles_udon_freschi_o_congelati": {
@@ -3978,7 +3978,7 @@
           "note": null
         },
         "curry_giapponese": {
-          "name": "Japanischer Curry (Roux-Tablett)",
+          "name": "japanischer Curry-Roux in Würfeln",
           "note": null
         },
         "salsa_di_soia": {
@@ -3995,15 +3995,15 @@
         }
       },
       "stepTexts": {
-        "step_1": "Braten Sie die Tonkatsu-Scheune in reichlich heißem Samenöl bei 170°C bis zur perfekten Vergoldung (ca. 5-6 Minuten).",
+        "step_1": "Die panierten Schweineschnitzel in 170 °C heißem Öl etwa 5–6 Minuten goldbraun frittieren. Die Packungsanleitung beachten und die Schnitzel bis in den Kern garen; Zeit und Bräunung allein genügen nicht.",
         "step_2": "Schütten Sie es auf absorbierendes Papier und schneiden Sie es in Streifen.",
         "step_3": "Legen Sie die Zwiebel und die Karotte mit einem Ölfaden in einen Topf.",
         "step_4": "Dashi, Sojasauce und Mirin dazugeben und verrühren.",
-        "step_5": "Kochen Sie, solange das Gemüse halten.",
+        "step_5": "Das Gemüse garen, bis es weich ist.",
         "step_6": "Den Herd ausschalten, die zerbröselten Curry-Roux-Würfel zugeben und mit dem Schneebesen rühren, bis sie sich vollständig aufgelöst haben und eine dicke, samtige Brühe entstanden ist.",
         "step_7": "Die Udon-Nudeln 2 Minuten in kochendem Wasser garen, abgießen und auf zwei große Schüsseln verteilen.",
         "step_8": "Die heiße, dickflüssige Currybrühe über die Udon-Nudeln gießen.",
-        "step_9": "Adoptieren Sie die knusprige Tonkatsu-Schokolade auf der Oberfläche und garnistieren Sie mit reichlich frischen Frühlingszwiebeln."
+        "step_9": "Die knusprigen Tonkatsu-Streifen auf die Nudeln legen und großzügig mit frischen Frühlingszwiebeln garnieren."
       }
     },
     "recipe_000076": {
@@ -4012,11 +4012,11 @@
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer (Kimetsu no Yaiba), Spirited Away inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "tofu_fermo": {
-          "name": "Tofu still (Momen Tofu)",
+          "name": "fester Tofu (Momen-Tofu)",
           "note": null
         },
         "amido_di_mais": {
-          "name": "Maisstärke (Katakuriko)",
+          "name": "Maisstärke",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -4057,15 +4057,15 @@
         }
       },
       "stepTexts": {
-        "step_1": "Wickle den Tofu-Brot in Küchenpapier und lege 15 Minuten lang auf ein Gewicht, um überschüssiges Wasser zu entfernen.",
+        "step_1": "Den Tofublock mit Küchenpapier umwickeln und 15 Minuten lang von oben beschweren, damit überschüssiges Wasser austritt.",
         "step_2": "Schneide es dann auf 4 oder 6 große Würfel.",
         "step_3": "In einem kleinen Topf Dashi, Sojasauce, Mirin und Zucker erhitzen, bis die Mischung leicht köchelt.",
-        "step_4": "Mach aus und halte dich warm.",
+        "step_4": "Den Herd ausschalten und die Brühe warm halten.",
         "step_5": "Jeder Tofuwürfel wird in Maisstärke eingelegt und gleichmäßig auf allen Seiten geklebt.",
         "step_6": "Braten Sie in heißem Öl bei 180°C für 3-4 Minuten, bis das äußere Crosticin weiß und knusprig wird.",
         "step_7": "Machen Sie die Würfel warm gebratenen Tofu in einzelnen Schüsseln.",
         "step_8": "Fügen Sie die warme Brühe vorsichtig um den Tofu hinzu (ohne sie vollständig zu bedecken, um die Kruste nicht zu erweichen).",
-        "step_9": "Bewahren Sie die Spitze jedes Würfels mit einer geriebenen Daikon-Flocke, einer Prise Ingwer, Frühlingszwiebeln und Katsuobushi-Flocken."
+        "step_9": "Jeden Würfel mit etwas geriebenem Daikon, einer Prise Ingwer, Frühlingszwiebeln und Katsuobushi-Flocken garnieren."
       }
     },
     "recipe_000077": {
@@ -4075,10 +4075,10 @@
       "ingredientTexts": {
         "anguilla_grigliata": {
           "name": "Grillaal (Unagi Kabayaki, in asiatischen Geschäften gefroren)",
-          "note": null
+          "note": "Bereits gegarten Kabayaki-Aal verwenden und bei Tiefkühlware die Auftauhinweise auf der Verpackung beachten."
         },
         "riso_per_sushi_cotto_al_vapore": {
-          "name": "Reis für gedämpfte Sushi",
+          "name": "gedämpfter Sushireis",
           "note": null
         },
         "salsa_di_soia": {
@@ -4167,34 +4167,34 @@
           "note": null
         },
         "amido_scioglimento": {
-          "name": "Stärke Auflösung",
+          "name": "Stärke zum Andicken der Sauce",
           "note": null
         }
       },
       "stepTexts": {
         "step_1": "Trocknet die Garnelen mit Küchenpapier gut.",
-        "step_2": "In einer Schüssel mischt er die Garnelen mit Albume, Sake und Maisstärke.",
-        "step_3": "Lassen Sie 10 Minuten ruhen.",
+        "step_2": "Die Garnelen mit dem Eiweiß, Sake und Maisstärke in einer Schüssel vermischen.",
+        "step_3": "10 Minuten im Kühlschrank marinieren. Übrige rohe Marinade entsorgen.",
         "step_4": "2 Esslöffel Öl im Wok erhitzen und die Garnelen 1–2 Minuten unter Rühren braten, bis sie rosa werden.",
         "step_5": "Entferne sie aus dem Wok und halte sie beiseite.",
         "step_6": "In demselben Wok mischst du einen Ölfaden, brennst Knoblauch, Ingwer und würzige Doubanjiang-Paste nieder, bis sie ihre Aromen freisetzen.",
         "step_7": "Fügen Sie Ketchup, Hühnerbrühe, Sojasoße und Zucker hinzu.",
-        "step_8": "Bringt sie zum Blenden, dann mischen Sie die gelöste Stärke in einen Löffel Wasser, um die Soße zu verdichten.",
-        "step_9": "Legen Sie die Garnelen in die Pfanne zusammen mit der gehackten Frühlingszwiebel, springt für 1 Minute, um sie vollständig in die glänzende und würzige Soße einwickeln.",
+        "step_8": "Die Sauce zum Kochen bringen und dann die in einem Esslöffel Wasser gelöste Stärke zum Andicken zugeben.",
+        "step_9": "Legen Sie die Garnelen in die Pfanne zusammen mit der gehackten Frühlingszwiebel, springt für 1 Minute, um sie vollständig in die glänzende und würzige Soße einwickeln. Die Garnelen müssen bis zur Mitte fest und undurchsichtig sein; falls nötig, weitergaren.",
         "step_10": "Servieren Sie sofort mit weißem Reis."
       }
     },
     "recipe_000079": {
       "title": "Kani Cream Korokke – cremige Krabbenkroketten",
-      "description": "Kani Cream Korokke sind knusprig panierte Kroketten mit einer cremigen Füllung aus Krabbenfleisch, Zwiebeln und dicker Béchamelsauce. Die Masse wird gut gekühlt, zu ovalen Kroketten geformt, paniert und goldbraun frittiert. Abtropfen lassen und heiß mit Tonkatsu-Sauce servieren; die Kruste kontrastiert mit der weichen Füllung.",
+      "description": "Kani Cream Korokke sind knusprig panierte Kroketten mit einer cremigen Füllung aus Krabbenfleisch, Zwiebeln und dicker Béchamelsauce. Die Masse wird gut gekühlt, zu ovalen Kroketten geformt, paniert und goldbraun frittiert. Abtropfen lassen und heiß mit Tonkatsu-Sauce servieren; die Kruste kontrastiert mit der weichen Füllung. Die Füllung vor Formen, Panieren und Frittieren mindestens 1 Stunde im Kühlschrank fest werden lassen.",
       "animeContext": "Dieses Rezept ist thematisch von Isekai Shokudo (Restaurant to Another World), Spy x Family inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "polpa_di_granchio": {
-          "name": "Krabbenfleisch (oder fein gehackte Surimi)",
+          "name": "gegartes Krabbenfleisch (oder verzehrfertiges Surimi, fein gehackt)",
           "note": null
         },
         "cipolla_tritata_finissimamente": {
-          "name": "Frühlingszwiebeln",
+          "name": "sehr fein gehackte Zwiebel",
           "note": null
         },
         "burro": {
@@ -4226,11 +4226,11 @@
           "note": null
         },
         "uovo_sbattute": {
-          "name": "Geworfene Eier",
+          "name": "verquirlte Eier",
           "note": null
         },
         "panko": {
-          "name": "Panko (Japanischer Pony)",
+          "name": "Panko (japanisches Paniermehl)",
           "note": null
         },
         "olio_per_friggere": {
@@ -4240,14 +4240,14 @@
       },
       "stepTexts": {
         "step_1": "Die Butter in einer Pfanne schmelzen und die gehackte Zwiebel bei niedriger Hitze glasig dünsten, ohne sie zu bräunen.",
-        "step_2": "Mischen Sie das Mehl und lassen Sie es für 2 Minuten mischen (Roux).",
+        "step_2": "Das Mehl unterrühren und die Mehlschwitze unter Rühren 2 Minuten garen.",
         "step_3": "Die warme Milch unter ständigem Rühren mit dem Schneebesen langsam zugießen, bis eine sehr dicke, glatte Béchamelcreme entstanden ist.",
         "step_4": "Kombinieren Sie das Krabbenfleisch mit Salz, Pfeffer und Muskatnuss.",
         "step_5": "Die Masse flach auf einem Blech verteilen, mit lebensmittelechter Frischhaltefolie direkt auf der Oberfläche abdecken und mindestens 1 Stunde im Kühlschrank fest werden lassen, bis sie formbar ist.",
         "step_6": "Mit leicht geölten Händen, teilen Sie die kalte Verbindung in 8 ovale Portionen.",
-        "step_7": "Er fährt jede Nudel in Mehl, dann ins zerstoßene Ei und schließlich in den Panko, indem er sie festhält.",
+        "step_7": "Jede Krokette zuerst in Mehl, dann in verquirltem Ei und zuletzt in Panko wenden; die Panade gut andrücken.",
         "step_8": "Frittieren Sie in reichlich heißem Öl bei 180°C für 3 Minuten, bis Sie goldig und knusprig sind.",
-        "step_9": "Schläfig und auf absorbierendem Papier haftend.",
+        "step_9": "Die Kroketten auf Küchenpapier abtropfen lassen.",
         "step_10": "Servieren mit Tonkatsu-Sauce."
       }
     },
@@ -4261,7 +4261,7 @@
           "note": null
         },
         "sale_marino_grosso": {
-          "name": "Großes Meersalz",
+          "name": "grobes Meersalz",
           "note": null
         },
         "daikon_grattugiato": {
@@ -4283,7 +4283,7 @@
         "step_3": "Den Fisch großzügig mit grobem Salz bestreuen und 10 Minuten ruhen lassen.",
         "step_4": "Trocknen Sie die vom Salz freigesetzte Feuchtigkeit mit absorbierendem Papier.",
         "step_5": "Den Fisch auf einem heißen Grill oder im Ofen bei 220 °C etwa 6–7 Minuten pro Seite garen.",
-        "step_6": "Weitergaren, bis die Haut goldbraun und knusprig ist und sich leichte Röstaromen bilden.",
+        "step_6": "Weitergaren, bis die Haut goldbraun und knusprig ist und sich leichte Röstaromen bilden. Mit einem Küchenthermometer mindestens 63 °C an der dicksten Stelle des Fischfleischs prüfen.",
         "step_7": "Die ganzen Fische auf länglichen rechteckigen Tellern anrichten.",
         "step_8": "Mit frisch geriebenem Daikon, etwas Sojasauce und einer Zitronenspalte servieren."
       }
@@ -4294,7 +4294,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Spy x Family, Detective Conan inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "pane_per_sandwich_morbido_senza_crosta": {
-          "name": "Brot für weiches Brot ohne Kruste (Shokupan)",
+          "name": "weiches Sandwichbrot ohne Kruste (Shokupan)",
           "note": null
         },
         "uovo_grandi": {
@@ -4333,9 +4333,9 @@
         "step_4": "Zerquetschen Sie die anderen 3 Eier in einer Schüssel mit der Gabel und lassen Sie einige Stücke sichtbar.",
         "step_5": "Kombinieren Sie die Mayonnaise Kewpie, Milch, Zucker, eine Prise Salz und Pfeffer mit den Eiern.",
         "step_6": "Amalgam gut, bis Sie eine bestreichbare Textur zu erhalten.",
-        "step_7": "Spreize einen Schleier von weicher Butter auf die Brotscheiben.",
+        "step_7": "Die Brotscheiben dünn mit weicher Butter bestreichen.",
         "step_8": "Legen Sie ein halbes festes Ei in die Mitte der Scheibe und decken großzügig mit der Mischung aus zerquetschten Eiern.",
-        "step_9": "Bedecken Sie das zweite Stück Brot.",
+        "step_9": "Die Füllung mit der zweiten Brotscheibe abdecken.",
         "step_10": "Drücken Sie das Sandwich leicht und wickeln Sie es 5 Minuten lang in einen Film.",
         "step_11": "Schneiden Sie es in der Mitte genau in der Mitte des Eis, um den dekorativen Abschnitt zu enthüllen."
       }
@@ -4392,10 +4392,10 @@
       },
       "stepTexts": {
         "step_1": "In einen Topf, Nabe (oder großen Topf) legen Sie Wasser, die Kombu-Alge und die Hähnchenstücke mit dem Knochen.",
-        "step_2": "Es führt zum langsamen Siede bis zum mittleren Feuer, indem der Schaum ständig mit einem Schaumstoff entfernt wird, um eine klare und reiche Brühe zu erhalten.",
-        "step_3": "Nach 20 Minuten entfernen Sie die Kombu Alge, fügen Sie den Sake hinzu und backen das Huhn noch 15 Minuten, bis das Fleisch zart und die weiße Brühe opaleszent wird.",
+        "step_2": "Bei mittlerer Hitze langsam zum Köcheln bringen und den Schaum mit einer Schaumkelle abschöpfen, damit die Brühe klar bleibt.",
+        "step_3": "Nach 20 Minuten den Kombu herausnehmen, Sake zugeben und das Hähnchen noch 15 Minuten im Topf sanft köcheln lassen, bis das Fleisch zart und die Brühe milchig ist.",
         "step_4": "Verbinden Sie den in Stücke geschnittenen Chinakohl, die mit Stern gravierten Shiitake-Pilz, die Frühlingszwiebeln und den Kubiktofu.",
-        "step_5": "Kochen Sie für 8-10 Minuten, bis das Gemüse hält.",
+        "step_5": "8–10 Minuten köcheln lassen, bis das Gemüse weich ist. Vor dem Servieren mit einem Küchenthermometer an der dicksten Stelle des Hähnchens mindestens 74 °C prüfen, ohne den Knochen zu berühren.",
         "step_6": "Leg den Topf in die Mitte des Tisches.",
         "step_7": "Jedes Mitglied nimmt Stücke von Huhn und Gemüse in die frische Ponzu-Soße eintauchend."
       }
@@ -4466,11 +4466,11 @@
     },
     "recipe_000084": {
       "title": "Chicken Namban – japanisches Brathähnchen mit Remoulade",
-      "description": "Chicken Namban kombiniert Hähnchenbissen, gepanzert und gebraten mit einer süßen Sauce und einer japanischen Ei-Tartara. Die cremige Sauce wird separat zubereitet und erst nach dem Kochen auf das Huhn verteilt, um den Kontrast der Bestände zu erhalten. Das gebratene Hähnchen wird kurz vor der Tartara in die Namban-Sauce eingetaucht, um den Kontrast zwischen Säure und Knusprigheit zu erhalten.",
+      "description": "Chicken Namban verbindet panierte, frittierte Hähnchenstücke mit einer süßsauren Sauce und einer japanischen Ei-Remoulade. Die Remoulade wird getrennt zubereitet. Das Hähnchen kurz in die Namban-Sauce tauchen und erst dann die Remoulade daraufgeben, damit die Kruste noch Biss hat.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Isekai Izakaya Nobu inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "petto_o_sovracoscia_di_pollo_senza_pelle": {
-          "name": "Hähnchenbrust oder Hähnchen überdeckt ohne Haut",
+          "name": "Hähnchenbrust oder Hähnchenoberkeule ohne Haut",
           "note": null
         },
         "farina_00_e_1_uovo_sbattuto_per_impanare_1_farina_00": {
@@ -4478,7 +4478,7 @@
           "note": null
         },
         "farina_00_e_1_uovo_sbattuto_per_impanare_2_uovo_sbattuto_per_impanare": {
-          "name": "Ei gestoßen, um zu packen",
+          "name": "verquirltes Ei zum Panieren",
           "note": null
         },
         "salsa_di_soia": {
@@ -4540,7 +4540,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer, Samurai Champloo inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "farina_di_warabimochi": {
-          "name": "Warabimochimehl (oder Tapiokastärke/Kartoffelmehl)",
+          "name": "Warabimochi-Mehl (oder Tapioka- oder Kartoffelstärke)",
           "note": null
         },
         "zucchero": {
@@ -4561,13 +4561,13 @@
         }
       },
       "stepTexts": {
-        "step_1": "Legen Sie Warabimochi Mehl, Zucker und Wasser kalt in einen klebrigen Amalgamtopf, bis sich die Stärke vollständig ohne Klumpen auflöst.",
+        "step_1": "Warabimochi-Mehl, Zucker und kaltes Wasser im beschichteten Topf klümpchenfrei verrühren, bevor der Topf erhitzt wird.",
         "step_2": "Legen Sie den Topf auf mittlerem bis niedrigem Feuer und Amalgam kontinuierlich mit einem Silikonspachtel.",
         "step_3": "Die zunächst milchig-weiße Flüssigkeit wird nach etwa 5–7 Minuten zu einer durchsichtigen, glänzenden und elastischen Gelmasse.",
         "step_4": "Bereite eine große Schüssel mit Wasser und Eiswürfeln vor.",
         "step_5": "Legen Sie die heiße Geleeverbindung in Löffel in das Eiswasser, um es sofort zu kühlen und abzukühlen.",
         "step_6": "Brechen oder schneiden Sie die kalte Geleeverbindung in durchsichtige Würfel mit den Händen direkt im kalten Wasser.",
-        "step_7": "Schütte die Würfel von Warabi Mochi, setz sie auf die Untertassen und staube sie reichlich mit dem Mehl Kinako und mit dem süßen Kuromitsu Sirup."
+        "step_7": "Die Warabi-Mochi-Würfel abtropfen lassen, auf Dessertteller verteilen, mit Kinako bestäuben und mit Kuromitsu-Sirup beträufeln."
       }
     },
     "recipe_000086": {
@@ -4580,7 +4580,7 @@
           "note": null
         },
         "albumi_d_uovo_freschi_e_freddi": {
-          "name": "Frische und kalte Eier",
+          "name": "frisches, gekühltes Eiweiß",
           "note": null
         },
         "latte_intero": {
@@ -4596,11 +4596,11 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "Kuchenhefe",
+          "name": "Backpulver",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "Semolatzucker",
+          "name": "Kristallzucker",
           "note": null
         },
         "burro_per_la_padella": {
@@ -4608,7 +4608,7 @@
           "note": null
         },
         "zucchero_a_velo_e_sciroppo_d_acero_per_servire_1_zucchero_a_velo": {
-          "name": "Schleierzucker",
+          "name": "Puderzucker",
           "note": null
         },
         "zucchero_a_velo_e_sciroppo_d_acero_per_servire_2_sciroppo_d_acero_per_servire": {
@@ -4618,16 +4618,16 @@
       },
       "stepTexts": {
         "step_1": "In einer Schüssel arbeitet die Eigelb mit Milch und Vanille.",
-        "step_2": "Seidenmehl und Hefe und mischen sie mit Eigelb, bis sie einen glatten Teig erhalten.",
+        "step_2": "Mehl und Backpulver sieben und unter die Eigelbmasse rühren, bis ein glatter Teig entsteht.",
         "step_3": "In einer sehr sauberen Schüssel, montieren Sie die Alben mit den elektrischen Peitschen, fügen Sie den Zucker in drei Drehungen, bis Sie eine glänzende und stabile Meringa, mit festen, aber nicht trockenen Spitzen.",
         "step_4": "Ein Drittel des Eischnees mit einem Teigschaber unter die Eigelbmasse heben, um sie aufzulockern.",
         "step_5": "Den restlichen Eischnee vorsichtig von unten nach oben unterheben, damit die Masse luftig bleibt.",
         "step_6": "Schnüren Sie eine Pfanne mit wenig Butter mit sehr geringem Feuer.",
-        "step_7": "Erstellen Sie Hügel hoch aus Pastell.",
+        "step_7": "Hohe Häufchen aus Pfannkuchenteig in die Pfanne setzen.",
         "step_8": "Kombinieren Sie 1 Teelöffel Wasser am Boden der Pfanne und decken Sie sich sofort mit einem hohen Deckel ab.",
         "step_9": "Kochen Sie für 5-6 Minuten bei minimalem Feuer.",
-        "step_10": "Verbinden Sie eine zweite Schicht Pastell über den Pfannkuchen, decken und backen Sie noch 2 Minuten.",
-        "step_11": "Drehen Sie vorsichtig die Pfannkuchen, fügen Sie einen anderen Teelöffel Wasser, decken und lassen Sie für weitere 5 Minuten kochen.",
+        "step_10": "Eine zweite Schicht Teig auf die Pancakes geben, die Pfanne wieder abdecken und weitere 2 Minuten garen.",
+        "step_11": "Drehen Sie vorsichtig die Pfannkuchen, fügen Sie einen anderen Teelöffel Wasser, decken und lassen Sie für weitere 5 Minuten kochen. Die Zeit ist ein Richtwert; bei Bedarf bei schwacher Hitze weitergaren, bis die Mitte fest und frei von rohem Teig ist.",
         "step_12": "Servieren Sie sofort warm und weich mit Schleierzucker und Ahornsirup."
       }
     },
@@ -4637,15 +4637,15 @@
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, K-On! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "dischi_di_pan_di_spagna_o_meringhe_tonde_pronte": {
-          "name": "Spanplatten oder runde Ringscheiben",
+          "name": "fertige Biskuit- oder runde Baiserscheiben",
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "Frisch zu montierende Sahne",
+          "name": "Schlagsahne zum Aufschlagen",
           "note": null
         },
         "zucchero_a_velo_per_panna": {
-          "name": "Schleierzucker",
+          "name": "Puderzucker",
           "note": "Um die Schlagsahne zu süßen."
         },
         "crema_marmellata_di_castagne_dolci": {
@@ -4666,7 +4666,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "Kastaniencreme, weiche Butter und Rum in einer Schüssel mit dem Handrührgerät cremig und klümpchenfrei aufschlagen.",
+        "step_1": "Die Kastaniencreme mit weicher Butter und Rum oder alternativ Milch zu einer glatten, klümpchenfreien Masse aufschlagen.",
         "step_2": "Die Kastaniencreme durch ein feines Sieb streichen, damit sie später problemlos durch die Mont-Blanc-Tülle gepresst werden kann.",
         "step_3": "Biskuit- oder Baiserscheiben auf Dessertteller legen.",
         "step_4": "Eine ganze kandierte Kastanie in die Mitte jeder Scheibe setzen.",
@@ -4686,11 +4686,11 @@
           "note": null
         },
         "panna_fresca_liquida_da_montare_freddissima": {
-          "name": "Kühle flüssige Sahne zu montieren sehr kalt",
+          "name": "sehr kalte Schlagsahne",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "Semolatzucker",
+          "name": "Kristallzucker",
           "note": null
         },
         "vaniglia": {
@@ -4706,7 +4706,7 @@
           "note": null
         },
         "mandarini_o_uva_senza_semi": {
-          "name": "Mandarinen oder Rosinen ohne Samen",
+          "name": "Mandarinen oder kernlose frische Weintrauben",
           "note": "Wählen Sie eine der beiden Früchte je nach Jahreszeit."
         }
       },
@@ -4719,7 +4719,7 @@
         "step_6": "Schließ mit den anderen Brotscheiben.",
         "step_7": "Die Sandwiches straff in Frischhaltefolie wickeln und die geplante diagonale Schnittlinie markieren.",
         "step_8": "Die Sandwiches 20 Minuten im Kühlschrank ruhen lassen.",
-        "step_9": "Schneide in der Mitte mit einem scharfen Messer nach der Linie, um das Fruchtdesign zu zeigen."
+        "step_9": "Die markierte Diagonale beachten, die Folie entfernen und das Sandwich mit einem scharfen Messer entlang der Linie halbieren."
       }
     },
     "recipe_000089": {
@@ -4728,7 +4728,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer, Fruits Basket inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "riso_glutinoso_per_dolci": {
-          "name": "Muskatnussreis (Mochigome)",
+          "name": "Klebreis für Süßspeisen (Mochigome)",
           "note": null
         },
         "riso_per_sushi_normale": {
@@ -4740,12 +4740,12 @@
           "note": null
         },
         "farina_kinako_o_semi_di_sesamo_neri_tostati": {
-          "name": "Kinako- oder Sesamsamenmehl, geröstet (optional für Varianten)",
+          "name": "Kinako-Mehl oder geröstete schwarze Sesamsamen (optional für Varianten)",
           "note": null
         }
       },
       "stepTexts": {
-        "step_1": "Läsen Sie glutinösen und normalen Reis zusammen, bis das Wasser klar wird.",
+        "step_1": "Klebreis und normalen Reis gemeinsam waschen, bis das Wasser klar abläuft.",
         "step_2": "Den Reis im Reiskocher oder in einem Topf mit 280 ml Wasser ab dem Aufkochen 15 Minuten garen.",
         "step_3": "Lassen Sie 10 Minuten überdacht ruhen.",
         "step_4": "Den heißen Reis im Topf mit einem Holzstößel (kine) oder einem Löffel zerdrücken, bis die Körner teilweise zerfallen und die Masse klebrig und kompakt wird, ohne sie vollständig zu pürieren.",
@@ -4806,18 +4806,18 @@
         }
       },
       "stepTexts": {
-        "step_1": "Bereiten Sie den Sarg vor: In einem Topf erwärmt Soja-Sauce, Mirin, Ingwer und Knoblauch für 3 Minuten bei niedrigem Feuer, dann filtern.",
+        "step_1": "Für das Tare Sojasauce, Mirin, Ingwer und Knoblauch in einem kleinen Topf 3 Minuten bei schwacher Hitze erwärmen und anschließend abseihen.",
         "step_2": "Die Hühner- oder Dashi-Brühe bis zum leichten Köcheln erhitzen und warm halten, ohne sie zu stark einreduzieren zu lassen.",
-        "step_3": "Bereiten Sie die Toppings vor den Nudeln vor: hacken Sie das Chashu, schneiden Sie in die Hälfte l snajaitama, schneiden Sie die Frühlingszwiebel und portionieren narutomaki und nori.",
+        "step_3": "Vor dem Garen der Nudeln das Chashu in Scheiben schneiden, das marinierte Ajitama-Ei halbieren, die Frühlingszwiebel fein schneiden und Narutomaki und Nori portionieren.",
         "step_4": "Das Tare auf dem Boden von zwei vorgewärmten Ramen-Schalen verteilen. Die kochend heiße Brühe zugeben und verrühren, damit sich die Würze gleichmäßig verteilt.",
-        "step_5": "Kochen Sie frische Nudeln in reichlich kochendem Wasser für ca. 2 Minuten oder für die vom Hersteller angegebene Zeit; spülen Sie sie sorgfältig, ohne sie zu spülen.",
+        "step_5": "Die frischen Nudeln in reichlich kochendem Wasser etwa 2 Minuten oder nach Packungsangabe garen, dann sorgfältig abgießen, ohne sie abzuspülen.",
         "step_6": "Bring die Nudeln sofort in die Brühe und trenne sie mit den Stäben, damit sie sich nicht verstauen.",
         "step_7": "Komplett mit Chashu, Halb Ajitama, Narutomaki, Frühlingszwiebeln und Nori; Servieren sofort, während Nudeln und Brühe sind immer noch sehr heiß."
       }
     },
     "recipe_000091": {
       "title": "Takikomi Gohan – aromatisierter Reis mit Gemüse",
-      "description": "Der Takikoki Gohan kocht den japanischen Reis direkt zusammen mit Dashi-Brühe, Hühnchen und Gemüse. Die Zutaten werden vor dem Kochen über den Reis gelegt und erst nach der Ruhe integriert, um die Absorption der Flüssigkeit nicht zu beeinträchtigen. Die Ruhe mit einem überdachten Topf verteilt die Feuchtigkeit in den Reis; erst nach den Körnern werden sie getrocknet, ohne die Gewürze zu zerquetschen.",
+      "description": "Der Takikoki Gohan kocht den japanischen Reis direkt zusammen mit Dashi-Brühe, Hühnchen und Gemüse. Die Zutaten werden vor dem Kochen über den Reis gelegt und erst nach der Ruhe integriert, um die Absorption der Flüssigkeit nicht zu beeinträchtigen. Die Ruhe mit einem überdachten Topf verteilt die Feuchtigkeit in den Reis; erst nach den Körnern werden sie getrocknet, ohne die Gewürze zu zerquetschen. Mit einem Küchenthermometer mindestens 74 °C im dicksten Hähnchenstück prüfen; bei Bedarf weitergaren.",
       "animeContext": "Dieses Rezept ist thematisch von Emiya-san Chi no Kyou no Gohan, Demon Slayer inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "riso_giapponese_a_grano_corto": {
@@ -4908,20 +4908,20 @@
       "stepTexts": {
         "step_1": "Wasche die Sojasprossen in kaltem Wasser, streue sie sehr gut und trockne sie ab: sie müssen in die Pfanne fast trocken gehen, um knusprig zu bleiben.",
         "step_2": "Speck, Karotte und Frühlingszwiebel in dünne Stücke schneiden. Sojasauce, Dashi-Granulat, Pfeffer und Sesamöl neben dem Wok bereitstellen.",
-        "step_3": "Erhitzt den Wok mit hohem Fokus und rostet den Speck ohne andere Fette, bis er einen Teil seines Fetts freisetzt und Farbe annimmt.",
-        "step_4": "Fügen Sie die Karotte hinzu und springen Sie für ca. 1 Minute, halten Sie das Feuer hoch.",
-        "step_5": "Kombinieren Sie Knospen und Frühlingszwiebeln und springen Sie kräftig für ungefähr 2 Minuten: die Knospen müssen gerade erweichen, aber beißen.",
+        "step_3": "Den Wok stark erhitzen und den Schweinebauch ohne zusätzliches Fett anbraten, bis er etwas Fett abgibt und Farbe annimmt.",
+        "step_4": "Die Karotte zugeben und bei starker Hitze etwa 1 Minute unter Rühren anbraten.",
+        "step_5": "Sojasprossen und Frühlingszwiebeln zugeben und bei starker Hitze unter Rühren braten. Die Sprossen vollständig durchgaren und überall gut erhitzen; 2 Minuten sind nur ein Richtwert.",
         "step_6": "Würze mit Sojasoße und Dashi, mische für ein paar Sekunden und schalte aus, bevor Wasser auf dem Boden entsteht.",
         "step_7": "Komplett mit schwarzem Pfeffer und Sesamöl und sofort servieren."
       }
     },
     "recipe_000093": {
       "title": "Käse-Katsudon – Reisschale mit paniertem Schnitzel",
-      "description": "Dieses Katsu Donburi setzt eine Tonkatsu-Scheune mit Zwiebeln und Dashi-Würzmittel auf warmen Reis, dann komplett mit geschmolzenem Käse. Das letzte Kochen muss die Schüssel erwärmen, ohne die Panade übermäßig zu befeuchten. Der Käse verschmilzt über der Schüssel, während das Ei weich bleibt; alles wird auf den Reis übertragen, ohne die Schichten zu brechen.",
+      "description": "Dieses Katsu-Donburi besteht aus heißem Reis, einem gegarten Tonkatsu-Schnitzel, Dashi-Zwiebeln und geschmolzenem Käse. Das Schnitzel erwärmen, ohne die Panade durchzuweichen, und gewöhnliches Ei nach Anleitung vollständig garen. Für ein bewusst weiches Ergebnis nur ein pasteurisiertes, laut Packung ohne Garen geeignetes Ei verwenden.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Yuri!!! on ICE inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "cotolette_di_maiale_tonkatsu_gia_pronte_e_affettat": {
-          "name": "Schweinekoteletts Tonkatsu bereits bereit und aufgeschnitten",
+          "name": "durchgegarte Tonkatsu-Schweineschnitzel in Streifen",
           "note": null
         },
         "riso_bianco_cotto": {
@@ -4934,7 +4934,7 @@
         },
         "uovo_grandi": {
           "name": "Großeier",
-          "note": null
+          "note": "Bei herkömmlichen Eiern weitergaren, bis ein Küchenthermometer im Kern mindestens 71,1 °C anzeigt. Für eine bewusst cremige Variante nur pasteurisierte, ausdrücklich für den Verzehr ohne Garen geeignete Eier verwenden."
         },
         "formaggio_mozzarella_o_edam_grattugiato": {
           "name": "Mozzarella-Käse oder Edam-Käse",
@@ -4973,7 +4973,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Yuru Camp△, Golden Kamuy inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "trancio_di_salmone_fresco_a_bocconcini": {
-          "name": "Brancio von dem frischen Lachs bis zu den Nudeln",
+          "name": "frisches Lachsstück in mundgerechten Stücken",
           "note": null
         },
         "miso_rosso_o_misto": {
@@ -4997,7 +4997,7 @@
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_1_carota_a_rondelle": {
-          "name": "Unterlegscheibenmöhre",
+          "name": "Karotte in Scheiben",
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_2_patata_a_cubetti": {
@@ -5016,7 +5016,7 @@
         "step_4": "Verbinden Sie Kohl, Tofu und Pilze und fahren Sie für 3-4 Minuten fort.",
         "step_5": "Lachs vorsichtig auf das Gemüse legen und weitere 6–8 Minuten sanft garen, ohne ihn durch heftiges Kochen zu zerfallen.",
         "step_6": "Die Brühe abschmecken und bei Bedarf etwas zuvor in Brühe gelöstes Miso ergänzen; nach dem Zugeben von Miso nicht lange stark kochen.",
-        "step_7": "Schalten Sie aus, fügen Sie die Butter in die Mitte und servieren Sie die gut warme Nabe direkt aus dem Topf."
+        "step_7": "Vor dem Anrichten mindestens 63 °C im Kern des dicksten Lachsstücks mit einem Küchenthermometer prüfen. Enoki, falls verwendet, vollständig durchgaren. Schalten Sie aus, fügen Sie die Butter in die Mitte und servieren Sie die gut warme Nabe direkt aus dem Topf."
       }
     },
     "recipe_000095": {
@@ -5033,7 +5033,7 @@
           "note": null
         },
         "sale_marino_fino": {
-          "name": "Meersalz bis",
+          "name": "feines Meersalz",
           "note": null
         },
         "sake_e_1_cucchiaino_di_olio_di_sesamo_chiaro_1_sake": {
@@ -5049,11 +5049,11 @@
           "note": null
         },
         "succo_di_yuzu_fresco_2_scorza_grattugiata": {
-          "name": "geriebene Schale",
+          "name": "abgeriebene Schale für die Brühe (frische Schale zum Garnieren ist separat)",
           "note": "in die Brühe einzubetten; die frische Endschale bleibt eine separate Dichtung"
         },
         "guarnizioni_fettine_di_petto_di_pollo_cotto_a_bass": {
-          "name": "Hähnchenbrust bei niedriger Temperatur",
+          "name": "bereits vollständig gegarte Hähnchenbrust",
           "note": null
         },
         "germogli_di_bambu": {
@@ -5061,16 +5061,16 @@
           "note": null
         },
         "uovo_sodo_barzotto": {
-          "name": "festes Ei",
+          "name": "hart gekochtes Ei (für weiches Eigelb nur ein geeignetes pasteurisiertes Ei)",
           "note": null
         },
         "scorza_di_yuzu_fresca": {
-          "name": "frischer Yuzu-Korb",
+          "name": "frische Yuzu-Schale",
           "note": null
         }
       },
       "stepTexts": {
-        "step_1": "Hähnchen, Menma, wachsweiches Ei und Yuzu-Schale vorbereiten. Einen separaten Topf Wasser für die Nudeln zum Kochen bringen.",
+        "step_1": "Vollständig gegartes Hähnchen, Menma, Yuzu-Schale und ein Ei mit festem Eigelb und Eiweiß bereitstellen. Für ein weiches Eigelb nur ein pasteurisiertes, laut Packung ohne Garen geeignetes Ei verwenden. In einem separaten Topf Wasser für die Nudeln aufkochen.",
         "step_2": "Die klare Hühnerbrühe mit Salz und Sake erhitzen, bis sie nur leicht köchelt, und abschmecken: Sie soll klar und herzhaft, aber nicht überwürzt sein.",
         "step_3": "Den Herd ausschalten und Yuzu-Saft und Sesamöl erst ganz zum Schluss einrühren, damit die Zitrusaromen erhalten bleiben.",
         "step_4": "Kochen Sie die Nudeln im kochenden Wasser nach der Dicke, gießen Sie sie, wenn sie noch elastisch sind; schütteln Sie gut, um überschüssiges Wasser zu entfernen.",
@@ -5085,7 +5085,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Emiya-san Chi no Kyou no Gohan, Food Wars! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "vongole_asari": {
-          "name": "Asäre (oder echte) Muscheln, frisch und gereinigt",
+          "name": "lebende Asari- oder vergleichbare Venusmuscheln, gesäubert, aus zugelassenem Handel",
           "note": null
         },
         "patata_media_a_cubetti_piccoli": {
@@ -5101,7 +5101,7 @@
           "note": null
         },
         "pancetta_a_dadini": {
-          "name": "Mutternbauch",
+          "name": "gewürfelter Speck",
           "note": null
         },
         "burro_e_1_5_cucchiai_di_farina_1_burro": {
@@ -5149,7 +5149,7 @@
           "note": null
         },
         "gamberetti_sgusciati_a_pezzetti": {
-          "name": "Garnelen in Stücken (optional)",
+          "name": "geschälte Garnelen in kleinen Stücken (optional)",
           "note": null
         },
         "farina_tipo_00_setacciata": {
@@ -5174,9 +5174,9 @@
         "step_2": "Bring das Öl bei ca. 170°C in einen tiefen Topf und bereite nebenan ein Abtropfgitter vor.",
         "step_3": "Werfen Sie den Eigelb in das eisige Wasser und geben Sie das Mehl mit wenigen Mischungen ein: der Teig muss kalt und leicht klumpig bleiben.",
         "step_4": "Nur so viel Teig zugeben, dass Gemüse und Garnelen zusammenhalten; die Mischung soll nicht zu einem schweren Teigklumpen werden.",
-        "step_5": "Formen Sie kleine Haufen auf einem Schaumstoff oder zwischen zwei Löffeln und lassen Sie vorsichtig in das Öl rutschen.",
-        "step_6": "Frittieren Sie ein paar Kakiage auf einmal für 2-3 Minuten pro Seite, drehen Sie sie nur einmal, bis sie goldig und leicht sind.",
-        "step_7": "Auf dem Grill, der Saal sofort und servieren Sie warm mit tentsuyu oder Salz zum Matcha."
+        "step_5": "Kleine Portionen mit einer Schaumkelle aus Metall oder zwei hitzefesten Löffeln formen und vorsichtig ins heiße Öl gleiten lassen.",
+        "step_6": "Frittieren Sie ein paar Kakiage auf einmal für 2-3 Minuten pro Seite, drehen Sie sie nur einmal, bis sie goldig und leicht sind. Den Teig vollständig durchgaren. Bei Garnelen darauf achten, dass das Fleisch fest und undurchsichtig ist.",
+        "step_7": "Auf einem Gitter abtropfen lassen, sofort salzen und heiß mit Tentsuyu oder Matchasalz servieren."
       }
     },
     "recipe_000098": {
@@ -5185,7 +5185,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Cooking Papa, My Hero Academia inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "sovracosce_di_pollo_disossate_con_la_pelle": {
-          "name": "Hähnchenoberkeule mit der Haut",
+          "name": "Hähnchenoberkeulen ohne Knochen, mit Haut",
           "note": null
         },
         "riso_cotto_per_donburi": {
@@ -5218,11 +5218,11 @@
         }
       },
       "stepTexts": {
-        "step_1": "Bucherella die Huhnhaut mit einer Gabel und Rosola in der Pfanne mit mittlerem Fokus beginnend auf der Seite mit der Haut, ohne Fett hinzuzufügen.",
-        "step_2": "Kochen Sie für 6-7 Minuten, bis die Haut goldig und knusprig wird, dann drehen Sie das Huhn und lassen Sie es für weitere 4 Minuten backen.",
+        "step_1": "Die Hähnchenhaut mit einer Gabel einstechen. Die Keulenstücke zuerst auf der Hautseite bei mittlerer Hitze ohne zusätzliches Fett anbraten.",
+        "step_2": "6–7 Minuten in der Pfanne braten, bis die Haut goldbraun und knusprig ist. Dann wenden und weitere 4 Minuten in derselben Pfanne garen.",
         "step_3": "Entfernen Sie überschüssiges Fett aus der Pfanne mit Küchenpapier.",
         "step_4": "Mischen Sie die Zutaten der Teriyaki-Sauce und fügen Sie sie in die Pfanne mit dem Huhn.",
-        "step_5": "Machen Sie die Soße, bis sie glänzend und glasiert wird und das Huhn ständig nackt wird.",
+        "step_5": "Die Teriyaki-Sauce leicht köcheln lassen und das Hähnchen damit überziehen. Vor dem Herausnehmen an der dicksten Stelle mindestens 74 °C mit einem Küchenthermometer prüfen.",
         "step_6": "Schneide das Huhn in Streifen, lege es auf den heißen Reis, füge die karamellierte Soße hinzu und fülle sie mit Sesam und Frühlingszwiebel."
       }
     },
@@ -5232,7 +5232,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Samurai Champloo, Naruto inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "farina_di_riso_glutinoso": {
-          "name": "Reismehl, glutinös (Shiratamako oder Mochiko)",
+          "name": "Klebreismehl (Shiratamako oder Mochiko)",
           "note": null
         },
         "acqua_tiepida": {
@@ -5276,7 +5276,7 @@
           "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "fettine_sottili_di_maiale_o_manzo": {
-          "name": "Schweineschmalz oder Rinderschmalz",
+          "name": "dünne Scheiben Schweine- oder Rindfleisch",
           "note": null
         },
         "cipolla_affettata": {
@@ -5298,10 +5298,10 @@
       },
       "stepTexts": {
         "step_1": "Die Zwiebel in Scheiben und das Fleisch in dünne, mundgerechte Stücke schneiden. Für die Udon-Nudeln in einem separaten Topf Wasser zum Kochen bringen.",
-        "step_2": "Rosola Fleisch und Zwiebel in Kasserolle für ca. 3 Minuten, bis das Fleisch Farbe ändert und die Zwiebel beginnt zu erweichen.",
+        "step_2": "Fleisch und Zwiebel etwa 3 Minuten im Topf anbraten, bis das Fleisch Farbe annimmt und die Zwiebel weich zu werden beginnt.",
         "step_3": "Dashi, Sojasauce und Mirin dazugeben und 3–4 Minuten sanft köcheln lassen.",
         "step_4": "Schalten Sie das Feuer aus, fügen Sie den Curryroux kurz nach und nach ein, bis er vollständig aufgelöst ist, dann zünden Sie es mit niedrigem Feuer wieder an.",
-        "step_5": "Weitere 5 Minuten unter Rühren garen: Die Brühe soll den Löffel leicht überziehen, aber flüssig genug bleiben, um die Udon-Nudeln zu umhüllen.",
+        "step_5": "Weitere 5 Minuten unter Rühren garen: Die Brühe soll den Löffel leicht überziehen, aber flüssig genug bleiben, um die Udon-Nudeln zu umhüllen. Vor dem Servieren mit einem Küchenthermometer prüfen, dass die dicksten Stücke die für das gewählte Fleisch empfohlene Kerntemperatur erreichen.",
         "step_6": "Die Udon-Nudeln im separaten Wasser garen, gründlich abgießen und auf die Schüsseln verteilen.",
         "step_7": "Gießen Sie heißes Curry auf Udon, komplett mit Frühlingszwiebeln und servieren Sie sofort."
       }
@@ -5379,10 +5379,10 @@
       "stepTexts": {
         "step_1": "Die Eier in einer Schüssel vorsichtig mit Dashi, Mirin, Sojasauce und Salz verquirlen, ohne sie schaumig zu schlagen.",
         "step_2": "Die Eimischung durch ein feines Sieb gießen, damit sie gleichmäßig und glatt wird.",
-        "step_3": "Fügen Sie eine rechteckige Pfanne (makiyakinabe) mit Öltupfer bei mittlerer bis niedriger Hitze.",
-        "step_4": "Fügen Sie eine dünne Schicht Ei hinzu, lassen Sie es leicht packen und rollen Sie es zu sich.",
+        "step_3": "Die rechteckige Pfanne (Makiyakinabe) leicht ölen und bei mittlerer bis schwacher Hitze erwärmen. Wird das Öl mit Küchenpapier verteilt, dieses vor dem Garen entfernen.",
+        "step_4": "Eine dünne Eischicht eingießen, leicht stocken lassen und zu sich hin aufrollen.",
         "step_5": "Legen Sie die Rolle auf den Boden, salben Sie die Pfanne wieder und fügen Sie eine andere Schicht hinzu, indem Sie das Ei unter die Rolle gießen.",
-        "step_6": "Wiederholen Sie die Operation 4-5 Mal, bis die Rolle hoch und statisch wird.",
+        "step_6": "Wiederholen Sie die Operation 4-5 Mal, bis die Rolle hoch und statisch wird. Vor dem Herausnehmen an der dicksten Stelle des Omeletts mit einem Küchenthermometer mindestens 71,1 °C prüfen.",
         "step_7": "Mit einer Bambusmatte formen, in dicke Scheiben schneiden und mit geriebenem Daikon und Sojasauce servieren."
       }
     },
@@ -5416,7 +5416,7 @@
           "note": null
         },
         "cialde_o_bastoncini_pocky_al_matcha_per_guarnire": {
-          "name": "Quacky Waffeln oder Stöcke mit Matcha zum Garnieren",
+          "name": "Waffelröllchen oder Matcha-Pocky zum Garnieren",
           "note": null
         }
       },
@@ -5424,7 +5424,7 @@
         "step_1": "Matcha-Gelee und Shiratama rechtzeitig zubereiten und kühlen; die Sahne leicht aufschlagen und das Eis bis zum Anrichten im Gefrierfach lassen.",
         "step_2": "Das Gelee in gleichmäßige Würfel schneiden und die Anko-Paste auf zwei Portionen verteilen.",
         "step_3": "Legen Sie eine dünne Schicht von Corn Flakes auf den Boden der Gläser, um zu vermeiden, sie zu zerquetschen.",
-        "step_4": "Fügen Sie Gelee zu Matcha, Anko und einen ersten Esslöffel Schlagsahne, so dass die Schichten sichtbar.",
+        "step_4": "Matcha-Geleewürfel, Anko und einen ersten Löffel Schlagsahne so einschichten, dass die Schichten sichtbar bleiben.",
         "step_5": "Wiederholen Sie die Schichten, wenn die Höhe des Glases es erlaubt, ohne es vollständig zu füllen.",
         "step_6": "Erst unmittelbar vor dem Servieren eine Kugel Matcha-Eis hinzufügen.",
         "step_7": "Mit Shiratama, einer Waffel oder Pocky und etwas Schlagsahne garnieren; sofort servieren, damit die knusprige Schicht nicht durchweicht."
@@ -5440,7 +5440,7 @@
           "note": null
         },
         "macinato_di_maiale_o_manzo": {
-          "name": "Schweine- oder Rindfleischmühle",
+          "name": "Schweine- oder Rinderhackfleisch",
           "note": null
         },
         "cipolla_tritata_finemente": {
@@ -5456,11 +5456,11 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "Eier, die geschlagen wurden",
+          "name": "verquirltes Ei",
           "note": null
         },
         "panko_giapponese": {
-          "name": "Japanischer Panko",
+          "name": "Panko (japanisches Paniermehl)",
           "note": null
         },
         "olio_di_semi_per_friggere_e_salsa_tonkatsu_per_ser_1_olio_di_semi_per_friggere": {
@@ -5510,12 +5510,12 @@
         }
       },
       "stepTexts": {
-        "step_1": "Lösen Sie den Shiratamako im Wasser, bis die Klumpen entfernt sind, und dann in eine Pfanne einbauen.",
+        "step_1": "Shiratamako mit dem Wasser klümpchenfrei verrühren und anschließend in einer beschichteten Pfanne unter die Shiroan-Paste mischen.",
         "step_2": "Bei sehr niedriger Hitze unter ständigem Rühren und Zerdrücken garen, bis die Masse Feuchtigkeit verliert, elastisch wird und sich von der Pfanne löst.",
         "step_3": "Legen Sie den Teig auf ein Tablett und arbeiten Sie es mehrmals, während es abkühlt, um eine glatte und gleichmäßige Masse zu erhalten.",
         "step_4": "Teilen Sie es in die benötigten Portionen und färbt kleine Teile mit minimalen Mengen des Farbstoffs und kneten, bis die Farbe homogen ist.",
         "step_5": "Aus dem Anko vier Kugeln von jeweils etwa 15 g formen und abgedeckt aufbewahren, damit sie nicht austrocknen.",
-        "step_6": "Legen Sie eine Portion Nerikiri, umschließen Sie l-Anko in der Mitte und schließen Sie das Gelenk auf dem Boden gut.",
+        "step_6": "Eine Portion Nerikiri flach drücken, das Anko in die Mitte legen und die Naht an der Unterseite sorgfältig schließen.",
         "step_7": "Modellieren Sie die Oberfläche mit Wagashi-Steckern oder Werkzeugen, um Blumenblätter und Details zu erstellen, indem Sie mit frisch feuchten Händen arbeiten.",
         "step_8": "Bewahren Sie es überdacht auf und servieren Sie es bei Raumtemperatur mit Tee, vorzugsweise am selben Tag."
       }
@@ -5526,7 +5526,7 @@
       "animeContext": "Dieses Rezept ist thematisch von My Neighbor Totoro, Yuru Camp△ inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
-          "name": "Japanischer Lila-Pasta-Kartoffel (Satsumaimo)",
+          "name": "japanische Süßkartoffeln mit violettem oder gelbem Fruchtfleisch (Satsumaimo)",
           "note": null
         }
       },
@@ -5535,9 +5535,9 @@
         "step_2": "Die Schale an einigen Stellen mit einem Zahnstocher einstechen, damit die Kartoffeln gleichmäßig garen.",
         "step_3": "Für ein cremigeres Fruchtfleisch wickeln Sie jede Kartoffel in frisch feuchtem Küchenpapier und dann in Aluminium um; für eine trockenere Schale verwenden Sie nur Aluminium.",
         "step_4": "Im vorgeheizten Ofen bei 180–190 °C etwa 60–75 Minuten backen und die Päckchen nach der Hälfte der Zeit wenden.",
-        "step_5": "Prüfen Sie, indem Sie einen Stift in die dickste Stelle stecken: Sie muss ohne Widerstand eindringen und das Fruchtfleisch muss bis zur Mitte weich sein.",
+        "step_5": "Die dickste Stelle mit einem Holzspieß prüfen: Er muss ohne Widerstand hineingleiten und das Fruchtfleisch soll bis zur Mitte weich sein.",
         "step_6": "Die Päckchen geschlossen 5–10 Minuten ruhen lassen, damit der Dampf die Garung abschließt.",
-        "step_7": "Öffnen, teilen in der Mitte und warme Servieren; das Salz ist optional und sollte nur zum Service hinzugefügt werden."
+        "step_7": "Öffnen, teilen in der Mitte und warme Servieren; das Salz ist optional und sollte nur zum Service hinzugefügt werden. Für Reste die Folie öffnen und die Süßkartoffeln zügig in den Kühlschrank stellen. Nicht in geschlossener Folie bei Raumtemperatur stehen lassen."
       }
     },
     "recipe_000107": {
@@ -5546,7 +5546,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Dagashi Kashi inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "spesse_di_pane_per_toast_giapponese_shokupan": {
-          "name": "Dicke Brot für japanische Toast Shokupan",
+          "name": "dicke Scheiben japanisches Shokupan-Toastbrot",
           "note": null
         },
         "burro_di_ottima_qualita_a_temperatura_ambiente": {
@@ -5582,7 +5582,7 @@
           "note": null
         },
         "brodo_acqua_fredda_piu_acqua_bollente_per_i_rabbocchi_2": {
-          "name": "Kaltes Wasser, mehr kochendes Wasser für die Rabbeer",
+          "name": "kaltes Wasser und zusätzlich kochendes Wasser zum Nachfüllen",
           "note": null
         },
         "brodo_zenzero_fresco_a_fette_3": {
@@ -5598,7 +5598,7 @@
           "note": null
         },
         "tare_tare_di_miso_o_salsa_di_soia_6": {
-          "name": "Miso oder Sojasoße",
+          "name": "Tare-Würzsauce auf Miso- oder Sojabasis",
           "note": null
         },
         "topping_chashu_7": {
@@ -5628,13 +5628,13 @@
       },
       "stepTexts": {
         "step_1": "Spülen Sie die Schweineknochen und lassen Sie sie 15-30 Minuten in kaltem Wasser, indem Sie das Wasser mehrmals ändern, um Blut und Verunreinigungen zu beseitigen.",
-        "step_2": "Bläse die Knochen 10 Minuten, schäle und spüle sie gründlich; wische auch den Topf, bevor du die richtige Brühe beginnst.",
-        "step_3": "Bedecken Sie die Knochen mit frischem Wasser, fügen Sie Knoblauch und Ingwer hinzu und führen zu starkem Siede; Schaum die dunklen Gerinnsel in den frühen Stadien.",
+        "step_2": "Die Knochen 10 Minuten blanchieren, abgießen und sorgfältig abspülen. Den Topf reinigen, bevor die eigentliche Brühe angesetzt wird.",
+        "step_3": "Die Knochen mit frischem Wasser bedecken, Knoblauch und Ingwer zugeben und kräftig aufkochen. Den dunklen Schaum zu Beginn abschöpfen.",
         "step_4": "Die Brühe mindestens 5–6 Stunden kräftig kochen lassen und bei Bedarf kochendes Wasser nachgießen. Fett und Kollagen sollen sich verbinden, bis die Brühe trüb und vollmundig ist.",
-        "step_5": "Die Brühe abseihen, erneut erhitzen und die Konzentration anpassen. Tare, Chashu, Eier, Sprossen, geschnittene Frühlingszwiebel, Nori und Mayu (schwarzes Knoblauchöl) separat bereitstellen.",
-        "step_6": "Bringen Sie einen separaten Topf mit Wasser und kochen Sie frische Nudeln für die angegebene Zeit, in der Regel 1-2 Minuten; Schlitten sehr gut.",
-        "step_7": "Legen Sie den Sarg auf den Boden der vorgewärmten Schalen, gießen Sie die kochende Tonkotsu-Brühe und mischen.",
-        "step_8": "Die Nudeln hinzufügen und sofort mit Chashu, einem halben marinierten Ajitama-Ei, Sprossen, Frühlingszwiebel, Nori und einigen Tropfen Mayu garnieren."
+        "step_5": "Die Brühe abseihen, erneut erhitzen und die Konzentration anpassen. Tare, Chashu, Eier, Sprossen, geschnittene Frühlingszwiebel, Nori und Mayu (schwarzes Knoblauchöl) separat bereitstellen. Die Sojasprossen separat vollständig durchgaren, bevor sie als Topping verwendet werden.",
+        "step_6": "Wasser in einem separaten Topf aufkochen, die frischen Nudeln nach Packungsangabe meist 1–2 Minuten garen und gründlich abgießen.",
+        "step_7": "Das Tare in die vorgewärmten Schüsseln geben, die heiße Tonkotsu-Brühe darüber gießen und umrühren.",
+        "step_8": "Die Nudeln hinzufügen und sofort mit Chashu, einem halben marinierten Ajitama-Ei, durchgegarten Sprossen, Frühlingszwiebel, Nori und einigen Tropfen Mayu garnieren."
       }
     },
     "recipe_000109": {
@@ -5647,7 +5647,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "Frisch zu montierende Sahne",
+          "name": "Schlagsahne zum Aufschlagen",
           "note": null
         },
         "latte_intero": {
@@ -5667,23 +5667,23 @@
         "step_1": "Mischen Sie Milch, Zucker und Salz in einen Topf und erwärmen Sie sie bei mittlerer Hitze, bis der Zucker vollständig gelöst ist, ohne kochen zu lassen.",
         "step_2": "Die schwarze Sesampaste mit einem Schneebesen gründlich einrühren, bis eine glatte, klümpchenfreie Mischung entsteht.",
         "step_3": "Die Mischung zunächst etwas abkühlen lassen und anschließend im Kühlschrank vollständig durchkühlen.",
-        "step_4": "Sahne bis zu einer weichen, nicht zu stillen Textur.",
+        "step_4": "Die Sahne cremig und nur weich aufschlagen.",
         "step_5": "Fügen Sie die Sahne an der Sesambasis in zwei oder drei Mal mit sanften Bewegungen ein und halten Sie die luftige Verbindung.",
-        "step_6": "Mit Eisdiele, manteca bis zu der vom Hersteller erwarteten Konsistenz und ziehen Sie in den Gefrierschrank, um zu stabilisieren.",
-        "step_7": "Ohne Gefriertruhe, frieren Sie sie in einem niedrigen Behälter und mischen Sie alle 30 Minuten für etwa 2 Stunden kräftig, dann lassen Sie es vollständig kühlen, bevor Sie servieren."
+        "step_6": "Die Masse nach Anleitung in der Eismaschine gefrieren lassen und im Tiefkühler nachfrieren.",
+        "step_7": "Ohne Eismaschine die Masse in einem flachen Behälter einfrieren und etwa 2 Stunden lang alle 30 Minuten kräftig durchrühren. Vor dem Servieren vollständig fest werden lassen."
       }
     },
     "recipe_000110": {
       "title": "Motsunabe – Innereien-Lauch-Hotpot aus Fukuoka",
-      "description": "Der Motsunabe koch trippa oder andere gereinigte Schlachtnebenerzeugnisse zusammen mit Kohl, chinesischen Lauch und Aromen in einer schmackhaften Brühe. Die Zubereitung der Schlachtnebenerzeugnisse erfordert besondere Aufmerksamkeit vor dem Kochen; das Gemüse wird rechtzeitig hinzugefügt, um erkennbar zu bleiben. Das Nira wird in den letzten Minuten des Kochens der Schlachtnebenerzeugnisse hinzugefügt, die gründlich gereinigt werden müssen, bevor sie in die Brühe gelangen.",
+      "description": "Motsunabe vereint gereinigte, vorgegarte Kutteln oder andere Innereien mit Kohl und Tofu in einer kräftigen Brühe. Die Innereien nach Packungsanweisung erhitzen, den Nira erst in den letzten Minuten hinzugeben.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Golden Kamuy inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "trippa_o_frattaglie_di_manzo_maiale_pulite": {
-          "name": "Trübe oder Schlachtnebenerzeugnisse von gereinigtem Rind/Schwein",
+          "name": "bereits gereinigte und vorgegarte Kutteln oder andere Innereien vom Rind oder Schwein",
           "note": null
         },
         "cespo_di_cavolo_cappuccio_sfogliato": {
-          "name": "Kraussalat-Kautschuk (Kautschuk)",
+          "name": "Kopf Weißkohl, Blätter voneinander gelöst",
           "note": null
         },
         "erba_cipollina_porri_cinesi": {
@@ -5723,7 +5723,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Emiya-san Chi no Kyou no Gohan, Cooking Papa inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "sgombro_fresco": {
-          "name": "Frischer Makrele",
+          "name": "frische Makrelenfilets",
           "note": null
         },
         "miso": {
@@ -5796,7 +5796,7 @@
         "step_2": "Bei Scheiben statt Würfeln beide Seiten kurz anbräunen oder mit einem Küchenbrenner abflämmen, damit Röstaromen entstehen.",
         "step_3": "Den heißen Reis auf die Schüsseln verteilen und mit einem Teil des Schmorsuds würzen.",
         "step_4": "Das Chashu gleichmäßig auf dem Reis verteilen, ohne es zu stapeln. So enthält jeder Bissen Fleisch und Sauce.",
-        "step_5": "Das Ajitama-Ei halbieren und in die Schüssel geben.",
+        "step_5": "Das Ajitama-Ei halbieren und je eine Hälfte in jede Schüssel geben.",
         "step_6": "Mit Frühlingszwiebeln in Ringen und gegebenenfalls etwas Kewpie-Mayonnaise garnieren.",
         "step_7": "Sofort servieren, bevor das Fett des Chashu abkühlt und fest wird."
       }
@@ -5851,11 +5851,11 @@
       "animeContext": "Dieses Rezept ist thematisch von Non Non Biyori, Karakkai Jozu no Takagi-san inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "noodles_somen_sottilissimi": {
-          "name": "noodles Somen subtilissimi",
+          "name": "Sehr dünne Sōmen-Nudeln",
           "note": null
         },
         "brodo_mentsuyu_freddo_di_frigorifero": {
-          "name": "die Mentsuyu-Brühe kalt des Kühlschranks",
+          "name": "Gut gekühlte Mentsuyu-Brühe",
           "note": null
         },
         "zenzero_grattugiato": {
@@ -5903,7 +5903,7 @@
           "note": null
         },
         "frutta_mista": {
-          "name": "gemischte Früchte (Mandarinen, geschälte Pfirsiche, Preiselbeeren)",
+          "name": "Gemischtes Obst (Mandarinen, Pfirsiche in Sirup, Heidelbeeren)",
           "note": null
         },
         "sciroppo_di_zucchero_nero_kuromitsu": {
@@ -5935,7 +5935,7 @@
           "note": null
         },
         "radice_di_gobo_2_carota_a_fiammifero": {
-          "name": "Streichhölzer-Möhre",
+          "name": "Karotte in feinen Stiften",
           "note": null
         },
         "olio_di_sesamo": {
@@ -5979,7 +5979,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, My Hero Academia inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "pollo_sovracosce_di_pollo_disossate_senza_pelle_a_bocconcini_1": {
-          "name": "Hähnchenoberkeule ohne Knochen, ohne Haut, mit Bissen",
+          "name": "Hähnchenoberkeulen ohne Knochen und Haut, in mundgerechten Stücken",
           "note": null
         },
         "pollo_salsa_di_soia_2": {
@@ -6035,7 +6035,7 @@
           "note": null
         },
         "tartara_cetriolino_sottaceto_tritato_15": {
-          "name": "Gehackter Gurke",
+          "name": "Gehackte Gewürzgurke",
           "note": null
         },
         "ciotola_riso_giapponese_cotto_16": {
@@ -6043,7 +6043,7 @@
           "note": null
         },
         "ciotola_cavolo_cappuccio_a_julienne_17": {
-          "name": "Julienne-Kappe",
+          "name": "Weißkohl in feinen Streifen",
           "note": null
         }
       },
@@ -6098,7 +6098,7 @@
         "step_3": "Die Udon-Nudeln nach Packungsangabe in einem separaten Topf garen und anschließend gründlich abgießen.",
         "step_4": "Die Udon-Nudeln nur dann kurz abspülen, wenn dies für die verwendete Sorte vorgesehen ist; anschließend in vorgewärmte Schüsseln geben.",
         "step_5": "Die kochend heiße Brühe über die Udon-Nudeln gießen und die Nudelstränge behutsam mit Essstäbchen trennen.",
-        "step_6": "Pro Portion zwei Stücke Kakuni und fügen Sie einen Löffel aus dem Boden der Deuterium, um den Geschmack zu verstärken.",
+        "step_6": "Pro Portion zwei Stücke Kakuni auf die Nudeln legen und einen Löffel Schmorsud darübergeben, damit der Geschmack kräftiger wird.",
         "step_7": "Komplett mit Frühlingszwiebeln und eine kleine Menge Karashi am Rand der Schüssel und servieren Sie sofort."
       }
     },
@@ -6184,11 +6184,11 @@
           "note": null
         },
         "finitura_aonori_7": {
-          "name": "Aonoren",
+          "name": "Aonori (grüne Algen)",
           "note": null
         },
         "finitura_beni_shoga_8": {
-          "name": "Güter shoga",
+          "name": "Beni Shōga (rot eingelegter Ingwer)",
           "note": null
         }
       },
@@ -6197,7 +6197,7 @@
         "step_2": "Eine große Pfanne erhitzen, das Schweinefleisch anbraten und Karotte, Kohl und gegebenenfalls Sprossen zugeben; unter Rühren braten, bis das Gemüse weich zu werden beginnt.",
         "step_3": "Fügen Sie die Nudeln und ein paar Löffel Wasser hinzu, decken Sie sie für 1-2 Minuten und trennen Sie sie dann vollständig.",
         "step_4": "Mit Yakisoba-Sauce würzen und unter Rühren weiterbraten, bis überschüssige Flüssigkeit verdampft und die Nudeln gleichmäßig überzogen sind; warm stellen.",
-        "step_5": "Werfen Sie die Eier mit Milch und einer Prise Salz, dann kochen Sie in einer sauberen Pfanne eine dünne, noch weiche Pfanne in der Mitte.",
+        "step_5": "Die Eier mit der Milch und einer Prise Salz verquirlen. In einer sauberen Pfanne ein dünnes Omelett garen, bis es vollständig gestockt ist und im Kern mindestens 71,1 °C erreicht. Füllen, solange es noch biegsam ist.",
         "step_6": "Legen Sie eine Portion Yakisoba in der Mitte des Omeletts, falten Sie die Ränder und stürzen Sie auf den Teller mit dem Verschluss nach unten.",
         "step_7": "Komplett mit Yakisoba-Sauce, Mayonnaise Kewpie und Aonori; fügen Sie shoga oder katsuobushi Waren, falls vorgesehen.",
         "step_8": "Servieren Sie sofort, bevor das Omelette trocken wird."
@@ -6209,11 +6209,11 @@
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, K-On! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "formaggio_spalmabile": {
-          "name": "Käse, aufgeschäumt",
+          "name": "Streichfähiger Frischkäse",
           "note": null
         },
         "uovo": {
-          "name": "Ei (getrennte Alben und Eigelb)",
+          "name": "Eier, Eiweiß und Eigelb getrennt",
           "note": null
         },
         "zucchero": {
@@ -6238,14 +6238,14 @@
         }
       },
       "stepTexts": {
-        "step_1": "Ziehen Sie die Form an und bereiten Sie ein größeres Backblech für das Wasserbad vor; erwärmen Sie den Ofen auf 150-160 °C.",
+        "step_1": "Die Form auskleiden und eine größere Backform für das Wasserbad bereitstellen. Den Ofen auf 150–160 °C vorheizen.",
         "step_2": "Frischkäse, Butter und Milch im Wasserbad schmelzen und glatt rühren; anschließend etwas abkühlen lassen.",
         "step_3": "Fügen Sie die Eigelb eins nach dem anderen ein und fügen Sie Mehl und Stärke, gesiebt, nur um die Klumpen zu entfernen.",
         "step_4": "Legen Sie die Alben fest und fügen Sie den Zucker mehrmals hinzu, bis Sie einen glänzenden Mergel mit weichen, nicht übermäßig starren Spitzen erhalten.",
         "step_5": "Fügen Sie ein Drittel der Meringa an der Basis ein, um sie zu erleichtern, und fügen Sie dann den Rest mit Bewegungen von unten nach oben zusammen.",
         "step_6": "Gießen Sie in die Form, entfernen Sie die größeren Blasen mit kleinen Schlägen und stellen Sie die Form im heißen Wasserbad.",
         "step_7": "Kochen Sie etwa 60 Minuten lang, wobei Sie die Wärme einstellen, wenn die Oberfläche zu dunkel wird; die Mitte muss gekocht, aber noch elastisch sein.",
-        "step_8": "Schalten Sie den Ofen aus und lassen Sie den Kuchen 10-15 Minuten lang mit der geöffneten Tür ruhen, dann formen Sie ihn und kühlen Sie ihn vollständig vor dem Schneiden ab."
+        "step_8": "Den Ofen ausschalten und den Kuchen bei angelehnter Tür 10–15 Minuten ruhen lassen. Aus der Form nehmen und vor dem Anschneiden vollständig abkühlen lassen."
       }
     },
     "recipe_000122": {
@@ -6254,7 +6254,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Grand Blue, Free! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "anguria_fresca_a_cubetti_ghiacciati": {
-          "name": "frischer Wassermelone mit eisigen Würfeln",
+          "name": "Gut gekühlte Wassermelone in Würfeln",
           "note": null
         },
         "palline_di_mochi_shiratama": {
@@ -6262,7 +6262,7 @@
           "note": null
         },
         "sciroppo_di_seltz_o_sprite": {
-          "name": "Zitronen-Seltz oder Zitrone-Sauce",
+          "name": "Sprudelwasser oder Zitronenlimonade",
           "note": "Verwenden Sie ein gut kaltes Getränk; Zitronensoda macht das Dessert süßer."
         }
       },
@@ -6309,10 +6309,10 @@
       "stepTexts": {
         "step_1": "Sehr stärkehaltigen gekochten Reis kurz mit kaltem Wasser abspülen und gut abtropfen lassen, damit die Suppe leichter bleibt.",
         "step_2": "Das Hähnchen in feine Streifen schneiden und die Dashi-Brühe mit Sojasauce und Mirin leicht zum Köcheln bringen.",
-        "step_3": "Das Hähnchen zugeben und etwa 4–5 Minuten oder bis zum vollständigen Durchgaren kochen; entstehenden Schaum abschöpfen.",
+        "step_3": "Das Hähnchen etwa 4–5 Minuten garen und bei Bedarf den Schaum abschöpfen. Prüfen, dass die dicksten Streifen im Kern mindestens 74 °C erreichen; nötigenfalls weitergaren.",
         "step_4": "Den Reis zugeben und weitere 4–5 Minuten sanft köcheln lassen. Vorsichtig rühren, damit die Reiskörner nicht zerfallen.",
         "step_5": "Das Ei nur leicht verquirlen und in einem dünnen Strahl über die Oberfläche gießen.",
-        "step_6": "Die Hitze ausschalten, den Topf etwa 1 Minute abdecken und das Ei durch die Restwärme fertig stocken lassen.",
+        "step_6": "Zugedeckt etwa 1 Minute bei niedriger Hitze weitergaren, bis die Eierfäden vollständig gestockt sind. Ist noch Ei flüssig, sanft weitergaren; der Timer dient nur als Orientierung.",
         "step_7": "Mit Frühlingszwiebeln garnieren und sofort servieren, solange der Reis weich ist, die Körner aber noch Form haben."
       }
     },
@@ -6358,7 +6358,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Lucky Star, Sound! Euphonium inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "impasto_impasto_brioche_per_choco_cornet_1": {
-          "name": "Brioche-Paste für Choco Cornet",
+          "name": "Briocheteig für Choco Cornet",
           "note": null
         },
         "farcitura_crema_al_cioccolato_densa_2": {
@@ -6366,7 +6366,7 @@
           "note": null
         },
         "finitura_uovo_sbattuto_per_spennellare_3": {
-          "name": "Ei gestoßen, um zu entschärfen",
+          "name": "Verquirltes Ei zum Bestreichen",
           "note": null
         }
       },
@@ -6435,7 +6435,7 @@
     },
     "recipe_000127": {
       "title": "Mizumochi / Raindrop Cake – glasklares Wassergelee",
-      "description": "Der Mizumochi oder Raindrop Cake ist eine sehr zarte Wassergelatine, die mit Agar-Agar verdichtet und in durchsichtige Formen geformt ist. Nach der Verjüngung wird sie sofort mit Kinako und Kuromitsu verwendet, um ihr Aussehen nicht zu verbergen. Die durchsichtige Gelee muss sich vor der Verformung vollständig im Kühlschrank verstopfen, mit Kinako und Kuromitsu, die auf der Seite serviert werden.",
+      "description": "Der Mizumochi oder Raindrop Cake ist eine sehr zarte Wassergelatine, die mit Agar-Agar verdichtet und in durchsichtige Formen geformt ist. Nach der Verjüngung wird sie sofort mit Kinako und Kuromitsu verwendet, um ihr Aussehen nicht zu verbergen. Die durchsichtige Gelee muss sich vor der Verformung vollständig im Kühlschrank verstopfen, mit Kinako und Kuromitsu, die auf der Seite serviert werden. Nach dem Auflösen des Agars beim Erhitzen die Masse etwas abkühlen lassen und etwa 2–4 Stunden Kühlzeit einplanen. Erst ganz fest aus der Form lösen.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Demon Slayer inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "mochi_d_acqua_acqua_minerale_a_basso_residuo_fisso_1": {
@@ -6479,7 +6479,7 @@
           "note": null
         },
         "mela_rossa_grande": {
-          "name": "Großer roter Apfel (Grübchen)",
+          "name": "Großer roter Apfel, gerieben",
           "note": null
         },
         "cacao_amaro_in_polvere": {
@@ -6487,11 +6487,11 @@
           "note": null
         },
         "cipolla_dorate": {
-          "name": "goldene Zwiebeln (dünne Zwiebeln)",
+          "name": "Gelbe Zwiebeln in dünnen Scheiben",
           "note": null
         },
         "carota": {
-          "name": "Karotte",
+          "name": "Karotten in Stücken",
           "note": null
         },
         "patata_medie": {
@@ -6499,7 +6499,7 @@
           "note": null
         },
         "noce_di_roux_per_curry_giapponese": {
-          "name": "Rouxnuss für japanisches Curry (oder Currypulver + Mehl)",
+          "name": "Portion japanische Curry-Roux (oder Currypulver und Mehl)",
           "note": null
         },
         "brodo_di_carne": {
@@ -6528,7 +6528,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer, Jujutsu Kaisen inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "tagliolini_soba": {
-          "name": "Telolini Soba (Jungweizen)",
+          "name": "Soba-Nudeln aus Buchweizen",
           "note": null
         },
         "pancia_o_lonza_di_maiale_affettata_sottilissima": {
@@ -6536,7 +6536,7 @@
           "note": null
         },
         "porro_grande": {
-          "name": "Lauch groß (mit 3 cm Röcke geschnitten)",
+          "name": "Große Lauchstange, in 3 cm lange Stücke geschnitten",
           "note": null
         },
         "brodo_dashi": {
@@ -6579,7 +6579,7 @@
           "note": null
         },
         "gamberone_freschi": {
-          "name": "Garnelen, frisch (sauber und enthäutet, ohne Schwanz)",
+          "name": "Frische Garnelen, geputzt und geschält, Schwanz dranlassen",
           "note": null
         },
         "farina_per_tempura": {
@@ -6608,10 +6608,10 @@
         }
       },
       "stepTexts": {
-        "step_1": "Reinigen Sie die Garnelen, indem Sie den Schwanz verlassen, entfernen Sie den Darmfaden und üben Sie kleine Schnitte auf Ihrem Bauch, um sie gerade in der Bratform zu halten.",
+        "step_1": "Garnelen putzen und die Schwänze dranlassen. Den Darm entfernen und die Unterseiten leicht einschneiden, damit die Garnelen beim Frittieren gerade bleiben.",
         "step_2": "Dashi, helle Sojasauce und Mirin leicht zum Köcheln bringen. Die Brühe warm halten, ohne sie zu stark einkochen zu lassen.",
         "step_3": "Mischen Sie schnell Mehl aus Tempura und Eiswasser, einige kleine Klumpen hinterlassen und halten Sie den Teig kalt.",
-        "step_4": "Bring das Öl bei ca. 170°C, gib die Garnelen in den Teig und frittiere sie nur für 2 Minuten, bis sie leicht und knusprig sind.",
+        "step_4": "Das Öl auf etwa 170 °C erhitzen. Die Garnelen in den Teig tauchen und portionsweise etwa 2 Minuten frittieren. Bei Bedarf weitergaren, bis der Teig knusprig und das Garnelenfleisch fest und undurchsichtig ist.",
         "step_5": "Schütte die Tempura auf das Gitter, ohne sie zu bedecken.",
         "step_6": "Die Udon-Nudeln in einem separaten Topf garen, gründlich abgießen und auf die Schüsseln verteilen.",
         "step_7": "Die kochend heiße Brühe über die Udon-Nudeln gießen und Frühlingszwiebel darüberstreuen.",
@@ -6628,7 +6628,7 @@
           "note": null
         },
         "tenkasu": {
-          "name": "Tenkasu (Frittierte Teigknospen für Tempura)",
+          "name": "Tenkasu (knusprige frittierte Tempurateigstückchen)",
           "note": null
         },
         "cetriolo_tagliato_a_julienne": {
@@ -6636,7 +6636,7 @@
           "note": null
         },
         "uovo_sodo_o_uovo_cotto_a_bassa_temperatura": {
-          "name": "gekochtes oder gekochtes Ei bei niedriger Temperatur (Onsen Tamago)",
+          "name": "Hart gekochtes Ei oder gekühltes, verzehrfertiges Onsen Tamago",
           "note": null
         },
         "salsa_mentsuyu_concentrata": {
@@ -6644,7 +6644,7 @@
           "note": null
         },
         "nori_a_striscioline_e_cipollotto_fresco_per_guarni_1_nori_a_striscioline": {
-          "name": "Nori a stristicoline",
+          "name": "Nori-Alge in feinen Streifen",
           "note": null
         },
         "nori_a_striscioline_e_cipollotto_fresco_per_guarni_2_cipollotto_fresco_per_guarn": {
@@ -6668,7 +6668,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Chainsaw Man, Spy x Family inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "spesse_di_pane_da_tramezzino_giapponese": {
-          "name": "Dicke von japanischem Brot (Shokupan)",
+          "name": "Dicke Scheiben japanisches Sandwichbrot (Shokupan)",
           "note": null
         },
         "cotolette_di_maiale_fritte": {
@@ -6680,7 +6680,7 @@
           "note": null
         },
         "cavolo_cappuccio_affettato_sottilissimo": {
-          "name": "Grünkohl, dünn geschnitten",
+          "name": "Sehr fein geschnittener Weißkohl",
           "note": null
         },
         "burro_per_spalmare": {
@@ -6704,7 +6704,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Ramen Daisuki Koizumi-san inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "noodles_per_ramen": {
-          "name": "noodles für Ramen",
+          "name": "Ramen-Nudeln",
           "note": null
         },
         "sovracosce_di_pollo_disossate_con_pelle": {
@@ -6749,11 +6749,11 @@
         }
       },
       "stepTexts": {
-        "step_1": "Drehen Sie die Hähnchenoberkeule mit der Haut nach außen und binden Sie sie fest mit Küchengarn.",
+        "step_1": "Die entbeinte Hähnchenoberkeule mit der Haut nach außen aufrollen und mit Küchengarn festbinden.",
         "step_2": "Die Hähnchenrolle in einem kleinen Topf von allen Seiten anbraten.",
         "step_3": "Kombinieren Sie Sojasoße, Sake, Mirin, Zucker, Ingwer und Knoblauch.",
         "step_4": "Zugedeckt 15–20 Minuten bei schwacher Hitze garen. Das Hähnchen dabei gelegentlich wenden, bis die Sauce eindickt und das Fleisch glasiert. Vor dem Aufschneiden mit einem Thermometer mindestens 74 °C Kerntemperatur prüfen; bei Bedarf länger garen. Küchengarn statt Spaghetti verwenden.",
-        "step_5": "Lass das Huhn abkühlen und schneide es in Goldscheiben.",
+        "step_5": "Die gegarte Hähnchenrolle kurz ruhen lassen. Das Küchengarn entfernen und die Rolle quer in Scheiben schneiden.",
         "step_6": "Erhitzen Sie die Hühnerbrühe und regulieren Sie sie mit 2 Esslöffeln Hühnerkocherglasur.",
         "step_7": "Die Ramen-Nudeln kochen, abgießen und in die Schüssel geben. Die Brühe dazugießen und mit Tori-Chashu-Scheiben, halbiertem mariniertem Ei und Frühlingszwiebeln garnieren."
       }
@@ -6768,7 +6768,7 @@
           "note": null
         },
         "shirasu": {
-          "name": "Shirasu (gekochte oder Dampfblanken)",
+          "name": "Shirasu (bereits gekochte oder gedämpfte kleine Fische)",
           "note": null
         },
         "tuorlo_d_uovo_fresco": {
@@ -6788,18 +6788,18 @@
           "note": null
         },
         "cipollotto_e_alga_nori_a_striscioline_2_alga_nori_a_striscioline": {
-          "name": "Alga nori a striscioline",
+          "name": "Nori-Alge in Streifen",
           "note": null
         }
       },
       "stepTexts": {
         "step_1": "Bereiten Sie den japanischen Reis vor und servieren Sie ihn warm, dann lassen Sie ihn eine Minute in der Schüssel ruhen, um den intensiveren Dampf zu zerstreuen.",
-        "step_2": "Lassen Sie die Shirasu gut abtropfen und überprüfen Sie, ob es keine überschüssige Flüssigkeit gibt; wenn sie sehr salzig sind, probieren Sie sie, bevor Sie noch mehr Sojasauce hinzufügen.",
+        "step_2": "Die bereits gegarten Shirasu gut abtropfen lassen. Vor zusätzlicher Sojasoße probieren, wie salzig sie bereits sind.",
         "step_3": "Die Garnituren vorbereiten: Ingwer reiben, Frühlingszwiebel fein schneiden und Nori in Streifen schneiden.",
         "step_4": "Die gegarten Shirasu-Kleinfische gleichmäßig auf dem Reis verteilen, ohne sie zu zerdrücken.",
         "step_5": "In der Mitte eine kleine Mulde formen und vorsichtig pasteurisiertes, zum Rohverzehr geeignetes Eigelb hineinlegen. Kein unpasteurisiertes rohes Eigelb verwenden.",
         "step_6": "Fügen Sie Ingwer, Frühlingszwiebel und Nori in kleinen Mengen getrennt, so kann jeder Bissen nach Belieben eingestellt werden.",
-        "step_7": "Gießen Sie die Soja-Sauce nur kurz vor dem Essen ein und mischen Sie den Eigelb teilweise mit Reis und Shirasu, wobei verschiedene Bestände in der Schüssel zu halten sind."
+        "step_7": "Die Sojasoße erst direkt vor dem Essen in einem dünnen Strahl darübergeben. Das Eigelb nur leicht mit dem Reis und den Shirasu vermengen, damit die unterschiedlichen Texturen erhalten bleiben."
       }
     },
     "recipe_000135": {
@@ -6808,7 +6808,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Emiya-san Chi no Kyou no Gohan, Demon Slayer inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "melanzana_perline_o_corte_giapponesi": {
-          "name": "Aubergine japanische Perlen oder Hof",
+          "name": "Perline-Auberginen oder kurze japanische Auberginen",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -6837,12 +6837,12 @@
         }
       },
       "stepTexts": {
-        "step_1": "Schneiden Sie die Auberginen in der Mitte für die lange und stechen Sie die Schale mit wenig tiefen diagonalen Schnitten, so dass sie den Würz absorbieren, ohne sich zu verstümmeln.",
+        "step_1": "Die Auberginen längs halbieren und die Schale diagonal flach einritzen, damit sie die Würze aufnehmen, ohne zu zerfallen.",
         "step_2": "Trocknet sie gut und bringt Öl bei ca. 170 °C.",
         "step_3": "Frittieren Sie die Auberginen für 3-4 Minuten, drehen Sie sie einmal, bis das Fruchtfleisch weich und die Schale glänzend ist.",
-        "step_4": "Schläf sie auf Gitter oder absorbierendes Papier, ohne sie zu zerquetschen.",
+        "step_4": "Auf einem Gitter oder auf Küchenpapier abtropfen lassen, ohne sie zu zerdrücken.",
         "step_5": "Dashi, Sojasauce und Mirin 1–2 Minuten sanft köcheln lassen.",
-        "step_6": "Setzen Sie die noch warmen Auberginen in einen Behälter und gießen Sie sie über die Brühe und lassen Sie sie mindestens 10 Minuten schmecken.",
+        "step_6": "Die noch warmen Auberginen in eine Schüssel geben, mit der Brühe übergießen und mindestens 10 Minuten ziehen lassen.",
         "step_7": "Lauwarm oder bei Zimmertemperatur mit geriebenem Daikon und frischem Ingwer servieren."
       }
     },
@@ -6896,11 +6896,11 @@
           "note": null
         },
         "cavolo_cappuccio_affettato": {
-          "name": "Kohlrabi aufgeschnitten",
+          "name": "Weißkohl in Streifen",
           "note": null
         },
         "carota_a_striscioline": {
-          "name": "Criscioline-Möhre",
+          "name": "Karotte in feinen Streifen",
           "note": null
         },
         "cipolla_affettata": {
@@ -6952,7 +6952,7 @@
           "note": null
         },
         "tofu_a_cubetti": {
-          "name": "Kubikmeter-Tofu",
+          "name": "Tofu in Würfeln",
           "note": null
         },
         "brodo_dashi": {
@@ -7048,7 +7048,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "Frisch zu montierende Sahne",
+          "name": "Schlagsahne zum Aufschlagen",
           "note": null
         },
         "crema_pasticcera_o_mascarpone": {
@@ -7056,7 +7056,7 @@
           "note": null
         },
         "zucchero_a_velo": {
-          "name": "Schleierzucker",
+          "name": "Puderzucker",
           "note": null
         },
         "matcha": {
@@ -7077,7 +7077,7 @@
     },
     "recipe_000141": {
       "title": "Kurogoma-Pudding – Pudding mit schwarzem Sesam",
-      "description": "Kurogoma Pudding ist ein weicher Pudding aus Milch, Sahne und schwarzer Sesampaste, mit Gelee gehärtet. Die Verbindung wird ohne Kochen erhitzt, gefiltert und im Kühlschrank ruhen gelassen und dann mit geröstetem Sesam gegrillt. Die Verbindung mit schwarzem Sesam wird gefiltert, bevor sie in den Gläsern, die mit Sahne und gerösteten Samen dekoriert werden, gehärtet wird.",
+      "description": "Kurogoma Pudding ist ein weicher Pudding aus Milch, Sahne und schwarzer Sesampaste, mit Gelee gehärtet. Die Verbindung wird ohne Kochen erhitzt, gefiltert und im Kühlschrank ruhen gelassen und dann mit geröstetem Sesam gegrillt. Die Verbindung mit schwarzem Sesam wird gefiltert, bevor sie in den Gläsern, die mit Sahne und gerösteten Samen dekoriert werden, gehärtet wird. Gelatine etwa 10 Minuten einweichen; die Masse erhitzen, jedoch nicht kochen. Nach kurzem Abkühlen mindestens 3 Stunden im Kühlschrank fest werden lassen.",
       "animeContext": "Dieses Rezept ist thematisch von Gintama, Saiki K. inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "pasta_di_sesamo_nero": {
@@ -7097,11 +7097,11 @@
           "note": null
         },
         "gelatina_in_fogli": {
-          "name": "Gelatine in Blättern (Fischblatt)",
+          "name": "Blattgelatine",
           "note": null
         },
         "panna_montata_e_sesamo_nero_tostata_per_guarnire_1_panna_montata": {
-          "name": "Schlagsahne",
+          "name": "bereits aufgeschlagene Sahne zum Garnieren",
           "note": null
         },
         "panna_montata_e_sesamo_nero_tostata_per_guarnire_2_sesamo_nero_tostato_per_guarn": {
@@ -7150,7 +7150,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "Teilen Sie die Anko in sechs gleiche Bälle und halten Sie sie bedeckt; stauben Sie die Arbeitsfläche mit Maisstärke.",
+        "step_1": "Das Anko in sechs gleich große Kugeln teilen und abdecken. Die Arbeitsfläche mit Maisstärke oder anderer Speisestärke bestäuben.",
         "step_2": "Klebreismehl, Zucker, Matcha und Wasser in einer mikrowellengeeigneten Schüssel verrühren, bis keine trockenen Klümpchen mehr vorhanden sind.",
         "step_3": "Die Schüssel mit einer Abdeckung versehen, dabei eine Öffnung für den Dampf lassen, und bei 600 Watt etwa 90 Sekunden erhitzen.",
         "step_4": "Mit einem nassen Spachtel mischen und noch ca. 60 Sekunden kochen, bis der Teig glänzend, elastisch und gleichmäßig gekocht ist.",
@@ -7166,15 +7166,15 @@
       "animeContext": "Dieses Rezept ist thematisch von Cardcaptor Sakura, K-On! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "rotolo_di_pasta_frolla_fresca": {
-          "name": "Frischer Teig Rolle",
+          "name": "Rolle frischer Mürbeteig",
           "note": null
         },
         "crema_pasticcera_alla_vaniglia": {
-          "name": "Vanille-Pastillencreme",
+          "name": "Vanille-Konditorcreme",
           "note": null
         },
         "frutta_fresca_mista": {
-          "name": "Mischungen von frischem Obst (Kiefernfrüchte, Kiwifrüchte, Preiselbeeren, Mandarinen)",
+          "name": "Gemischtes frisches Obst (Erdbeeren, Kiwis, Heidelbeeren, Mandarinen)",
           "note": null
         },
         "gelatina_per_dolci": {
@@ -7199,7 +7199,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Kaguya-sama: Love is War inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "gusci_di_frolla_per_tartelletta_gia_cotti": {
-          "name": "Follaschalen für bereits gekochten Würstchen",
+          "name": "Vorgebackene Tartelettböden aus Mürbeteig",
           "note": null
         },
         "formaggio_spalmabile": {
@@ -7215,7 +7215,7 @@
           "note": null
         },
         "uovo": {
-          "name": "Ei (Düse und getrennte Alben)",
+          "name": "Ei, Eiweiß und Eigelb getrennt",
           "note": null
         },
         "panna_fresca": {
@@ -7232,13 +7232,13 @@
         }
       },
       "stepTexts": {
-        "step_1": "Bringen Sie die Zutaten der Füllung bei Raumtemperatur und bereiten Sie die bereits gekochten und völlig kalten Fruchtschalen vor.",
+        "step_1": "Die Zutaten für die Füllung auf Zimmertemperatur bringen. Die vorgebackenen, vollständig abgekühlten Tartelettböden bereitstellen.",
         "step_2": "Arbeite Cream Cheese, Butter, Eigelb, Hälfte Zucker, Sahne, Stärke und Zitronensaft, bis eine glatte Creme.",
-        "step_3": "Gebt den L-Albume, indem ihr den restlichen Zucker nach und nach zu einem glänzenden Mergel mit weichen Spitzen hinzufügt.",
+        "step_3": "Das Eiweiß aufschlagen und nach und nach den restlichen Zucker zugeben, bis der Eischnee glänzt und weiche Spitzen bildet.",
         "step_4": "Fügen Sie die Meringa in zwei Drehungen mit sanften Bewegungen von unten nach oben in die Creme ein.",
         "step_5": "Füllen Sie die Schalen, indem Sie eine kleine Kuppel und glatte Oberfläche.",
         "step_6": "Spenella mit wenig Eigelb oder Milch, wenn Sie eine intensivere Vergoldung wünschen.",
-        "step_7": "Kochen Sie bei 200 °C für ca. 10-12 Minuten, bis die Oberfläche goldig ist, aber das Zentrum weich bleibt.",
+        "step_7": "Bei 200 °C etwa 10–12 Minuten backen, bis die Oberfläche goldbraun und die Füllung gestockt, aber cremig ist. Prüfen, ob die Füllung im Kern mindestens 71,1 °C erreicht; die Zeit ist ein Richtwert.",
         "step_8": "Vor dem Servieren einige Minuten abkühlen lassen; nicht länger garen als nötig, damit die Füllung cremig bleibt."
       }
     },
@@ -7252,7 +7252,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "Kuchenhefe",
+          "name": "Backpulver",
           "note": null
         },
         "zucchero_grezzo_di_canna": {
@@ -7284,7 +7284,7 @@
     },
     "recipe_000146": {
       "title": "Maguro Don – Reisschale mit frischem Thunfisch und Wasabi",
-      "description": "Maguro Don ist eine Reisschale mit Scheiben von Rotem Thunfisch, der ausdrücklich für den Rohverzehr geeignet sein muss. Der Thunfisch wird gemäß den Lieferantenvorgaben gekühlt, der Sushi-Reis gewürzt und abgekühlt. Eine kurze Marinade verleiht Geschmack, ersetzt aber keine Maßnahmen zur Lebensmittelsicherheit. Thunfischfilets müssen ausdrücklich für den rohen Verzehr geeignet und gemäß den Angaben des Lieferanten gekühlt gehalten sein.",
+      "description": "Maguro Don ist eine Reisschale mit Scheiben von Rotem Thunfisch, der ausdrücklich für den Rohverzehr geeignet sein muss. Der Thunfisch wird gemäß den Lieferantenvorgaben gekühlt, der Sushi-Reis gewürzt und etwas abgekühlt. Eine kurze Marinade verleiht Geschmack, ersetzt aber keine Maßnahmen zur Lebensmittelsicherheit. Thunfischfilets müssen ausdrücklich für den rohen Verzehr geeignet und gemäß den Angaben des Lieferanten gekühlt gehalten sein.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Midnight Diner: Tokyo Stories inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "filetto_di_tonno_rosso_per_sushi": {
@@ -7316,7 +7316,7 @@
           "note": null
         },
         "wasabi_fresco_in_pasta": {
-          "name": "Wasabi frisch in Nudeln",
+          "name": "Frische Wasabipaste",
           "note": null
         },
         "alga_nori_tagliato_a_striscioline_sottili": {
@@ -7340,7 +7340,7 @@
         "step_5": "Nur ausdrücklich für den Rohverzehr geeigneten, sachgerecht gekühlten Thunfisch verwenden. Mit sauberem Messer und Schneidebrett in 7–8 mm dicke Scheiben schneiden; die Klinge dabei um 45 Grad neigen.",
         "step_6": "In einer Schüssel mischt man Sojasoße mit Mirin.",
         "step_7": "Den Thunfisch 1–2 Minuten in der Soja-Mirin-Mischung marinieren und bis zum Servieren gekühlt halten. Durch Marinieren wird ungeeigneter roher Fisch nicht sicher.",
-        "step_8": "Legen Sie den Sushi-Reis in die Donburi-Schüssel.",
+        "step_8": "Den gewürzten, lauwarmen Sushi-Reis auf Donburi-Schalen verteilen.",
         "step_9": "Bestreuen Sie die Oberfläche mit der Nori-Alge in Streifen.",
         "step_10": "Thunfischscheiben fächerförmig über dem Reis anordnen.",
         "step_11": "Mit einem kleinen Klecks Wasabi, gehackten Frühlingszwiebeln und geröstetem Sesam garnieren.",
@@ -7406,14 +7406,14 @@
         }
       },
       "stepTexts": {
-        "step_1": "In einer Pfanne wärmt das Sesamöl auf und lastet Knoblauch und Ingwer.",
-        "step_2": "Fügen Sie bis knuspriges Schweinefleisch und Rosola gemahlenes Fleisch hinzu.",
+        "step_1": "Sesamöl in einer Pfanne erhitzen und Knoblauch und Ingwer anschwitzen.",
+        "step_2": "Schweinehackfleisch dazugeben, zerteilen und anbraten, bis es mit einem Lebensmittelthermometer gemessen mindestens 71,1 °C erreicht.",
         "step_3": "Schmecken Sie mit 1 Esslöffel Sojasauce und TobanDjan.",
         "step_4": "In einem Mörser oder Schüssel, emulgieren Sie die Pasta aus schwarzem Sesam mit dem gehackten Sesam, 1 Esslöffel Sojasauce und eine Schale heiße Brühe, bis eine glatte Creme.",
         "step_5": "Die restliche Hühnerbrühe erhitzen und die schwarze Sesambasis mit einem Schneebesen kräftig einrühren, bis sich der Sesam gleichmäßig verteilt.",
         "step_6": "Kochen Sie die Ramen-Nudeln in reichlich kochendem Wasser nicht salzig für 2 Minuten, dann spülen Sie sorgfältig.",
         "step_7": "Fügen Sie die schwarze und duftende Brühe in die Schüssel, adagia i nodels in der Mitte.",
-        "step_8": "Das angebratene Schweinefleisch, die halbierten marinierten Eier, Sojasprossen und reichlich Frühlingszwiebeln darauf anrichten."
+        "step_8": "Mit gegartem Schweinehackfleisch, halbierten marinierten Eiern, gut durchgegarten Sojasprossen und reichlich Frühlingszwiebel garnieren."
       }
     },
     "recipe_000148": {
@@ -7461,7 +7461,7 @@
         "step_4": "Die Sauce bei niedriger Hitze 3–4 Minuten leicht einkochen lassen, bis sie etwas eindickt.",
         "step_5": "Eine Grillplatte oder Grillpfanne bei hoher Hitze stark vorheizen.",
         "step_6": "Grillen Sie die Tintenfische und Tentakel für 2-3 Minuten pro Seite.",
-        "step_7": "Bestreichen Sie reichlich die Tintenfische mit Teriyaki-Soße in den letzten 2 Minuten des Kochens, drehen sie, bis die Oberfläche glänzend und karamelliert ist.",
+        "step_7": "Die Tintenfische in den letzten 2 Minuten mit Teriyakisoße bestreichen und wenden, bis sie glänzen und karamellisiert sind. Ganz durchgaren. Beim Servieren von zusätzlicher Soße diese vorher beiseitestellen und sauberes Besteck verwenden.",
         "step_8": "Den Tintenfisch entlang der bereits gesetzten Einschnitte in Scheiben schneiden.",
         "step_9": "Mit Kewpie-Mayonnaise und einer Prise Shichimi Togarashi servieren."
       }
@@ -7476,11 +7476,11 @@
           "note": null
         },
         "polpa_di_granchio_fresca_o_in_scatola_scolata": {
-          "name": "Krabbenfleisch, frisch oder in Dosen",
+          "name": "Bereits gegartes Krabbenfleisch, frisch oder aus der Dose und abgetropft",
           "note": null
         },
         "uovo_sbattute": {
-          "name": "Geworfene Eier",
+          "name": "Verquirlte Eier",
           "note": null
         },
         "cipollotto_freschi_tritati_finemente": {
@@ -7514,7 +7514,7 @@
         "step_3": "Knoblauch und die Hälfte der gehackten Frühlingszwiebeln sanft anbraten.",
         "step_4": "Fügen Sie die gestoßenen Eier hinzu und mischen Sie schnell, um weich Rühren zu erstellen.",
         "step_5": "Fügen Sie den Reis sofort in den Wok und springen Sie ihn für 3-4 Minuten in starkem Feuer, kontinuierlich mit dem Spachtel.",
-        "step_6": "Fügen Sie das Krabbenfleisch hinzu und mischen Sie vorsichtig, um das Fruchtfleisch zu vermischen, ohne das Fruchtfleisch übermäßig zu zerkleinern.",
+        "step_6": "Bereits gegartes, grob zerteiltes Krabbenfleisch vorsichtig unterheben, ohne es weiter zu zerzupfen. Erhitzen, bis das Gericht durchgehend dampfend heiß ist.",
         "step_7": "Fügen Sie die Sojasoße entlang der heiß gebrannten Wok-Ränder hinzu, um sie zu karamellieren, bevor Sie sie in Reis einbauen.",
         "step_8": "Salzregel und reichlich weißer Pfeffer.",
         "step_9": "Die restlichen frischen Frühlingszwiebeln unterheben und sehr heiß servieren."
@@ -7526,7 +7526,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer, Emiya-san Chi no Kyou no Gohan inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "tagliolini_soba_di_grano_saraceno": {
-          "name": "Buchweizenschnecken Soba",
+          "name": "Soba-Nudeln aus Buchweizen",
           "note": null
         },
         "petto_d_anatra_con_pelle": {
@@ -7577,7 +7577,7 @@
     },
     "recipe_000151": {
       "title": "Chashu Bun – gedämpfte Brötchen mit geschmortem Schweinefleisch",
-      "description": "Chashu Buns sind weiche, gedämpfte Brötchen aus Hefeteig. Die Teigstücke werden muschelförmig zusammengeklappt und ruhen vor dem Dämpfen. Die warmen Brötchen vorsichtig öffnen und mit glasierten Chashu-Scheiben vom Schwein, frischer Gurke und Frühlingszwiebeln füllen.",
+      "description": "Chashu Buns sind weiche, gedämpfte Brötchen aus Hefeteig. Die Teigstücke werden muschelförmig zusammengeklappt und ruhen vor dem Dämpfen. Die warmen Brötchen vorsichtig öffnen und mit glasierten Chashu-Scheiben vom Schwein, frischer Gurke und Frühlingszwiebeln füllen. 1 Stunde Gehzeit und weitere 15 Minuten Ruhezeit vor rund 12 Minuten im Dampf einplanen. Chashu bei Bedarf vorher zubereiten.",
       "animeContext": "Dieses Rezept ist thematisch von Dragon Ball, Food Wars! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "farina_tipo_00": {
@@ -7656,14 +7656,14 @@
         },
         "uovo_fresche": {
           "name": "frische Eier",
-          "note": null
+          "note": "Für ein weiches Eigelb nur pasteurisierte, zum Rohverzehr geeignete Eier verwenden. Normale Eier garen, bis Eiweiß und Eigelb fest sind."
         },
         "formaggio_gouda_o_mozzarella_per_pizza_grattugiata": {
           "name": "Gouda- oder Mozzarella-Käse für geriebene Pizza",
           "note": null
         },
         "panko": {
-          "name": "Panko (Japanischer Pony)",
+          "name": "Panko (japanisches Paniermehl)",
           "note": null
         },
         "prezzemolo_tritato": {
@@ -7677,7 +7677,7 @@
         "step_3": "In der Mitte jeder Form eine Vertiefung machen und vorsichtig ein Ei hineinschlagen.",
         "step_4": "Geben Sie den Käse rund um das Ei und komplett mit einem dünnen Staub von Panko.",
         "step_5": "Etwa 10–12 Minuten backen, bis der Käse geschmolzen und goldbraun ist und das Eiweiß gestockt ist.",
-        "step_6": "Prüfen Sie das Eigelb entsprechend dem gewünschten Ergebnis: Um es weich zu halten, vermeiden Sie unnötige Verlängerungen des Kochens.",
+        "step_6": "Normale Eier weitergaren, bis Eiweiß und Eigelb fest sind. Für ein weicheres Eigelb nur pasteurisierte, zum Rohverzehr geeignete Eier verwenden und die Packungsangaben beachten. Die Backzeit ist ein Richtwert.",
         "step_7": "Mit Petersilie bestreuen und sofort in der heißen ofenfesten Form servieren; Vorsicht beim Anfassen."
       }
     },
@@ -7699,7 +7699,7 @@
           "note": null
         },
         "amido_di_mais": {
-          "name": "Maisstärke (Katakuriko)",
+          "name": "Maisstärke",
           "note": null
         },
         "uovo": {
@@ -7807,7 +7807,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Emiya-san Chi no Kyou no Gohan, Midnight Diner inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "tranci_di_ricciola_fresca": {
-          "name": "Brüche von Ricciola kühl (Buri)",
+          "name": "Stücke frische Bernsteinmakrele (Buri)",
           "note": null
         },
         "radice_di_daikon_pelata_e_tagliata_a_dischi_di_2_c": {
@@ -7835,7 +7835,7 @@
           "note": null
         },
         "fettine_di_zenzero_fresco": {
-          "name": "Ingwerschnecken, frisch",
+          "name": "Scheiben frischer Ingwer",
           "note": null
         }
       },
@@ -7897,7 +7897,7 @@
         "step_3": "Filtern Sie die von den Muscheln freigesetzte Flüssigkeit sorgfältig und halten Sie sie zusammen mit den geöffneten Weichtieren beiseite.",
         "step_4": "Kombinieren Sie den Saft der Muscheln mit der Dashi-Brühe, fügen Sie die helle Sojasoße und eine Prise Salz hinzu.",
         "step_5": "Erhitzt die Brühe gut auf die Muscheln, ohne sie übermäßig zu reduzieren.",
-        "step_6": "Kochen Sie die Ramen-Nudeln in reichlich kochendem Wasser für 2 Minuten und spülen.",
+        "step_6": "Die Ramen-Nudeln 2 Minuten in reichlich kochendem Wasser garen und anschließend abgießen.",
         "step_7": "Geben Sie die Nudeln in die Schüssel und decken Sie sie mit der heißen Suppe an die Muscheln.",
         "step_8": "Adagia über den Muscheln in der Schale, Mais und Frühlingszwiebel frisch; komplett mit einer Nuss Butter, die die Meeresbrühe schmelzen wird."
       }
@@ -7936,7 +7936,7 @@
           "note": null
         },
         "semi_di_sesamo_bianco_e_nero_tostato_2_nero_tostato": {
-          "name": "Sesamsamen, geröstet",
+          "name": "Geröstete schwarze Sesamsamen",
           "note": null
         }
       },
@@ -7958,7 +7958,7 @@
       "animeContext": "Dieses Rezept ist thematisch von K-On!, Cardcaptor Sakura inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "uovo": {
-          "name": "Ei (getrennte Alben und Eigelb)",
+          "name": "Eier, Eiweiß und Eigelb getrennt",
           "note": null
         },
         "farina_per_dolci": {
@@ -7970,7 +7970,7 @@
           "note": null
         },
         "zucchero_semolato": {
-          "name": "Semolatzucker",
+          "name": "Kristallzucker",
           "note": null
         },
         "olio_di_semi_di_arachidi": {
@@ -7982,7 +7982,7 @@
           "note": null
         },
         "cremor_tartaro": {
-          "name": "Tartar-Cremor",
+          "name": "Weinstein",
           "note": null
         }
       },
@@ -8011,7 +8011,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "Kuchenhefe",
+          "name": "Backpulver",
           "note": null
         },
         "tuorlo_d_uovo": {
@@ -8019,19 +8019,19 @@
           "note": null
         },
         "pasta_di_fagioli_bianchi": {
-          "name": "Weiße Bohnen (Shiro-an)",
+          "name": "Süße weiße Bohnenpaste (Shiro-an)",
           "note": null
         },
         "castagne_sciroppate_o_lesse_intatte": {
-          "name": "Kastanien, intakt oder intakt gelesen",
+          "name": "Ganze Esskastanien in Sirup oder in Wasser gekocht",
           "note": null
         },
         "tuorlo_per_spennellatura": {
-          "name": "Eigelb zum Zerkleinern",
+          "name": "Eigelb zum Bestreichen",
           "note": null
         },
         "salsa_di_soia_per_spennellatura": {
-          "name": "Sojasoße zum Zerkleinern",
+          "name": "Sojasoße zum Bestreichen",
           "note": null
         },
         "semi_di_sesamo_nero": {
@@ -8041,19 +8041,19 @@
       },
       "stepTexts": {
         "step_1": "In einer Schüssel mischt er die kondensierte Milch mit dem Eigelb.",
-        "step_2": "Das Mehl mit der Hefe sieben und mit der Mischung mischen, bis du ein weiches Brot bekommst.",
-        "step_3": "Lassen Sie sich 20 Minuten im Kühlschrank ausruhen.",
-        "step_4": "Umwickle jede ganze Kastanie mit 20g White-an Pasta, indem du einen regulären Ball kreierst.",
+        "step_2": "Mehl und Backpulver sieben, zur Mischung geben und zu einem weichen Teig kneten.",
+        "step_3": "Den Teig 20 Minuten im Kühlschrank ruhen lassen.",
+        "step_4": "Jede ganze Esskastanie mit 20 g Shiro-an umhüllen und zu einer gleichmäßigen Kugel formen.",
         "step_5": "Teilen Sie den Teig in 8 Portionen, legen Sie ihn in Scheiben und wickeln Sie die Kastanienbälle und Shiro-an gut versiegeln die Kanten und geben eine Kastanienform.",
         "step_6": "Legen Sie auf einem Backblech mit Backpapier.",
-        "step_7": "Mischen Sie den Eigelb mit Sojasoße und spinella nur den oberen Teil der Manju.",
+        "step_7": "Das zum Bestreichen bestimmte Eigelb mit Sojasoße verrühren und nur die Oberseite der Manju damit bestreichen.",
         "step_8": "Tauchen Sie die Spitze in die Samen von schwarzem Sesam ein.",
         "step_9": "Kochen Sie in einem belüfteten Ofen bei 170 °C für 12-15 Minuten, bis die Kuppel gut goldig und glänzend ist."
       }
     },
     "recipe_000160": {
       "title": "Coffee Jelly – Kaffeegelee mit Eis und Schlagsahne",
-      "description": "Coffee Jelly ist eine gezuckerte Kaffeegelatine, die im Kühlschrank stopft und mit Würfeln serviert wird. Die Konsistenz kann mit Gelatine oder Agar nach unterschiedlichen Aktivierungsmethoden hergestellt werden; sie wird mit Vanille-Sahne und -Eis ergänzt. Die Kaffeegelatine wird in Würfel geschnitten und kalt mit Sahne und Vanilleeis erst am Ende serviert.",
+      "description": "Coffee Jelly ist eine gezuckerte Kaffeegelatine, die im Kühlschrank stopft und mit Würfeln serviert wird. Die Konsistenz kann mit Gelatine oder Agar nach unterschiedlichen Aktivierungsmethoden hergestellt werden; sie wird mit Vanille-Sahne und -Eis ergänzt. Die Kaffeegelatine wird in Würfel geschnitten und kalt mit Sahne und Vanilleeis erst am Ende serviert. Erhitzen und Aktivieren des Geliermittels sind vom Festwerden zu unterscheiden: Nach der Zubereitung mindestens 2 Stunden kühlen.",
       "animeContext": "Dieses Rezept ist thematisch von The Disastrous Life of Saiki K., K-On! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "caffe_espresso_lungo_o_americano_zuccherato": {
@@ -8061,7 +8061,7 @@
           "note": null
         },
         "zucchero_semolato": {
-          "name": "Semolatzucker",
+          "name": "Kristallzucker",
           "note": null
         },
         "gelatina_in_fogli": {
@@ -8069,7 +8069,7 @@
           "note": "Alternativ wird etwa 2 g Agar-Agar nach der produktspezifischen Aktivierungsmethode verwendet."
         },
         "panna_fresca_da_montare": {
-          "name": "Frisch zu montierende Sahne",
+          "name": "Schlagsahne zum Aufschlagen",
           "note": null
         },
         "gelato_alla_vaniglia": {
@@ -8078,12 +8078,12 @@
         }
       },
       "stepTexts": {
-        "step_1": "Legen Sie die Gelee in kaltem Wasser für ca. 5 Minuten; wenn Sie Agar verwenden, folgen Sie stattdessen dem für dieses Geliermittel vorgesehenen Kochen.",
-        "step_2": "Mach den Kaffee fertig und lass uns den Zucker los, während es noch warm ist.",
+        "step_1": "Die Gelatineblätter etwa 5 Minuten in kaltem Wasser einweichen. Bei Agar-Agar stattdessen die Kochanleitung auf der Packung beachten.",
+        "step_2": "Den Kaffee zubereiten und den Zucker darin auflösen, solange der Kaffee heiß ist.",
         "step_3": "Bei Gelatine den Topf vom Herd nehmen und die eingeweichten, gut ausgedrückten Blätter einrühren, bis sie sich auflösen; bei Agar die Mischung so lange kochen, wie es für die Aktivierung nötig ist.",
         "step_4": "In eine flache Form oder direkt in Gläser gießen und etwas abkühlen lassen.",
-        "step_5": "Legen Sie die Gelatine mindestens 2 Stunden lang in den Kühlschrank, bis die Gelee vollständig gehärtet ist.",
-        "step_6": "Wenn Sie eine Pyrofile verwendet haben, schneiden Sie den gefrorenen Kaffee in regelmäßigen Würfeln und verteilen Sie sie in Gläsern.",
+        "step_5": "Mindestens 2 Stunden in den Kühlschrank stellen, bis das Kaffeegelee fest ist.",
+        "step_6": "Bei Verwendung einer flachen Form das feste Kaffeegelee in gleichmäßige Würfel schneiden und auf die Gläser verteilen.",
         "step_7": "Komplett mit frischer oder leicht montierter Sahne und einer Vanilleeiskugel unmittelbar vor dem Servieren."
       }
     },
@@ -8121,7 +8121,7 @@
           "note": null
         },
         "fragole_fresche_e_banane_a_fettine_2_banane_a_fettine": {
-          "name": "Feldbananen",
+          "name": "Banane in Scheiben",
           "note": null
         },
         "sciroppo_di_cioccolato_o_nutella": {
@@ -8144,7 +8144,7 @@
     },
     "recipe_000162": {
       "title": "Yuzu-Sorbet – erfrischendes Sorbet aus japanischer Zitrusfrucht",
-      "description": "Yuzu-Sorbet wird aus Zuckersirup und Yuzu-Saft hergestellt und vor dem Gefrieren abgekühlt. Für eine lockere Textur sieht das Rezept pasteurisiertes Eiweiß vor; unpasteurisiertes rohes Eiweiß darf nicht als Ersatz verwendet werden. Das Rezept verwendet pasteurisiertes Eiweiß, das während des Gefrierens untergerührt wird; weiteres Durchmischen bricht die Eiskristalle auf.",
+      "description": "Yuzu-Sorbet wird aus Zuckersirup und Yuzu-Saft hergestellt und vor dem Gefrieren abgekühlt. Für eine lockere Textur sieht das Rezept pasteurisiertes Eiweiß vor; unpasteurisiertes rohes Eiweiß darf nicht als Ersatz verwendet werden. Das Rezept verwendet pasteurisiertes Eiweiß, das während des Gefrierens untergerührt wird; weiteres Durchmischen bricht die Eiskristalle auf. Die Gefrierzeit in zwei Abschnitten einplanen: 1 Stunde vor der Zugabe von pasteurisiertem Eiweiß, danach weitere 3 Stunden, dabei alle 45 Minuten umrühren. Das ist keine aktive Vorbereitungszeit.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Kaguya-sama: Love is War inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredientTexts": {
         "succo_di_yuzu_fresco_o_100_puro_imbottigliato": {
@@ -8175,7 +8175,7 @@
         "step_4": "Die Mischung in einen flachen Edelstahlbehälter füllen und ins Gefrierfach stellen.",
         "step_5": "Nach 1 Stunde, sobald der Sorbetansatz am Rand fest wird, ausschließlich pasteurisiertes Eiweiß steif schlagen und vorsichtig unterheben. Kein rohes, unpasteurisiertes Eiweiß verwenden.",
         "step_6": "Weitere 3 Stunden einfrieren. Alle 45 Minuten mit einer Gabel kräftig durchrühren, um die Eiskristalle aufzubrechen.",
-        "step_7": "Servieren Sie in eisigen Bechern mit Minzefolie oder Zitrusscheiben."
+        "step_7": "In vorgekühlten Bechern mit Minzblättern oder Zitrusscheiben servieren."
       }
     }
   }

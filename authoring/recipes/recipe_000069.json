@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000069",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Food Wars! - Shokugeki no Soma",
   "animeReferences": [
@@ -117,7 +117,7 @@
   "locales": {
     "en": {
       "title": "Baked Yuzu Cheesecake",
-      "description": "The Yuzu Cheesecake has a base of cookies and butter and a scented cheese filling with juice and yuzu peel. After cooking in the oven it must cool and rest in the refrigerator to adjust the consistency before cutting. The cheesecake must cool before resting in the refrigerator: the centre is slightly flickering and stabilizes without excessive cooking.",
+      "description": "The Yuzu Cheesecake has a base of cookies and butter and a scented cheese filling with juice and yuzu peel. After cooking in the oven it must cool and rest in the refrigerator to adjust the consistency before cutting. The cheesecake must cool before resting in the refrigerator: the centre is slightly flickering and stabilizes without excessive cooking. Allow 15 minutes of chilling for the base, about 45–50 minutes in the oven, then cooling and at least 4 hours in the refrigerator before serving.",
       "animeContext": "This recipe is thematically inspired by Food Wars! - Shokugeki no Soma, Kaichou wa Maid-sama!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "biscotti_secco": {
@@ -129,7 +129,7 @@
           "note": null
         },
         "formaggio_spalmabile": {
-          "name": "soft cheese (Philadelphia type)",
+          "name": "cream cheese (Philadelphia-style), softened",
           "note": null
         },
         "panna_fresca": {
@@ -164,13 +164,13 @@
         "step_4": "Add the egg and mix thoroughly.",
         "step_5": "Combine fresh cream, juice and Yuzu zest and finally sifted flour until the mixture is smooth and velvety.",
         "step_6": "Add the cream to the biscuit base.",
-        "step_7": "Cook in a static oven preheated to 160°C for about 45-50 minutes (the centre must remain slightly flickering).",
-        "step_8": "Let cool at room temperature and then rest in the fridge for at least 4 hours before serving decorating with thin slices of citrus."
+        "step_7": "Cook in a static oven preheated to 160°C for about 45-50 minutes (the centre must remain slightly flickering). The time is approximate: use a food thermometer to check that the filling reaches at least 71.1°C (160°F) at the centre.",
+        "step_8": "Let cool at room temperature and then rest in the fridge for at least 4 hours before serving decorating with thin slices of citrus. Do not leave the cheesecake out of the refrigerator for more than 2 hours, or 1 hour if the room is above 32°C (90°F)."
       }
     },
     "it": {
       "title": "Yuzu Cheesecake (Cheesecake Cotta allo Yuzu)",
-      "description": "La Yuzu Cheesecake ha una base di biscotti e burro e un ripieno al formaggio profumato con succo e scorza di yuzu. Dopo la cottura in forno deve raffreddarsi e riposare in frigorifero per assestare la consistenza prima del taglio. La cheesecake deve raffreddarsi prima del riposo in frigorifero: il centro leggermente tremolante si stabilizza senza una cottura eccessiva.",
+      "description": "La Yuzu Cheesecake ha una base di biscotti e burro e un ripieno al formaggio profumato con succo e scorza di yuzu. Dopo la cottura in forno deve raffreddarsi e riposare in frigorifero per assestare la consistenza prima del taglio. La cheesecake deve raffreddarsi prima del riposo in frigorifero: il centro leggermente tremolante si stabilizza senza una cottura eccessiva. Prevedi 15 minuti di frigorifero per la base, circa 45–50 minuti di forno, poi il raffreddamento e almeno 4 ore in frigorifero prima del servizio.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Food Wars! - Shokugeki no Soma, Kaichou wa Maid-sama!. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "biscotti_secco": {
@@ -217,13 +217,13 @@
         "step_4": "Unisci l'uovo e amalgama bene.",
         "step_5": "Unisci la panna fresca, il succo e la scorza di Yuzu ed infine la farina setacciata finché il composto non risulta liscio e vellutato.",
         "step_6": "Aggiungi la crema sulla base di biscotto.",
-        "step_7": "Cuoci in forno statico preriscaldato a 160°C per circa 45-50 minuti (il centro deve rimanere leggermente tremolante).",
-        "step_8": "Fai raffreddare a temperatura ambiente e poi riposare in frigo per almeno 4 ore prima di servire decorando con fette sottili di agrumi."
+        "step_7": "Cuoci in forno statico preriscaldato a 160°C per circa 45-50 minuti (il centro deve rimanere leggermente tremolante). Il tempo è indicativo: controlla con un termometro che il ripieno raggiunga almeno 71,1 °C al centro.",
+        "step_8": "Fai raffreddare a temperatura ambiente e poi riposare in frigo per almeno 4 ore prima di servire decorando con fette sottili di agrumi. Non lasciare la cheesecake fuori dal frigorifero per più di 2 ore (1 ora se l’ambiente supera 32 °C)."
       }
     },
     "es": {
       "title": "Tarta de queso al yuzu al horno",
-      "description": "La Yuzu Cheesecake tiene una base de galletas y mantequilla y un relleno de queso perfumado con jugo y corteza de yuzu. Después de la cocción en el horno debe enfriarse y descansar en la nevera para ajustar la consistencia antes del corte. La cheesecake debe enfriarse antes del descanso en la nevera: el centro ligeramente temblando se estabiliza sin una cocción excesiva.",
+      "description": "La Yuzu Cheesecake tiene una base de galletas y mantequilla y un relleno de queso perfumado con jugo y corteza de yuzu. Después de la cocción en el horno debe enfriarse y descansar en la nevera para ajustar la consistencia antes del corte. La cheesecake debe enfriarse antes del descanso en la nevera: el centro ligeramente temblando se estabiliza sin una cocción excesiva. Calcula 15 minutos de nevera para la base, unos 45–50 minutos de horno, el enfriado y al menos 4 horas en la nevera antes de servir.",
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars! - Shokugeki no Soma, Kaichou wa Maid-sama!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "biscotti_secco": {
@@ -235,7 +235,7 @@
           "note": null
         },
         "formaggio_spalmabile": {
-          "name": "queso esparcido (Tipo Filadelfia) suavizado",
+          "name": "queso crema para untar (tipo Philadelphia), ablandado",
           "note": null
         },
         "panna_fresca": {
@@ -270,13 +270,13 @@
         "step_4": "Añade el huevo y mezcla bien.",
         "step_5": "Mezcla la crema fresca, el jugo y la corteza de Yuzu y, finalmente, la harina tamizada hasta que la mezcla esté lisa y aterciopelada.",
         "step_6": "Añade la crema sobre la base de la galleta.",
-        "step_7": "Cocinar en horno estático precalentado a 160°C durante unos 45-50 minutos (el centro debe permanecer ligeramente temblando).",
-        "step_8": "Enfría a temperatura ambiente y luego descansa en la nevera durante al menos 4 horas antes de servir decorando con rodajas delgadas de cítricos."
+        "step_7": "Cocinar en horno estático precalentado a 160°C durante unos 45-50 minutos (el centro debe permanecer ligeramente temblando). El tiempo es orientativo: comprueba con un termómetro que el centro del relleno llegue al menos a 71,1 °C.",
+        "step_8": "Enfría a temperatura ambiente y luego descansa en la nevera durante al menos 4 horas antes de servir decorando con rodajas delgadas de cítricos. No dejes la tarta fuera del frigorífico más de 2 horas, o 1 hora si el ambiente supera los 32 °C."
       }
     },
     "fr": {
       "title": "Cheesecake au yuzu cuit au four",
-      "description": "La Yuzu Cheesecake dispose d'une base de biscuits et de beurre et d'une farce au fromage parfumée avec du jus et de l'écorce de yuzu. Après la cuisson au four, elle doit se refroidir et se reposer au réfrigérateur pour fixer la consistance avant la coupe. Le cheesecake doit se refroidir avant le repos au réfrigérateur: le centre légèrement tremblant se stabilise sans cuisson excessive.",
+      "description": "La Yuzu Cheesecake dispose d'une base de biscuits et de beurre et d'une farce au fromage parfumée avec du jus et de l'écorce de yuzu. Après la cuisson au four, elle doit se refroidir et se reposer au réfrigérateur pour fixer la consistance avant la coupe. Le cheesecake doit se refroidir avant le repos au réfrigérateur: le centre légèrement tremblant se stabilise sans cuisson excessive. Prévoyez 15 minutes au frais pour le fond, environ 45 à 50 minutes au four, le refroidissement puis au moins 4 heures au réfrigérateur avant de servir.",
       "animeContext": "Cette recette s'inspire librement de Food Wars! - Shokugeki no Soma, Kaichou wa Maid-sama!. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "biscotti_secco": {
@@ -288,7 +288,7 @@
           "note": null
         },
         "formaggio_spalmabile": {
-          "name": "fromage enduit (Type Philadelphie) adouci",
+          "name": "fromage frais à tartiner (type Philadelphia), ramolli",
           "note": null
         },
         "panna_fresca": {
@@ -318,18 +318,18 @@
       },
       "steps": {
         "step_1": "Coupez finement les biscuits et joignez-les au beurre fondu.",
-        "step_2": "Compactez-les au fond d'une tourte en papier four et mettez-les au réfrigérateur pendant 15 minutes.",
+        "step_2": "Tassez le mélange au fond d’un moule chemisé de papier cuisson, puis réfrigérez 15 minutes.",
         "step_3": "Dans un bol, le fromage à la crème est enduit de sucre.",
         "step_4": "Ajoutez l'œuf et mélangez soigneusement.",
         "step_5": "Combinez la crème fraîche, le jus et l'écorce de Yuzu et enfin la farine tamisée jusqu'à ce que le mélange soit lisse et velouté.",
         "step_6": "Ajoutez la crème sur la base de biscuit.",
-        "step_7": "Faites cuire au four statique préchauffé à 160°C pendant environ 45-50 minutes (le centre doit rester légèrement tremblant).",
-        "step_8": "Faites refroidir à température ambiante et reposez-vous au réfrigérateur pendant au moins 4 heures avant de servir en décorant avec des tranches minces d'agrumes."
+        "step_7": "Faites cuire au four statique préchauffé à 160°C pendant environ 45-50 minutes (le centre doit rester légèrement tremblant). Le temps est indicatif : vérifiez au thermomètre que le centre de la garniture atteint au moins 71,1 °C.",
+        "step_8": "Faites refroidir à température ambiante et reposez-vous au réfrigérateur pendant au moins 4 heures avant de servir en décorant avec des tranches minces d'agrumes. Ne laissez pas le cheesecake hors du réfrigérateur plus de 2 heures, ou 1 heure si la pièce dépasse 32 °C."
       }
     },
     "de": {
       "title": "Gebackener Yuzu-Käsekuchen",
-      "description": "Yuzu Cheesecake hat eine Basis von Keksen und Butter und eine Füllung mit Käse duftend mit Yuzu-Saft und Schale. Nach dem Backen im Ofen muss er sich abkühlen und im Kühlschrank ruhen, um die Konsistenz vor dem Schneiden zu beruhigen. Der Cheesecake muss vor der Ruhe im Kühlschrank abkühlen: das leicht zitternde Zentrum stabilisiert sich ohne übermäßiges Kochen.",
+      "description": "Yuzu Cheesecake hat eine Basis von Keksen und Butter und eine Füllung mit Käse duftend mit Yuzu-Saft und Schale. Nach dem Backen im Ofen muss er sich abkühlen und im Kühlschrank ruhen, um die Konsistenz vor dem Schneiden zu beruhigen. Der Cheesecake muss vor der Ruhe im Kühlschrank abkühlen: das leicht zitternde Zentrum stabilisiert sich ohne übermäßiges Kochen. Für den Boden 15 Minuten Kühlzeit, danach etwa 45–50 Minuten im Ofen, Abkühlen und vor dem Servieren mindestens 4 Stunden im Kühlschrank einplanen.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars! - Shokugeki no Soma, Kaichou wa Maid-sama! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "biscotti_secco": {
@@ -341,7 +341,7 @@
           "note": null
         },
         "formaggio_spalmabile": {
-          "name": "Käse (Typ Philadelphia) geschmeidig gemacht",
+          "name": "Frischkäse (Philadelphia-Art), weich",
           "note": null
         },
         "panna_fresca": {
@@ -376,13 +376,13 @@
         "step_4": "Das Ei zugeben und gründlich unterrühren.",
         "step_5": "Kombinieren Sie die frische Sahne, den Saft und die Schale von Yuzu und schließlich das gesiebte Mehl, bis die Mischung glatt und samtig ist.",
         "step_6": "Fügen Sie die Creme auf Keksbasis hinzu.",
-        "step_7": "Kochen Sie im vorgeheizten statischen Ofen bei 160 °C für ca. 45-50 Minuten (die Mitte sollte leicht zittern).",
-        "step_8": "Lassen Sie es auf Raumtemperatur abkühlen und dann mindestens 4 Stunden im Kühlschrank ruhen, bevor Sie mit dünnen Scheiben von Zitrusfrüchten servieren."
+        "step_7": "Kochen Sie im vorgeheizten statischen Ofen bei 160 °C für ca. 45-50 Minuten (die Mitte sollte leicht zittern). Die Zeit ist nur ein Richtwert: Im Kern der Füllung mit einem Küchenthermometer mindestens 71,1 °C prüfen.",
+        "step_8": "Lassen Sie es auf Raumtemperatur abkühlen und dann mindestens 4 Stunden im Kühlschrank ruhen, bevor Sie mit dünnen Scheiben von Zitrusfrüchten servieren. Den Käsekuchen höchstens 2 Stunden ungekühlt lassen, bei Raumtemperaturen über 32 °C höchstens 1 Stunde."
       }
     },
     "pt": {
       "title": "Cheesecake de yuzu no forno",
-      "description": "O Yuzu Cheesecake tem uma base de biscoitos e manteiga e um recheio de queijo perfumado com suco e casca de yuzu. Depois de cozinhar no forno, ele deve esfriar e descansar no frigorífico para ajustar a consistência antes do corte. O cheesecake deve esfriar antes de descansar no frigorífico: o centro está ligeiramente piscando e estabiliza- se sem cozimento excessivo.",
+      "description": "O Yuzu Cheesecake tem uma base de biscoitos e manteiga e um recheio de queijo perfumado com suco e casca de yuzu. Depois de cozinhar no forno, ele deve esfriar e descansar no frigorífico para ajustar a consistência antes do corte. O cheesecake deve esfriar antes de descansar no frigorífico: o centro está ligeiramente piscando e estabiliza- se sem cozimento excessivo. Conte com 15 minutos no frigorífico para a base, cerca de 45–50 minutos no forno, arrefecimento e pelo menos 4 horas no frigorífico antes de servir. Antes de servir, confirme com um termómetro de cozinha que o centro da preparação com ovos atingiu pelo menos 71,1 °C; prolongue a cozedura se necessário.",
       "animeContext": "Esta receita inspira-se tematicamente em Food Wars! - Shokugeki no Soma, Kaichou wa Maid-sama!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "biscotti_secco": {
@@ -394,7 +394,7 @@
           "note": null
         },
         "formaggio_spalmabile": {
-          "name": "queijo macio (tipo Filadelfia)",
+          "name": "queijo-creme para barrar (tipo Philadelphia), amolecido",
           "note": null
         },
         "panna_fresca": {
@@ -430,7 +430,7 @@
         "step_5": "Junte as natas, o sumo e a raspa de yuzu e, por fim, a farinha peneirada; misture até obter um creme liso.",
         "step_6": "Adicione o creme à base de biscoitos.",
         "step_7": "Leve ao forno estático pré-aquecido a 160 °C durante cerca de 45–50 minutos; o centro deve manter-se ligeiramente trémulo.",
-        "step_8": "Deixe esfriar à temperatura ambiente e, em seguida, descanse no frigorífico durante pelo menos 4 horas antes de servir decoração com fatias finas de citrinos."
+        "step_8": "Deixe esfriar à temperatura ambiente e, em seguida, descanse no frigorífico durante pelo menos 4 horas antes de servir decoração com fatias finas de citrinos. Não deixe o cheesecake fora do frigorífico mais de 2 horas, ou 1 hora se o ambiente estiver acima de 32 °C."
       }
     }
   }

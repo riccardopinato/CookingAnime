@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000006",
-  "contentVersion": 4,
+  "contentVersion": 5,
   "status": "published",
   "inspirationTitle": "Ranma ½",
   "prepMinutes": 20,
@@ -118,7 +118,7 @@
         },
         "aoki_seaweed": {
           "name": "Aonori seaweed",
-          "note": "corrected culinary term; stable internal ID retained"
+          "note": "for finishing"
         }
       },
       "steps": {
@@ -168,7 +168,7 @@
         },
         "aoki_seaweed": {
           "name": "Aonori (alga verde essiccata)",
-          "note": "terminologia culinaria corretta; ID interno mantenuto stabile"
+          "note": "per guarnire"
         }
       },
       "steps": {
@@ -218,7 +218,7 @@
         },
         "aoki_seaweed": {
           "name": "Aonori (alga verde seca)",
-          "note": "término culinario corregido; ID interno estable conservado"
+          "note": "para terminar"
         }
       },
       "steps": {
@@ -268,7 +268,7 @@
         },
         "aoki_seaweed": {
           "name": "Aonori (algue verte séchée)",
-          "note": "terme culinaire corrigé; identifiant interne stable conservé"
+          "note": "pour la garniture"
         }
       },
       "steps": {
@@ -318,7 +318,7 @@
         },
         "aoki_seaweed": {
           "name": "Aonori (getrocknete Grünalge)",
-          "note": "korrigierter kulinarischer Begriff; stabile interne ID beibehalten"
+          "note": "zum Garnieren"
         }
       },
       "steps": {
@@ -368,7 +368,7 @@
         },
         "aoki_seaweed": {
           "name": "Aonori (alga verde seca)",
-          "note": "termo culinário corrigido; ID interno estável mantido"
+          "note": "para finalizar"
         }
       },
       "steps": {

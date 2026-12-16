@@ -4,7 +4,7 @@
   "recipes": {
     "recipe_000001": {
       "title": "Skillet Eggs with Crispy Bacon",
-      "description": "A rustic skillet breakfast of crisp-edged bacon and gently set eggs, cooked in the same pan so the rendered fat seasons everything. The goal is contrast: bacon browned at the edges, whites fully set and yolks still soft if desired.",
+      "description": "A rustic skillet breakfast of crisp-edged bacon and gently set eggs, cooked in the same pan so the rendered fat seasons everything. The goal is contrast: bacon browned at the edges, whites fully set and yolks set for ordinary eggs.",
       "animeContext": "This dish has a direct film reference: Calcifer cooks the bacon and eggs in Howl's Moving Castle. The app recreates the food itself in practical kitchen terms without reproducing dialogue or film imagery.",
       "ingredientTexts": {
         "smoked_bacon": {
@@ -32,7 +32,7 @@
         "heat_pan": "Warm a cast-iron or heavy skillet over medium heat and melt the butter. Let the pan heat for 1–2 minutes before the butter goes in; it should foam gently, not brown immediately.",
         "crisp_bacon": "Lay in the bacon and cook until the edges are browned and crisp while the centre stays tender. Turn once or twice and allow 4–6 minutes for the fat to render; lower the heat if the lean meat darkens before the fat turns translucent.",
         "add_eggs": "Move the bacon toward the sides of the pan, then crack the eggs into the open centre without breaking the yolks. Crack each egg into a small cup first if you want more control, then slide it into the pan so shell fragments never reach the skillet.",
-        "finish_eggs": "Lower the heat and cook gently until the whites are set and the yolks are still soft. Cook 3–5 minutes depending on the pan and preferred yolk; cover for the final minute if the top of the white remains translucent.",
+        "finish_eggs": "Lower the heat and cook gently; 3–5 minutes is a guide. Cover for the final minute if the top of the white is still translucent. For ordinary eggs, cook until both whites and yolks are set. For a soft yolk, use only pasteurized eggs expressly suitable for that preparation.",
         "season_serve": "Finish with black pepper and serve immediately with toasted rustic bread. Rest the pan off heat for only 30 seconds before serving; longer waiting keeps cooking the yolks."
       }
     },
@@ -132,7 +132,7 @@
         "simmer_onion": "Combine dashi, soy sauce, mirin and sugar in a small skillet. Add the onion and simmer until softened. Keep the pan at a quiet simmer for about 5 minutes; the onion should turn translucent and tender while enough liquid remains to steam the egg.",
         "add_tonkatsu": "Slice the fried pork cutlets into strips and lay them over the seasoned onion. Place the cutlet crust-side up and simmer only 30–60 seconds before adding egg; longer soaking makes the entire panko layer soft.",
         "add_eggs": "Beat the eggs only lightly, then pour them over the cutlets so distinct streaks of white and yolk remain. Pour in a loose spiral rather than one spot so some egg touches the broth while some stays on the cutlet.",
-        "steam_finish": "Cover and cook briefly, stopping while the egg is still soft and creamy rather than fully firm. About 60–90 seconds covered is usually enough; stop while the surface is still glossy because residual heat continues setting the egg.",
+        "steam_finish": "Cover and cook gently; 60–90 seconds is only a guide. A glossy surface or residual heat does not establish doneness. Before serving, check with a food thermometer that the centre of the egg dish reaches at least 71.1°C (160°F); keep cooking if needed.",
         "assemble_bowl": "Fill two bowls with hot rice, slide the pork-and-egg mixture on top and finish with peas or chives. Use freshly steamed rice and transfer the pan contents in one piece if possible so the layers remain visually distinct."
       }
     },
@@ -260,7 +260,7 @@
         },
         "aoki_seaweed": {
           "name": "Aonori seaweed",
-          "note": "corrected culinary term; stable internal ID retained"
+          "note": "for finishing"
         }
       },
       "stepTexts": {
@@ -365,10 +365,10 @@
         }
       },
       "stepTexts": {
-        "cook_rice_filling": "Sauté the chicken and onion in a lightly oiled pan. Add the steamed rice and ketchup, then toss until the rice is evenly coated and hot. Cook the chicken until no raw centre remains before adding the rice. Fry the ketchup briefly against the hot pan before mixing it through so it loses its raw acidity and coats the grains rather than pooling.",
+        "cook_rice_filling": "Sauté the chicken and onion in a lightly oiled pan. Use a food thermometer to confirm at least 74°C (165°F) in the centre of the thickest piece of chicken; keep cooking if needed. Only then fry the ketchup briefly against the hot pan; add the steamed rice and toss until hot and evenly coated.",
         "shape_rice": "Shape the seasoned rice into a neat oval mound on a plate. Shape with a spoon rather than compressing hard; leaving a little air between the grains keeps the centre tender.",
         "beat_eggs": "Beat the eggs with the milk and a little salt and pepper. Strain the beaten eggs if you want an especially smooth omelette and let large bubbles settle for a minute.",
-        "cook_omelette": "Melt the butter in a clean pan over medium-low heat and cook the eggs as a soft, flexible omelette. Use medium-low heat and stop while the upper surface is still slightly glossy; the residual heat will finish it after it leaves the pan.",
+        "cook_omelette": "Melt the butter in a clean pan over medium-low heat and cook a soft, pliable omelette. Do not rely on a glossy surface or carryover heat. Before serving, check with a food thermometer that the centre of the egg dish reaches at least 71.1°C (160°F); keep cooking if needed.",
         "wrap_and_decorate": "Lay the omelette over the rice so it covers the mound, then decorate the top with a heart or short message in ketchup. Drape or wrap the omelette immediately while it is still flexible, then add ketchup decoration only after plating so the egg surface stays clean."
       }
     },
@@ -558,7 +558,7 @@
     },
     "recipe_000013": {
       "title": "Japanese Curry Rice",
-      "description": "A thick Japanese curry rice with chicken, onion, carrot and potato, finished with commercial curry roux and a small amount of grated apple for rounded sweetness. The sauce should be glossy and spoon-coating rather than soupy.",
+      "description": "A thick Japanese curry rice with beef or pork, onion, carrot and potato, finished with commercial curry roux and a small amount of grated apple for rounded sweetness. The sauce should be glossy and spoon-coating rather than soupy.",
       "animeContext": "Curry is a recurring Persona 5 food through Café Leblanc and Sojiro’s signature curry. This app bowl follows real Japanese curry-rice technique rather than attempting to duplicate a fictional secret recipe.",
       "ingredientTexts": {
         "beef_or_pork": {
@@ -752,7 +752,7 @@
       "stepTexts": {
         "step_1": "Cut the chicken into 3–4 cm pieces and marinate for 20 minutes with soy sauce, sake, ginger and garlic. Keep pieces close to 3–4 cm so they fry at the same rate; leave a little skin on each piece because it protects the meat and becomes especially crisp. Marinate in the refrigerator, not at room temperature, and keep the time moderate so soy sauce seasons without making the exterior overly salty. Drain excess liquid before coating.",
         "step_2": "Coat each piece generously in potato starch. Coat immediately before frying and squeeze a little starch onto uneven folds of skin; loose dry patches create the characteristic craggy karaage crust.",
-        "step_3": "Fry in small batches so the oil stays near the target temperature. The first fry should cook the chicken through gently without taking the crust past pale gold. Fry at about 160°C for 4 minutes, drain and rest for 2 minutes. Rest on a wire rack, not paper, for several minutes; air circulation prevents the underside from steaming while carryover heat moves toward the centre. Raise the oil temperature and fry only until the exterior turns deep golden and audibly crisp, usually under 1–2 minutes. The chicken must already be safely cooked before this fast finishing step.",
+        "step_3": "For the first fry, cook small batches at about 160°C for around 4 minutes, until pale gold. Drain and rest 2 minutes on a wire rack, not on paper. Use a food thermometer to confirm at least 74°C (165°F) in the centre of the thickest piece of chicken; keep cooking if needed.",
         "step_4": "Fry again at about 180°C for 1 minute until deeply crisp and serve with lemon. Season only after tasting because the marinade is salty, and serve with lemon immediately while the crust is dry and brittle."
       }
     },
@@ -845,10 +845,10 @@
       },
       "stepTexts": {
         "step_1": "Knead flour, yeast, lukewarm water and sugar until smooth, then proof for about 1 hour until doubled. Use water that is warm rather than hot so the yeast is not damaged; the mixture should form a shaggy dough with no dry flour before kneading. Knead until the surface becomes smooth and elastic rather than simply timing the process. If the dough tears immediately when stretched, give it a short rest and knead a little longer. Judge the first proof by volume: the dough should roughly double and feel airy. In a cool room it may need longer than the stated hour.",
-        "step_2": "Mix the pork with squeezed chopped cabbage, spring onion, ginger, soy sauce and sesame oil. Mix the filling until the pork becomes slightly tacky so it holds together, but keep it refrigerated until assembly. Squeeze excess water from cabbage and mushrooms if they are wet.",
+        "step_2": "Mix the pork with chopped, squeezed cabbage, chopped shiitake, spring onion, ginger, soy sauce and sesame oil. Remove excess moisture from the cabbage and mushrooms first if they are very wet. Mix until the filling is slightly tacky and cohesive, then refrigerate it until shaping the buns.",
         "step_3": "Divide the dough, roll into discs with thinner edges and place a spoonful of filling in the centre. Keep unused portions covered while shaping so the surface does not skin over; a dry edge is difficult to pleat and seal. Keep the centre of each wrapper thicker than the rim, place filling in the middle and pleat the thin edge upward. Pinch the final opening firmly closed so meat juices stay inside during steaming.",
         "step_4": "Pleat the edges together to close each bun into a small pouch. Let shaped buns become visibly puffy before steaming, but not fully doubled; overproofed buns can wrinkle or collapse after cooking.",
-        "step_5": "Steam on parchment squares for 15–18 minutes and let stand briefly before opening the steamer. Start with active steam, keep the lid closed during cooking and verify the pork filling is safely cooked. When time is up, turn off the heat and wait 3–5 minutes before opening the lid gradually to reduce collapse."
+        "step_5": "Place the buns on squares of parchment and steam over already active steam with the lid on for about 15–18 minutes. Before serving, use a food thermometer to confirm at least 71.1°C (160°F) at the centre of the ground-pork filling; steam longer if needed. When cooked, turn off the heat, wait 3–5 minutes, then open the lid gradually to prevent the buns collapsing."
       }
     },
     "recipe_000019": {
@@ -1410,7 +1410,7 @@
       },
       "stepTexts": {
         "cook_potatoes": "Peel and cut the potatoes into even chunks. Simmer in salted water until a knife passes through without resistance, then drain very thoroughly and mash while hot. Return briefly to the warm dry pan if needed to steam off excess moisture.",
-        "cook_filling": "Melt butter in a skillet, soften the onion until translucent, then add the ground meat. Brown while breaking it into small crumbs; season with soy sauce, pepper and a small pinch of nutmeg and cook until no pink remains.",
+        "cook_filling": "Melt butter in a skillet, soften the onion until translucent, then add the ground meat. Brown while breaking it into small crumbs; season with soy sauce, pepper and a small pinch of nutmeg. Before serving, check with a food thermometer that the centre of the ground meat reaches at least 71.1°C (160°F); keep cooking if needed.",
         "mix_cool": "Mix the hot dry potato with the cooked meat and onion. Spread the mixture in a shallow tray so it cools quickly; once steam has stopped, refrigerate until cool enough to hold its shape rather than leaving it at room temperature for a long period.",
         "shape": "Divide into eight portions and press each into a compact oval about 2 cm thick. Smooth cracks with damp hands; loose edges can split when they hit the oil.",
         "bread": "Coat each croquette lightly in flour, then beaten egg, then panko. Press just enough to cover completely and chill briefly while the oil heats so the coating sets.",
@@ -1640,7 +1640,7 @@
         "prep_cabbage_filling": "Salt the finely chopped cabbage lightly and leave 10 minutes, then squeeze it very dry. Mix with pork, scallion, garlic, ginger, soy sauce and sesame oil, stirring in one direction until the filling becomes tacky; keep chilled until folding.",
         "fold": "Place about a teaspoon of filling in the centre of each wrapper. Moisten only the rim, fold and pleat the front edge against the flat back edge, pressing out trapped air. Keep finished dumplings covered so the wrappers do not dry.",
         "brown_bases": "Heat a non-stick skillet over medium heat with neutral oil. Arrange gyoza flat-side down in a tight ring or rows and cook 2–3 minutes until the bases are evenly golden.",
-        "steam": "Whisk water and cornstarch until completely smooth and pour around, not directly over, the gyoza. Cover immediately and steam 5–6 minutes, until the pork filling is fully cooked and most liquid has evaporated.",
+        "steam": "Whisk water and cornstarch until completely smooth and pour around, not directly over, the gyoza. Cover immediately and steam 5–6 minutes, until the pork filling is fully cooked and most liquid has evaporated. Before serving, check with a food thermometer that the centre of the ground meat reaches at least 71.1°C (160°F); keep cooking if needed.",
         "crisp_wings": "Remove the lid and continue over medium heat until the remaining starch mixture dries into a thin golden lace. Add a few drops of sesame oil around the edge and cook another 1–2 minutes until crisp and releasing from the pan.",
         "invert_serve": "Loosen the edge with a thin spatula, place a large plate over the skillet and invert in one confident motion so the crisp lace faces upward. Serve immediately while the wing is brittle."
       }
@@ -2068,7 +2068,7 @@
         "separate_eggs": "Separate yolks and whites into perfectly clean dry bowls. Whisk yolks with cream, salt and white pepper until smooth; any yolk or grease in the whites can prevent a stable foam.",
         "whip_whites": "Whip the whites from foamy to firm glossy peaks. Stop as soon as the peak stands upright with a slight curl; dry, grainy whites are harder to fold and produce a rough omelette.",
         "fold": "Stir one third of the whites into the yolks to lighten them, then fold the rest in two additions with a wide spatula. Turn the bowl and scoop from the bottom until no large white streaks remain.",
-        "cook_covered": "Melt butter in a 20–22 cm non-stick pan over low heat. Add the foam, level gently, cover and cook about 5–6 minutes until the base is golden and the top is just set and springy; keep the heat low so the bottom does not burn before the centre cooks.",
+        "cook_covered": "Melt butter in a 20–22 cm non-stick pan over low heat. Add the foam, level gently, cover and cook about 5–6 minutes until the base is golden and the top is just set and springy; keep the heat low so the bottom does not burn before the centre cooks. Before serving, check with a food thermometer that the centre of the egg dish reaches at least 71.1°C (160°F); keep cooking if needed.",
         "fold_serve": "Slide a spatula underneath, fold the omelette in half without pressing out the air and transfer to a warm plate. Spoon the hot tomato sauce around, not over, the centre so the soufflé stays visible; finish with chives and serve immediately."
       }
     },
@@ -2144,11 +2144,11 @@
       },
       "stepTexts": {
         "prep": "Cut pork, squid, cabbage, carrot, kamaboko and shiitake into even bite-size pieces and have everything beside the stove. Champon is cooked quickly, so the mise en place should be complete before the wok heats.",
-        "mix_soup": "Mix water, chicken-stock base, oyster sauce, sake, sugar and salt until dissolved. Taste the uncooked mix only for salt balance if your stock base is safe to taste; otherwise adjust after simmering.",
+        "mix_soup": "Mix water, chicken-stock base, oyster sauce, sake, sugar and salt until dissolved. If the stock base is very concentrated, adjust the seasoning after the initial simmer.",
         "stir_fry_proteins": "Heat oil in a wok over high heat. Add pork, shrimp and squid and stir-fry 2–3 minutes until the pork changes colour and seafood is just beginning to turn opaque; do not fully overcook it at this stage.",
         "stir_fry_veg": "Add carrot, cabbage, shiitake and kamaboko and toss another 2–3 minutes. Keep the vegetables bright and slightly crisp because they continue cooking in the soup.",
         "simmer_soup": "Pour in the prepared soup and bring to a lively simmer. Add bean sprouts and cook about 2 minutes, skimming any foam; the broth should be savoury and full-bodied but not milky.",
-        "add_noodles": "Add champon noodles directly to the wok and simmer 3–4 minutes, or according to the package, so they absorb the soup. Return the seafood to perfect doneness, divide noodles and toppings between bowls and serve immediately."
+        "add_noodles": "Add champon noodles directly to the wok and simmer 3–4 minutes, or according to the package, so they absorb the soup. Finish cooking the seafood, divide noodles and toppings between bowls and serve immediately."
       }
     },
     "recipe_000043": {
@@ -2590,7 +2590,7 @@
     },
     "recipe_000052": {
       "title": "Kare Pan — crispy fried Japanese curry buns",
-      "description": "The Kare Pan contains a thick curry filling in a leavened and breaded wrap in the panko. After a first leavening the dough is divided, stuffed and sealed, then the sandwiches are fried until they get a golden crust and crunchy. The curry must be cold before filling: so the closure remains compact and the panko adheres during frying.",
+      "description": "The Kare Pan contains a thick curry filling in a leavened and breaded wrap in the panko. After a first leavening the dough is divided, stuffed and sealed, then the sandwiches are fried until they get a golden crust and crunchy. The curry must be cold before filling: so the closure remains compact and the panko adheres during frying. Allow 1 hour for rising and 15 minutes of resting after breading. Have the cooked curry chilled in advance; frying takes about 2–3 minutes per side.",
       "animeContext": "This recipe is thematically inspired by Black Butler (Kuroshitsuji), My Hero Academia. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "farina_00": {
@@ -2622,7 +2622,7 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "egg beaten",
+          "name": "beaten egg",
           "note": null
         },
         "panko": {
@@ -2676,7 +2676,7 @@
           "note": null
         },
         "acqua_ghiacciata": {
-          "name": "frozen water",
+          "name": "ice-cold water",
           "note": null
         },
         "cubetti_di_ghiaccio": {
@@ -2712,7 +2712,7 @@
         "step_5": "Work the yolk slightly with ice water.",
         "step_6": "Mix the flour all at once and mix very little with the chopsticks (the batter must remain lumpy and very cold).",
         "step_7": "Heats abundant oil at 180°C.",
-        "step_8": "Slightly infarina shrimps and vegetables, dip them in the cold batter and fry them for about 2-3 minutes until the tempura is golden and crispy.",
+        "step_8": "Lightly dust shrimp and vegetables with flour and dip in the cold batter. Fry about 2–3 minutes, until the coating is golden, crisp and cooked through. Before serving, check that the shrimp flesh is firm and opaque; browned batter alone is not enough.",
         "step_9": "Divide the hot rice between donburi bowls and drizzle with a spoonful of tentsuyu. Place the freshly fried shrimp and vegetables on top, add a little more warm sauce and serve promptly."
       }
     },
@@ -2779,10 +2779,10 @@
         "step_6": "Practice a slight pressure in the center of each burger with your thumb (it will prevent it from swelling excessively during cooking).",
         "step_7": "Heat a little oil in a pan over medium heat.",
         "step_8": "Cook the hamburgers for 3 minutes per side until golden.",
-        "step_9": "Add 2 tablespoons of water in the pan, cover immediately with the lid and let steam over low heat for 6-8 minutes.",
+        "step_9": "Add 2 tablespoons of water to the pan, cover immediately and cook over low heat for about 6–8 minutes. Before taking the patties out, use a food thermometer to confirm at least 71.1°C (160°F) at the centre of the thickest one; cook longer if needed. The time is a guide, not a doneness check.",
         "step_10": "Transfer the burgers to the dishes.",
         "step_11": "In the same pan with meat juices, combine butter, ketchup, tonkatsu sauce, water and sugar.",
-        "step_12": "Boil for 2 minutes mixing until you get a shiny and dense sauce.",
+        "step_12": "Let the sauce simmer for 2 minutes, stirring until glossy and thick.",
         "step_13": "Add the hot sauce over the Hambagu and serve with rice or vegetables."
       }
     },
@@ -2816,7 +2816,7 @@
           "note": null
         },
         "tofu_rigido_a_cubetti": {
-          "name": "rigid cube tofu",
+          "name": "firm tofu, cubed",
           "note": null
         },
         "cipollotto_fresco_affettato": {
@@ -2828,7 +2828,7 @@
           "note": null
         },
         "aburaage": {
-          "name": "optional aburaage (fried tofu browser)",
+          "name": "optional aburaage (fried tofu sheet)",
           "note": null
         }
       },
@@ -2845,11 +2845,11 @@
     },
     "recipe_000056": {
       "title": "Chirashizushi — festive sushi rice topped with fish and vegetables",
-      "description": "The Chirashizushi has on the sushi rice seasoned and warmed a mosaic of omelette strips, fish, shrimp, cucumber and salmon eggs. The preparation is above all a delicate assembly; the sea ingredients intended to be served raw require a specific verification of fitness and conservation.",
+      "description": "Chirashizushi is a mosaic of thin omelette strips, fish, cooked shrimp, cucumber and salmon roe on seasoned sushi rice that has cooled slightly. Arrange the toppings gently and assemble immediately before serving. Only use seafood expressly intended for raw consumption when serving it raw, and follow the supplier’s cold-storage instructions.",
       "animeContext": "This recipe is thematically inspired by Fruits Basket, Kimi ni Todoke. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "riso_per_sushi_cotto_e_condito_con_aceto_di_riso": {
-          "name": "rice for cooked sushi and seasoned with rice vinegar",
+          "name": "cooked sushi rice seasoned with rice vinegar",
           "note": null
         },
         "zucchero_e_sale_1_zucchero": {
@@ -2861,11 +2861,11 @@
           "note": null
         },
         "salmone_fresco_per_sashimi_a_cubetti": {
-          "name": "salmon suitable for sashimi, diced",
+          "name": "Diced salmon, expressly suitable for raw consumption",
           "note": null
         },
         "tonno_fresco_a_cubetti": {
-          "name": "Fresh tuna in cubes",
+          "name": "Diced tuna, expressly suitable for raw consumption",
           "note": null
         },
         "gamberi_cotti_sgusciati": {
@@ -2873,7 +2873,7 @@
           "note": null
         },
         "uovo": {
-          "name": "egg (to make the thin cottage kinhi tamago)",
+          "name": "eggs, for a thin kinshi tamago omelette",
           "note": null
         },
         "cetriolo_giapponese_a_fettine_sottili": {
@@ -2889,7 +2889,7 @@
           "note": null
         },
         "semi_di_sesamo_tostati_e_striscioline_di_alga_nori_2_striscioline_di_alga_nori": {
-          "name": "Alga nori stripes",
+          "name": "thin strips of nori seaweed",
           "note": null
         }
       },
@@ -2899,7 +2899,7 @@
         "step_3": "Cook a very thin omelette in a lightly oiled pan; cool and cut into fine strips (kinshi tamago).",
         "step_4": "Cover the surface of the rice with the fine omelette strips.",
         "step_5": "Arrange the diced salmon, tuna, peeled cooked shrimp and thin cucumber slices attractively on the rice. Use salmon and tuna expressly supplied as suitable for raw consumption, following the supplier's freezing and refrigeration guidance. Keep chilled and assemble just before serving; a fresh appearance does not establish safety.",
-        "step_6": "Add a little salmon roe (ikura) at the centre; sprinkle with toasted sesame seeds and thin nori strips.",
+        "step_6": "Add a little salmon roe (ikura) at the centre; sprinkle with toasted sesame seeds and thin nori strips. Only use ikura expressly suitable for serving without cooking, following the label and keeping chilled; omit if this cannot be verified.",
         "step_7": "Serve cool, with soy sauce and wasabi on the side."
       }
     },
@@ -2909,7 +2909,7 @@
       "animeContext": "This recipe is thematically inspired by Gintama, Samurai Champloo. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "farina_di_riso_glutinoso": {
-          "name": "Gluteny rice flour (Shiratamako or Mochiko)",
+          "name": "glutinous rice flour (Shiratamako or Mochiko)",
           "note": null
         },
         "90ml_di_acqua_tiepida": {
@@ -2997,7 +2997,7 @@
         "step_6": "Combine the strawberry powder/coloring to the third part and knead until it becomes pink confection.",
         "step_7": "Shape 4 balls from each cake of color (you will get 4 green balls, 4 white and 4 pink).",
         "step_8": "Bake the balls in boiling water divided by color (first white, then pink, finally green) for about 2-3 minutes since they come up to the surface.",
-        "step_9": "Transfer them to frozen water.",
+        "step_9": "Transfer them to ice-cold water.",
         "step_10": "Stick a green ball down on each bamboo skewer, a white ball in the middle and a pink ball on top.",
         "step_11": "Serve at room temperature."
       }
@@ -3058,7 +3058,7 @@
           "note": null
         },
         "zucchero_semolato": {
-          "name": "semolate sugar",
+          "name": "granulated sugar",
           "note": null
         },
         "farina_per_pane_o_farina_00_setacciata": {
@@ -3164,8 +3164,8 @@
         "step_2": "Combine sake and sugar.",
         "step_3": "Then it incorporates the red miso and the white miso vigorously amalgamating with a wooden spoon to to slightly toast the miso without burning it.",
         "step_4": "Slowly add the hot chicken broth, mixing well to completely dissolve the miso.",
-        "step_5": "Boil over a sweet heat for 10-15 minutes to mix all flavors.",
-        "step_6": "In a separate pan, skip the soy sprouts with a drop of sesame oil for 2 minutes while keeping them crispy.",
+        "step_5": "Simmer gently for 10-15 minutes to mix all flavors. Before serving, check with a food thermometer that the centre of the ground meat reaches at least 71.1°C (160°F); keep cooking if needed.",
+        "step_6": "In a separate pan, sauté the soybean sprouts in a little sesame oil. The 2 minutes are a guide; cook the sprouts thoroughly before adding to the ramen.",
         "step_7": "Cook the fresh noodles in boiling water in plenty of boiling water, not salted, following the instructions of the package (about 2-3 minutes), then drain them thoroughly.",
         "step_8": "On the basis of each large bowl add the boiling broth with miso and meat.",
         "step_9": "Combine the drained noodles by making them stick in the center.",
@@ -3179,7 +3179,7 @@
       "animeContext": "This recipe is thematically inspired by Yuru Camp△, Emiya-san Chi no Kyou no Gohan. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "fette_sottili_di_pancia_di_maiale": {
-          "name": "thin slices of pork belly (or linza)",
+          "name": "thin slices of pork belly (or pork loin)",
           "note": null
         },
         "cavolo_cinese": {
@@ -3249,7 +3249,7 @@
           "note": null
         },
         "polpa_di_granchio_o_surimi_sfilacciato": {
-          "name": "Crab pulp or frayed Surimi",
+          "name": "cooked shredded crabmeat or shredded surimi",
           "note": null
         },
         "cipollotto_freschi_affettati_finemente": {
@@ -3299,7 +3299,7 @@
         "step_3": "In a bowl, gently beat the four eggs with a pinch of salt and pepper, the sesame oil, shredded crabmeat and half the finely sliced spring onions.",
         "step_4": "Warm up a large amount of oil in a non-stick pan over a lively heat.",
         "step_5": "Add half of the egg mixture for each portion.",
-        "step_6": "Continue cooking for 1 minute by moving the pan so that the base is represented but the top remains incredibly creamy and soft.",
+        "step_6": "Gently move the pan while the omelette cooks and the base sets. The 1-minute timer is a guide; the omelette can stay tender but must not be left raw. Before serving, check with a food thermometer that the centre of the egg dish reaches at least 71.1°C (160°F); keep cooking if needed.",
         "step_7": "Place the golden omelet over a mountain of hot rice placed in the middle of a bottom dish.",
         "step_8": "Coat the omelette generously with the hot sweet-and-sour ankake sauce and garnish with the remaining spring onions."
       }
@@ -3346,7 +3346,7 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "egg beaten",
+          "name": "beaten egg",
           "note": null
         },
         "panko": {
@@ -3373,19 +3373,19 @@
         "step_4": "Divide the dough into 4 oval portions.",
         "step_5": "Gently toss the meat mixture between your hands to remove trapped air, so the patties hold together during cooking.",
         "step_6": "Pass each schnitzel first into the flour, then into the beaten egg and finally cover it generously with Panko pressing lightly with your fingers to make the crumbs stick well.",
-        "step_7": "Heats plenty of oil to fry at 170°C.",
-        "step_8": "Fry the Menchi Katsu for 5-6 minutes per side on medium-low heat until the crust is dark and golden and the inside is well cooked and juicy.",
+        "step_7": "Heat plenty of frying oil to 170°C.",
+        "step_8": "Fry the menchi katsu over medium-low heat for about 5–6 minutes per side, until golden. Before serving, use a food thermometer to confirm at least 71.1°C (160°F) at the centre of the thickest cutlet. Continue cooking if needed; colour and time alone are not doneness checks.",
         "step_9": "Drain on absorbent paper and serve hot accompanied by fresh cabbage and Tonkatsu sauce."
       }
     },
     "recipe_000065": {
       "title": "Shogayaki — ginger-glazed pork loin",
-      "description": "In the Shogayaki the thin slices of pork are floured slightly, browned in a pan and coated with a sauce based on ginger, soy, mirin and sake. The seasoning is reduced in a few moments until frosting the meat, to be served with finely cut cabbage. The ginger enters the sauce before the reduction in the pan; fresh cabbage and warm rice accompany the frosted slices.",
+      "description": "Lightly dust thin pork slices with flour, brown them in a pan and coat them with a glaze of ginger, soy, mirin and sake. Reduce the sauce briefly in the pan and serve the pork with finely shredded fresh cabbage and hot rice.",
       "animeContext": "This recipe is thematically inspired by Cooking Papa, Food Wars! - Shokugeki no Soma. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "fettine_sottili_di_lombata_o_pancia_di_maiale": {
           "name": "thin slices of loin or pork belly",
-          "note": null
+          "note": "For these thin whole-cut pork slices, check at least 63°C (145°F) with a food thermometer and rest for at least 3 minutes after cooking before serving."
         },
         "farina": {
           "name": "flour (to dust slightly)",
@@ -3440,7 +3440,7 @@
       "animeContext": "This recipe is thematically inspired by Food Wars! - Shokugeki no Soma, Cooking Master Boy. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "melanzana_perline_o_giapponesi": {
-          "name": "Eggplant beads or Japanese beads (cut into 5 cm sticks)",
+          "name": "slim Perline or Japanese eggplants (cut into 5 cm batons)",
           "note": null
         },
         "carne_macinata_di_maiale": {
@@ -3491,8 +3491,8 @@
         "step_4": "It browns the meat until it changes color and releases its juices.",
         "step_5": "Combine miso, soy sauce, sake and sugar by mixing for 1 minute.",
         "step_6": "Add the chicken broth and bring it back to a boil.",
-        "step_7": "Combine the golden eggplant in the pan, mix gently to absorb the flavors for 2 minutes.",
-        "step_8": "Then add the melted cornstarch together until you get a thick and enveloping sauce.",
+        "step_7": "Combine the golden eggplant in the pan, mix gently to absorb the flavors for 2 minutes. Before thickening the sauce, use a food thermometer to check that the ground pork has reached at least 71.1°C (160°F).",
+        "step_8": "Pour in the dissolved cornstarch in a thin stream until the sauce thickens and coats the ingredients.",
         "step_9": "Dust with fresh spring onion and bring on the table a bowl of hot rice."
       }
     },
@@ -3506,7 +3506,7 @@
           "note": null
         },
         "frutti_di_mare": {
-          "name": "seafood (gamberetti/calamari) or pork in pieces",
+          "name": "shrimp or squid, or diced pork",
           "note": null
         },
         "tenkasu_1_tenkasu_palline_di_pastella_fritta": {
@@ -3537,8 +3537,8 @@
         "step_4": "Stir-fry the ingredients for 3 minutes.",
         "step_5": "Use two small spatulas to arrange the cabbage mixture into a wide ring on the griddle, leaving an empty space in the middle.",
         "step_6": "Gently add the liquid batter to the center of the volcano in two shots, allowing it to thicken slightly before mixing all together.",
-        "step_7": "Spread the mixture on the plate.",
-        "step_8": "Continue cooking until the lower part creates a dark and crunchy crust.",
+        "step_7": "Spread the mixture into a thin layer on the hot griddle.",
+        "step_8": "Continue cooking until the lower part creates a dark and crunchy crust. Cook the batter through and do not taste it raw. If using shrimp, check that the flesh is firm and opaque. For any meat variation, check the internal doneness appropriate to the cut.",
         "step_9": "Eat the monjayaki straight from the hot griddle using small metal spatulas called hagashi; take care to avoid burns."
       }
     },
@@ -3564,7 +3564,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "yeast for desserts",
+          "name": "baking powder",
           "note": null
         },
         "3_cucchiai_d_acqua": {
@@ -3595,10 +3595,10 @@
       "stepTexts": {
         "step_1": "Work the egg yolks with sugar and cornstarch.",
         "step_2": "Warm the milk with the vanilla without boiling, then slowly pour it into the egg yolks while whisking.",
-        "step_3": "Put it back on the fire and let it thicken over low heat by always mixing.",
-        "step_4": "Cool covered with contact film.",
+        "step_3": "Return to low heat and stir constantly until the custard thickens and a food thermometer reads at least 71.1°C (160°F).",
+        "step_4": "Transfer the custard to a shallow container, cover its surface directly with food-safe film and cool it promptly. Keep refrigerated until filling the pancakes.",
         "step_5": "Work the eggs with sugar and honey until they become clear.",
-        "step_6": "Melt the yeast in the water and add it to the eggs.",
+        "step_6": "Stir the baking powder into the water and add it to the eggs.",
         "step_7": "Sift in the flour and fold it gently into the batter.",
         "step_8": "Place the dough in the fridge for 15 minutes.",
         "step_9": "Heat a non-stick pan slightly greased with oil and clean with absorbent paper.",
@@ -3609,7 +3609,7 @@
     },
     "recipe_000069": {
       "title": "Baked Yuzu Cheesecake",
-      "description": "The Yuzu Cheesecake has a base of cookies and butter and a scented cheese filling with juice and yuzu peel. After cooking in the oven it must cool and rest in the refrigerator to adjust the consistency before cutting. The cheesecake must cool before resting in the refrigerator: the centre is slightly flickering and stabilizes without excessive cooking.",
+      "description": "The Yuzu Cheesecake has a base of cookies and butter and a scented cheese filling with juice and yuzu peel. After cooking in the oven it must cool and rest in the refrigerator to adjust the consistency before cutting. The cheesecake must cool before resting in the refrigerator: the centre is slightly flickering and stabilizes without excessive cooking. Allow 15 minutes of chilling for the base, about 45–50 minutes in the oven, then cooling and at least 4 hours in the refrigerator before serving.",
       "animeContext": "This recipe is thematically inspired by Food Wars! - Shokugeki no Soma, Kaichou wa Maid-sama!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "biscotti_secco": {
@@ -3621,7 +3621,7 @@
           "note": null
         },
         "formaggio_spalmabile": {
-          "name": "soft cheese (Philadelphia type)",
+          "name": "cream cheese (Philadelphia-style), softened",
           "note": null
         },
         "panna_fresca": {
@@ -3656,8 +3656,8 @@
         "step_4": "Add the egg and mix thoroughly.",
         "step_5": "Combine fresh cream, juice and Yuzu zest and finally sifted flour until the mixture is smooth and velvety.",
         "step_6": "Add the cream to the biscuit base.",
-        "step_7": "Cook in a static oven preheated to 160°C for about 45-50 minutes (the centre must remain slightly flickering).",
-        "step_8": "Let cool at room temperature and then rest in the fridge for at least 4 hours before serving decorating with thin slices of citrus."
+        "step_7": "Cook in a static oven preheated to 160°C for about 45-50 minutes (the centre must remain slightly flickering). The time is approximate: use a food thermometer to check that the filling reaches at least 71.1°C (160°F) at the centre.",
+        "step_8": "Let cool at room temperature and then rest in the fridge for at least 4 hours before serving decorating with thin slices of citrus. Do not leave the cheesecake out of the refrigerator for more than 2 hours, or 1 hour if the room is above 32°C (90°F)."
       }
     },
     "recipe_000070": {
@@ -3674,7 +3674,7 @@
           "note": null
         },
         "foglie_di_ciliegio_in_salamoia": {
-          "name": "Cherry leaves in brine (drained and dried)",
+          "name": "salted cherry leaves in brine (rinsed and dried)",
           "note": null
         },
         "zucchero": {
@@ -3688,7 +3688,7 @@
       },
       "stepTexts": {
         "step_1": "Mix the glutinous rice with water, sugar and a tiny drop of pink food colouring.",
-        "step_2": "Steam or cook in the microwave for 6 minutes until the rice is tender and sticky.",
+        "step_2": "Steam the rice, or cook it in a covered microwave-safe container for about 6 minutes, until tender and sticky.",
         "step_3": "Beat the hot rice slightly with a pestle in order to mix the grains while maintaining a grainy and visible consistency (Kansai style).",
         "step_4": "Divide pink rice into 6 equal portions.",
         "step_5": "With your hands moistened, flatten a portion of rice on the palm of your hand, put a ball of Anko in the middle and wrap the rice around it perfectly sealing it.",
@@ -3764,14 +3764,14 @@
       },
       "stepTexts": {
         "step_1": "In a pan heats sesame oil, browns the chopped garlic and ginger.",
-        "step_2": "Combine the minced pork and let it cook over a live heat by stretching it with a wooden spoon.",
-        "step_3": "Combine spicy pasta, soy sauce and sugar.",
-        "step_4": "Cook until the meat becomes golden and crispy, set aside.",
+        "step_2": "Add the ground pork and fry over high heat, breaking it up with a wooden spoon.",
+        "step_3": "Add the miso or spicy doubanjiang, soy sauce and sugar.",
+        "step_4": "Cook until browned, and check with a food thermometer that the ground pork has reached at least 71.1°C (160°F) before setting it aside.",
         "step_5": "In the two bowls from ramen, divide equally sesame paste, soy sauce and Rayu spicy oil.",
         "step_6": "Mix well at the bottom of each bowl.",
-        "step_7": "Put in a saucepan, heat the chicken broth together with the soy milk without boiling it hard to prevent the milk from renneting.",
+        "step_7": "Heat the chicken broth and soy milk in a saucepan without letting it boil vigorously, so the soy milk does not split.",
         "step_8": "Add the hot broth in the bowls and mix well with the whisk to dissolve the sesame paste on the bottom.",
-        "step_9": "Bake ramen noodles in boiling water for 2 minutes, drain thoroughly and place them in the broth.",
+        "step_9": "Cook the ramen noodles in boiling water for 2 minutes, drain well and add them to the broth.",
         "step_10": "Garnish in the center with a generous spoonful of spicy meat, the boiled bok choy leaves and a sprinkle of chopped fresh spring onion."
       }
     },
@@ -3821,11 +3821,11 @@
           "note": null
         },
         "aoni": {
-          "name": "Aonories (algae powder)",
+          "name": "aonori (seaweed powder)",
           "note": null
         },
         "beni_shoga": {
-          "name": "Shoga goods (red zenzero vinegar)",
+          "name": "beni shoga (red pickled ginger)",
           "note": null
         },
         "katsuobushi": {
@@ -3835,11 +3835,11 @@
       },
       "stepTexts": {
         "step_1": "In a small bowl mix the Worcestershire sauce, the oyster sauce, the soy sauce, ketchup and sugar until they blend.",
-        "step_2": "Heat a non-stick plate or a wok with a little oil.",
+        "step_2": "Heat a nonstick griddle or wok with a little oil.",
         "step_3": "Cook the pork belly in small pieces until it becomes slightly crispy.",
         "step_4": "Combine the onion, carrots and cabbage.",
         "step_5": "Stir-fry over high heat for 3–4 minutes, keeping the vegetables crisp.",
-        "step_6": "Rinse the noodles under hot water to rub them, then join them in a pan together with 2 tablespoons of water.",
+        "step_6": "Rinse the noodles under hot water to loosen them, then add them to the pan with 2 tablespoons of water.",
         "step_7": "Cover with a lid for 1 minute to vaporize.",
         "step_8": "Add the Yakisoba sauce prepared above the noodles and vegetables.",
         "step_9": "Stir-fry vigorously over high heat for 2 minutes, until the sauce caramelizes slightly.",
@@ -3895,8 +3895,8 @@
         "step_4": "Drain it and rinse it under warm water.",
         "step_5": "In the clean pot add 400ml of water, Sake, Mirin, soy sauce and sugar, bring to a boil.",
         "step_6": "Combine boiled pork cubes, cover with an Otoshibuta (or a baking paper disc) and cook over very low heat for another 40 minutes until the meat is incredibly tender and soft.",
-        "step_7": "Add the boiled eggs peeled in the pot in the last 15 minutes of cooking to make them flavor in the brown background.",
-        "step_8": "Place the tender pork cubes and the egg cut in half in the bottom plates, nappa with the bottom of the cooking and accompany with a pinch of mustard Karashi."
+        "step_7": "Add the peeled hard-boiled eggs for the last 15 minutes of cooking so they absorb the flavour of the braising liquid.",
+        "step_8": "Serve the tender pork cubes and halved eggs in shallow bowls, spoon over the reduced braising liquid and add a little karashi mustard."
       }
     },
     "recipe_000074": {
@@ -3921,7 +3921,7 @@
           "note": null
         },
         "ingredienti_fisso_1_2_daikon": {
-          "name": "bald daikon and cut into thick discs",
+          "name": "peeled daikon, cut into thick rounds",
           "note": null
         },
         "uovo_sode": {
@@ -3933,7 +3933,7 @@
           "note": null
         },
         "tortini_di_pesce_nerimono": {
-          "name": "Nerimono fish pies (Chikuwa, Satsuma-age)",
+          "name": "nerimono fish cakes (chikuwa or satsuma-age)",
           "note": null
         },
         "fagottini_di_tofu_fritto_con_mochi": {
@@ -3958,7 +3958,7 @@
       "animeContext": "This recipe is thematically inspired by Persona 5, Jujutsu Kaisen. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "cotolette_tonkatsu_di_maiale_pronte_e_impanate_nel": {
-          "name": "Tonkatsu pork cotlets ready and breaded in panko",
+          "name": "ready-to-fry tonkatsu pork cutlets coated in panko",
           "note": null
         },
         "noodles_udon_freschi_o_congelati": {
@@ -3970,7 +3970,7 @@
           "note": null
         },
         "carota_a_dadini": {
-          "name": "Carrot with dice",
+          "name": "diced carrot",
           "note": null
         },
         "brodo_dashi": {
@@ -3978,7 +3978,7 @@
           "note": null
         },
         "curry_giapponese": {
-          "name": "Japanese curry (Roux in tablet)",
+          "name": "Japanese curry roux blocks",
           "note": null
         },
         "salsa_di_soia": {
@@ -3995,14 +3995,14 @@
         }
       },
       "stepTexts": {
-        "step_1": "Fry the Tonkatsu schooner in abundant oil of hot seeds at 170°C until perfect gilding (about 5-6 minutes).",
+        "step_1": "Deep-fry the breaded pork cutlets in oil at 170°C for about 5–6 minutes until golden. Follow the package cooking instructions and check that the cutlets are cooked through; timing and colour alone are not enough.",
         "step_2": "Drain it on absorbent paper and cut it into strips.",
         "step_3": "Put in a saucepan, fry the onion and carrot with a little oil.",
         "step_4": "Combine Dashi broth, soy sauce and Mirin.",
         "step_5": "Cook until the vegetables are tender.",
         "step_6": "Turn off the heat, add the crumbled curry-roux cubes and stir with a whisk until they dissolve into a thick, smooth broth.",
         "step_7": "Cook the Udon in boiling water for 2 minutes, drain and divide them into two large bowls.",
-        "step_8": "Add the thick broth to the boiling curry above the Udon.",
+        "step_8": "Pour the hot, thick curry broth over the udon.",
         "step_9": "Add the crunchy Tonkatsu schnitzel on the surface and garnish with plenty of fresh spring onion."
       }
     },
@@ -4012,11 +4012,11 @@
       "animeContext": "This recipe is thematically inspired by Demon Slayer (Kimetsu no Yaiba), Spirited Away. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "tofu_fermo": {
-          "name": "tofu firma (Momen Tofu)",
+          "name": "firm tofu (momen tofu)",
           "note": null
         },
         "amido_di_mais": {
-          "name": "maize starch (Katakuriko)",
+          "name": "cornstarch",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -4057,7 +4057,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "Wrap the tofu pan in kitchen paper and rest on a weight for 15 minutes to remove excess water.",
+        "step_1": "Wrap the block of tofu in kitchen paper and place a weight on top for 15 minutes to remove excess water.",
         "step_2": "Cut it to 4 or 6 large cubes.",
         "step_3": "In a saucepan, heat the Dashi broth with soy sauce, Mirin and sugar until it reaches a slight boil.",
         "step_4": "Turn it off and keep it warm.",
@@ -4078,7 +4078,7 @@
           "note": null
         },
         "riso_per_sushi_cotto_al_vapore": {
-          "name": "rice for steamed sushi",
+          "name": "steamed sushi rice",
           "note": null
         },
         "salsa_di_soia": {
@@ -4104,7 +4104,7 @@
       },
       "stepTexts": {
         "step_1": "In a saucepan, add soy sauce, Mirin, Sake and sugar.",
-        "step_2": "Boil over low heat for 5 minutes until the sauce thickens and becomes syrupy and shiny, if the eel is frozen, completely thaw it in the refrigerator.",
+        "step_2": "Boil over low heat for 5 minutes until the sauce thickens and becomes syrupy and shiny, if the eel is frozen, completely thaw it in the refrigerator. Use only fully cooked kabayaki eel and follow the package thawing instructions, including removing any vacuum packaging beforehand if directed.",
         "step_3": "Place the fillets on a baking sheet covered with baking paper.",
         "step_4": "Brush them with the Tare sauce and heat them in a ventilated oven or under the grill at 200°C for 6-8 minutes until the surface simmers and becomes caramelized.",
         "step_5": "Fill the bowls (Donburi) with hot white rice.",
@@ -4151,7 +4151,7 @@
           "note": null
         },
         "pasta_doubanjiang": {
-          "name": "Doubanjiang pasta (or spicy oil)",
+          "name": "doubanjiang paste (or chilli oil)",
           "note": null
         },
         "salsa_di_soia": {
@@ -4167,30 +4167,30 @@
           "note": null
         },
         "amido_scioglimento": {
-          "name": "starch melting",
+          "name": "starch for thickening the sauce",
           "note": null
         }
       },
       "stepTexts": {
         "step_1": "Dry the shrimp well with kitchen paper.",
-        "step_2": "In a bowl, mix the shrimp with the album, the Sake and the cornstarch.",
-        "step_3": "Leave 10 minutes to rest.",
-        "step_4": "Heat 2 tablespoons of oil in the wok and skip shrimp for 1-2 minutes until they turn pink.",
+        "step_2": "In a bowl, mix the shrimp with the egg white, sake and cornstarch.",
+        "step_3": "Marinate for 10 minutes in the fridge. Discard any uncooked leftover marinade.",
+        "step_4": "Heat 2 tablespoons of oil in the wok and stir-fry the shrimp for 1–2 minutes, until pink on the outside.",
         "step_5": "Remove them from the wok and save them.",
         "step_6": "In the same wok add a little oil, fry garlic, ginger and Doubanjiang spicy pasta over low heat until they release their aromas.",
         "step_7": "Add ketchup, chicken broth, soy sauce and sugar.",
         "step_8": "Bring to a boil, then add the dissolved starch in a spoonful of water to thicken the sauce.",
-        "step_9": "Return the shrimp to the pan with the chopped spring onion and toss for 1 minute to coat them completely in the glossy, spicy sauce.",
+        "step_9": "Return the shrimp to the pan with the chopped spring onion and toss for 1 minute to coat them completely in the glossy, spicy sauce. Check the shrimp are firm and opaque all the way through; cook a little longer if needed.",
         "step_10": "Serve immediately with white rice."
       }
     },
     "recipe_000079": {
       "title": "Kani Cream Korokke — creamy crab croquettes",
-      "description": "Kani Cream Korokke are crisp, breaded croquettes filled with a rich mixture of crab, onion and thick béchamel. Chill the filling until firm enough to shape, coat the oval croquettes and fry until golden. Drain and serve hot with tonkatsu sauce; the crunchy crust contrasts with the creamy centre.",
+      "description": "Kani Cream Korokke are crisp, breaded croquettes filled with a rich mixture of crab, onion and thick béchamel. Chill the filling until firm enough to shape, coat the oval croquettes and fry until golden. Drain and serve hot with tonkatsu sauce; the crunchy crust contrasts with the creamy centre. Allow at least 1 hour for the filling to firm up in the refrigerator before shaping, breading and frying.",
       "animeContext": "This recipe is thematically inspired by Isekai Shokudo (Restaurant to Another World), Spy x Family. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "polpa_di_granchio": {
-          "name": "Crab pulp (or finely chopped Surimi)",
+          "name": "cooked crab meat (or finely chopped ready-to-eat surimi)",
           "note": null
         },
         "cipolla_tritata_finissimamente": {
@@ -4247,7 +4247,7 @@
         "step_6": "With slightly oiled hands, divide the cold mixture into 8 oval portions.",
         "step_7": "Pass each croquette into the flour, then into the beaten egg and finally into the Panko making it stick well.",
         "step_8": "Fry in plenty of hot oil at 180°C for 3 minutes until golden and crispy.",
-        "step_9": "Drain and agial on absorbent paper.",
+        "step_9": "Drain the croquettes on kitchen paper.",
         "step_10": "Serve with Tonkatsu sauce."
       }
     },
@@ -4261,7 +4261,7 @@
           "note": null
         },
         "sale_marino_grosso": {
-          "name": "Large sea salt",
+          "name": "coarse sea salt",
           "note": null
         },
         "daikon_grattugiato": {
@@ -4283,7 +4283,7 @@
         "step_3": "Sprinkle generously with coarse salt and let 10 minutes rest.",
         "step_4": "Pat the fish dry with paper towels to remove the moisture released by the salt.",
         "step_5": "Cook the fish on a hot grill or on the oven plate at 220°C for about 6-7 minutes per side.",
-        "step_6": "Continue cooking until the skin is golden and crisp, with a few lightly charred spots.",
+        "step_6": "Continue cooking until the skin is golden and crisp, with a few lightly charred spots. Use a food thermometer to check at least 63°C (145°F) in the thickest part of the flesh.",
         "step_7": "Place whole fish on elongated rectangular plates.",
         "step_8": "Serve with a mound of freshly grated daikon, a little soy sauce and a lemon wedge."
       }
@@ -4331,7 +4331,7 @@
         "step_2": "Transfer them immediately into water and ice to block the cooking, then peel them.",
         "step_3": "Separate 1 egg and cut it in half (it will serve for the center of the sandwich).",
         "step_4": "Crush the other 3 eggs in a bowl with the fork, leaving some visible pieces.",
-        "step_5": "Add Kewpie mayonnaise, milk, sugar, a pinch of salt and pepper to the dough of eggs.",
+        "step_5": "Mix the Kewpie mayonnaise, milk, sugar, a pinch of salt and pepper into the mashed eggs.",
         "step_6": "Mix well until you get a spreadable consistency.",
         "step_7": "Spread a veil of soft butter on the slices of bread.",
         "step_8": "Place half a hard-boiled egg in the middle of the slice and cover generously with the mixture of crushed eggs.",
@@ -4395,7 +4395,7 @@
         "step_2": "Brings to slow boiling over medium heat constantly eliminating the foam on the surface with a skimmer to obtain a clear and rich broth.",
         "step_3": "After 20 minutes remove the Kombu algae, add the Sake and let the chicken cook for another 15 minutes until the meat becomes tender and the white opalescent broth.",
         "step_4": "Add the chopped Chinese cabbage, shiitake mushrooms scored with a star pattern, spring onions and diced tofu.",
-        "step_5": "Cook for 8-10 minutes until the vegetables are tender.",
+        "step_5": "Cook for 8-10 minutes until the vegetables are tender. Before serving, use a food thermometer to check that the thickest part of the chicken has reached 74°C (165°F), without touching the bone.",
         "step_6": "Put the pot in the middle of the table.",
         "step_7": "Each diner picks up pieces of chicken and vegetables by dipping them in the fresh Ponzu sauce."
       }
@@ -4466,7 +4466,7 @@
     },
     "recipe_000084": {
       "title": "Chicken Namban — Japanese fried chicken with tartar sauce",
-      "description": "Chicken Namban combines breaded and fried chicken treats with a sweet and sour sauce and a Japanese egg tartara. The creamy sauce is prepared separately and distributed on the chicken only after cooking, in order to preserve the contrast of textures. The fried chicken is briefly immersed in the namban sauce before the tartar, to maintain the contrast between acidity and crispness.",
+      "description": "Chicken Namban pairs pieces of fried, coated chicken with a sweet-and-sour sauce and Japanese egg tartar sauce. Make the tartar sauce separately and add it after cooking. Dip the hot chicken briefly in the namban sauce before topping it with tartar sauce, so the coating keeps some of its crunch.",
       "animeContext": "This recipe is thematically inspired by Food Wars!, Isekai Izakaya Nobu. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "petto_o_sovracoscia_di_pollo_senza_pelle": {
@@ -4478,7 +4478,7 @@
           "note": null
         },
         "farina_00_e_1_uovo_sbattuto_per_impanare_2_uovo_sbattuto_per_impanare": {
-          "name": "egg beaten to bread",
+          "name": "beaten egg for coating the chicken",
           "note": null
         },
         "salsa_di_soia": {
@@ -4524,11 +4524,11 @@
       },
       "stepTexts": {
         "step_1": "In a bowl, crush the boiled egg with the fork; add the Kewpie mayonnaise, chopped onion, lemon juice, salt and pepper.",
-        "step_2": "Amalgam and keep it cool.",
+        "step_2": "Mix well and refrigerate the sauce until needed.",
         "step_3": "In a saucepan, heat the soy sauce, rice vinegar and sugar until the sugar melts.",
         "step_4": "Add the sauce to a large baking dish.",
-        "step_5": "Cut the chicken into big treats.",
-        "step_6": "Slightly infarinate it, then pass it into the beaten egg.",
+        "step_5": "Cut the chicken into large, even bite-sized pieces.",
+        "step_6": "Dust the chicken pieces lightly with flour, then dip them in the beaten egg.",
         "step_7": "Fry in oil at 170°C until golden, approximately 5–6 minutes; use a food thermometer to confirm that the chicken reaches at least 74°C (165°F) at the centre before saucing.",
         "step_8": "Take the freshly fried hot chicken and immerse it immediately in the sweet sauce Namban-zu for 1 minute, turning it on both sides to absorb the acid-sweet seasoning.",
         "step_9": "Place the chicken in the dishes and cover the surface with a generous spoonful of creamy tartar sauce."
@@ -4540,7 +4540,7 @@
       "animeContext": "This recipe is thematically inspired by Demon Slayer, Samurai Champloo. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "farina_di_warabimochi": {
-          "name": "Warabimochi flour (or tavolic starch/potatoes)",
+          "name": "warabimochi flour (or tapioca or potato starch)",
           "note": null
         },
         "zucchero": {
@@ -4561,11 +4561,11 @@
         }
       },
       "stepTexts": {
-        "step_1": "Put Warabimochi flour, sugar and water in a non-stick saucepan until the starch melts completely without lumps.",
+        "step_1": "Whisk the warabimochi flour, sugar and cold water until smooth in a nonstick saucepan, before applying heat.",
         "step_2": "Put the saucepan on medium-low heat and mix continuously with a silicone spatula.",
         "step_3": "The mixture will pass from opaque white liquid to a transparent, glossy and very elastic gelled mass (about 5-7 minutes).",
         "step_4": "Prepare a large bowl with water and ice cubes.",
-        "step_5": "Transfer the hot gelatinous mixture to a spoonful of ice water to make it firm and cool instantly.",
+        "step_5": "Drop spoonfuls of the hot gel into the bowl of ice water to firm and cool them quickly.",
         "step_6": "Break or cut the cold gelatinous mixture into translucent cubes with your hands directly into cold water.",
         "step_7": "Drain the cubes of Warabi Mochi, place them on the saucers and dust thoroughly with Kinako flour and flows of sweet Kuromitsu syrup."
       }
@@ -4596,11 +4596,11 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "yeast for desserts",
+          "name": "baking powder",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "semolate sugar",
+          "name": "granulated sugar",
           "note": null
         },
         "burro_per_la_padella": {
@@ -4618,7 +4618,7 @@
       },
       "stepTexts": {
         "step_1": "In a bowl, work the egg yolks with milk and vanilla.",
-        "step_2": "Sift the flour and yeast and add them to the egg yolks mixing until a smooth batter is obtained.",
+        "step_2": "Sift the flour and baking powder, then mix into the yolks until smooth.",
         "step_3": "In a very clean bowl, mount the egg whites with the electric whips, adding sugar in three shots until you get a shiny and stable meringue, with firm but not dry peaks.",
         "step_4": "Embed 1/3 of the meringue into the egg yolks batter with the spatula to soften it.",
         "step_5": "Then add the rest of the meringue by gently amalgamating from the bottom upwards so that the mixture is not disassembled.",
@@ -4627,7 +4627,7 @@
         "step_8": "Add 1 teaspoon of water to the bottom of the pan and cover immediately with a high lid.",
         "step_9": "Cook for 5-6 minutes on minimum heat.",
         "step_10": "Add a second layer of batter over the pancakes, cover and cook another 2 minutes.",
-        "step_11": "Gently turn the pancakes, add another teaspoon of water, cover and cook for another 5 minutes.",
+        "step_11": "Gently turn the pancakes, add another teaspoon of water, cover and cook for another 5 minutes. Treat the time as a guide and continue on low heat if needed, until the centre is fully set with no raw batter.",
         "step_12": "Serve immediately hot and soft sprinkled with icing sugar and maple syrup."
       }
     },
@@ -4637,11 +4637,11 @@
       "animeContext": "This recipe is thematically inspired by Food Wars!, K-On!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "dischi_di_pan_di_spagna_o_meringhe_tonde_pronte": {
-          "name": "ready-made spanish or round meringue discs",
+          "name": "ready-made sponge cake rounds or round meringues",
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "fresh cream to be assembled",
+          "name": "whipping cream",
           "note": null
         },
         "zucchero_a_velo_per_panna": {
@@ -4666,11 +4666,11 @@
         }
       },
       "stepTexts": {
-        "step_1": "In a bowl, work the chestnut cream with soft butter and rum with the electric whip until it becomes velvety and free of lumps.",
+        "step_1": "Beat the chestnut cream with the softened butter and either rum or milk until smooth and lump-free.",
         "step_2": "Pass it through a fine sieve to ensure fluidity in cream spaghetti.",
-        "step_3": "Place the sponge bread or meringue discs on the saucers.",
+        "step_3": "Place the sponge cake rounds or ready-made meringues on dessert plates.",
         "step_4": "Place in the center of each disc a whole chestnut in syrup.",
-        "step_5": "Cover the chestnut by creating a mountain / high cupola of whipped cream using a spatula.",
+        "step_5": "Whip the cream with the icing sugar specified for the filling. Cover the chestnuts with tall domes of whipped cream using a spatula.",
         "step_6": "Insert the chestnut cream into a sac-à-poche with a multi-hole nozzle (mouth for Mont Blanc/spaghetti).",
         "step_7": "Squeeze the chestnut cream all around the whipped cream dome creating overlapping threads to cover it entirely.",
         "step_8": "Dust the top with icing sugar to simulate the snow and lay a chestnut in syrup on top."
@@ -4690,7 +4690,7 @@
           "note": null
         },
         "zucchero_semolato": {
-          "name": "semolate sugar",
+          "name": "granulated sugar",
           "note": null
         },
         "vaniglia": {
@@ -4706,7 +4706,7 @@
           "note": null
         },
         "mandarini_o_uva_senza_semi": {
-          "name": "Cherries or grapes without seeds",
+          "name": "mandarins or seedless grapes",
           "note": "Choose one of the two fruits according to the season."
         }
       },
@@ -4719,7 +4719,7 @@
         "step_6": "Close with the other slices of bread.",
         "step_7": "Wrap the sandwiches tightly in the transparent film and mark the diagonal cut line with a marker.",
         "step_8": "Leave in the fridge for 20 minutes.",
-        "step_9": "Cut in half with a sharp knife following the line to show the fruit design."
+        "step_9": "Note the marked diagonal, remove the film, then use a sharp knife to halve the sandwich along that line."
       }
     },
     "recipe_000089": {
@@ -4728,7 +4728,7 @@
       "animeContext": "This recipe is thematically inspired by Demon Slayer, Fruits Basket. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "riso_glutinoso_per_dolci": {
-          "name": "Gluteny rice for sweets (Mochigome)",
+          "name": "glutinous rice for sweets (mochigome)",
           "note": null
         },
         "riso_per_sushi_normale": {
@@ -4748,7 +4748,7 @@
         "step_1": "Wash the glutinous rice and the normal rice together until the water becomes clear.",
         "step_2": "Cook in a rice cooker or a saucepan with 280 ml of water; if using a saucepan, simmer for 15 minutes from the boil.",
         "step_3": "Leave to rest covered for 10 minutes.",
-        "step_4": "With a wooden pestle (Kine) or a spoon, it crushes the hot rice in the pot until the grains are partially discarded and the mixture becomes sticky and compact (without reducing it completely to mashed potatoes).",
+        "step_4": "Crush the hot rice in the pot with a wooden pestle or spoon until some grains break and the mixture sticks together; do not make a smooth purée.",
         "step_5": "Divide rice into 6 oval portions with moist hands.",
         "step_6": "Take a portion of Anko red bean jam (about 40g), flatten it on the palm of your hand protected by transparent film.",
         "step_7": "Place the rice oval in the middle of Anko's dough and wrap the Anko all around the rice by helping you with the film until it is completely covered.",
@@ -4806,10 +4806,10 @@
         }
       },
       "stepTexts": {
-        "step_1": "Prepare the altar: in a saucepan heats soy sauce, mirin, ginger and garlic for 3 minutes over low heat, then filter.",
+        "step_1": "Make the tare: heat the soy sauce, mirin, ginger and garlic in a small saucepan over low heat for 3 minutes, then strain.",
         "step_2": "Bring the chicken broth or dashi to a gentle simmer, then keep it hot without letting it reduce too much.",
         "step_3": "Prepare the toppings before cooking the noodles: slice the chashu, halve the marinated ajitama egg, finely chop the spring onion, and portion out the narutomaki and nori.",
-        "step_4": "Pour the tarare on the bottom of two preheated ramen bowls and add the boiling broth, stirring to evenly distribute the seasoning.",
+        "step_4": "Pour the tare into two preheated ramen bowls and stir in the hot broth to distribute the seasoning evenly.",
         "step_5": "Cook the fresh noodles in plenty of boiling water for about 2 minutes or for the time indicated by the manufacturer; drain them carefully without rinsing them.",
         "step_6": "Transfer the noodles into the broth immediately and separate them with the chopsticks so that they do not remain packed.",
         "step_7": "Complete with chashu, half ajitama, narutomaki, spring onion and nori; serve immediately while noodles and broth are still very hot."
@@ -4841,7 +4841,7 @@
           "note": null
         },
         "aburaage": {
-          "name": "aburaage (fried tofu browse) cut into strips",
+          "name": "aburaage (fried tofu sheet), sliced into strips",
           "note": null
         },
         "salsa_di_soia": {
@@ -4862,9 +4862,9 @@
         "step_2": "Slice the rehydrated shiitakes, the carrot and l'aburaage; cut the chicken into uniform dice of about 1,5 cm.",
         "step_3": "Pour the rice into the pot or cooker and add dashi, soy sauce, mirin and sake, respecting the level of liquid provided for rice.",
         "step_4": "Distribute chicken, shiitake, carrot and aburaage on top without mixing: the ingredients will steam while the rice absorbs the seasoning.",
-        "step_5": "Brings to a light boil, covers, lowers to a minimum and cook for about 15 minutes without lifting the lid; in cooking use the normal cycle.",
+        "step_5": "Bring to a gentle boil, cover, lower the heat and cook about 15 minutes without lifting the lid. If using a rice cooker, select its normal rice cycle.",
         "step_6": "Turn off and let stand covered for 10 minutes, so the moisture is redistributed and the grains finish cooking.",
-        "step_7": "It stretches from the bottom upwards with a spatula, gently incorporating the condiments without crushing the rice, and hot servants."
+        "step_7": "Use a food thermometer to check the centre of the largest chicken pieces has reached at least 74°C (165°F). Cook longer and recheck if needed. Then fluff the rice with a spatula, gently fold in the toppings and serve hot."
       }
     },
     "recipe_000092": {
@@ -4910,18 +4910,18 @@
         "step_2": "Cut the pancetta, carrot and spring onion into thin pieces. Keep the soy sauce, granulated dashi, pepper and sesame oil beside the wok.",
         "step_3": "Heat the wok over high heat and brown the bacon without other fats until it releases part of its fat and gets color.",
         "step_4": "Add the carrot and stir-fry it for about 1 minute over high heat.",
-        "step_5": "Add the sprouts and spring onion and stir-fry vigorously for about 2 minutes. The sprouts should soften slightly but remain crisp.",
+        "step_5": "Add the soy sprouts and spring onion and stir-fry over high heat. Cook until the sprouts are thoroughly cooked and hot throughout; 2 minutes is only a guide.",
         "step_6": "Season with soy sauce and dashi, mix for a few seconds and turn off before water is formed on the bottom.",
         "step_7": "Complete with black pepper and sesame oil and serve immediately."
       }
     },
     "recipe_000093": {
       "title": "Cheesy Katsudon — breaded cutlet and cheese rice bowl",
-      "description": "This Katsu Donburi puts on hot rice a tonkatsu schnitzel with onion and dishi sauce, then complete it with melted cheese. The final cooking must heat the schnitzel without overly soaking the breading. The cheese melts over the cutlet while the egg remains soft; everything is transferred on the rice without breaking the layers.",
+      "description": "This katsu donburi combines hot rice with a cooked tonkatsu cutlet, dashi-seasoned onion and melted cheese. Heat the cutlet without soaking the coating and cook ordinary eggs through as directed in the steps. For a deliberately soft finish, use only a pasteurized egg labelled suitable without cooking.",
       "animeContext": "This recipe is thematically inspired by Food Wars!, Yuri!!! on ICE. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "cotolette_di_maiale_tonkatsu_gia_pronte_e_affettat": {
-          "name": "Tonkatsu pork cutlets already ready and sliced",
+          "name": "fully cooked tonkatsu pork cutlets, sliced",
           "note": null
         },
         "riso_bianco_cotto": {
@@ -4962,8 +4962,8 @@
         "step_2": "In a small donburi pan, bring the dashi, soy sauce, mirin and sugar to a simmer. Add the onion and cook for 3–4 minutes, until translucent.",
         "step_3": "Arrange over the onion a sliced cutlet without submerging it completely, so the breading absorbs flavor but does not dissolve.",
         "step_4": "Just beat an egg leaving visible egg white and yolk and pour about two thirds around and over the cutlet.",
-        "step_5": "Distribute half of the cheese, cover and cook 60-90 seconds; add the remaining egg and turn off when it is still soft and shiny.",
-        "step_6": "Carefully slide the contents of the pan onto the hot rice without breaking the schooner.",
+        "step_5": "Add half the cheese, cover and cook for 60–90 seconds. Add the rest of the same egg and keep cooking: for an ordinary egg, use a food thermometer to check at least 71.1°C (160°F) in the centre. For a deliberately soft finish, use only pasteurized eggs labelled suitable for use without cooking and follow the package directions.",
+        "step_6": "Slide the contents of the small pan over the hot rice without breaking apart the cutlet.",
         "step_7": "Complete with residual cheese or chives and serve immediately, before the egg loses creaminess."
       }
     },
@@ -4973,7 +4973,7 @@
       "animeContext": "This recipe is thematically inspired by Yuru Camp△, Golden Kamuy. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "trancio_di_salmone_fresco_a_bocconcini": {
-          "name": "fresh salmon slices",
+          "name": "fresh salmon, cut into bite-sized pieces",
           "note": null
         },
         "miso_rosso_o_misto": {
@@ -4997,7 +4997,7 @@
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_1_carota_a_rondelle": {
-          "name": "Washer carrot",
+          "name": "carrot cut into rounds",
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_2_patata_a_cubetti": {
@@ -5014,7 +5014,7 @@
         "step_2": "Bring the dashi to a light boil in the donabe or in a large saucepan and melt the miso in a bowl with a ladle of hot broth, then put it back in the pot.",
         "step_3": "Add potato and carrot and cook to simmer for about 8-10 minutes until they begin to soften.",
         "step_4": "Combine cabbage, tofu and mushrooms and continue for 3-4 minutes.",
-        "step_5": "Place the salmon on the surface and cook 6-8 more minutes gently, without boiling violently so as not to break it.",
+        "step_5": "Place the salmon on the surface and cook 6-8 more minutes gently, without boiling violently so as not to break it. Check that the thickest salmon piece reaches at least 63°C (145°F) in the centre, and cook enoki mushrooms thoroughly if using them. Do not add them raw at serving.",
         "step_6": "Taste the broth and correct with a little miso dissolved apart if needed; avoid boiling for a long time after the addition of miso.",
         "step_7": "Turn off, add the butter to the center and serve the hot nabe directly from the pot."
       }
@@ -5033,7 +5033,7 @@
           "note": null
         },
         "sale_marino_fino": {
-          "name": "sea salt up",
+          "name": "fine sea salt",
           "note": null
         },
         "sake_e_1_cucchiaino_di_olio_di_sesamo_chiaro_1_sake": {
@@ -5049,11 +5049,11 @@
           "note": null
         },
         "succo_di_yuzu_fresco_2_scorza_grattugiata": {
-          "name": "grated zest",
+          "name": "grated zest for the broth (the final fresh zest is a separate garnish)",
           "note": "to be incorporated into the broth; the final fresh peel remains a separate seal"
         },
         "guarnizioni_fettine_di_petto_di_pollo_cotto_a_bass": {
-          "name": "chicken chest cooked at low temperature",
+          "name": "fully cooked chicken breast",
           "note": null
         },
         "germogli_di_bambu": {
@@ -5061,7 +5061,7 @@
           "note": null
         },
         "uovo_sodo_barzotto": {
-          "name": "Hard-boiled egg",
+          "name": "hard-boiled egg (for a soft yolk, only a suitable pasteurized egg)",
           "note": null
         },
         "scorza_di_yuzu_fresca": {
@@ -5070,9 +5070,9 @@
         }
       },
       "stepTexts": {
-        "step_1": "Prepare in advance chicken, menma, egg stew and yuzu peel; bring to a boil a separate pot of water for noodles.",
+        "step_1": "Set out the fully cooked chicken, menma, yuzu zest and an egg boiled until both yolk and white are firm. For a soft yolk, use only a pasteurized egg labelled suitable without cooking. Bring a separate pot of water to the boil for the noodles.",
         "step_2": "Heat the filtered chicken broth with salt and sake until a slight bite and taste: it must be clear, savoury but not aggressive.",
-        "step_3": "Turn off the heat and incorporate yuzu juice and sesame oil only to the last, to preserve the citrus aromas.",
+        "step_3": "Turn off the heat and incorporate yuzu juice and sesame oil only to the last, to preserve the citrus aromas. Stir in the grated zest allocated for the broth; keep the garnish zest separate.",
         "step_4": "Cook the noodles in boiling water according to the thickness, draining them when they are still elastic; shake them well to eliminate excess water.",
         "step_5": "Distribute noodles in preheated bowls and pour the yuzu broth immediately.",
         "step_6": "Add the chicken, menma bamboo shoots and half an egg, leaving some of the noodles visible.",
@@ -5085,7 +5085,7 @@
       "animeContext": "This recipe is thematically inspired by Emiya-san Chi no Kyou no Gohan, Food Wars!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "vongole_asari": {
-          "name": "fresh asary clams (or veracious clams) and purged clams",
+          "name": "live asari clams or equivalent live clams, purged, from an approved supplier",
           "note": null
         },
         "patata_media_a_cubetti_piccoli": {
@@ -5101,7 +5101,7 @@
           "note": null
         },
         "pancetta_a_dadini": {
-          "name": "Dice bacon",
+          "name": "diced pancetta",
           "note": null
         },
         "burro_e_1_5_cucchiai_di_farina_1_burro": {
@@ -5117,7 +5117,7 @@
           "note": null
         },
         "latte_intero_e_100_ml_di_panna_da_cucina_2_panna_da_cucina": {
-          "name": "cream from the kitchen",
+          "name": "cooking cream",
           "note": null
         },
         "sake_o_vino_bianco": {
@@ -5132,7 +5132,7 @@
         "step_4": "Dust with flour and mix well for 1 minute to toast.",
         "step_5": "Gradually add the liquid of the filtered clams, the milk and the cream and continue to mix until you reach a velvety consistency.",
         "step_6": "Cook for 12 minutes until the potatoes are tender.",
-        "step_7": "Combine the clams open last, black pepper rule and bring to the diner accompanied by bread croutons."
+        "step_7": "Add the opened clams at the end, season with black pepper and serve hot with croutons."
       }
     },
     "recipe_000097": {
@@ -5149,7 +5149,7 @@
           "note": null
         },
         "gamberetti_sgusciati_a_pezzetti": {
-          "name": "Shrimp (optional)",
+          "name": "peeled shrimp, chopped (optional)",
           "note": null
         },
         "farina_tipo_00_setacciata": {
@@ -5157,7 +5157,7 @@
           "note": null
         },
         "acqua_ghiacciata": {
-          "name": "frozen water",
+          "name": "ice-cold water",
           "note": null
         },
         "tuorlo_d_uovo": {
@@ -5172,11 +5172,11 @@
       "stepTexts": {
         "step_1": "Slice onion and carrot very thin and cut shrimp into small pieces; dry everything well and dust with a spoonful of flour.",
         "step_2": "Heat the oil to about 170°C in a deep pot and set a wire rack nearby for draining the fried pieces.",
-        "step_3": "Beat the yolk into the frozen water and incorporate the flour with a few stirs: the batter must remain cold and slightly lumpy.",
+        "step_3": "Beat the egg yolk into the ice-cold water and stir in the flour briefly, leaving the batter cold and slightly lumpy.",
         "step_4": "Pour only the amount of batter needed to bind vegetables and shrimps, without turning the mixture into a heavy dough.",
         "step_5": "Shape small piles on a skimmer or between two spoons and slide gently into the oil.",
-        "step_6": "Fry a few kakiage at a time for 2-3 minutes per side, turning them once, until they are golden and light.",
-        "step_7": "Drain on grill, room immediately and serve hot with tentsuyu or salt to the matcha."
+        "step_6": "Fry a few kakiage at a time for 2-3 minutes per side, turning them once, until they are golden and light. Cook the batter through. If you have added shrimp, check that their flesh is firm and opaque.",
+        "step_7": "Drain on a wire rack, salt immediately and serve hot with tentsuyu or matcha salt."
       }
     },
     "recipe_000098": {
@@ -5185,7 +5185,7 @@
       "animeContext": "This recipe is thematically inspired by Cooking Papa, My Hero Academia. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "sovracosce_di_pollo_disossate_con_la_pelle": {
-          "name": "bone-in chicken over thighs with skin",
+          "name": "boneless chicken thighs, skin on",
           "note": null
         },
         "riso_cotto_per_donburi": {
@@ -5218,12 +5218,12 @@
         }
       },
       "stepTexts": {
-        "step_1": "Bucherella the chicken skin with a fork and brown it in a pan over medium heat starting from the side with the skin, without adding fat.",
+        "step_1": "Prick the chicken skin with a fork and brown the thighs in a pan over medium heat, skin-side down, without adding fat.",
         "step_2": "Cook for 6-7 minutes until the skin becomes golden and crispy, then turn the chicken and let cook for another 4 minutes.",
         "step_3": "Remove excess fat from the pan with cooking paper.",
         "step_4": "Mix the ingredients of the sauce teriyaki and add it to the pan with chicken.",
-        "step_5": "Boil the sauce until it becomes shiny and frosted, constantly napping the chicken.",
-        "step_6": "Cut the chicken into strips, place it on the hot rice, add the caramel sauce on top and complete with sesame and spring onion."
+        "step_5": "Simmer the teriyaki sauce until glossy, spooning it over the chicken. Check with a food thermometer that the thickest part reaches at least 74°C (165°F) before removing it from the pan.",
+        "step_6": "Slice the chicken, lay it over hot rice, spoon on the reduced teriyaki glaze and finish with sesame and spring onion."
       }
     },
     "recipe_000099": {
@@ -5232,7 +5232,7 @@
       "animeContext": "This recipe is thematically inspired by Samurai Champloo, Naruto. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "farina_di_riso_glutinoso": {
-          "name": "Gluteny rice flour (Shiratamako or Mochiko)",
+          "name": "glutinous rice flour (shiratamako or mochiko)",
           "note": null
         },
         "acqua_tiepida": {
@@ -5244,18 +5244,18 @@
           "note": null
         },
         "farina_di_soia_tostata": {
-          "name": "toasted soya floura (kinako) mixed with 1 teaspoon sugar",
+          "name": "roasted soy flour (kinako), mixed with 1 teaspoon of sugar",
           "note": null
         }
       },
       "stepTexts": {
         "step_1": "Pour the rice flour into a bowl and add the water little at a time, kneading until the mass is smooth and soft, similar to the ear lobe.",
         "step_2": "Divide the dough into 12 equal portions and form compact balls without cracks.",
-        "step_3": "Bring to a boil an abundant pot of water and dive the dangos without overloading it.",
+        "step_3": "Bring plenty of water to a boil in a pot, then add the dango without overcrowding it.",
         "step_4": "When the balls go up to the surface, continue cooking for another 2 minutes to cook well the center.",
         "step_5": "Transfer them immediately into water and ice to stop cooking; drain them and dry them gently.",
-        "step_6": "Throw three dangos for each skewer and distribute over the smooth anko.",
-        "step_7": "Mix kinako and sugar, dust the skewers just before serving and consume them daily to keep them soft."
+        "step_6": "Thread three dango onto each skewer and top with smooth anko.",
+        "step_7": "Mix the kinako and sugar, dust the skewers just before serving and eat them the same day for the softest texture."
       }
     },
     "recipe_000100": {
@@ -5298,10 +5298,10 @@
       },
       "stepTexts": {
         "step_1": "Slice the onion and cut the meat into thin, bite-sized pieces. Bring a separate pot of water to the boil for the udon noodles.",
-        "step_2": "Meat rosola and onion in casserole for about 3 minutes, until the meat changes color and the onion begins to soften.",
+        "step_2": "Brown the meat and onion in a saucepan for about 3 minutes, until the meat takes on colour and the onion starts to soften.",
         "step_3": "Add the dashi, soy sauce and mirin; simmer gently for 3–4 minutes.",
         "step_4": "Turn off the heat, incorporate the curry roux little by little until it is completely melted, then rekindle over low heat.",
-        "step_5": "Cook another 5 minutes stirring: the broth must veil the spoon but remain fluid enough to wrap the udon.",
+        "step_5": "Cook another 5 minutes stirring: the broth must veil the spoon but remain fluid enough to wrap the udon. Before serving, use a food thermometer to check the thickest pieces reach the safe internal temperature for the cut you are using.",
         "step_6": "Cook the udon noodles in the separate pot of water, drain thoroughly and divide among the bowls.",
         "step_7": "Pour the boiling curry on the udon, complete with spring onion and serve immediately."
       }
@@ -5312,7 +5312,7 @@
       "animeContext": "This recipe is thematically inspired by Yuru Camp△, Log Horizon. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "riso_per_sushi_cotto_caldo": {
-          "name": "rice for hot baked sushi",
+          "name": "freshly cooked warm sushi rice",
           "note": null
         },
         "salsa_di_soia": {
@@ -5333,13 +5333,13 @@
         }
       },
       "stepTexts": {
-        "step_1": "Use freshly cooked rice but warm enough to be handled; moisten and slightly salt your hands.",
+        "step_1": "Use freshly cooked rice, cooled just enough to handle comfortably. Lightly moisten and salt your hands.",
         "step_2": "Divide the rice into four portions and form compact triangles, pressing as much as necessary because they do not break during the grilling.",
         "step_3": "Mix soy sauce and mirin in a bowl and prepare a kitchen brush.",
         "step_4": "Melt half the butter in a non-stick pan and brown the oniri over medium heat for about 3 minutes per side, without moving them until a crust is formed.",
-        "step_5": "Brush one side with the mixture of soy, turn and leave caramel for about 1 minute; repeat on the other side.",
+        "step_5": "Brush one side with the soy and mirin mixture, turn and let it caramelize for about 1 minute. Repeat on the other side.",
         "step_6": "Add the remaining butter and turn the onigiri into the pan to distribute the scent without burning the sauce.",
-        "step_7": "Complete with toasted sesame and hot servants, with dry crust and still soft center."
+        "step_7": "Sprinkle with toasted sesame and serve hot, with a dry crust and soft middle."
       }
     },
     "recipe_000102": {
@@ -5379,10 +5379,10 @@
       "stepTexts": {
         "step_1": "In a bowl, gently beat the eggs with the dashi, mirin, soy sauce and salt, without whipping in air.",
         "step_2": "Filter the mixture with a strainer to make it perfectly homogeneous.",
-        "step_3": "Grease a rectangular frying pan (makiyakinabe) with absorbent paper soaked in oil over medium-low heat.",
-        "step_4": "Add a thin layer of egg, have it retract slightly and roll towards you.",
+        "step_3": "Lightly grease the rectangular pan (makiyakinabe) and warm it over medium-low heat. If using kitchen paper to spread the oil, remove it before cooking.",
+        "step_4": "Pour in a thin layer of egg, let it begin to set and roll it towards you.",
         "step_5": "Place the roll on the bottom, grease the pan again and add another layer by pouring the egg under the roll.",
-        "step_6": "Repeat the operation 4-5 times until the roll becomes high and stratified.",
+        "step_6": "Repeat the operation 4-5 times until the roll becomes high and stratified. Before taking the roll off the heat, use a food thermometer to check at least 71.1°C (160°F) in the thickest part.",
         "step_7": "Shape with a bamboo mat, cut into thick slices and serve with grated daikon and soy sauce."
       }
     },
@@ -5416,15 +5416,15 @@
           "note": null
         },
         "cialde_o_bastoncini_pocky_al_matcha_per_guarnire": {
-          "name": "waffles or pocky sticks to the matcha to garnish",
+          "name": "crisp wafers or matcha Pocky sticks, to garnish",
           "note": null
         }
       },
       "stepTexts": {
-        "step_1": "Prepare and cool in advance matcha and shiratama gelatin; mount the soft cream and keep the ice cream in the freezer until the last one.",
+        "step_1": "Prepare and chill the matcha jelly and the shiratama separately in advance. Whip the cream to soft peaks and keep the ice cream in the freezer until serving.",
         "step_2": "Cut the gelatin into regular cubes and divide l'anko into two portions, so the layers will be balanced in the two glasses.",
         "step_3": "Put a thin layer of corn flakes on the bottom of the glasses, avoiding crushing them.",
-        "step_4": "Add gelatin to the matcha, anko and a first spoonful of whipped cream, leaving the layers visible.",
+        "step_4": "Layer the matcha jelly cubes, anko and a first spoonful of whipped cream, leaving the layers visible.",
         "step_5": "Repeat the layers if the height of the glass allows, without filling it completely.",
         "step_6": "Add an ice cream ball to the matcha only at the time of service.",
         "step_7": "Complete with shiratama, waffle or Pocky and a small tuft of cream; serve immediately so that the crispy part does not lose consistency."
@@ -5456,7 +5456,7 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "egg beaten",
+          "name": "beaten egg",
           "note": null
         },
         "panko_giapponese": {
@@ -5474,8 +5474,8 @@
       },
       "stepTexts": {
         "step_1": "Cut the kabocha squash into pieces and steam for about 15 minutes, until tender.",
-        "step_2": "Then crush it with a potato crusher holding the skin and eliminating excess moisture.",
-        "step_3": "Burn onion and minced meat in butter until well cooked and season with salt and pepper.",
+        "step_2": "Mash the squash with a potato masher, keeping the skin and removing excess moisture.",
+        "step_3": "Sauté the onion and ground meat in butter. Use a food thermometer to confirm that the ground meat has reached at least 71.1°C (160°F), then season with salt and pepper.",
         "step_4": "Add the meat to the pumpkin puree, mix well and let cool the dough.",
         "step_5": "Shape 6 oval and crushed croquettes.",
         "step_6": "Pass each croquette into the flour, then into the beaten egg and finally into the panko pressing well.",
@@ -5510,7 +5510,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "Melt the shiratamako in the water until the lumps are removed, then incorporate it with the shiroan in a non-stick pan.",
+        "step_1": "Mix the shiratamako with the water until smooth, then stir it into the shiroan in a nonstick pan.",
         "step_2": "Cook over very low heat stirring and crushing the mixture until it loses moisture, becomes elastic and comes off the pan.",
         "step_3": "Transfer the dough onto a tray and work it several times as it cools to obtain a smooth and uniform mass.",
         "step_4": "Divide it into the necessary portions and color small parts with minimal amounts of dye, kneading until the dye is homogeneous.",
@@ -5526,18 +5526,18 @@
       "animeContext": "This recipe is thematically inspired by My Neighbor Totoro, Yuru Camp△. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
-          "name": "Japanese sweet potatoes with purple/yellow paste (Satsumaimo)",
+          "name": "Japanese sweet potatoes with purple or yellow flesh (satsumaimo)",
           "note": null
         }
       },
       "stepTexts": {
         "step_1": "Choose similar sizes, wash them carefully without peeling them and dry them well.",
-        "step_2": "Bucherella the skin in some places with a toothpick to facilitate a uniform cooking.",
+        "step_2": "Prick the skin in several places with a toothpick so the potatoes cook evenly.",
         "step_3": "For a creamier pulp, wrap each potato in freshly moist kitchen paper and then in aluminium; for a dry skin, use only aluminium.",
         "step_4": "Bake in a conventional oven at 180–190°C for about 60–75 minutes, turning the parcels over halfway through.",
         "step_5": "Check by sticking a toothpick into the thickest point: it must enter without resistance and the pulp must be soft to the center.",
         "step_6": "Leave to stand closed in the paper for 5-10 minutes, so the steam completes the cooking.",
-        "step_7": "Open, divide in half and serve hot; the salt is optional and should only be added to the service."
+        "step_7": "Open, divide in half and serve hot; the salt is optional and should only be added to the service. For leftovers, open the foil and refrigerate promptly; do not leave the potatoes wrapped in foil at room temperature."
       }
     },
     "recipe_000107": {
@@ -5546,7 +5546,7 @@
       "animeContext": "This recipe is thematically inspired by Food Wars!, Dagashi Kashi. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "spesse_di_pane_per_toast_giapponese_shokupan": {
-          "name": "thick bread for Japanese toast Shokupan",
+          "name": "thick slices of shokupan Japanese bread",
           "note": null
         },
         "burro_di_ottima_qualita_a_temperatura_ambiente": {
@@ -5563,10 +5563,10 @@
         }
       },
       "stepTexts": {
-        "step_1": "Cut two slices of shokupan thick about 2\"3 cm and bring l\"ogura an to room temperature or just heat it, without letting it dry.",
+        "step_1": "Cut two slices of shokupan about 2–3 cm thick. Bring the ogura-an to room temperature or warm it slightly without drying it out.",
         "step_2": "If the anko is very compact, soften it with a teaspoon of hot water and stir until it is creamy but not liquid.",
         "step_3": "Toast the bread on both sides until the surface is well golden and crispy while the center remains soft.",
-        "step_4": "Sprinkle the butter on the still hot bread immediately, insisting also on the edges so that it is absorbed by the crumb.",
+        "step_4": "Spread the butter over the hot toast straight away, including the edges, so it soaks into the crumb.",
         "step_5": "Distribute l'ogura an in a generous and uniform layer, without crushing the bread.",
         "step_6": "If you use whipped cream, add it cold only after letting the toast cool for a minute, so it doesn't melt.",
         "step_7": "Diagonally cut and serve immediately, keeping the contrast between crispy crust, soft bread, butter and anko."
@@ -5582,7 +5582,7 @@
           "note": null
         },
         "brodo_acqua_fredda_piu_acqua_bollente_per_i_rabbocchi_2": {
-          "name": "cold water, plus boiling water for rackets",
+          "name": "cold water, plus boiling water for topping up",
           "note": null
         },
         "brodo_zenzero_fresco_a_fette_3": {
@@ -5598,7 +5598,7 @@
           "note": null
         },
         "tare_tare_di_miso_o_salsa_di_soia_6": {
-          "name": "miso or soy sauce",
+          "name": "miso or soy-based tare seasoning",
           "note": null
         },
         "topping_chashu_7": {
@@ -5629,12 +5629,12 @@
       "stepTexts": {
         "step_1": "Rinse the pig bones and leave them in cold water for 15-30 minutes, changing the water several times to remove blood and impurities.",
         "step_2": "Boil the bones 10 minutes, drain and rinse thoroughly; also clean the pot before starting the actual broth.",
-        "step_3": "Cover the bones with fresh water, add garlic and ginger and bring to a vigorous boiling; foam the dark clots in the early stages.",
+        "step_3": "Cover the bones with fresh water, add garlic and ginger and bring to a rolling boil. Skim off the dark foam that rises at the start.",
         "step_4": "Maintain a vigorous boil for at least 5–6 hours and top up with boiling water when needed. The fat and collagen should emulsify until the broth is opaque and full-bodied.",
-        "step_5": "Strain the broth, return it to the heat and adjust its concentration. Separately, prepare the tare, chashu, eggs, sprouts, sliced spring onion, nori and mayu (black garlic oil).",
+        "step_5": "Strain the broth, return it to the heat and adjust its concentration. Separately, prepare the tare, chashu, eggs, sprouts, sliced spring onion, nori and mayu (black garlic oil). Cook the soy sprouts thoroughly in a separate pan before using them as a topping.",
         "step_6": "Bring to a boil a separate pot of water and cook the fresh noodles for the indicated time, usually 1-2 minutes; drain them very well.",
-        "step_7": "Place the torre on the bottom of the preheated bowls, pour the boiling tonkotsu broth and mix.",
-        "step_8": "Add the noodles and immediately finish with chashu, half a marinated ajitama egg, sprouts, spring onion, nori and a few drops of mayu."
+        "step_7": "Put the tare into the preheated bowls, pour in the hot tonkotsu broth and stir.",
+        "step_8": "Add the noodles and immediately finish with chashu, half a marinated ajitama egg, fully cooked sprouts, spring onion, nori and a few drops of mayu."
       }
     },
     "recipe_000109": {
@@ -5647,7 +5647,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "fresh cream to be assembled",
+          "name": "whipping cream",
           "note": null
         },
         "latte_intero": {
@@ -5667,23 +5667,23 @@
         "step_1": "Mix milk, sugar and salt in a saucepan and heat them over medium heat until the sugar is completely dissolved, without boiling.",
         "step_2": "Embed the black sesame paste with a whisk until a uniform base is obtained without lumps.",
         "step_3": "It cools the mixture quickly, first at room temperature and then in the refrigerator until it is cold.",
-        "step_4": "Mount the cream up to a soft consistency, not excessively firm.",
+        "step_4": "Whip the cream to soft peaks, not until stiff.",
         "step_5": "It incorporates the cream at the base of sesame in two or three times with delicate movements, maintaining the airy compound.",
-        "step_6": "With ice cream maker, keep until the consistency expected by the manufacturer and transfer to freezer to stabilize.",
+        "step_6": "Churn in an ice-cream maker according to its instructions, then transfer to the freezer to firm up.",
         "step_7": "Without ice cream maker, freeze in a low container and mix vigorously every 30 minutes for about 2 hours, then let completely firm before serving."
       }
     },
     "recipe_000110": {
       "title": "Motsunabe — Fukuoka-style offal and leek hotpot",
-      "description": "The Motsunabe cooks tripe or other clean offals together with cabbage, Chinese leeks and aromas in a tasty broth. The preparation of the offal requires special attention before cooking; the vegetables are added in time to remain recognizable. The nira is added in the last minutes of cooking the offal, which require careful cleaning before entering the broth.",
+      "description": "Motsunabe combines cleaned, precooked tripe or other offal with cabbage and tofu in a savoury broth. Reheat the offal according to the package directions, and add the nira in the final minutes.",
       "animeContext": "This recipe is thematically inspired by Food Wars!, Golden Kamuy. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "trippa_o_frattaglie_di_manzo_maiale_pulite": {
-          "name": "Trippe or offal of clean beef/pig",
+          "name": "cleaned, precooked beef or pork tripe or other offal",
           "note": null
         },
         "cespo_di_cavolo_cappuccio_sfogliato": {
-          "name": "Cabbage cap, peeled",
+          "name": "head of green cabbage, leaves separated",
           "note": null
         },
         "erba_cipollina_porri_cinesi": {
@@ -5712,7 +5712,7 @@
         "step_2": "Boil it for about 1 minute, drain and rinse: this phase eliminates impurities and part of the smell without melting the fat too much.",
         "step_3": "Prepare the broth with dashi, garlic, chilli and miso or soy sauce. Season it well, as the cabbage and tofu will dilute the flavour.",
         "step_4": "Place the cabbage on the bottom of the nabe, add tofu and offal and pour the broth until you partially cover the ingredients.",
-        "step_5": "Bring to the boil and cook the offal for about 10-15 minutes, until they become swollen and tender.",
+        "step_5": "Bring the broth to a gentle simmer and heat the precooked offal thoroughly according to the package directions. Allow about 10–15 minutes as a guide.",
         "step_6": "Add the nira cut into sticks in the last few minutes, without mixing too much.",
         "step_7": "Taste the broth, adjust the miso or soy and serve the boiling nabe directly from the pot."
       }
@@ -5723,7 +5723,7 @@
       "animeContext": "This recipe is thematically inspired by Emiya-san Chi no Kyou no Gohan, Cooking Papa. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "sgombro_fresco": {
-          "name": "fresh mackerel",
+          "name": "fresh mackerel fillets",
           "note": null
         },
         "miso": {
@@ -5756,8 +5756,8 @@
         "step_2": "Cut the ginger into thin slices and prepare in a large pan water or dashi, sake, mirin and sugar.",
         "step_3": "Bring the liquid to a boil and add half the ginger.",
         "step_4": "Place the mackerel with the skin facing upwards, cover with an otoshibuta or perforated baking paper and cook over medium to low heat for about 8-10 minutes.",
-        "step_5": "Take a ladle from the bottom, melt the miso and put it back in the pan without boiling it violently.",
-        "step_6": "Continue napping the fillets with the bottom for 3-5 minutes, until the sauce becomes shiny and slightly dense.",
+        "step_5": "Scoop out a ladleful of the cooking liquid, dissolve the miso in it, then return it to the pan without bringing it to a vigorous boil.",
+        "step_6": "Keep spooning the cooking liquid over the fillets for 3–5 minutes, until the sauce is glossy and slightly thickened. Before serving, check with a food thermometer that the thickest fillet reaches 63°C (145°F) at the centre.",
         "step_7": "Complete with the ginger left and serve immediately, with the skin intact and the meat still juicy."
       }
     },
@@ -5796,7 +5796,7 @@
         "step_2": "If using slices rather than cubes, brown both sides briefly in the pan or use a kitchen torch to give the surface a roasted aroma.",
         "step_3": "Divide the piping hot rice among the bowls and season it with a little of the braising liquid.",
         "step_4": "Place the chashu over the rice without crowding it, so that every bite receives meat and sauce.",
-        "step_5": "Halve the ajitama egg and add it to the bowl.",
+        "step_5": "Halve the ajitama egg and put one half in each bowl.",
         "step_6": "Finish with sliced spring onion and, if using it, a little Kewpie mayonnaise.",
         "step_7": "Serve immediately, before the fat on the chashu cools and sets."
       }
@@ -5838,10 +5838,10 @@
       "stepTexts": {
         "step_1": "Dry the shrimp well and practice a small cut on the back if necessary to remove the intestinal thread.",
         "step_2": "Mix Kewpie mayonnaise, condensed milk or honey and lemon juice until you get a smooth sauce; keep it aside at cool temperature.",
-        "step_3": "It passes the shrimps into the album and then into the cornstarch, eliminating the excess to obtain a thin coating.",
+        "step_3": "Dip the shrimp in the egg white, then coat them with cornstarch. Shake off the excess for a thin coating.",
         "step_4": "Bring the oil to about 170°C and fry a few shrimps at a time for 2-3 minutes, until they are just golden and cooked in the center.",
         "step_5": "Drain onto grid or absorbent paper and let them rest only a few seconds.",
-        "step_6": "Condiscile still warm with the sauce Ebi Mayo, stirring gently to cover them without softening the crust too much.",
+        "step_6": "While the shrimp are still hot, gently toss them with the Ebi Mayo sauce to coat them without softening the crust too much.",
         "step_7": "Serve immediately, with lemon peel or onion as a finish."
       }
     },
@@ -5903,7 +5903,7 @@
           "note": null
         },
         "frutta_mista": {
-          "name": "mixed fruit (mandarins, peaches, blueberries)",
+          "name": "Mixed fruit (mandarins, peaches in syrup, blueberries)",
           "note": null
         },
         "sciroppo_di_zucchero_nero_kuromitsu": {
@@ -5935,7 +5935,7 @@
           "note": null
         },
         "radice_di_gobo_2_carota_a_fiammifero": {
-          "name": "carrot to match",
+          "name": "Carrot cut into matchsticks",
           "note": null
         },
         "olio_di_sesamo": {
@@ -5979,7 +5979,7 @@
       "animeContext": "This recipe is thematically inspired by Food Wars!, My Hero Academia. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "pollo_sovracosce_di_pollo_disossate_senza_pelle_a_bocconcini_1": {
-          "name": "Deboned chicken over thighs, without skin, with small mouthpieces",
+          "name": "Boneless skinless chicken thighs, cut into bite-size pieces",
           "note": null
         },
         "pollo_salsa_di_soia_2": {
@@ -6035,7 +6035,7 @@
           "note": null
         },
         "tartara_cetriolino_sottaceto_tritato_15": {
-          "name": "Gherkin chopped pickle",
+          "name": "Chopped pickled gherkin",
           "note": null
         },
         "ciotola_riso_giapponese_cotto_16": {
@@ -6043,7 +6043,7 @@
           "note": null
         },
         "ciotola_cavolo_cappuccio_a_julienne_17": {
-          "name": "cabbage hood julienne",
+          "name": "Cabbage cut into fine strips",
           "note": null
         }
       },
@@ -6093,12 +6093,12 @@
         }
       },
       "stepTexts": {
-        "step_1": "Warm the kakuni gently in its bottom until the meat is soft and the fat is shiny again; do not boil it hard.",
+        "step_1": "Gently warm the kakuni in its braising liquid until the meat is tender and the fat looks glossy again. Do not let it boil hard.",
         "step_2": "Bring the dashi to a boil and season with soy sauce and mirin, tasting before adding more salt.",
         "step_3": "In a separate pot cook the udon according to the package, then drain them very well.",
         "step_4": "Rinse the udon quickly only if required by the type used, then transfer them to the preheated bowls.",
         "step_5": "Pour the boiling broth on the udon and gently separate the threads with the chopsticks.",
-        "step_6": "Add two pieces of kakuni per serving and add a spoon of the bottom of the lard to intensify the flavor.",
+        "step_6": "Add two pieces of kakuni per serving and spoon over a little of its braising liquid for more flavor.",
         "step_7": "Complete with spring onion and a small amount of karashi on the edge of the bowl and serve immediately."
       }
     },
@@ -6188,7 +6188,7 @@
           "note": null
         },
         "finitura_beni_shoga_8": {
-          "name": "Shoga goods",
+          "name": "Beni shoga (pickled red ginger)",
           "note": null
         }
       },
@@ -6197,9 +6197,9 @@
         "step_2": "Heat a large frying pan, brown the pork and add the carrot, cabbage and any sprouts. Stir-fry until the vegetables begin to soften.",
         "step_3": "Add the noodles and a few tablespoons of water, cover for 1-2 minutes and then separate them completely.",
         "step_4": "Add the yakisoba sauce and stir-fry until excess liquid evaporates and the noodles are evenly coated; keep warm.",
-        "step_5": "Beat the eggs with milk and a pinch of salt, then cook in a clean frying pan a thin omelette still soft in the middle.",
+        "step_5": "Beat the eggs with milk and a pinch of salt. In a clean skillet, cook a thin omelette until set throughout and at least 71.1°C (160°F) at the centre, then fill it while it is still flexible.",
         "step_6": "Place a portion of yakisoba in the center of the omelet, fold the edges and reverse on the plate with the closing down.",
-        "step_7": "Complete with yakisoba sauce, Kewpie mayonnaise and aonori; add shoga or katsuobushi goods if expected.",
+        "step_7": "Complete with yakisoba sauce, Kewpie mayonnaise and aonori; add beni shoga or katsuobushi if expected.",
         "step_8": "Serve immediately before the omelet dries."
       }
     },
@@ -6209,11 +6209,11 @@
       "animeContext": "This recipe is thematically inspired by Food Wars!, K-On!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "formaggio_spalmabile": {
-          "name": "spreadable cheese",
+          "name": "Spreadable cream cheese",
           "note": null
         },
         "uovo": {
-          "name": "egg (separate egg yolks and egg yolks)",
+          "name": "Eggs, whites and yolks separated",
           "note": null
         },
         "zucchero": {
@@ -6238,14 +6238,14 @@
         }
       },
       "stepTexts": {
-        "step_1": "Dress the mold and prepare a larger baking tray for the water bath; preheat the oven to 150-160°C.",
-        "step_2": "Melt in a bainmaria cheese spreadable, butter and milk until the mixture is smooth, then let cool.",
+        "step_1": "Line the cake tin and prepare a larger baking pan for the water bath. Preheat the oven to 150–160°C.",
+        "step_2": "Melt the cream cheese, butter and milk together in a water bath, stirring until smooth. Let the mixture cool until lukewarm.",
         "step_3": "Embed the egg yolks one at a time and add sifted flour and starch, stirring only until the lumps are removed.",
         "step_4": "Mount the egg whites and add sugar in several shots until you get a shiny meringue with soft-medium peaks, not excessively rigid.",
-        "step_5": "Embed a third of the meringue at the base to lighten it, then join the rest with movements from bottom to top.",
+        "step_5": "Fold one-third of the meringue into the base to lighten it, then gently fold in the rest from the bottom up.",
         "step_6": "Pour into the mold, remove the larger bubbles with small blows and place the mold in the hot water bath.",
         "step_7": "Cook for about 60 minutes, adjusting the heat if the surface darkens too much; the center must be cooked but still elastic.",
-        "step_8": "Turn off the oven and let the cake stand with the open door open for 10-15 minutes, then deform and cool it completely before cutting."
+        "step_8": "Turn off the oven and let the cake rest with the door ajar for 10–15 minutes. Unmold it and let it cool completely before slicing."
       }
     },
     "recipe_000122": {
@@ -6254,7 +6254,7 @@
       "animeContext": "This recipe is thematically inspired by Grand Blue, Free!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "anguria_fresca_a_cubetti_ghiacciati": {
-          "name": "fresh watermelon with ice cubes",
+          "name": "Well-chilled watermelon, cubed",
           "note": null
         },
         "palline_di_mochi_shiratama": {
@@ -6309,10 +6309,10 @@
       "stepTexts": {
         "step_1": "If the cooked rice is very starchy, rinse it briefly under cold water and drain it to keep the zosui light.",
         "step_2": "Cut the chicken into thin strips and bring the dashi, soy sauce and mirin to a gentle simmer.",
-        "step_3": "Add the chicken and cook for about 4-5 minutes, or until cooked through, skimming off any foam.",
+        "step_3": "Add the chicken and cook for about 4–5 minutes, skimming any foam. Use a food thermometer to check that the thickest strips reach at least 74°C (165°F) at the centre; cook longer if needed.",
         "step_4": "Add the rice and simmer for another 4-5 minutes, stirring gently so the grains do not break apart.",
         "step_5": "Beat the egg lightly, leaving some streaks, and pour it over the surface in a thin stream.",
-        "step_6": "Turn off the heat, cover for about 1 minute and allow the egg to finish setting with the residual heat.",
+        "step_6": "Cover for about 1 minute over low heat, until the egg ribbons are fully set. Keep cooking gently if any egg remains runny; the timer is only a guide.",
         "step_7": "Finish with spring onion and serve immediately, while the rice is soft but the grains have not fallen apart."
       }
     },
@@ -6344,7 +6344,7 @@
       },
       "stepTexts": {
         "step_1": "Use very fresh uni (sea urchin roe) and keep it refrigerated until assembly. Gently drain excess liquid, taking care not to crush the roe.",
-        "step_2": "Prepare the Japanese rice, season it as indicated if you use sushi rice and let it warm up covered: it must be warm, not boiling.",
+        "step_2": "Prepare the Japanese rice and season it as directed if using sushi rice. Let it cool, covered, until lukewarm rather than hot.",
         "step_3": "Check that the uni is expressly suitable for raw consumption and has been stored according to the supplier's instructions. Do not taste it to assess safety: neither smell nor flavour is sufficient evidence.",
         "step_4": "Distribute rice into bowls without compressing it and add thin strips of nori.",
         "step_5": "Arrange the sea urchin roe in a single layer, handling it as little as possible to keep it intact.",
@@ -6435,7 +6435,7 @@
     },
     "recipe_000127": {
       "title": "Mizumochi / Raindrop Cake — clear water jelly",
-      "description": "The Mizumochi, or Raindrop Cake, is a very delicate water gelatin thickened with agar-agar and molded in transparent forms. After the firming it is immediately used with kinako and kuromitsu added to the side in order not to hide its appearance. The transparent gelatin must be completely firmed in the refrigerator before being disformed, with kinako and kuromitsu served to the side.",
+      "description": "The Mizumochi, or Raindrop Cake, is a very delicate water gelatin thickened with agar-agar and molded in transparent forms. After the firming it is immediately used with kinako and kuromitsu added to the side in order not to hide its appearance. The transparent gelatin must be completely firmed in the refrigerator before being disformed, with kinako and kuromitsu served to the side. After dissolving the agar over heat and cooling the mixture slightly, allow around 2–4 hours in the refrigerator. Unmould only once completely set.",
       "animeContext": "This recipe is thematically inspired by Food Wars!, Demon Slayer. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "mochi_d_acqua_acqua_minerale_a_basso_residuo_fisso_1": {
@@ -6499,7 +6499,7 @@
           "note": null
         },
         "noce_di_roux_per_curry_giapponese": {
-          "name": "roux nut for Japanese curry (or curry powder + flour)",
+          "name": "Portion of Japanese curry roux (or curry powder and flour)",
           "note": null
         },
         "brodo_di_carne": {
@@ -6528,7 +6528,7 @@
       "animeContext": "This recipe is thematically inspired by Demon Slayer, Jujutsu Kaisen. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "tagliolini_soba": {
-          "name": "Noodles Soba (buckwheat)",
+          "name": "Soba noodles (buckwheat noodles)",
           "note": null
         },
         "pancia_o_lonza_di_maiale_affettata_sottilissima": {
@@ -6536,7 +6536,7 @@
           "note": null
         },
         "porro_grande": {
-          "name": "Large leek (cut into 3 cm spools)",
+          "name": "Large leek, cut into 3 cm lengths",
           "note": null
         },
         "brodo_dashi": {
@@ -6611,7 +6611,7 @@
         "step_1": "Clean the shrimp leaving the tail, remove the intestinal thread and practice small cuts on the belly to keep them straight in frying.",
         "step_2": "Bring the dashi, light soy sauce and mirin to a gentle simmer. Keep the broth hot without letting it reduce too much.",
         "step_3": "Mix tempura flour and ice water quickly, leaving a few small lumps and keeping the batter cold.",
-        "step_4": "Take the oil to about 170°C, pass the shrimps into the batter and fry them a few at a time for about 2 minutes, until they are light and crispy.",
+        "step_4": "Heat the oil to about 170°C. Dip the shrimp in batter and fry them in small batches for about 2 minutes. Continue as needed until the coating is crisp and the shrimp flesh is firm and opaque.",
         "step_5": "Drain the tempura on the grid without covering it.",
         "step_6": "Cook the udon in separate water, drain well and distribute them in the bowls.",
         "step_7": "Pour the boiling broth on the udon and add spring onion.",
@@ -6628,7 +6628,7 @@
           "note": null
         },
         "tenkasu": {
-          "name": "tenkasu (fried batter crunchies for tempura)",
+          "name": "Tenkasu (crispy pieces of fried tempura batter)",
           "note": null
         },
         "cetriolo_tagliato_a_julienne": {
@@ -6636,7 +6636,7 @@
           "note": null
         },
         "uovo_sodo_o_uovo_cotto_a_bassa_temperatura": {
-          "name": "boiled egg or boiled egg at low temperature (Onsen Tamago)",
+          "name": "Hard-boiled egg, or refrigerated ready-to-eat onsen tamago",
           "note": null
         },
         "salsa_mentsuyu_concentrata": {
@@ -6668,7 +6668,7 @@
       "animeContext": "This recipe is thematically inspired by Chainsaw Man, Spy x Family. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "spesse_di_pane_da_tramezzino_giapponese": {
-          "name": "thick Japanese sandwich bread (Shokupan)",
+          "name": "Thick slices of Japanese sandwich bread (shokupan)",
           "note": null
         },
         "cotolette_di_maiale_fritte": {
@@ -6680,7 +6680,7 @@
           "note": null
         },
         "cavolo_cappuccio_affettato_sottilissimo": {
-          "name": "very thin sliced cabbage",
+          "name": "Very finely shredded cabbage",
           "note": null
         },
         "burro_per_spalmare": {
@@ -6708,7 +6708,7 @@
           "note": null
         },
         "sovracosce_di_pollo_disossate_con_pelle": {
-          "name": "bone-in chicken thighs with skin",
+          "name": "Boneless skin-on chicken thighs",
           "note": null
         },
         "salsa_di_soia": {
@@ -6749,11 +6749,11 @@
         }
       },
       "stepTexts": {
-        "step_1": "Roll the chicken thigh with the skin on the outside and tie it tightly with kitchen spaghetti.",
+        "step_1": "Roll up each boneless chicken thigh with the skin facing out and tie it firmly with kitchen twine.",
         "step_2": "Put in a saucepan, brown the roll of chicken on all sides.",
         "step_3": "Combine soy sauce, sake, mirin, sugar, ginger and garlic.",
         "step_4": "Cover and cook over low heat for 15-20 minutes by turning the chicken from time to time until the sauce thickens and glazes the meat. Before slicing the rolled chicken, verify with a food thermometer that the centre has reached at least 74°C (165°F); cook longer if necessary. Tie with kitchen twine, not edible spaghetti.",
-        "step_5": "Let the chicken cool and slice it with gold discs.",
+        "step_5": "Let the cooked chicken roll rest briefly. Remove the kitchen twine and slice the roll crosswise into rounds.",
         "step_6": "Heat the chicken broth and adjust it to taste with 2 tablespoons of chicken cooking glaze.",
         "step_7": "Cook the noodles for ramen, drain them into the bowl, add the broth and garnish with the slices of Tori Chashu, marinated egg in half and spring onion."
       }
@@ -6788,18 +6788,18 @@
           "note": null
         },
         "cipollotto_e_alga_nori_a_striscioline_2_alga_nori_a_striscioline": {
-          "name": "Alga nori with stripes",
+          "name": "Nori cut into strips",
           "note": null
         }
       },
       "stepTexts": {
         "step_1": "Prepare the Japanese rice and serve it hot, then let it rest a minute in the bowl to disperse the most intense steam.",
-        "step_2": "Drain the shirasu well and check that there is no excess liquid; if they are very salty, taste them before adding more soy sauce.",
+        "step_2": "Drain the cooked shirasu well. Taste them for salt before adding any extra soy sauce.",
         "step_3": "Prepare the garnishes before assembling: grate the ginger, finely slice the spring onion and cut the nori into strips.",
         "step_4": "Spread the cooked shirasu whitebait evenly over the rice without pressing them down.",
         "step_5": "Make a shallow well in the middle and gently add a pasteurized egg yolk suitable for eating without cooking. Do not use an unpasteurized raw yolk.",
         "step_6": "Add ginger, spring onion and nori in small separate quantities, so each bite can be adjusted as desired.",
-        "step_7": "Pour the soy sauce flushed just before eating and partially mix the yolk with rice and shirasu, keeping different textures in the bowl."
+        "step_7": "Drizzle the soy sauce over the bowl just before eating. Mix the yolk lightly with the rice and shirasu so the different textures stay distinct."
       }
     },
     "recipe_000135": {
@@ -6808,7 +6808,7 @@
       "animeContext": "This recipe is thematically inspired by Emiya-san Chi no Kyou no Gohan, Demon Slayer. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "melanzana_perline_o_corte_giapponesi": {
-          "name": "aubergine Japanese beads or shorts",
+          "name": "Perline eggplants or short Japanese eggplants",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -6837,7 +6837,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "Cut the eggplant in half for the long and paste the skin with shallow diagonal cuts, so that they absorb the seasoning without flaking.",
+        "step_1": "Halve the eggplants lengthwise and score the skin with shallow diagonal cuts so they absorb the dressing without breaking apart.",
         "step_2": "Dry them well and bring the oil to about 170°C.",
         "step_3": "Fry the eggplants for 3-4 minutes, turning them once, until the pulp is soft and the skin shiny.",
         "step_4": "Drain on grid or absorbent paper without crushing them.",
@@ -6852,7 +6852,7 @@
       "animeContext": "This recipe is thematically inspired by Demon Slayer, Samurai Champloo. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "tofu_solido": {
-          "name": "solid tofu (pressed and dried)",
+          "name": "Firm tofu, pressed and patted dry",
           "note": null
         },
         "miso_rosso_o_bianco": {
@@ -6877,13 +6877,13 @@
         }
       },
       "stepTexts": {
-        "step_1": "Press the tofu to remove excess water, dry it and cut it into thick rectangles enough to be infiltrated without breaking.",
+        "step_1": "Press the tofu to remove excess water, pat it dry and cut it into rectangles thick enough to skewer without breaking.",
         "step_2": "Insert the skewers gently and pat the surface again.",
         "step_3": "Mix miso, sugar, mirin and sake in a saucepan and cook over low heat for about 2 minutes until the glaze is smooth and dense enough to stick.",
         "step_4": "Grill the tofu 2-3 minutes per side on a hot plate, until a slight gilding appears.",
         "step_5": "Brush a first time with miso sauce and let dry for about 30 seconds.",
         "step_6": "Brush on a second layer of miso glaze and place the tofu skewers under the broiler for 1–2 minutes. Watch continuously because the sweet glaze burns easily.",
-        "step_7": "Complete with toasted sesame and hot servi."
+        "step_7": "Sprinkle with toasted sesame seeds and serve hot."
       }
     },
     "recipe_000137": {
@@ -6896,7 +6896,7 @@
           "note": null
         },
         "cavolo_cappuccio_affettato": {
-          "name": "Sliced cabbage",
+          "name": "Sliced headed cabbage",
           "note": null
         },
         "carota_a_striscioline": {
@@ -7048,7 +7048,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "fresh cream to be assembled",
+          "name": "whipping cream",
           "note": null
         },
         "crema_pasticcera_o_mascarpone": {
@@ -7077,7 +7077,7 @@
     },
     "recipe_000141": {
       "title": "Kurogoma Pudding — black sesame pudding",
-      "description": "Kurogoma Pudding is a soft pudding of milk, cream and black sesame paste, firmed with gelatin. The mixture is heated without boiling, filtered and left to rest in the refrigerator, then garnished with toasted sesame. The black sesame mixture is filtered before firming in the glasses, which are decorated with cream and toasted seeds.",
+      "description": "Kurogoma Pudding is a soft pudding of milk, cream and black sesame paste, firmed with gelatin. The mixture is heated without boiling, filtered and left to rest in the refrigerator, then garnished with toasted sesame. The black sesame mixture is filtered before firming in the glasses, which are decorated with cream and toasted seeds. Soak the gelatin for about 10 minutes; heat the mixture without boiling and, once it has cooled slightly, let it set for at least 3 hours in the refrigerator.",
       "animeContext": "This recipe is thematically inspired by Gintama, Saiki K.. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "pasta_di_sesamo_nero": {
@@ -7097,7 +7097,7 @@
           "note": null
         },
         "gelatina_in_fogli": {
-          "name": "Jelly in sheets (fish glue)",
+          "name": "Leaf gelatin",
           "note": null
         },
         "panna_montata_e_sesamo_nero_tostata_per_guarnire_1_panna_montata": {
@@ -7166,7 +7166,7 @@
       "animeContext": "This recipe is thematically inspired by Cardcaptor Sakura, K-On!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "rotolo_di_pasta_frolla_fresca": {
-          "name": "roll of fresh short pastry",
+          "name": "Roll of fresh shortcrust pastry",
           "note": null
         },
         "crema_pasticcera_alla_vaniglia": {
@@ -7174,7 +7174,7 @@
           "note": null
         },
         "frutta_fresca_mista": {
-          "name": "fresh mixed fruit (frogs, kiwis, blueberries, mandarin)",
+          "name": "Mixed fresh fruit (strawberries, kiwi fruit, blueberries, mandarins)",
           "note": null
         },
         "gelatina_per_dolci": {
@@ -7199,7 +7199,7 @@
       "animeContext": "This recipe is thematically inspired by Food Wars!, Kaguya-sama: Love is War. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "gusci_di_frolla_per_tartelletta_gia_cotti": {
-          "name": "short shell for already cooked tartelletta",
+          "name": "Prebaked shortcrust tartlet shells",
           "note": null
         },
         "formaggio_spalmabile": {
@@ -7215,7 +7215,7 @@
           "note": null
         },
         "uovo": {
-          "name": "egg (separate egg yolks and egg whites)",
+          "name": "Egg, white and yolk separated",
           "note": null
         },
         "panna_fresca": {
@@ -7238,7 +7238,7 @@
         "step_4": "It incorporates the cream meringue in two shots, with delicate movements from the bottom to the top.",
         "step_5": "Fill the shells creating a small dome and smooth the surface.",
         "step_6": "Brush with little yolk or milk if you want a more intense gilding.",
-        "step_7": "Bake at 200°C for about 10-12 minutes, until the surface is golden but the center remains soft.",
+        "step_7": "Bake at 200°C for about 10–12 minutes, until golden and set with a creamy centre. Check that the egg filling reaches at least 71.1°C (160°F) at the centre; the time is a guide.",
         "step_8": "Allow to warm a few minutes before serving, avoiding to cook them beyond the point where the filling loses creaminess."
       }
     },
@@ -7252,7 +7252,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "yeast for desserts",
+          "name": "Baking powder",
           "note": null
         },
         "zucchero_grezzo_di_canna": {
@@ -7316,7 +7316,7 @@
           "note": null
         },
         "wasabi_fresco_in_pasta": {
-          "name": "fresh wasabi in pasta",
+          "name": "Fresh wasabi paste",
           "note": null
         },
         "alga_nori_tagliato_a_striscioline_sottili": {
@@ -7335,8 +7335,8 @@
       "stepTexts": {
         "step_1": "Rinse the sushi rice thoroughly under running cold water until the water is clear.",
         "step_2": "Cook the rice over low heat with lid for 12 minutes.",
-        "step_3": "Put in a saucepan, dissolve sugar and salt in rice vinegar by heating slightly.",
-        "step_4": "Combine the vinegar mixture with warm rice by gently rubbing it with a wooden spatula and let it cool.",
+        "step_3": "In a small saucepan, gently warm the rice vinegar and dissolve the sugar and salt in it.",
+        "step_4": "Fold the vinegar mixture into the hot rice, gently separating the grains with a wooden spatula. Let the rice cool until just warm.",
         "step_5": "Use tuna specifically suitable for raw consumption and keep it refrigerated according to the supplier's instructions. With a clean knife and board, slice the tuna 7–8 mm thick, holding the blade at a 45-degree angle.",
         "step_6": "In a bowl, mix the soy sauce with the mirin.",
         "step_7": "Marinate the tuna for 1–2 minutes in the soy-and-mirin mixture and keep it refrigerated until serving. Marinating does not make fish that is unsuitable for raw consumption safe.",
@@ -7361,7 +7361,7 @@
           "note": null
         },
         "sesamo_nero_tostato_pestato_al_mortaio": {
-          "name": "Black sesame toasted mortar beaten",
+          "name": "Toasted black sesame seeds, crushed in a mortar",
           "note": null
         },
         "brodo_di_pollo_ricco_o_dashi": {
@@ -7406,14 +7406,14 @@
         }
       },
       "stepTexts": {
-        "step_1": "In a pan heats sesame oil and fry garlic and ginger.",
-        "step_2": "Add the ground pork and brown until crispy.",
+        "step_1": "Heat the sesame oil in a skillet and sauté the garlic and ginger.",
+        "step_2": "Add the ground pork, break it up and brown it, cooking it to at least 71.1°C (160°F) as checked with a food thermometer.",
         "step_3": "Taste with 1 tablespoon soy sauce and TobanDjan.",
         "step_4": "In a mortar or bowl, emulsify the black sesame paste with toasted sesame, 1 tablespoon soy sauce and a ladle of hot broth until you get a smooth cream.",
         "step_5": "Heat the remaining chicken broth and combine the base with black sesame, mixing vigorously with a whisk to distribute sesame evenly.",
         "step_6": "Cook the noodles for ramen in plenty of unsalted boiling water for 2 minutes, then drain thoroughly.",
         "step_7": "Add the black broth and scented in the bowls, place the noodles in the center.",
-        "step_8": "Place the browned pork on top, the marinated eggs split in half, soy sprouts and abundant spring onion."
+        "step_8": "Top with the cooked pork, halved marinated eggs, thoroughly cooked bean sprouts and plenty of spring onion."
       }
     },
     "recipe_000148": {
@@ -7461,7 +7461,7 @@
         "step_4": "Cook over low heat for 3-4 minutes until the sauce thickens slightly.",
         "step_5": "Warm up a hot plate or a steak pan over a high heat.",
         "step_6": "Grill the squids and tentacles for 2-3 minutes per side.",
-        "step_7": "Brush the squid thoroughly with Teriyaki sauce in the last 2 minutes of cooking, turning them until the surface is shiny and caramelized.",
+        "step_7": "Brush the squid with teriyaki sauce during the last 2 minutes, turning until glossy and caramelized. Cook the squid all the way through. If serving extra sauce, set it aside before brushing and use a clean utensil.",
         "step_8": "Cut the squid into slices following the incisions already practised.",
         "step_9": "Serve with Kewpie mayonnaise separately and a sprinkle of Shichimi Togarashi."
       }
@@ -7476,7 +7476,7 @@
           "note": null
         },
         "polpa_di_granchio_fresca_o_in_scatola_scolata": {
-          "name": "fresh or canned crab pulp",
+          "name": "Cooked crabmeat, fresh or drained canned",
           "note": null
         },
         "uovo_sbattute": {
@@ -7514,7 +7514,7 @@
         "step_3": "Gently sauté the garlic and half of the chopped spring onions.",
         "step_4": "Add beaten eggs and mix quickly to create soft scrambles.",
         "step_5": "Immediately add the rice into the wok and sauté it over a strong heat for 3-4 minutes, constantly stretching with the spatula.",
-        "step_6": "Add the dried crab pulp and mix gently to mix without overly staggering the pulp.",
+        "step_6": "Gently fold in the cooked crabmeat, breaking up any large pieces without shredding it further. Heat until the dish is steaming hot throughout.",
         "step_7": "Add the soy sauce along the browned edge of the wok to make it caramelize before incorporating it to rice.",
         "step_8": "Salt rule and abundant white pepper.",
         "step_9": "Stir in the remaining fresh spring onions and serve piping hot."
@@ -7577,7 +7577,7 @@
     },
     "recipe_000151": {
       "title": "Chashu Bun — steamed buns stuffed with braised pork",
-      "description": "Chashu buns are soft steamed buns made with yeast dough. Fold each piece of dough into a shell shape and let it rest before steaming. Open the warm buns and fill them with slices of glazed chashu pork, fresh cucumber and spring onion.",
+      "description": "Chashu buns are soft steamed buns made with yeast dough. Fold each piece of dough into a shell shape and let it rest before steaming. Open the warm buns and fill them with slices of glazed chashu pork, fresh cucumber and spring onion. Allow 1 hour for rising and another 15 minutes for resting before about 12 minutes of steaming. Make the chashu in advance if not already prepared.",
       "animeContext": "This recipe is thematically inspired by Dragon Ball, Food Wars!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "farina_tipo_00": {
@@ -7656,7 +7656,7 @@
         },
         "uovo_fresche": {
           "name": "fresh eggs",
-          "note": null
+          "note": "For a soft yolk, use only pasteurized eggs suitable for eating without cooking. With ordinary eggs, cook the whites and yolks until firm."
         },
         "formaggio_gouda_o_mozzarella_per_pizza_grattugiata": {
           "name": "Gouda cheese or Mozzarella cheese for grated pizza",
@@ -7672,12 +7672,12 @@
         }
       },
       "stepTexts": {
-        "step_1": "Preheat the oven to 200°C and lightly burn two heat-resistant single portion pyrophiles.",
+        "step_1": "Preheat the oven to 200°C and lightly butter two individual ovenproof dishes.",
         "step_2": "Distribute hot rice on the bottom without compressing it and cover it with thick Japanese curry.",
         "step_3": "Create a hollow in the middle of each baking dish and gently break an egg inside.",
         "step_4": "Distribute the cheese around the egg and complete with a thin sprinkle of panko.",
-        "step_5": "Bake for about 10-12 minutes, until the cheese is melted and golden and the album is reprised.",
-        "step_6": "Check the yolk according to the desired result: to keep it soft avoids unnecessary extension of cooking.",
+        "step_5": "Bake for about 10–12 minutes, until the cheese is melted and golden and the egg white has set.",
+        "step_6": "For an ordinary egg, keep baking until both white and yolk are firm. For a softer yolk use only pasteurized eggs suitable for eating without cooking and follow the package instructions. Baking times are estimates.",
         "step_7": "Complete with parsley and serve immediately in the baking dish, paying attention to the temperature of the container."
       }
     },
@@ -7699,7 +7699,7 @@
           "note": null
         },
         "amido_di_mais": {
-          "name": "maize starch (Katakuriko)",
+          "name": "Cornstarch",
           "note": null
         },
         "uovo": {
@@ -7807,7 +7807,7 @@
       "animeContext": "This recipe is thematically inspired by Emiya-san Chi no Kyou no Gohan, Midnight Diner. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "tranci_di_ricciola_fresca": {
-          "name": "Fresh ricciola slices (Buri)",
+          "name": "Fresh amberjack portions (buri)",
           "note": null
         },
         "radice_di_daikon_pelata_e_tagliata_a_dischi_di_2_c": {
@@ -7844,9 +7844,9 @@
         "step_2": "Blanch the amberjack pieces in boiling water for 10 seconds, then transfer them to ice water and gently remove any remaining scales.",
         "step_3": "In a large pan, add dashi, sake, sugar, mirin and ginger.",
         "step_4": "Brings to a boil, feeds the Daikon and the fish.",
-        "step_5": "Cover with an Otoshibuta (falling lid) and cook over low heat for 20 minutes.",
+        "step_5": "Cover with an otoshibuta (a drop lid that fits inside the pan) and simmer over low heat for 20 minutes.",
         "step_6": "Combine the soy sauce in the last 10 minutes by reducing the liquid until dense and shiny.",
-        "step_7": "Serve the fish and the Daikon well impregnated with the dark and tasty cooking bottom."
+        "step_7": "Check that the fish is cooked through. Serve the fish and daikon coated with the dark reduced cooking liquid."
       }
     },
     "recipe_000156": {
@@ -7958,7 +7958,7 @@
       "animeContext": "This recipe is thematically inspired by K-On!, Cardcaptor Sakura. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "uovo": {
-          "name": "egg (separate egg yolks and egg yolks)",
+          "name": "Eggs, whites and yolks separated",
           "note": null
         },
         "farina_per_dolci": {
@@ -7970,7 +7970,7 @@
           "note": null
         },
         "zucchero_semolato": {
-          "name": "semolate sugar",
+          "name": "granulated sugar",
           "note": null
         },
         "olio_di_semi_di_arachidi": {
@@ -7982,7 +7982,7 @@
           "note": null
         },
         "cremor_tartaro": {
-          "name": "Cremor tartar",
+          "name": "Cream of tartar",
           "note": null
         }
       },
@@ -8011,7 +8011,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "yeast for desserts",
+          "name": "Baking powder",
           "note": null
         },
         "tuorlo_d_uovo": {
@@ -8019,11 +8019,11 @@
           "note": null
         },
         "pasta_di_fagioli_bianchi": {
-          "name": "white bean paste (Shiro-an)",
+          "name": "Sweet white bean paste (shiro-an)",
           "note": null
         },
         "castagne_sciroppate_o_lesse_intatte": {
-          "name": "chestnuts in syrup or unbroken",
+          "name": "Whole chestnuts in syrup or whole boiled chestnuts",
           "note": null
         },
         "tuorlo_per_spennellatura": {
@@ -8041,7 +8041,7 @@
       },
       "stepTexts": {
         "step_1": "In a bowl, mix the condensed milk with the egg yolk.",
-        "step_2": "Sift the flour with the yeast and add it to the mixture, kneading until you get a soft bread.",
+        "step_2": "Sift the flour with the baking powder, add it to the mixture and knead until you have a soft dough.",
         "step_3": "Leave in the fridge for 20 minutes.",
         "step_4": "Wrap each whole chestnut with 20g of Shiro-an paste creating a regular ball.",
         "step_5": "Divide the dough into 8 portions, roll out the disc and wrap the chestnut balls and Shiro-an by sealing well the edges and giving a chestnut shape.",
@@ -8053,7 +8053,7 @@
     },
     "recipe_000160": {
       "title": "Coffee Jelly — coffee jelly with ice cream and whipped cream",
-      "description": "Coffee Jelly is a sugared coffee jelly left firm in the refrigerator and served in cubes. The consistency can be obtained with gelatin or agar using different activation methods; it is completed with cream and vanilla ice cream. Coffee jelly is cut into cubes and served cold with cream and vanilla ice cream only at the end.",
+      "description": "Coffee Jelly is a sugared coffee jelly left firm in the refrigerator and served in cubes. The consistency can be obtained with gelatin or agar using different activation methods; it is completed with cream and vanilla ice cream. Coffee jelly is cut into cubes and served cold with cream and vanilla ice cream only at the end. Heating and activating the gelling agent is separate from setting: after preparation, refrigerate for at least 2 hours.",
       "animeContext": "This recipe is thematically inspired by The Disastrous Life of Saiki K., K-On!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "caffe_espresso_lungo_o_americano_zuccherato": {
@@ -8061,7 +8061,7 @@
           "note": null
         },
         "zucchero_semolato": {
-          "name": "semolate sugar",
+          "name": "granulated sugar",
           "note": null
         },
         "gelatina_in_fogli": {
@@ -8069,7 +8069,7 @@
           "note": "Alternatively, use about 2 g of agar-agar, following the specific activation method of the product."
         },
         "panna_fresca_da_montare": {
-          "name": "fresh cream to be assembled",
+          "name": "whipping cream",
           "note": null
         },
         "gelato_alla_vaniglia": {
@@ -8078,12 +8078,12 @@
         }
       },
       "stepTexts": {
-        "step_1": "Put the jelly soaked in cold water for about 5 minutes; if you use agar, follow the boiling provided for that gelling agent instead.",
-        "step_2": "Prepare the coffee and melt the sugar while it is still hot.",
+        "step_1": "Soak the gelatin sheets in cold water for about 5 minutes. If using agar, follow the boiling instructions for that product instead.",
+        "step_2": "Prepare the coffee and dissolve the sugar in it while it is still hot.",
         "step_3": "With gelatin, remove from the heat and incorporate well squeezed sheets until they are completely dissolved; with agar, boil the mixture for as long as necessary to activate it.",
         "step_4": "Pour into a low baking dish or directly into the glasses and let cool.",
         "step_5": "Transfer to the refrigerator for at least 2 hours until the gelatin is completely firmed.",
-        "step_6": "If you used a baking dish, cut the iced coffee into regular cubes and distribute them in the glasses.",
+        "step_6": "If you used a shallow dish, cut the set coffee jelly into even cubes and divide them among the glasses.",
         "step_7": "Complete with fresh or slightly whipped cream and a vanilla ice cream ball just before serving."
       }
     },
@@ -8144,7 +8144,7 @@
     },
     "recipe_000162": {
       "title": "Yuzu Sorbet — refreshing Japanese citrus sorbet",
-      "description": "Yuzu sorbet is made from a syrup of water and sugar mixed with yuzu citrus juice after cooling. Pasteurized egg white is folded in as the sorbet begins to freeze to give it a lighter texture; never substitute raw, unpasteurized egg white. Stir the freezing mixture periodically to break up ice crystals.",
+      "description": "Yuzu sorbet is made from a syrup of water and sugar mixed with yuzu citrus juice after cooling. Pasteurized egg white is folded in as the sorbet begins to freeze to give it a lighter texture; never substitute raw, unpasteurized egg white. Stir the freezing mixture periodically to break up ice crystals. Plan for two freezing stages: 1 hour before adding the pasteurized egg white and 3 more hours afterward, stirring every 45 minutes. This is not active prep time.",
       "animeContext": "This recipe is thematically inspired by Food Wars!, Kaguya-sama: Love is War. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredientTexts": {
         "succo_di_yuzu_fresco_o_100_puro_imbottigliato": {

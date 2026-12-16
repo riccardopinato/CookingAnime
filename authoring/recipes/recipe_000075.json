@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000075",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Persona 5",
   "animeReferences": [
@@ -125,7 +125,7 @@
       "animeContext": "This recipe is thematically inspired by Persona 5, Jujutsu Kaisen. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "cotolette_tonkatsu_di_maiale_pronte_e_impanate_nel": {
-          "name": "Tonkatsu pork cotlets ready and breaded in panko",
+          "name": "ready-to-fry tonkatsu pork cutlets coated in panko",
           "note": null
         },
         "noodles_udon_freschi_o_congelati": {
@@ -137,7 +137,7 @@
           "note": null
         },
         "carota_a_dadini": {
-          "name": "Carrot with dice",
+          "name": "diced carrot",
           "note": null
         },
         "brodo_dashi": {
@@ -145,7 +145,7 @@
           "note": null
         },
         "curry_giapponese": {
-          "name": "Japanese curry (Roux in tablet)",
+          "name": "Japanese curry roux blocks",
           "note": null
         },
         "salsa_di_soia": {
@@ -162,14 +162,14 @@
         }
       },
       "steps": {
-        "step_1": "Fry the Tonkatsu schooner in abundant oil of hot seeds at 170°C until perfect gilding (about 5-6 minutes).",
+        "step_1": "Deep-fry the breaded pork cutlets in oil at 170°C for about 5–6 minutes until golden. Follow the package cooking instructions and check that the cutlets are cooked through; timing and colour alone are not enough.",
         "step_2": "Drain it on absorbent paper and cut it into strips.",
         "step_3": "Put in a saucepan, fry the onion and carrot with a little oil.",
         "step_4": "Combine Dashi broth, soy sauce and Mirin.",
         "step_5": "Cook until the vegetables are tender.",
         "step_6": "Turn off the heat, add the crumbled curry-roux cubes and stir with a whisk until they dissolve into a thick, smooth broth.",
         "step_7": "Cook the Udon in boiling water for 2 minutes, drain and divide them into two large bowls.",
-        "step_8": "Add the thick broth to the boiling curry above the Udon.",
+        "step_8": "Pour the hot, thick curry broth over the udon.",
         "step_9": "Add the crunchy Tonkatsu schnitzel on the surface and garnish with plenty of fresh spring onion."
       }
     },
@@ -216,7 +216,7 @@
         }
       },
       "steps": {
-        "step_1": "Friggi la cotoletta Tonkatsu in abbondante olio di semi caldo a 170°C fino a perfetta doratura (circa 5-6 minuti).",
+        "step_1": "Friggi le cotolette di maiale impanate in olio di semi a 170 °C per circa 5–6 minuti, finché sono dorate. Segui comunque le istruzioni della confezione e verifica che siano cotte al cuore: doratura e tempo da soli non bastano.",
         "step_2": "Scolala su carta assorbente e tagliala a strisce.",
         "step_3": "Metti in un pentolino fai soffriggere la cipolla e la carota con un filo d'olio.",
         "step_4": "Unisci il brodo Dashi, la salsa di soia e il Mirin.",
@@ -245,7 +245,7 @@
           "note": null
         },
         "carota_a_dadini": {
-          "name": "zanahoria de dados",
+          "name": "zanahoria en dados",
           "note": null
         },
         "brodo_dashi": {
@@ -270,13 +270,13 @@
         }
       },
       "steps": {
-        "step_1": "Freír la chuleta Tonkatsu en abundante aceite de semillas calientes a 170°C hasta un dorado perfecto (aproximadamente 5-6 minutos).",
+        "step_1": "Fríe las chuletas de cerdo empanadas en aceite a 170 °C durante unos 5–6 minutos, hasta dorarlas. Sigue las instrucciones del envase y comprueba la cocción del centro; el tiempo y el color no bastan.",
         "step_2": "Escurrir sobre papel absorbente y cortarlo en tiras.",
         "step_3": "Pon la cebolla y la zanahoria en una olla con un hilo de aceite.",
         "step_4": "Une el caldo Dashi, la salsa de soja y el Mirin.",
-        "step_5": "Cocine hasta que las verduras se mantengan.",
+        "step_5": "Cocina hasta que las verduras estén tiernas.",
         "step_6": "Apaga el fuego, añade los dados de roux de curry desmenuzados y remueve con unas varillas hasta que se disuelvan y el caldo quede espeso y homogéneo.",
-        "step_7": "Cocine los udon en agua hirviendo durante 2 minutos, escúlelos y dívilos en dos cuencos grandes.",
+        "step_7": "Cuece los udon 2 minutos en agua hirviendo, escúrrelos y repártelos entre dos cuencos grandes.",
         "step_8": "Añade el caldo denso al curry caliente sobre los udon.",
         "step_9": "Ajusta la chuleta Tonkatsu crujiente sobre la superficie y adorna con abundante cebolleta fresca."
       }
@@ -324,15 +324,15 @@
         }
       },
       "steps": {
-        "step_1": "Frottez la côtelette Tonkatsu dans une huile de graines chaude abondante à 170°C jusqu'à ce que la dorure soit parfaite (environ 5-6 minutes).",
+        "step_1": "Faites frire les escalopes de porc panées dans de l’huile à 170 °C environ 5 à 6 minutes, jusqu’à ce qu’elles dorent. Suivez les instructions du fabricant et vérifiez la cuisson à cœur : le temps et la couleur ne suffisent pas.",
         "step_2": "Écoule sur papier absorbant et coupe-la en bandes.",
         "step_3": "Mettez dans une casserole, faites souffrir l'oignon et la carotte avec un fil d'huile.",
         "step_4": "Joignez le bouillon dashi, la sauce soja et le Mirin.",
         "step_5": "Tu cuisines jusqu'à ce que les légumes soient tendres.",
         "step_6": "Éteignez le feu, combinez les cubes de curry roux et amalgamez bien avec le fouet jusqu'à ce qu'ils se dissolvent complètement en créant un bouillon velouté et dense.",
-        "step_7": "Cuisez les Udon dans de l'eau bouillante pendant 2 minutes, écoliez et divisez-les en deux bols de grande taille.",
+        "step_7": "Faites cuire les udon 2 minutes dans l’eau bouillante, égouttez-les et répartissez-les dans deux grands bols.",
         "step_8": "Ajoutez le bouillon épais au curry chaud au-dessus des Udon.",
-        "step_9": "Adagia la côtelette Tonkatsu croustillante sur la surface et garnis avec un gros cébette fraîche."
+        "step_9": "Déposez le tonkatsu croustillant sur les udon et garnissez généreusement de cébette fraîche."
       }
     },
     "de": {
@@ -341,7 +341,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Persona 5, Jujutsu Kaisen inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "cotolette_tonkatsu_di_maiale_pronte_e_impanate_nel": {
-          "name": "Schweine-Tonkatsu-Cotolette bereit und im Panko gepanzert",
+          "name": "Schweineschnitzel für Tonkatsu, mit Panko paniert",
           "note": null
         },
         "noodles_udon_freschi_o_congelati": {
@@ -361,7 +361,7 @@
           "note": null
         },
         "curry_giapponese": {
-          "name": "Japanischer Curry (Roux-Tablett)",
+          "name": "japanischer Curry-Roux in Würfeln",
           "note": null
         },
         "salsa_di_soia": {
@@ -378,15 +378,15 @@
         }
       },
       "steps": {
-        "step_1": "Braten Sie die Tonkatsu-Scheune in reichlich heißem Samenöl bei 170°C bis zur perfekten Vergoldung (ca. 5-6 Minuten).",
+        "step_1": "Die panierten Schweineschnitzel in 170 °C heißem Öl etwa 5–6 Minuten goldbraun frittieren. Die Packungsanleitung beachten und die Schnitzel bis in den Kern garen; Zeit und Bräunung allein genügen nicht.",
         "step_2": "Schütten Sie es auf absorbierendes Papier und schneiden Sie es in Streifen.",
         "step_3": "Legen Sie die Zwiebel und die Karotte mit einem Ölfaden in einen Topf.",
         "step_4": "Dashi, Sojasauce und Mirin dazugeben und verrühren.",
-        "step_5": "Kochen Sie, solange das Gemüse halten.",
+        "step_5": "Das Gemüse garen, bis es weich ist.",
         "step_6": "Den Herd ausschalten, die zerbröselten Curry-Roux-Würfel zugeben und mit dem Schneebesen rühren, bis sie sich vollständig aufgelöst haben und eine dicke, samtige Brühe entstanden ist.",
         "step_7": "Die Udon-Nudeln 2 Minuten in kochendem Wasser garen, abgießen und auf zwei große Schüsseln verteilen.",
         "step_8": "Die heiße, dickflüssige Currybrühe über die Udon-Nudeln gießen.",
-        "step_9": "Adoptieren Sie die knusprige Tonkatsu-Schokolade auf der Oberfläche und garnistieren Sie mit reichlich frischen Frühlingszwiebeln."
+        "step_9": "Die knusprigen Tonkatsu-Streifen auf die Nudeln legen und großzügig mit frischen Frühlingszwiebeln garnieren."
       }
     },
     "pt": {
@@ -395,7 +395,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Persona 5, Jujutsu Kaisen. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "cotolette_tonkatsu_di_maiale_pronte_e_impanate_nel": {
-          "name": "Cotlets de porco Tonkatsu prontos e em panko",
+          "name": "bifes de porco tonkatsu panados em panko",
           "note": null
         },
         "noodles_udon_freschi_o_congelati": {
@@ -407,7 +407,7 @@
           "note": null
         },
         "carota_a_dadini": {
-          "name": "Cenoura com dados",
+          "name": "cenoura em cubos pequenos",
           "note": null
         },
         "brodo_dashi": {
@@ -415,7 +415,7 @@
           "note": null
         },
         "curry_giapponese": {
-          "name": "Curry japonês (Roux no tablet)",
+          "name": "caril japonês em cubos de roux",
           "note": null
         },
         "salsa_di_soia": {
@@ -432,14 +432,14 @@
         }
       },
       "steps": {
-        "step_1": "Fritar a gole de Tonkatsu em óleo abundante de sementes quentes a 170°C até doramento perfeito (cerca de 5-6 minutos).",
+        "step_1": "Frite os bifes de porco panados em óleo a 170 °C durante cerca de 5–6 minutos, até dourarem. Siga as instruções da embalagem e confirme que estão cozinhados no centro; o tempo e a cor não chegam.",
         "step_2": "Esgote- o em papel absorvente e corte- o em tiras.",
         "step_3": "Coloque uma panela, frite a cebola e a cenoura com um pouco de óleo.",
         "step_4": "Combine o caldo Dashi, molho de soja e Mirin.",
         "step_5": "Cozinhe até que os legumes estejam tenros.",
         "step_6": "Desligue o lume, junte os cubos de roux de caril esfarelados e mexa com umas varas até se dissolverem por completo, formando um caldo cremoso e espesso.",
         "step_7": "Cozinhe o Udon em água fervente por 2 minutos, escorra e divida- os em duas tigelas grandes.",
-        "step_8": "Adicione o caldo grosso ao curry fervente acima do Udon.",
+        "step_8": "Verta o caldo espesso e quente de caril por cima dos udon.",
         "step_9": "Adicione o schnitzel crocante Tonkatsu na superfície e guarneça com muita cebola de rama fresca."
       }
     }

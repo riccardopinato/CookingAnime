@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000133",
-  "contentVersion": 8,
+  "contentVersion": 9,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -131,7 +131,7 @@
           "note": null
         },
         "sovracosce_di_pollo_disossate_con_pelle": {
-          "name": "bone-in chicken thighs with skin",
+          "name": "Boneless skin-on chicken thighs",
           "note": null
         },
         "salsa_di_soia": {
@@ -172,11 +172,11 @@
         }
       },
       "steps": {
-        "step_1": "Roll the chicken thigh with the skin on the outside and tie it tightly with kitchen spaghetti.",
+        "step_1": "Roll up each boneless chicken thigh with the skin facing out and tie it firmly with kitchen twine.",
         "step_2": "Put in a saucepan, brown the roll of chicken on all sides.",
         "step_3": "Combine soy sauce, sake, mirin, sugar, ginger and garlic.",
         "step_4": "Cover and cook over low heat for 15-20 minutes by turning the chicken from time to time until the sauce thickens and glazes the meat. Before slicing the rolled chicken, verify with a food thermometer that the centre has reached at least 74°C (165°F); cook longer if necessary. Tie with kitchen twine, not edible spaghetti.",
-        "step_5": "Let the chicken cool and slice it with gold discs.",
+        "step_5": "Let the cooked chicken roll rest briefly. Remove the kitchen twine and slice the roll crosswise into rounds.",
         "step_6": "Heat the chicken broth and adjust it to taste with 2 tablespoons of chicken cooking glaze.",
         "step_7": "Cook the noodles for ramen, drain them into the bowl, add the broth and garnish with the slices of Tori Chashu, marinated egg in half and spring onion."
       }
@@ -232,11 +232,11 @@
         }
       },
       "steps": {
-        "step_1": "Arrotola la sovracoscia di pollo con la pelle all'esterno e legala strettamente con spaghetto da cucina.",
+        "step_1": "Arrotola la sovracoscia di pollo disossata con la pelle all’esterno. Legala strettamente con spago da cucina.",
         "step_2": "Metti in un pentolino, rosola il rotolo di pollo su tutti i lati.",
         "step_3": "Unisci salsa di soia, sake, mirin, zucchero, zenzero e aglio.",
         "step_4": "Copri e lascia cuocere a fuoco basso per 15-20 minuti girando il pollo di tanto in tanto finché la salsa si addensa e glassa la carne. Prima di affettare il rotolo di pollo, verifica con un termometro che il centro abbia raggiunto almeno 74 °C; prolunga la cottura se necessario. Usa spago da cucina, non spaghetti alimentari.",
-        "step_5": "Lascia raffreddare il pollo e affettalo a dischi d'oro.",
+        "step_5": "Lascia riposare brevemente il rotolo cotto. Togli lo spago da cucina e taglialo a rondelle.",
         "step_6": "Scalda il brodo di pollo e regolalo di sapore con 2 cucchiai della glassa di cottura del pollo.",
         "step_7": "Cuoci i noodles per ramen, scolali nella ciotola, aggiungi il brodo e guarnisci con le fette di Tori Chashu, uovo marinato a metà e cipollotto."
       }
@@ -247,7 +247,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Ramen Daisuki Koizumi-san. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "noodles_per_ramen": {
-          "name": "fiodles para Ramen",
+          "name": "Fideos para ramen",
           "note": null
         },
         "sovracosce_di_pollo_disossate_con_pelle": {
@@ -292,11 +292,11 @@
         }
       },
       "steps": {
-        "step_1": "Enrolla la capa superior de pollo con la piel exterior y átala estrechamente con hilo de cocina.",
+        "step_1": "Enrolla el contramuslo de pollo deshuesado con la piel hacia fuera y átalo firmemente con hilo de cocina.",
         "step_2": "Dora el rollo de pollo por todos lados en un cazo.",
         "step_3": "Combina salsa de soja, sake, mirin, azúcar, jengibre y ajo.",
         "step_4": "Cubre y deja que se cocine a fuego bajo durante 15-20 minutos girando el pollo de vez en cuando hasta que la salsa se espese y glasee la carne. Antes de cortar el pollo enrollado, comprueba con un termómetro que el centro alcance al menos 74 °C; prolonga la cocción si hace falta. Ata con hilo de cocina, no con espaguetis.",
-        "step_5": "Deja que el pollo se enfríe y corta con discos de oro.",
+        "step_5": "Deja reposar brevemente el rollo de pollo cocido. Retira el hilo y córtalo transversalmente en rodajas.",
         "step_6": "Calienta el caldo de pollo y ajusta el sabor con 2 cucharadas del glaseado de la cocina del pollo.",
         "step_7": "Cuece los fideos de ramen, escúrrelos y pásalos al cuenco. Añade el caldo y termina con las lonchas de chashu de pollo, el huevo marinado cortado por la mitad y la cebolleta."
       }
@@ -352,11 +352,11 @@
         }
       },
       "steps": {
-        "step_1": "Enroule la surpoussière de poulet avec la peau à l'extérieur et attache-la étroitement avec du spaghetti de cuisine.",
+        "step_1": "Roulez le haut de cuisse de poulet désossé, peau vers l’extérieur, et attachez-le fermement avec de la ficelle de cuisine.",
         "step_2": "Faites dorer le roulé de poulet sur toutes ses faces dans une casserole.",
         "step_3": "Joignez de la sauce soja, du saké, de la mirin, du sucre, du gingembre et de l'ail.",
         "step_4": "Couvrez et faites cuire à feu doux 15 à 20 minutes en retournant le poulet de temps en temps, jusqu’à ce que la sauce épaississe et nappe la viande. Avant de trancher le poulet roulé, vérifiez au thermomètre qu’il a atteint au moins 74 °C à cœur et prolongez la cuisson si nécessaire. Utilisez de la ficelle de cuisine, pas des spaghettis.",
-        "step_5": "Laissez le poulet refroidir et tranchez-le avec des disques d'or.",
+        "step_5": "Laissez reposer brièvement le roulé de poulet cuit. Retirez la ficelle de cuisine puis tranchez le roulé en rondelles.",
         "step_6": "Chauffez le bouillon de poulet et régulez-le avec 2 cuillères à soupe de glaçage de poulet.",
         "step_7": "Faites cuire les nouilles pour ramen, égouttez-les et mettez-les dans le bol. Versez le bouillon et garnissez de tranches de tori chashu, d’un œuf mariné coupé en deux et de cébette."
       }
@@ -367,7 +367,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Ramen Daisuki Koizumi-san inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "noodles_per_ramen": {
-          "name": "noodles für Ramen",
+          "name": "Ramen-Nudeln",
           "note": null
         },
         "sovracosce_di_pollo_disossate_con_pelle": {
@@ -412,11 +412,11 @@
         }
       },
       "steps": {
-        "step_1": "Drehen Sie die Hähnchenoberkeule mit der Haut nach außen und binden Sie sie fest mit Küchengarn.",
+        "step_1": "Die entbeinte Hähnchenoberkeule mit der Haut nach außen aufrollen und mit Küchengarn festbinden.",
         "step_2": "Die Hähnchenrolle in einem kleinen Topf von allen Seiten anbraten.",
         "step_3": "Kombinieren Sie Sojasoße, Sake, Mirin, Zucker, Ingwer und Knoblauch.",
         "step_4": "Zugedeckt 15–20 Minuten bei schwacher Hitze garen. Das Hähnchen dabei gelegentlich wenden, bis die Sauce eindickt und das Fleisch glasiert. Vor dem Aufschneiden mit einem Thermometer mindestens 74 °C Kerntemperatur prüfen; bei Bedarf länger garen. Küchengarn statt Spaghetti verwenden.",
-        "step_5": "Lass das Huhn abkühlen und schneide es in Goldscheiben.",
+        "step_5": "Die gegarte Hähnchenrolle kurz ruhen lassen. Das Küchengarn entfernen und die Rolle quer in Scheiben schneiden.",
         "step_6": "Erhitzen Sie die Hühnerbrühe und regulieren Sie sie mit 2 Esslöffeln Hühnerkocherglasur.",
         "step_7": "Die Ramen-Nudeln kochen, abgießen und in die Schüssel geben. Die Brühe dazugießen und mit Tori-Chashu-Scheiben, halbiertem mariniertem Ei und Frühlingszwiebeln garnieren."
       }
@@ -472,11 +472,11 @@
         }
       },
       "steps": {
-        "step_1": "Enrole a sobrecoxa de frango com a pele virada para fora e ate-a firmemente com fio de cozinha.",
+        "step_1": "Enrole a sobrecoxa de frango desossada com a pele virada para fora e ate-a firmemente com fio de cozinha.",
         "step_2": "Num tacho, aloure o rolo de frango de todos os lados.",
         "step_3": "Combine molho de soja, sake, mirin, açúcar, gengibre e alho.",
         "step_4": "Tape e cozinhe em lume brando durante 15–20 minutos. Vire o frango de vez em quando, até o molho engrossar e envolver a carne. Antes de cortar o rolo, verifique com um termómetro que atingiu pelo menos 74 °C no centro e prolongue a cozedura se for preciso. Utilize fio de cozinha, não esparguete.",
-        "step_5": "Deixe o frango esfriar e fatiá- lo com discos de ouro.",
+        "step_5": "Deixe repousar brevemente o rolo de frango cozinhado. Retire o fio de cozinha e corte o rolo em rodelas.",
         "step_6": "Aqueça o caldo de frango e ajuste- o ao sabor com 2 colheres de sopa de esmalte de cozimento de frango.",
         "step_7": "Coza a massa de ramen, escorra-a e coloque-a na tigela. Junte o caldo e guarneça com fatias de tori chashu, ovo marinado cortado ao meio e cebola de rama."
       }

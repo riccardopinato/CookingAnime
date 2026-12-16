@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000088",
-  "contentVersion": 4,
+  "contentVersion": 5,
   "status": "published",
   "inspirationTitle": "Cardcaptor Sakura",
   "animeReferences": [
@@ -123,7 +123,7 @@
           "note": null
         },
         "zucchero_semolato": {
-          "name": "semolate sugar",
+          "name": "granulated sugar",
           "note": null
         },
         "vaniglia": {
@@ -139,7 +139,7 @@
           "note": null
         },
         "mandarini_o_uva_senza_semi": {
-          "name": "Cherries or grapes without seeds",
+          "name": "mandarins or seedless grapes",
           "note": "Choose one of the two fruits according to the season."
         }
       },
@@ -152,7 +152,7 @@
         "step_6": "Close with the other slices of bread.",
         "step_7": "Wrap the sandwiches tightly in the transparent film and mark the diagonal cut line with a marker.",
         "step_8": "Leave in the fridge for 20 minutes.",
-        "step_9": "Cut in half with a sharp knife following the line to show the fruit design."
+        "step_9": "Note the marked diagonal, remove the film, then use a sharp knife to halve the sandwich along that line."
       }
     },
     "it": {
@@ -198,7 +198,7 @@
         "step_6": "Chiudi con le altre fette di pane.",
         "step_7": "Avvolgi strettamente i sandwich nella pellicola trasparente e segna con un pennarello la linea di taglio diagonale.",
         "step_8": "Lascia riposare in frigo per 20 minuti.",
-        "step_9": "Taglia a metà con un coltello affilato seguendo la linea per mostrare il disegno di frutta."
+        "step_9": "Ricorda la diagonale segnando la posizione, rimuovi la pellicola e taglia il sandwich a metà con un coltello affilato."
       }
     },
     "es": {
@@ -211,11 +211,11 @@
           "note": null
         },
         "panna_fresca_liquida_da_montare_freddissima": {
-          "name": "crema fresca líquida para montar fríamente",
+          "name": "nata para montar, muy fría",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "azúcar semilado",
+          "name": "azúcar granulado",
           "note": null
         },
         "vaniglia": {
@@ -244,7 +244,7 @@
         "step_6": "Cierra con las otras rebanadas de pan.",
         "step_7": "Envuelve bien los sándwiches en film transparente y marca la diagonal por la que vas a cortarlos.",
         "step_8": "Deja reposar en la nevera durante 20 minutos.",
-        "step_9": "Corta por la mitad con un cuchillo afilado siguiendo la línea para mostrar el diseño de la fruta."
+        "step_9": "Recuerda la diagonal marcada, retira el film y corta el sándwich por la mitad siguiendo esa línea."
       }
     },
     "fr": {
@@ -257,11 +257,11 @@
           "note": null
         },
         "panna_fresca_liquida_da_montare_freddissima": {
-          "name": "crème fraîche liquide à assembler froidement",
+          "name": "crème liquide entière à fouetter, très froide",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "sucre en poudre, en granulés ou sous d'autres formes solides, d'une teneur en poids de matières grasses provenant du lait et d'une teneur en poids de matières grasses égale ou supérieure à 40% mais n'excédant pas 10%",
+          "name": "sucre semoule",
           "note": null
         },
         "vaniglia": {
@@ -277,7 +277,7 @@
           "note": null
         },
         "mandarini_o_uva_senza_semi": {
-          "name": "Fruits à coques ou raisins sans graines",
+          "name": "mandarines ou raisins frais sans pépins",
           "note": "Choisissez l'un des deux fruits selon la saison."
         }
       },
@@ -290,7 +290,7 @@
         "step_6": "Ferme avec les autres tranches de pain.",
         "step_7": "Enroulez étroitement les sandwichs dans le film transparent et marquez avec un marqueur la ligne de coupe diagonale.",
         "step_8": "Laissez-vous reposer au réfrigérateur pendant 20 minutes.",
-        "step_9": "Couper en deux avec un couteau aiguisé en suivant la ligne pour montrer le dessin des fruits."
+        "step_9": "Repérez la diagonale, retirez le film, puis coupez le sandwich en deux sur cette ligne avec un couteau aiguisé."
       }
     },
     "de": {
@@ -303,11 +303,11 @@
           "note": null
         },
         "panna_fresca_liquida_da_montare_freddissima": {
-          "name": "Kühle flüssige Sahne zu montieren sehr kalt",
+          "name": "sehr kalte Schlagsahne",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "Semolatzucker",
+          "name": "Kristallzucker",
           "note": null
         },
         "vaniglia": {
@@ -323,7 +323,7 @@
           "note": null
         },
         "mandarini_o_uva_senza_semi": {
-          "name": "Mandarinen oder Rosinen ohne Samen",
+          "name": "Mandarinen oder kernlose frische Weintrauben",
           "note": "Wählen Sie eine der beiden Früchte je nach Jahreszeit."
         }
       },
@@ -336,7 +336,7 @@
         "step_6": "Schließ mit den anderen Brotscheiben.",
         "step_7": "Die Sandwiches straff in Frischhaltefolie wickeln und die geplante diagonale Schnittlinie markieren.",
         "step_8": "Die Sandwiches 20 Minuten im Kühlschrank ruhen lassen.",
-        "step_9": "Schneide in der Mitte mit einem scharfen Messer nach der Linie, um das Fruchtdesign zu zeigen."
+        "step_9": "Die markierte Diagonale beachten, die Folie entfernen und das Sandwich mit einem scharfen Messer entlang der Linie halbieren."
       }
     },
     "pt": {
@@ -349,11 +349,11 @@
           "note": null
         },
         "panna_fresca_liquida_da_montare_freddissima": {
-          "name": "creme líquido fresco a ser montado muito frio",
+          "name": "natas próprias para bater, bem frias",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "açúcar semolado",
+          "name": "açúcar granulado",
           "note": null
         },
         "vaniglia": {
@@ -369,7 +369,7 @@
           "note": null
         },
         "mandarini_o_uva_senza_semi": {
-          "name": "Cerejas ou uvas sem sementes",
+          "name": "tangerinas ou uvas sem sementes",
           "note": "Escolha um dos dois frutos de acordo com a estação."
         }
       },
@@ -382,7 +382,7 @@
         "step_6": "Feche com as outras fatias de pão.",
         "step_7": "Enrole bem os sanduíches no filme transparente e marque a linha de corte diagonal com um marcador.",
         "step_8": "Deixe no frigorífico por 20 minutos.",
-        "step_9": "Cortar ao meio com uma faca afiada seguindo a linha para mostrar o desenho da fruta."
+        "step_9": "Memorize a diagonal marcada, retire a película e corte a sanduíche ao meio nessa linha com uma faca afiada."
       }
     }
   }

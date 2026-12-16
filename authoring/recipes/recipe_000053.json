@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000053",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Food Wars! (Shokugeki no Soma)",
   "animeReferences": [
@@ -160,7 +160,7 @@
           "note": null
         },
         "acqua_ghiacciata": {
-          "name": "frozen water",
+          "name": "ice-cold water",
           "note": null
         },
         "cubetti_di_ghiaccio": {
@@ -196,7 +196,7 @@
         "step_5": "Work the yolk slightly with ice water.",
         "step_6": "Mix the flour all at once and mix very little with the chopsticks (the batter must remain lumpy and very cold).",
         "step_7": "Heats abundant oil at 180°C.",
-        "step_8": "Slightly infarina shrimps and vegetables, dip them in the cold batter and fry them for about 2-3 minutes until the tempura is golden and crispy.",
+        "step_8": "Lightly dust shrimp and vegetables with flour and dip in the cold batter. Fry about 2–3 minutes, until the coating is golden, crisp and cooked through. Before serving, check that the shrimp flesh is firm and opaque; browned batter alone is not enough.",
         "step_9": "Divide the hot rice between donburi bowls and drizzle with a spoonful of tentsuyu. Place the freshly fried shrimp and vegetables on top, add a little more warm sauce and serve promptly."
       }
     },
@@ -262,7 +262,7 @@
         "step_5": "Lavora leggermente il tuorlo con l'acqua ghiacciata.",
         "step_6": "Unisci la farina tutta in una volta e amalgama pochissimo con le bacchette (la pastella deve rimanere grumosa e freddissima).",
         "step_7": "Scalda abbondante olio a 180°C.",
-        "step_8": "Infarina leggermente i gamberi e le verdure, immergili nella pastella fredda e friggili per circa 2-3 minuti finché la tempura è dorata e croccante.",
+        "step_8": "Infarina leggermente gamberi e verdure e immergili nella pastella fredda. Friggi circa 2–3 minuti, fino a ottenere una crosta dorata e croccante e una pastella completamente cotta. Prima di servire, verifica che la polpa dei gamberi sia soda e opaca; la doratura della pastella da sola non basta.",
         "step_9": "Sistema il riso caldo nelle ciotole (Donburi), irroralo con un cucchiaio di salsa Tentsuyu, adagia sopra i gamberi e le verdure in tempura e aggiungi un altro filo di salsa calda prima di servire."
       }
     },
@@ -328,7 +328,7 @@
         "step_5": "Trabaja un poco la yema con agua helada.",
         "step_6": "Mezclar la harina a la vez y mezclar muy poco con los palillos (la masa debe permanecer grumosa y fría).",
         "step_7": "Caliente abundante aceite a 180 °C.",
-        "step_8": "Infarina ligeramente las gambas y las verduras, sumérgelas en la masa fría y fríelas durante unos 2-3 minutos hasta que la tempura sea dorada y crujiente.",
+        "step_8": "Enharina ligeramente las gambas y las verduras y sumérgelas en la masa fría. Fríe unos 2–3 minutos hasta que el rebozado esté dorado, crujiente y bien cocido. Antes de servir, comprueba que la carne de las gambas esté firme y opaca; el dorado del rebozado no basta.",
         "step_9": "Reparte el arroz caliente en cuencos donburi y riega con una cucharada de tentsuyu. Coloca encima las gambas y verduras en tempura, añade un poco más de salsa caliente y sirve enseguida."
       }
     },
@@ -394,7 +394,7 @@
         "step_5": "Travaillez légèrement le jaune avec de l'eau glacée.",
         "step_6": "Combinez la farine tout à la fois et amalgamez très peu avec les baguettes (la pâte doit rester grimeuse et froide).",
         "step_7": "Chauffage abondant d'huile à 180°C.",
-        "step_8": "Infarine légèrement les crevettes et les légumes, trempez-les dans la pâte froide et faites-les frire pendant environ 2-3 minutes jusqu'à ce que la tempura soit dorée et croustillante.",
+        "step_8": "Farinez légèrement les crevettes et les légumes et trempez-les dans la pâte froide. Faites frire environ 2 à 3 minutes, jusqu’à ce que la pâte soit dorée, croustillante et cuite. Avant de servir, vérifiez que la chair des crevettes est ferme et opaque ; la pâte dorée ne suffit pas.",
         "step_9": "Répartissez le riz chaud dans des bols donburi et arrosez d'une cuillère de tentsuyu. Posez les crevettes et légumes en tempura dessus, ajoutez un filet de sauce chaude et servez aussitôt."
       }
     },
@@ -460,7 +460,7 @@
         "step_5": "Der Eigelb wird leicht mit eiskaltem Wasser bearbeitet.",
         "step_6": "Kombinieren Sie das Mehl auf einmal und nur sehr wenig Amalgam mit den Stäben (der Teig muss klumpig und sehr kalt bleiben).",
         "step_7": "Erhitzt reichlich Öl bei 180°C.",
-        "step_8": "Shrimps und Gemüse leicht verdünnen, in den kalten Teig eintauchen und für ca. 2-3 Minuten braten, bis die Tempura goldig und knusprig ist.",
+        "step_8": "Garnelen und Gemüse leicht mehlieren und in den kalten Teig tauchen. Etwa 2–3 Minuten frittieren, bis die Hülle goldbraun, knusprig und durchgegart ist. Vor dem Servieren prüfen, dass das Garnelenfleisch fest und undurchsichtig ist; eine goldbraune Hülle allein genügt nicht.",
         "step_9": "Den heißen Reis auf Donburi-Schalen verteilen und mit einem Löffel Tentsuyu beträufeln. Die frisch frittierten Garnelen und das Gemüse darauflegen, etwas warme Sauce ergänzen und sofort servieren."
       }
     },
@@ -490,7 +490,7 @@
           "note": null
         },
         "acqua_ghiacciata": {
-          "name": "água congelada",
+          "name": "água gelada",
           "note": null
         },
         "cubetti_di_ghiaccio": {
@@ -526,7 +526,7 @@
         "step_5": "Trabalhe ligeiramente a gema com água gelada.",
         "step_6": "Misture a farinha de uma só vez e misture muito pouco com os pauzinhos (a massa deve permanecer grumosa e muito fria).",
         "step_7": "Aquece óleo abundante a 180°C.",
-        "step_8": "Levemente infarina camarão e legumes, mergulhe- os na massa fria e frite- os por cerca de 2-3 minutos até que a tempura esteja dourada e crocante.",
+        "step_8": "Passe os camarões e os legumes ligeiramente por farinha e mergulhe-os na massa fria. Frite cerca de 2–3 minutos até o polme estar dourado, estaladiço e totalmente cozido. Antes de servir, confirme que a carne dos camarões está firme e opaca; a massa dourada, por si só, não basta.",
         "step_9": "Distribui o arroz quente por tigelas donburi e rega com uma colher de tentsuyu. Coloca por cima os camarões e legumes em tempura, acrescenta mais um fio de molho quente e serve de imediato."
       }
     }

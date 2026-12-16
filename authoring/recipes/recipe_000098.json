@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000098",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Cooking Papa",
   "animeReferences": [
@@ -108,7 +108,7 @@
       "animeContext": "This recipe is thematically inspired by Cooking Papa, My Hero Academia. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "sovracosce_di_pollo_disossate_con_la_pelle": {
-          "name": "bone-in chicken over thighs with skin",
+          "name": "boneless chicken thighs, skin on",
           "note": null
         },
         "riso_cotto_per_donburi": {
@@ -141,12 +141,12 @@
         }
       },
       "steps": {
-        "step_1": "Bucherella the chicken skin with a fork and brown it in a pan over medium heat starting from the side with the skin, without adding fat.",
+        "step_1": "Prick the chicken skin with a fork and brown the thighs in a pan over medium heat, skin-side down, without adding fat.",
         "step_2": "Cook for 6-7 minutes until the skin becomes golden and crispy, then turn the chicken and let cook for another 4 minutes.",
         "step_3": "Remove excess fat from the pan with cooking paper.",
         "step_4": "Mix the ingredients of the sauce teriyaki and add it to the pan with chicken.",
-        "step_5": "Boil the sauce until it becomes shiny and frosted, constantly napping the chicken.",
-        "step_6": "Cut the chicken into strips, place it on the hot rice, add the caramel sauce on top and complete with sesame and spring onion."
+        "step_5": "Simmer the teriyaki sauce until glossy, spooning it over the chicken. Check with a food thermometer that the thickest part reaches at least 74°C (165°F) before removing it from the pan.",
+        "step_6": "Slice the chicken, lay it over hot rice, spoon on the reduced teriyaki glaze and finish with sesame and spring onion."
       }
     },
     "it": {
@@ -192,7 +192,7 @@
         "step_2": "Cuoci per 6-7 minuti finché la pelle diventa dorata e croccante, poi gira il pollo e lascia cuocere per altri 4 minuti.",
         "step_3": "Rimuovi il grasso in eccesso dalla padella con carta da cucina.",
         "step_4": "Miscela gli ingredienti della salsa teriyaki e aggiungila nella padella col pollo.",
-        "step_5": "Fai sobbollire la salsa finché si riduce diventando lucida e glassata, nappando continuamente il pollo.",
+        "step_5": "Fai sobbollire la salsa e nappaci il pollo finché diventa una glassa lucida. Prima di togliere il pollo dalla padella, controlla almeno 74 °C nel punto più spesso.",
         "step_6": "Taglia il pollo a strisce, adagialo sul riso caldo, aggiungi sopra la salsa caramellata e completa con sesamo e cipollotto."
       }
     },
@@ -202,7 +202,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Cooking Papa, My Hero Academia. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "sovracosce_di_pollo_disossate_con_la_pelle": {
-          "name": "Sobre muslos de pollo deshuesado con piel",
+          "name": "contramuslos de pollo deshuesados y con piel",
           "note": null
         },
         "riso_cotto_per_donburi": {
@@ -235,11 +235,11 @@
         }
       },
       "steps": {
-        "step_1": "Bucherella la piel del pollo con un tenedor y rosólalo en la sartén a fuego medio partiendo del lado con la piel, sin añadir grasa.",
+        "step_1": "Pincha la piel del pollo con un tenedor y dóralo en una sartén a fuego medio, primero por el lado de la piel y sin añadir grasa.",
         "step_2": "Cocine durante 6-7 minutos hasta que la piel se vuelva dorada y crujiente, luego gire el pollo y deje cocer durante otros 4 minutos.",
         "step_3": "Eliminar el exceso de grasa de la sartén con papel de cocina.",
         "step_4": "Mezcla los ingredientes de la salsa teriyaki y agrégala en la sartén con el pollo.",
-        "step_5": "Hacer que la salsa se emborrache hasta que se reduzca y se haga brillante y glaseada, nace continuamente el pollo.",
+        "step_5": "Deja reducir el teriyaki a fuego suave y baña el pollo con la salsa hasta que quede brillante. Antes de retirarlo, verifica con un termómetro al menos 74 °C en la parte más gruesa.",
         "step_6": "Corta el pollo a rayas, ponlo sobre el arroz caliente, añade sobre la salsa caramelizada y completa con sésamo y cebolleta."
       }
     },
@@ -249,11 +249,11 @@
       "animeContext": "Cette recette s'inspire librement de Cooking Papa, My Hero Academia. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "sovracosce_di_pollo_disossate_con_la_pelle": {
-          "name": "Succursales de poulet désossées avec la peau",
+          "name": "hauts de cuisse de poulet désossés, avec peau",
           "note": null
         },
         "riso_cotto_per_donburi": {
-          "name": "riz cuit pour bonbons",
+          "name": "riz cuit pour donburi",
           "note": null
         },
         "salsa_di_soia": {
@@ -282,11 +282,11 @@
         }
       },
       "steps": {
-        "step_1": "Elle percute la peau du poulet avec une fourchette et rosolale dans une poêle à feu moyen en partant du côté avec la peau, sans ajouter de graisses.",
+        "step_1": "Piquez la peau avec une fourchette, puis faites dorer les hauts de cuisse à feu moyen, côté peau d’abord, sans ajouter de matière grasse.",
         "step_2": "Faites cuire pendant 6 à 7 minutes jusqu'à ce que la peau devienne dorée et croustillante, puis tournez le poulet et laissez cuire pendant 4 minutes.",
         "step_3": "Retirer l'excès de graisse de la poêle avec du papier de cuisine.",
         "step_4": "Mélangez les ingrédients de la sauce teriyaki et ajoutez-la dans la poêle au poulet.",
-        "step_5": "Faites bouillir la sauce jusqu'à ce qu'elle devienne brillante et glacée, en nappant continuellement le poulet.",
+        "step_5": "Faites frémir la sauce teriyaki et nappez-en le poulet jusqu’à ce qu’elle devienne brillante. Vérifiez au thermomètre au moins 74 °C à cœur dans la partie la plus épaisse avant de retirer le poulet.",
         "step_6": "Coupez le poulet en rayures, ajoutez-le sur le riz chaud, ajoutez la sauce caramélisée et complètez avec le sésame et la cébette."
       }
     },
@@ -296,7 +296,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Cooking Papa, My Hero Academia inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "sovracosce_di_pollo_disossate_con_la_pelle": {
-          "name": "Hähnchenoberkeule mit der Haut",
+          "name": "Hähnchenoberkeulen ohne Knochen, mit Haut",
           "note": null
         },
         "riso_cotto_per_donburi": {
@@ -329,11 +329,11 @@
         }
       },
       "steps": {
-        "step_1": "Bucherella die Huhnhaut mit einer Gabel und Rosola in der Pfanne mit mittlerem Fokus beginnend auf der Seite mit der Haut, ohne Fett hinzuzufügen.",
-        "step_2": "Kochen Sie für 6-7 Minuten, bis die Haut goldig und knusprig wird, dann drehen Sie das Huhn und lassen Sie es für weitere 4 Minuten backen.",
+        "step_1": "Die Hähnchenhaut mit einer Gabel einstechen. Die Keulenstücke zuerst auf der Hautseite bei mittlerer Hitze ohne zusätzliches Fett anbraten.",
+        "step_2": "6–7 Minuten in der Pfanne braten, bis die Haut goldbraun und knusprig ist. Dann wenden und weitere 4 Minuten in derselben Pfanne garen.",
         "step_3": "Entfernen Sie überschüssiges Fett aus der Pfanne mit Küchenpapier.",
         "step_4": "Mischen Sie die Zutaten der Teriyaki-Sauce und fügen Sie sie in die Pfanne mit dem Huhn.",
-        "step_5": "Machen Sie die Soße, bis sie glänzend und glasiert wird und das Huhn ständig nackt wird.",
+        "step_5": "Die Teriyaki-Sauce leicht köcheln lassen und das Hähnchen damit überziehen. Vor dem Herausnehmen an der dicksten Stelle mindestens 74 °C mit einem Küchenthermometer prüfen.",
         "step_6": "Schneide das Huhn in Streifen, lege es auf den heißen Reis, füge die karamellierte Soße hinzu und fülle sie mit Sesam und Frühlingszwiebel."
       }
     },
@@ -343,7 +343,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Cooking Papa, My Hero Academia. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "sovracosce_di_pollo_disossate_con_la_pelle": {
-          "name": "frango com osso sobre as coxas com pele",
+          "name": "sobrecoxas de frango desossadas, com pele",
           "note": null
         },
         "riso_cotto_per_donburi": {
@@ -376,12 +376,12 @@
         }
       },
       "steps": {
-        "step_1": "Bucherella a pele de galinha com um garfo e marrom em uma panela a fogo médio a partir do lado com a pele, sem adicionar gordura.",
+        "step_1": "Pique a pele do frango com um garfo e doure as sobrecoxas numa frigideira em lume médio, primeiro com a pele para baixo e sem adicionar gordura.",
         "step_2": "Cozinhe por 6-7 minutos até que a pele se torne dourada e crocante, em seguida, vire o frango e deixe cozinhar por mais 4 minutos.",
         "step_3": "Remova o excesso de gordura da panela com papel de cozinha.",
         "step_4": "Misture os ingredientes do molho teriyaki e adicione- o à panela com frango.",
-        "step_5": "Ferva o molho até que se torne brilhante e gelado, dormindo constantemente com o frango.",
-        "step_6": "Cortar o frango em tiras, colocá- lo no arroz quente, adicionar o molho de caramelo em cima e completar com sésamo e cebola de rama."
+        "step_5": "Deixe o teriyaki reduzir em lume brando e regue o frango até o molho ficar brilhante. Antes de retirar, confirme pelo menos 74 °C no ponto mais grosso com um termómetro.",
+        "step_6": "Corte o frango em tiras, coloque sobre o arroz quente, regue com o molho teriyaki reduzido e finalize com sésamo e cebola de rama."
       }
     }
   }

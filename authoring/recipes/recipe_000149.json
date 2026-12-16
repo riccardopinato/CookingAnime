@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000149",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -129,7 +129,7 @@
           "note": null
         },
         "polpa_di_granchio_fresca_o_in_scatola_scolata": {
-          "name": "fresh or canned crab pulp",
+          "name": "Cooked crabmeat, fresh or drained canned",
           "note": null
         },
         "uovo_sbattute": {
@@ -167,7 +167,7 @@
         "step_3": "Gently sauté the garlic and half of the chopped spring onions.",
         "step_4": "Add beaten eggs and mix quickly to create soft scrambles.",
         "step_5": "Immediately add the rice into the wok and sauté it over a strong heat for 3-4 minutes, constantly stretching with the spatula.",
-        "step_6": "Add the dried crab pulp and mix gently to mix without overly staggering the pulp.",
+        "step_6": "Gently fold in the cooked crabmeat, breaking up any large pieces without shredding it further. Heat until the dish is steaming hot throughout.",
         "step_7": "Add the soy sauce along the browned edge of the wok to make it caramelize before incorporating it to rice.",
         "step_8": "Salt rule and abundant white pepper.",
         "step_9": "Stir in the remaining fresh spring onions and serve piping hot."
@@ -183,7 +183,7 @@
           "note": null
         },
         "polpa_di_granchio_fresca_o_in_scatola_scolata": {
-          "name": "polpa di granchio fresca o in scatola scolata",
+          "name": "Polpa di granchio già cotta, fresca oppure in scatola e scolata",
           "note": null
         },
         "uovo_sbattute": {
@@ -221,7 +221,7 @@
         "step_3": "Soffriggi aglio e metà del cipollotto.",
         "step_4": "Aggiungi le uova sbattute e mescola rapidamente per creare strapazzate soffici.",
         "step_5": "Aggiungi immediatamente il riso nel wok e saltalo a fuoco fortissimo per 3-4 minuti, sgranando costantemente con la spatola.",
-        "step_6": "Aggiungi la polpa di granchio sfibrata e mescola delicatamente per amalgamare senza sfaldare eccessivamente la polpa.",
+        "step_6": "Incorpora delicatamente la polpa di granchio già cotta e sgranata, senza sfaldarla troppo. Scalda finché il piatto è ben fumante in ogni parte.",
         "step_7": "Aggiungi la salsa di soia lungo il bordo arroventato del wok per farla caramellare prima di incorporarla al riso.",
         "step_8": "Regola di sale e abbondante pepe bianco.",
         "step_9": "Unisci il resto del cipollotto fresco e servi ben caldo."
@@ -237,7 +237,7 @@
           "note": null
         },
         "polpa_di_granchio_fresca_o_in_scatola_scolata": {
-          "name": "pulpa de cangrejo fresca o enlatada",
+          "name": "Carne de cangrejo ya cocida, fresca o de conserva escurrida",
           "note": null
         },
         "uovo_sbattute": {
@@ -275,7 +275,7 @@
         "step_3": "Sofríe suavemente el ajo y la mitad de las cebolletas picadas.",
         "step_4": "Añade los huevos batidos y revuelve rápidamente para crear revueltos suaves.",
         "step_5": "Añade el arroz al wok inmediatamente y salta a fuego fuerte durante 3-4 minutos, desgranando constantemente con la espátula.",
-        "step_6": "Añade la pulpa de cangrejo desfibrada y mezcla suavemente para mezclar sin exhalar excesivamente la pulpa.",
+        "step_6": "Incorpora con cuidado la carne de cangrejo ya cocida y separada en trozos, sin desmenuzarla demasiado. Caliéntalo todo hasta que esté humeante por completo.",
         "step_7": "Añade la salsa de soja a lo largo del borde enrollado del wok para hacerla caramelizar antes de incorporarla al arroz.",
         "step_8": "Ajusta de sal y abundante pimienta blanca.",
         "step_9": "Incorpora las cebolletas frescas restantes y sirve bien caliente."
@@ -291,7 +291,7 @@
           "note": null
         },
         "polpa_di_granchio_fresca_o_in_scatola_scolata": {
-          "name": "pulpe de crabe fraîche ou dans une boîte déchiquetée",
+          "name": "Chair de crabe déjà cuite, fraîche ou en conserve et égouttée",
           "note": null
         },
         "uovo_sbattute": {
@@ -329,7 +329,7 @@
         "step_3": "Faites revenir doucement l'ail et la moitié des cébettes hachées.",
         "step_4": "Ajoutez les œufs battus et mélangez rapidement pour créer brouillés doux.",
         "step_5": "Ajoutez immédiatement le riz dans le wok et sautez-le très fort pendant 3-4 minutes, en égrenant constamment avec la spatule.",
-        "step_6": "Ajoutez la pulpe de crabe défibrée et mélangez doucement pour amalgamer la pulpe sans la détruire excessivement.",
+        "step_6": "Incorporez délicatement la chair de crabe déjà cuite, sans trop l’émietter. Chauffez jusqu’à ce que le plat soit bien fumant à cœur.",
         "step_7": "Ajoutez la sauce soja le long du bord perché du wok pour la faire caraméliser avant de l'incorporer au riz.",
         "step_8": "Règle de sel et abondant poivre blanc.",
         "step_9": "Ajoutez le reste des cébettes fraîches et servez bien chaud."
@@ -345,11 +345,11 @@
           "note": null
         },
         "polpa_di_granchio_fresca_o_in_scatola_scolata": {
-          "name": "Krabbenfleisch, frisch oder in Dosen",
+          "name": "Bereits gegartes Krabbenfleisch, frisch oder aus der Dose und abgetropft",
           "note": null
         },
         "uovo_sbattute": {
-          "name": "Geworfene Eier",
+          "name": "Verquirlte Eier",
           "note": null
         },
         "cipollotto_freschi_tritati_finemente": {
@@ -383,7 +383,7 @@
         "step_3": "Knoblauch und die Hälfte der gehackten Frühlingszwiebeln sanft anbraten.",
         "step_4": "Fügen Sie die gestoßenen Eier hinzu und mischen Sie schnell, um weich Rühren zu erstellen.",
         "step_5": "Fügen Sie den Reis sofort in den Wok und springen Sie ihn für 3-4 Minuten in starkem Feuer, kontinuierlich mit dem Spachtel.",
-        "step_6": "Fügen Sie das Krabbenfleisch hinzu und mischen Sie vorsichtig, um das Fruchtfleisch zu vermischen, ohne das Fruchtfleisch übermäßig zu zerkleinern.",
+        "step_6": "Bereits gegartes, grob zerteiltes Krabbenfleisch vorsichtig unterheben, ohne es weiter zu zerzupfen. Erhitzen, bis das Gericht durchgehend dampfend heiß ist.",
         "step_7": "Fügen Sie die Sojasoße entlang der heiß gebrannten Wok-Ränder hinzu, um sie zu karamellieren, bevor Sie sie in Reis einbauen.",
         "step_8": "Salzregel und reichlich weißer Pfeffer.",
         "step_9": "Die restlichen frischen Frühlingszwiebeln unterheben und sehr heiß servieren."
@@ -399,7 +399,7 @@
           "note": null
         },
         "polpa_di_granchio_fresca_o_in_scatola_scolata": {
-          "name": "polpa de caranguejo fresca ou enlatada",
+          "name": "Carne de caranguejo já cozida, fresca ou de conserva escorrida",
           "note": null
         },
         "uovo_sbattute": {
@@ -437,7 +437,7 @@
         "step_3": "Refoga suavemente o alho e metade das cebolas de rama picadas.",
         "step_4": "Adicione ovos batidos e misture rapidamente para criar escamas suaves.",
         "step_5": "Adicione imediatamente o arroz no wok e salteá- lo com um calor forte por 3-4 minutos, constantemente esticando com a espátula.",
-        "step_6": "Adicione a polpa de caranguejo seca e misture suavemente para misturar sem atormentar demais a polpa.",
+        "step_6": "Envolva delicadamente a carne de caranguejo já cozida, sem a desfazer em demasia. Aqueça até que o prato esteja bem quente em toda a porção.",
         "step_7": "Adicione o molho de soja ao longo da borda do wok para fazê- lo caramelizar antes de incorporá- lo ao arroz.",
         "step_8": "Regra do sal e abundante pimenta branca.",
         "step_9": "Junta as restantes cebolas de rama frescas e serve bem quente."
