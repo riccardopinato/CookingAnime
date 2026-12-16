@@ -3429,7 +3429,7 @@
         "step_2": "Extiende las rodajas de cerdo sobre una tabla de cortar y espolvorear ligeramente con un velo de harina de ambos lados (esto permitirá que la salsa se espese y se adhiera perfectamente a la carne).",
         "step_3": "Calienta una cucharada de aceite de semillas en una sartén grande a fuego medio-alto.",
         "step_4": "Cocine las rodajas de cerdo durante unos 1,5 a 2 minutos por lado hasta que estén bien doradas.",
-        "step_5": "Añadir la salsa al jengibre directamente sobre la carne en la sartén caliente.",
+        "step_5": "Vierte la salsa de jengibre sobre el cerdo en la sartén caliente. Tras reducir la salsa en el siguiente paso, verifica con un termómetro que el centro de la loncha entera de cerdo más gruesa alcance al menos 63 °C; sigue cocinando si hace falta. Deja reposar la carne al menos 3 minutos después de la cocción y antes de servir.",
         "step_6": "Deja que la salsa hierva suavemente durante 1 minuto mientras mueves la sartén, hasta obtener un glaseado brillante y aromático.",
         "step_7": "Sirve el cerdo acompañado de abundante col fresca cortada en tiras finas, mayonesa Kewpie y arroz blanco bien caliente."
       }
@@ -3634,7 +3634,7 @@
         },
         "uovo": {
           "name": "huevo",
-          "note": null
+          "note": "En el paso 4, incorpora todos los huevos indicados en los ingredientes para las porciones seleccionadas."
         },
         "succo_di_yuzu": {
           "name": "jugo de Yuzu (o limón/mandarín)",
@@ -4103,7 +4103,7 @@
         }
       },
       "stepTexts": {
-        "step_1": "En una olla, combina salsa de soja, Mirin, Sake y azúcar.",
+        "step_1": "Usa anguila kabayaki ya cocinada y sigue las instrucciones de descongelación. Si viene envasada al vacío y la etiqueta indica mantenerla congelada hasta su uso, sácala de la bolsa antes de descongelarla en la nevera. Combina la salsa de soja, el mirin, el sake y el azúcar en un cazo.",
         "step_2": "Deja que la salsa hierva suavemente durante 5 minutos, hasta que espese y quede brillante y almibarada. Si la anguila está congelada, descongélala por completo en el frigorífico.",
         "step_3": "Ajusta los filetes sobre una bandeja cubierta de papel de horno.",
         "step_4": "Pincela los filetes con salsa tare y caliéntalos en el horno ventilado o bajo el grill a 200 °C durante 6–8 minutos, hasta que la superficie burbujee y se caramelice.",
@@ -5021,7 +5021,7 @@
     },
     "recipe_000095": {
       "title": "Yuzu shio ramen — ramen a la sal con yuzu",
-      "description": "El Yuzu Shio Ramen perfuma un caldo claro de pollo con sal y corteza fresca de yuzu. Los fideos se leen aparte y se sirven inmediatamente con pollo, menma, huevo y corteza rallado, evitando dejar la pasta en espera en el líquido. La corteza fresca de yuzu se añade al último: mantiene el perfume cítrico mientras que los fideos se sirven sin esperar.",
+      "description": "Antes de empezar, prepara el pollo ya completamente cocinado y un huevo con clara y yema firmes. Para una yema cremosa, usa solo un huevo pasteurizado etiquetado como apto para comer sin cocción. El Yuzu Shio Ramen perfuma un caldo claro de pollo con sal y corteza fresca de yuzu. Los fideos se leen aparte y se sirven inmediatamente con pollo, menma, huevo y corteza rallado, evitando dejar la pasta en espera en el líquido. La corteza fresca de yuzu se añade al último: mantiene el perfume cítrico mientras que los fideos se sirven sin esperar.",
       "animeContext": "Esta receta está inspirada temáticamente en Ramen Daisuki Koizumi-san, Food Wars!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredientTexts": {
         "ramen_noodles_sode": {
@@ -5476,7 +5476,7 @@
         "step_1": "Corta la calabaza en trozos y cuécela al vapor unos 15 minutos, hasta que esté tierna.",
         "step_2": "Machaca la calabaza con un prensapatatas, conservando la piel y eliminando el exceso de humedad.",
         "step_3": "Dora la cebolla y la carne picada en mantequilla hasta que estén bien cocidas; sazona con sal y pimienta.",
-        "step_4": "Junta la carne con el puré de calabaza, mezcla bien y deja enfriar la masa.",
+        "step_4": "Antes de mezclar la carne picada con el puré, verifica con un termómetro de cocina que la carne alcance al menos 71,1 °C; si hace falta, cocina un poco más y vuelve a medir. Mézclala con el puré de calabaza y deja enfriar la masa.",
         "step_5": "Forma 6 croquetas ovaladas y aplastadas.",
         "step_6": "Pasa cada croqueta en la harina, luego en el huevo batido y finalmente en el panko apretando bien.",
         "step_7": "Freír en abundante aceite caliente a 170°C hasta dorado crujiente completo (unos 3 minutos por lado).",
@@ -5758,7 +5758,7 @@
         "step_4": "Arregla la caballa con la piel hacia arriba, cubre con un otoshibuta o con papel de horno perforado y cocina a fuego medio-bajo durante unos 8-10 minutos.",
         "step_5": "Toma un cucharón del fondo, derrite el miso y ponlo en la sartén sin hervirlo violentamente.",
         "step_6": "Rocía los filetes con su salsa durante 3–5 minutos, hasta que quede brillante y algo espesa.",
-        "step_7": "Completa con el jengibre que queda y sirve inmediatamente, con la piel integral y la carne aún jugosa."
+        "step_7": "Antes de servir, comprueba con un termómetro de cocina que el centro del filete de caballa más grueso alcance al menos 63 °C; si es necesario, sigue cocinando suavemente y vuelve a medir. Añade el jengibre reservado y sirve enseguida."
       }
     },
     "recipe_000112": {
@@ -7458,11 +7458,11 @@
         "step_1": "Lava y seca cuidadosamente los calamares.",
         "step_2": "Haz cortes paralelos separados unos 1 cm en el cuerpo del calamar, sin atravesarlo por completo, para que se cocine de manera uniforme.",
         "step_3": "En una olla, combina salsa de soja, mirin, sake, azúcar y jengibre rallado.",
-        "step_4": "Cocine bajo fuego durante 3-4 minutos hasta que la salsa se espese ligeramente.",
+        "step_4": "Cuece a fuego bajo durante 3–4 minutos hasta que la salsa espese un poco. Si vas a servir salsa aparte, reserva una porción en un cuenco limpio antes de pincelar los calamares; utiliza un utensilio limpio al servirla.",
         "step_5": "Calienta bien una plancha o sartén de hierro a fuego fuerte.",
         "step_6": "Asa a la plancha los calamares y los tentáculos unos 2–3 minutos por cada lado.",
         "step_7": "Pincela generosamente el calamar con salsa teriyaki durante los últimos 2 minutos de cocción, dándole la vuelta hasta que quede brillante y caramelizado.",
-        "step_8": "Corta el calamar en rodajas siguiendo las incisiones ya practicadas.",
+        "step_8": "Comprueba que los calamares estén cocinados por completo; prolonga la cocción si hace falta. Córtalos siguiendo las incisiones.",
         "step_9": "Sirve con mayonesa Kewpie aparte y un poco de Shichimi Togarashi."
       }
     },

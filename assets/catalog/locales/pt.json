@@ -3595,7 +3595,7 @@
       "stepTexts": {
         "step_1": "Trabalhe as gemas de ovo com açúcar e amido de milho.",
         "step_2": "Aqueça o leite com baunilha sem deixar ferver; verta-o pouco a pouco sobre as gemas, mexendo sempre.",
-        "step_3": "Volte a colocar em lume brando e mexa sem parar até o creme engrossar e atingir pelo menos 71,1 °C, confirmados com um termómetro.",
+        "step_3": "Volte a colocar em lume brando e mexa sem parar até o creme engrossar e atingir pelo menos 71,1 °C, confirmados com um termómetro. Depois de cozinhado, transfira o creme para um recipiente raso, arrefeça-o rapidamente e guarde-o no frigorífico até rechear.",
         "step_4": "Deixe arrefecer com película aderente encostada diretamente à superfície do creme.",
         "step_5": "Trabalhe os ovos com açúcar e mel até que fiquem claros.",
         "step_6": "Misture o fermento químico em pó na água e junte-o aos ovos.",
@@ -3609,7 +3609,7 @@
     },
     "recipe_000069": {
       "title": "Cheesecake de yuzu no forno",
-      "description": "O Yuzu Cheesecake tem uma base de biscoitos e manteiga e um recheio de queijo perfumado com suco e casca de yuzu. Depois de cozinhar no forno, ele deve esfriar e descansar no frigorífico para ajustar a consistência antes do corte. O cheesecake deve esfriar antes de descansar no frigorífico: o centro está ligeiramente piscando e estabiliza- se sem cozimento excessivo. Conte com 15 minutos no frigorífico para a base, cerca de 45–50 minutos no forno, arrefecimento e pelo menos 4 horas no frigorífico antes de servir. Antes de servir, confirme com um termómetro de cozinha que o centro da preparação com ovos atingiu pelo menos 71,1 °C; prolongue a cozedura se necessário.",
+      "description": "O Yuzu Cheesecake tem uma base de biscoitos e manteiga e um recheio de queijo perfumado com suco e casca de yuzu. Depois de cozinhar no forno, ele deve esfriar e descansar no frigorífico para ajustar a consistência antes do corte. O cheesecake deve esfriar antes de descansar no frigorífico: o centro está ligeiramente piscando e estabiliza- se sem cozimento excessivo. Conte com 15 minutos no frigorífico para a base, cerca de 45–50 minutos no forno, arrefecimento e pelo menos 4 horas no frigorífico antes de servir. Antes de retirar o cheesecake do forno, confirme com um termómetro que o centro do recheio atingiu pelo menos 71,1 °C. Se for preciso, prolongue a cozedura e volte a medir.",
       "animeContext": "Esta receita inspira-se tematicamente em Food Wars! - Shokugeki no Soma, Kaichou wa Maid-sama!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredientTexts": {
         "biscotti_secco": {
@@ -3634,7 +3634,7 @@
         },
         "uovo": {
           "name": "ovo",
-          "note": null
+          "note": "No passo 4, junte todos os ovos indicados na lista de ingredientes para o número de porções selecionado."
         },
         "succo_di_yuzu": {
           "name": "Suco de Yuzu (ou limão/mandarina)",
@@ -3657,7 +3657,7 @@
         "step_5": "Junte as natas, o sumo e a raspa de yuzu e, por fim, a farinha peneirada; misture até obter um creme liso.",
         "step_6": "Adicione o creme à base de biscoitos.",
         "step_7": "Leve ao forno estático pré-aquecido a 160 °C durante cerca de 45–50 minutos; o centro deve manter-se ligeiramente trémulo.",
-        "step_8": "Deixe esfriar à temperatura ambiente e, em seguida, descanse no frigorífico durante pelo menos 4 horas antes de servir decoração com fatias finas de citrinos. Não deixe o cheesecake fora do frigorífico mais de 2 horas, ou 1 hora se o ambiente estiver acima de 32 °C."
+        "step_8": "Antes de retirar o cheesecake do forno, confirme com um termómetro que o centro do recheio atingiu pelo menos 71,1 °C. Se for preciso, prolongue a cozedura e volte a medir. Após a cozedura, deixe o cheesecake arrefecer à temperatura ambiente e leve-o ao frigorífico durante pelo menos 4 horas antes de decorar com fatias finas de citrinos e servir. Não o deixe fora do frigorífico mais de 2 horas, ou 1 hora se a temperatura ambiente superar 32 °C."
       }
     },
     "recipe_000070": {
@@ -4862,7 +4862,7 @@
         "step_2": "Corte os shiitakes rehidratados, a cenoura e l' aburaage; corte o frango em dados uniformes de cerca de 1,5 cm.",
         "step_3": "Coloque o arroz numa panela ou panela de arroz elétrica, junte dashi, molho de soja, mirin e sake e respeite a proporção de líquido indicada para o arroz.",
         "step_4": "Distribua o frango, os shiitake, a cenoura e o aburaage sobre o arroz sem mexer; irão cozinhar a vapor enquanto o arroz absorve o tempero.",
-        "step_5": "Leve a fervura suave, tape, reduza o lume ao mínimo e cozinhe cerca de 15 minutos sem levantar a tampa. Na panela elétrica de arroz, use o programa normal.",
+        "step_5": "Deixe levantar uma fervura suave, tape, reduza o lume ao mínimo e cozinhe cerca de 15 minutos sem levantar a tampa antes de terminar. Na panela elétrica de arroz, use o programa normal. No fim da cozedura, confirme com um termómetro que o centro do pedaço mais grosso de frango atingiu pelo menos 74 °C. Se necessário, cozinhe mais e volte a medir, antes de deixar o arroz repousar no passo seguinte.",
         "step_6": "Desligue e deixe ficar coberta por 10 minutos, para que a umidade seja redistribuída e os grãos terminem de cozinhar.",
         "step_7": "Solte o arroz suavemente com uma espátula, misturando os ingredientes sem esmagar os grãos, e sirva quente."
       }
@@ -5021,7 +5021,7 @@
     },
     "recipe_000095": {
       "title": "Yuzu shio ramen — ramen de sal perfumado com yuzu",
-      "description": "Yuzu Shio Ramen perfuma um caldo de frango leve com sal e zeste de yuzu fresco. Os noodles são fervidos separadamente e servidos imediatamente com frango, menma, ovo e zeste ralado, evitando deixar a massa esperando no líquido. A pele fresca do yuzu é adicionada ao último: mantém o perfume de citrinos enquanto os macarrão são servidos sem esperar.",
+      "description": "Antes de começar, tenha pronto o frango já completamente cozinhado e um ovo com a clara e a gema firmes. Para uma gema cremosa, use apenas um ovo pasteurizado cujo rótulo indique que é adequado para consumo sem cozedura. Yuzu Shio Ramen perfuma um caldo de frango leve com sal e zeste de yuzu fresco. Os noodles são fervidos separadamente e servidos imediatamente com frango, menma, ovo e zeste ralado, evitando deixar a massa esperando no líquido. A pele fresca do yuzu é adicionada ao último: mantém o perfume de citrinos enquanto os macarrão são servidos sem esperar.",
       "animeContext": "Esta receita inspira-se tematicamente em Ramen Daisuki Koizumi-san, Food Wars!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredientTexts": {
         "ramen_noodles_sode": {
@@ -5476,7 +5476,7 @@
         "step_1": "Corte a abóbora em pedaços e coza-a a vapor durante cerca de 15 minutos, até ficar macia.",
         "step_2": "Esmague a abóbora com um esmagador de batatas, mantendo a casca e retirando a humidade em excesso.",
         "step_3": "Refogue a cebola e a carne picada na manteiga até a carne ficar bem cozinhada; tempere com sal e pimenta.",
-        "step_4": "Adicione a carne ao purê de abóbora, misture bem e deixe esfriar a massa.",
+        "step_4": "Antes de juntar a carne picada ao puré, confirme com um termómetro de cozinha que atingiu pelo menos 71,1 °C; se necessário, cozinhe mais e volte a medir. Junte a carne ao puré de abóbora, mexa bem e deixe a mistura arrefecer.",
         "step_5": "Forma 6 croquetas ovais e esmagadas.",
         "step_6": "Passe cada croqueta para a farinha, depois para o ovo batido e finalmente para o panko pressionando bem.",
         "step_7": "Fritar em óleo quente abundante a 170°C até doramento crocante completo (cerca de 3 minutos por lado).",
@@ -5756,7 +5756,7 @@
         "step_2": "Corte o gengibre em fatias finas. Numa frigideira larga, junte água ou dashi, saqué, mirin e açúcar.",
         "step_3": "Traga o líquido para uma ebulição e adicione metade do gengibre.",
         "step_4": "Coloque a cavala com a pele virada para cima, cubra com uma otoshibuta ou papel de cozimento perfurado e cozinhe a fogo médio a baixo por cerca de 8-10 minutos.",
-        "step_5": "Retire uma concha do líquido de cozedura, dissolva nela o miso e volte a deitá-lo na frigideira sem deixar ferver intensamente.",
+        "step_5": "Retire uma concha do líquido de cozedura, dissolva nela o miso e volte a deitá-lo na frigideira sem deixar ferver intensamente. Depois de regar os filetes no passo seguinte, confirme com um termómetro que o centro do filete mais grosso de cavala atingiu pelo menos 63 °C. Se necessário, cozinhe em lume brando por mais tempo e volte a medir, antes de servir.",
         "step_6": "Regue repetidamente os filetes com o molho durante 3–5 minutos, até ficar brilhante e ligeiramente espesso.",
         "step_7": "Finalize com o gengibre restante e sirva logo, com a pele intacta e a carne suculenta."
       }

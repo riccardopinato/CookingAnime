@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000106",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "My Neighbor Totoro",
   "animeReferences": [
@@ -27,7 +27,7 @@
     "animeNote": "Associations derive from the source review; 'inspired' never claims a verified on-screen recipe."
   },
   "prepMinutes": 15,
-  "cookMinutes": 25,
+  "cookMinutes": 75,
   "servings": 2,
   "difficulty": "easy",
   "contentOrigin": "adapted",

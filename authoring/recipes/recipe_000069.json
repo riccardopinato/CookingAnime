@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000069",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Food Wars! - Shokugeki no Soma",
   "animeReferences": [
@@ -27,7 +27,7 @@
     "animeNote": "Associations derive from the source review; 'inspired' never claims a verified on-screen recipe."
   },
   "prepMinutes": 20,
-  "cookMinutes": 40,
+  "cookMinutes": 50,
   "servings": 2,
   "difficulty": "medium",
   "contentOrigin": "adapted",
@@ -142,7 +142,7 @@
         },
         "uovo": {
           "name": "egg",
-          "note": null
+          "note": "At step 4, mix in all the eggs listed for your selected number of servings."
         },
         "succo_di_yuzu": {
           "name": "Yuzu juice (or lemon/mandarin)",
@@ -195,7 +195,7 @@
         },
         "uovo": {
           "name": "uovo",
-          "note": null
+          "note": "Al passo 4 incorpora tutte le uova indicate nell’elenco ingredienti per le porzioni selezionate."
         },
         "succo_di_yuzu": {
           "name": "succo di Yuzu (o limone/mandarino)",
@@ -248,7 +248,7 @@
         },
         "uovo": {
           "name": "huevo",
-          "note": null
+          "note": "En el paso 4, incorpora todos los huevos indicados en los ingredientes para las porciones seleccionadas."
         },
         "succo_di_yuzu": {
           "name": "jugo de Yuzu (o limón/mandarín)",
@@ -301,7 +301,7 @@
         },
         "uovo": {
           "name": "œuf",
-          "note": null
+          "note": "À l’étape 4, incorporez tous les œufs indiqués dans la liste d’ingrédients pour le nombre de portions choisi."
         },
         "succo_di_yuzu": {
           "name": "jus de Yuzu (ou citron/mandarine)",
@@ -354,7 +354,7 @@
         },
         "uovo": {
           "name": "Ei",
-          "note": null
+          "note": "In Schritt 4 die gesamte in der Zutatenliste für die gewählte Portionszahl angegebene Menge Eier einrühren."
         },
         "succo_di_yuzu": {
           "name": "Yuzu-Saft (oder Zitrone/Mandarin)",
@@ -382,7 +382,7 @@
     },
     "pt": {
       "title": "Cheesecake de yuzu no forno",
-      "description": "O Yuzu Cheesecake tem uma base de biscoitos e manteiga e um recheio de queijo perfumado com suco e casca de yuzu. Depois de cozinhar no forno, ele deve esfriar e descansar no frigorífico para ajustar a consistência antes do corte. O cheesecake deve esfriar antes de descansar no frigorífico: o centro está ligeiramente piscando e estabiliza- se sem cozimento excessivo. Conte com 15 minutos no frigorífico para a base, cerca de 45–50 minutos no forno, arrefecimento e pelo menos 4 horas no frigorífico antes de servir. Antes de servir, confirme com um termómetro de cozinha que o centro da preparação com ovos atingiu pelo menos 71,1 °C; prolongue a cozedura se necessário.",
+      "description": "O Yuzu Cheesecake tem uma base de biscoitos e manteiga e um recheio de queijo perfumado com suco e casca de yuzu. Depois de cozinhar no forno, ele deve esfriar e descansar no frigorífico para ajustar a consistência antes do corte. O cheesecake deve esfriar antes de descansar no frigorífico: o centro está ligeiramente piscando e estabiliza- se sem cozimento excessivo. Conte com 15 minutos no frigorífico para a base, cerca de 45–50 minutos no forno, arrefecimento e pelo menos 4 horas no frigorífico antes de servir. Antes de retirar o cheesecake do forno, confirme com um termómetro que o centro do recheio atingiu pelo menos 71,1 °C. Se for preciso, prolongue a cozedura e volte a medir.",
       "animeContext": "Esta receita inspira-se tematicamente em Food Wars! - Shokugeki no Soma, Kaichou wa Maid-sama!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "biscotti_secco": {
@@ -407,7 +407,7 @@
         },
         "uovo": {
           "name": "ovo",
-          "note": null
+          "note": "No passo 4, junte todos os ovos indicados na lista de ingredientes para o número de porções selecionado."
         },
         "succo_di_yuzu": {
           "name": "Suco de Yuzu (ou limão/mandarina)",
@@ -430,7 +430,7 @@
         "step_5": "Junte as natas, o sumo e a raspa de yuzu e, por fim, a farinha peneirada; misture até obter um creme liso.",
         "step_6": "Adicione o creme à base de biscoitos.",
         "step_7": "Leve ao forno estático pré-aquecido a 160 °C durante cerca de 45–50 minutos; o centro deve manter-se ligeiramente trémulo.",
-        "step_8": "Deixe esfriar à temperatura ambiente e, em seguida, descanse no frigorífico durante pelo menos 4 horas antes de servir decoração com fatias finas de citrinos. Não deixe o cheesecake fora do frigorífico mais de 2 horas, ou 1 hora se o ambiente estiver acima de 32 °C."
+        "step_8": "Antes de retirar o cheesecake do forno, confirme com um termómetro que o centro do recheio atingiu pelo menos 71,1 °C. Se for preciso, prolongue a cozedura e volte a medir. Após a cozedura, deixe o cheesecake arrefecer à temperatura ambiente e leve-o ao frigorífico durante pelo menos 4 horas antes de decorar com fatias finas de citrinos e servir. Não o deixe fora do frigorífico mais de 2 horas, ou 1 hora se a temperatura ambiente superar 32 °C."
       }
     }
   }
