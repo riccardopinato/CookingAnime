@@ -34,6 +34,8 @@ evidence of translation accuracy for every untouched sentence.
   synchronized to the modified canonical `authoring/recipes/*.json`.
 - The permanent `test_fast_track_final49.py` regression suite validates
   all 49 × 6 source/runtime records and exact edits.
+  The approved [C04 successor v2](FAST_TRACK_FINAL49_SUCCESSOR_2026-12-16.md)
+  keeps the original inputs and assertions and explicitly versions 35 fields.
 
 Representative material fixes:
 - recipe 80: all five translations now agree with the Italian

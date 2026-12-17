@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000094",
-  "contentVersion": 5,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Yuru Camp△",
   "animeReferences": [
@@ -117,7 +117,7 @@
       "animeContext": "This recipe is thematically inspired by Yuru Camp△, Golden Kamuy. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "trancio_di_salmone_fresco_a_bocconcini": {
-          "name": "fresh salmon slices",
+          "name": "fresh salmon, cut into bite-sized pieces",
           "note": null
         },
         "miso_rosso_o_misto": {
@@ -141,7 +141,7 @@
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_1_carota_a_rondelle": {
-          "name": "Washer carrot",
+          "name": "carrot cut into rounds",
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_2_patata_a_cubetti": {
@@ -158,7 +158,7 @@
         "step_2": "Bring the dashi to a light boil in the donabe or in a large saucepan and melt the miso in a bowl with a ladle of hot broth, then put it back in the pot.",
         "step_3": "Add potato and carrot and cook to simmer for about 8-10 minutes until they begin to soften.",
         "step_4": "Combine cabbage, tofu and mushrooms and continue for 3-4 minutes.",
-        "step_5": "Place the salmon on the surface and cook 6-8 more minutes gently, without boiling violently so as not to break it.",
+        "step_5": "Place the salmon on the surface and cook 6-8 more minutes gently, without boiling violently so as not to break it. Check that the thickest salmon piece reaches at least 63°C (145°F) in the centre, and cook enoki mushrooms thoroughly if using them. Do not add them raw at serving.",
         "step_6": "Taste the broth and correct with a little miso dissolved apart if needed; avoid boiling for a long time after the addition of miso.",
         "step_7": "Turn off, add the butter to the center and serve the hot nabe directly from the pot."
       }
@@ -210,7 +210,7 @@
         "step_2": "Porta il dashi a leggero bollore nel donabe o in una casseruola ampia e sciogli il miso in una ciotola con un mestolo di brodo caldo, poi rimettilo in pentola.",
         "step_3": "Aggiungi patata e carota e cuoci a sobbollore per circa 8-10 minuti, finché iniziano ad ammorbidirsi.",
         "step_4": "Unisci cavolo, tofu e funghi e prosegui per 3-4 minuti.",
-        "step_5": "Adagia il salmone in superficie e cuoci dolcemente altri 6-8 minuti, senza bollire violentemente per non sfaldarlo.",
+        "step_5": "Adagia il salmone in superficie e cuoci dolcemente altri 6-8 minuti, senza bollire violentemente per non sfaldarlo. Verifica almeno 63 °C al cuore del boccone di salmone più spesso e cuoci bene i funghi enoki, se li usi: non aggiungerli crudi al servizio.",
         "step_6": "Assaggia il brodo e correggi con poco miso sciolto a parte se serve; evita di far bollire a lungo dopo l’aggiunta del miso.",
         "step_7": "Spegni, aggiungi il burro al centro e servi il nabe ben caldo direttamente dalla pentola."
       }
@@ -221,7 +221,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Yuru Camp△, Golden Kamuy. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "trancio_di_salmone_fresco_a_bocconcini": {
-          "name": "Trancio de salmón fresco a bocadillos",
+          "name": "lomo de salmón fresco en trozos de bocado",
           "note": null
         },
         "miso_rosso_o_misto": {
@@ -245,7 +245,7 @@
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_1_carota_a_rondelle": {
-          "name": "zanahorias de vaina",
+          "name": "zanahoria en rodajas",
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_2_patata_a_cubetti": {
@@ -258,11 +258,11 @@
         }
       },
       "steps": {
-        "step_1": "Controla el salmón eliminando posibles espinas y córtalo en bocadillos; prepara patata, zanahoria, col, tofu y setas en trozos de tamaño similar.",
+        "step_1": "Retira las espinas del salmón y córtalo en trozos de bocado. Corta la patata, la zanahoria, la col, el tofu y las setas en trozos de tamaño similar.",
         "step_2": "Calienta el dashi en una olla donabe hasta que hierva suavemente; disuelve el miso con un cucharón de caldo caliente en un cuenco y devuélvelo a la olla.",
         "step_3": "Añade patatas y zanahorias y cocinas a fuego lento durante unos 8-10 minutos, hasta que empiecen a ablandarse.",
         "step_4": "Junta col, tofu y setas y continúa durante 3-4 minutos.",
-        "step_5": "Ajusta el salmón a la superficie y cocine suavemente otros 6-8 minutos, sin hervir violentamente para no desvanecerlo.",
+        "step_5": "Ajusta el salmón a la superficie y cocine suavemente otros 6-8 minutos, sin hervir violentamente para no desvanecerlo. Comprueba que el salmón alcance 63 °C en el centro del trozo más grueso y cocina bien las setas enoki si las usas. No las añadas crudas al servir.",
         "step_6": "Prueba el caldo y corrige con poco miso suelto aparte si lo necesitas; evita hervir durante mucho tiempo después de añadir el miso.",
         "step_7": "Apaga, añade la mantequilla al centro y sirve el nabe bien caliente directamente desde la olla."
       }
@@ -273,7 +273,7 @@
       "animeContext": "Cette recette s'inspire librement de Yuru Camp△, Golden Kamuy. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "trancio_di_salmone_fresco_a_bocconcini": {
-          "name": "trancio de saumon frais à boulettes",
+          "name": "pavé de saumon frais coupé en bouchées",
           "note": null
         },
         "miso_rosso_o_misto": {
@@ -310,11 +310,11 @@
         }
       },
       "steps": {
-        "step_1": "Contrôlez le saumon en éliminant les lisches et coupez-le en morceaux; préparez la pomme de terre, la carotte, le chou, le tofu et les champignons en morceaux de taille similaire.",
+        "step_1": "Retirez les arêtes du saumon et coupez-le en bouchées. Taillez la pomme de terre, la carotte, le chou, le tofu et les champignons en morceaux de taille comparable.",
         "step_2": "Amenez le dashi à une légère bulle dans le donabe ou dans une large casserole et détachez le miso dans un bol avec une louche de bouillon chaud, puis remettez-le dans un pot.",
         "step_3": "Ajoutez une patate et une carotte et faites cuire pendant environ 8-10 minutes, jusqu'à ce qu'elles commencent à s'adoucir.",
         "step_4": "Joignez du chou, du tofu et des champignons et continuez pendant 3-4 minutes.",
-        "step_5": "Adapte le saumon à la surface et fais cuire doucement 6 à 8 minutes, sans bouillir violemment pour ne pas le détruire.",
+        "step_5": "Adapte le saumon à la surface et fais cuire doucement 6 à 8 minutes, sans bouillir violemment pour ne pas le détruire. Vérifiez que le morceau de saumon le plus épais atteint au moins 63 °C à cœur et cuisez complètement les enoki, si vous les utilisez. N’en ajoutez pas crus au service.",
         "step_6": "Goûtez le bouillon et corrigez avec un peu de miso dissous à part si nécessaire; évitez de faire bouillir longtemps après l'ajout du miso.",
         "step_7": "Éteignez, ajoutez le beurre au centre et servez le nabe bien chaud directement à partir de la casserole."
       }
@@ -325,7 +325,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Yuru Camp△, Golden Kamuy inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "trancio_di_salmone_fresco_a_bocconcini": {
-          "name": "Brancio von dem frischen Lachs bis zu den Nudeln",
+          "name": "frisches Lachsstück in mundgerechten Stücken",
           "note": null
         },
         "miso_rosso_o_misto": {
@@ -349,7 +349,7 @@
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_1_carota_a_rondelle": {
-          "name": "Unterlegscheibenmöhre",
+          "name": "Karotte in Scheiben",
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_2_patata_a_cubetti": {
@@ -366,9 +366,9 @@
         "step_2": "Dashi im Donabe oder in einem großen Topf leicht aufkochen. Miso in einer Schüssel mit einer Kelle heißer Brühe glattrühren und wieder in den Topf geben.",
         "step_3": "Fügen Sie Kartoffeln und Karotte hinzu und kochen Sie für ca. 8-10 Minuten, bis sie weich werden.",
         "step_4": "Verbinden Sie Kohl, Tofu und Pilze und fahren Sie für 3-4 Minuten fort.",
-        "step_5": "Lachs vorsichtig auf das Gemüse legen und weitere 6–8 Minuten sanft garen, ohne ihn durch heftiges Kochen zu zerfallen.",
+        "step_5": "Lachs vorsichtig auf das Gemüse legen und weitere 6–8 Minuten sanft garen; nicht stark kochen, damit er nicht zerfällt. Vor dem Servieren mindestens 63 °C im Kern des dicksten Lachsstücks messen. Enoki, falls verwendet, vollständig durchgaren und nicht roh als Garnitur zugeben.",
         "step_6": "Die Brühe abschmecken und bei Bedarf etwas zuvor in Brühe gelöstes Miso ergänzen; nach dem Zugeben von Miso nicht lange stark kochen.",
-        "step_7": "Schalten Sie aus, fügen Sie die Butter in die Mitte und servieren Sie die gut warme Nabe direkt aus dem Topf."
+        "step_7": "Vor dem Anrichten mindestens 63 °C im Kern des dicksten Lachsstücks mit einem Küchenthermometer prüfen. Enoki, falls verwendet, vollständig durchgaren. Schalten Sie aus, fügen Sie die Butter in die Mitte und servieren Sie die gut warme Nabe direkt aus dem Topf."
       }
     },
     "pt": {
@@ -377,7 +377,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Yuru Camp△, Golden Kamuy. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "trancio_di_salmone_fresco_a_bocconcini": {
-          "name": "fatias frescas de salmão",
+          "name": "posta de salmão fresco cortada em pedaços",
           "note": null
         },
         "miso_rosso_o_misto": {
@@ -385,7 +385,7 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Coberto de Dashi",
+          "name": "caldo de dashi",
           "note": null
         },
         "cavolo_cinese_tagliato_a_pezzi": {
@@ -401,7 +401,7 @@
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_1_carota_a_rondelle": {
-          "name": "Cenoura de lavagem",
+          "name": "cenoura às rodelas",
           "note": null
         },
         "carota_a_rondelle_e_1_patata_a_cubetti_2_patata_a_cubetti": {
@@ -418,7 +418,7 @@
         "step_2": "Deixe o dashi levantar fervura suave numa panela e dissolva o miso à parte com uma concha de caldo quente; volte a juntá-lo à panela.",
         "step_3": "Junte a batata e a cenoura e deixe cozinhar em lume brando durante 8–10 minutos, até começarem a amolecer.",
         "step_4": "Combine repolho, tofu e cogumelos e continue por 3-4 minutos.",
-        "step_5": "Coloque o salmão na superfície e cozinhe mais 6-8 minutos suavemente, sem ferver violentamente para não quebrá- lo.",
+        "step_5": "Coloque o salmão na superfície e cozinhe mais 6-8 minutos suavemente, sem ferver violentamente para não quebrá- lo. Confirme pelo menos 63 °C no centro do pedaço mais grosso de salmão e cozinhe bem os cogumelos enoki, se os usar. Não os acrescente crus ao servir.",
         "step_6": "Prove o caldo e corrija com um pouco de miso dissolvido se necessário; evite ferver por um longo tempo após a adição do miso.",
         "step_7": "Desligue, adicione a manteiga ao centro e sirva o nabe quente diretamente do pote."
       }

@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000109",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -101,7 +101,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "fresh cream to be assembled",
+          "name": "whipping cream",
           "note": null
         },
         "latte_intero": {
@@ -121,9 +121,9 @@
         "step_1": "Mix milk, sugar and salt in a saucepan and heat them over medium heat until the sugar is completely dissolved, without boiling.",
         "step_2": "Embed the black sesame paste with a whisk until a uniform base is obtained without lumps.",
         "step_3": "It cools the mixture quickly, first at room temperature and then in the refrigerator until it is cold.",
-        "step_4": "Mount the cream up to a soft consistency, not excessively firm.",
+        "step_4": "Whip the cream to soft peaks, not until stiff.",
         "step_5": "It incorporates the cream at the base of sesame in two or three times with delicate movements, maintaining the airy compound.",
-        "step_6": "With ice cream maker, keep until the consistency expected by the manufacturer and transfer to freezer to stabilize.",
+        "step_6": "Churn in an ice-cream maker according to its instructions, then transfer to the freezer to firm up.",
         "step_7": "Without ice cream maker, freeze in a low container and mix vigorously every 30 minutes for about 2 hours, then let completely firm before serving."
       }
     },
@@ -173,7 +173,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "crema fresca para montar",
+          "name": "nata para montar",
           "note": null
         },
         "latte_intero": {
@@ -190,7 +190,7 @@
         }
       },
       "steps": {
-        "step_1": "Mezcla la leche, el azúcar y sube a una olla y calientalos a fuego medio hasta que el azúcar esté completamente disuelto, sin hervir.",
+        "step_1": "Mezcla la leche, el azúcar y la sal en un cazo. Calienta a fuego medio hasta que se disuelva el azúcar, sin dejar que hierva.",
         "step_2": "Incorpora la pasta de sésamo negra con unas varillas hasta obtener una base uniforme y sin grumos.",
         "step_3": "Enfría la mezcla primero brevemente y después en el frigorífico hasta que esté bien fría.",
         "step_4": "Monta la crema hasta una textura suave, no demasiado firme.",
@@ -209,7 +209,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "crème fraîche à monter",
+          "name": "crème liquide entière à fouetter",
           "note": null
         },
         "latte_intero": {
@@ -231,8 +231,8 @@
         "step_3": "Refroidissez rapidement le composé, d'abord à température ambiante, puis au réfrigérateur jusqu'à ce qu'il soit bien froid.",
         "step_4": "Montez la crème jusqu'à une texture douce, pas trop ferme.",
         "step_5": "Il intègre la crème à la base de sésame en deux ou trois fois avec des mouvements délicats, tout en maintenant le composé aéré.",
-        "step_6": "Avec glace, manteca jusqu'à la consistance prévue par le fabricant et déménagez dans le congélateur pour stabiliser.",
-        "step_7": "Sans crème glacée, elle gèle dans un récipient bas et mélange vigoureusement toutes les 30 minutes pendant environ 2 heures, puis laisse refroidir complètement avant de servir."
+        "step_6": "Turbinez en sorbetière selon les indications du fabricant, puis laissez prendre au congélateur.",
+        "step_7": "Sans sorbetière, congelez le mélange dans un récipient peu profond et remuez vigoureusement toutes les 30 minutes pendant environ 2 heures. Laissez ensuite prendre complètement."
       }
     },
     "de": {
@@ -245,7 +245,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "Frisch zu montierende Sahne",
+          "name": "Schlagsahne zum Aufschlagen",
           "note": null
         },
         "latte_intero": {
@@ -265,10 +265,10 @@
         "step_1": "Mischen Sie Milch, Zucker und Salz in einen Topf und erwärmen Sie sie bei mittlerer Hitze, bis der Zucker vollständig gelöst ist, ohne kochen zu lassen.",
         "step_2": "Die schwarze Sesampaste mit einem Schneebesen gründlich einrühren, bis eine glatte, klümpchenfreie Mischung entsteht.",
         "step_3": "Die Mischung zunächst etwas abkühlen lassen und anschließend im Kühlschrank vollständig durchkühlen.",
-        "step_4": "Sahne bis zu einer weichen, nicht zu stillen Textur.",
+        "step_4": "Die Sahne cremig und nur weich aufschlagen.",
         "step_5": "Fügen Sie die Sahne an der Sesambasis in zwei oder drei Mal mit sanften Bewegungen ein und halten Sie die luftige Verbindung.",
-        "step_6": "Mit Eisdiele, manteca bis zu der vom Hersteller erwarteten Konsistenz und ziehen Sie in den Gefrierschrank, um zu stabilisieren.",
-        "step_7": "Ohne Gefriertruhe, frieren Sie sie in einem niedrigen Behälter und mischen Sie alle 30 Minuten für etwa 2 Stunden kräftig, dann lassen Sie es vollständig kühlen, bevor Sie servieren."
+        "step_6": "Die Masse nach Anleitung in der Eismaschine gefrieren lassen und im Tiefkühler nachfrieren.",
+        "step_7": "Ohne Eismaschine die Masse in einem flachen Behälter einfrieren und etwa 2 Stunden lang alle 30 Minuten kräftig durchrühren. Vor dem Servieren vollständig fest werden lassen."
       }
     },
     "pt": {
@@ -281,7 +281,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "creme fresco a ser montado",
+          "name": "natas para bater",
           "note": null
         },
         "latte_intero": {
@@ -303,8 +303,8 @@
         "step_3": "Ele esfria a mistura rapidamente, primeiro à temperatura ambiente e depois na geladeira até que esteja frio.",
         "step_4": "Monte o creme até uma consistência suave, não excessivamente firme.",
         "step_5": "Ele incorpora o creme na base do sésamo em duas ou três vezes com movimentos delicados, mantendo o composto aéreo.",
-        "step_6": "Com o fabricante de sorvete, manter até a consistência esperada pelo fabricante e transferir para o congelador para estabilizar.",
-        "step_7": "Sem fabricante de sorvete, congelar em um recipiente baixo e misturar vigorosamente a cada 30 minutos por cerca de 2 horas, em seguida, deixar completamente firme antes de servir."
+        "step_6": "Bata na máquina de gelados conforme as instruções e transfira para o congelador para firmar.",
+        "step_7": "Sem máquina de gelados, congele num recipiente raso e mexa bem a cada 30 minutos, durante cerca de 2 horas. Deixe firmar completamente antes de servir."
       }
     }
   }

@@ -23,3 +23,7 @@ Validate with the canonical Factory Core script: `python3 /path/to/App-Factory-C
 - [Google Play listing copy](../docs/PLAY_LISTING_DRAFT.md)
 
 I puntatori del manifest indirizzano due bozze nuove senza modificare alcun gate; restano da verificare permessi/SDK, privacy pubblica/in-app, diritti ricette e immagini, build firmata, Play Console e test su dispositivo.
+
+## Cycle 07 release paperwork
+
+[Owner handoff and source-bound evidence](OWNER_HANDOFF_C07.md). The profile remains NOT STORE READY; no gate promoted.

@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000038",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "status": "published",
   "inspirationTitle": "My Neighbor Totoro",
   "animeReferences": [
@@ -175,7 +175,7 @@
         "shave": "Raspa directamente en cuencos fríos con poca presión, girando el recipiente para repartir la nieve.",
         "shape": "Forma una montaña alta sin compactar; el aire aporta ligereza.",
         "syrup": "Añade el sirope en varias pasadas para que penetre sin derrumbar el hielo.",
-        "finish": "Termina con leche condensada y, si deseas, anko y shiratama. Sirve inmediatamente."
+        "finish": "Termina con leche condensada y, si deseas, anko y shiratama ya cocidos. Sirve inmediatamente."
       }
     },
     "fr": {
@@ -209,7 +209,7 @@
         "shave": "Râpez directement dans des bols froids avec peu de pression en tournant le récipient.",
         "shape": "Montez une haute neige sans tasser; l’air donne la légèreté.",
         "syrup": "Versez le sirop en plusieurs passages pour qu’il pénètre sans effondrer la glace.",
-        "finish": "Ajoutez lait concentré, et éventuellement anko et shiratama. Servez immédiatement."
+        "finish": "Ajoutez lait concentré, et éventuellement anko et shiratama déjà cuits. Servez immédiatement."
       }
     },
     "de": {
@@ -243,7 +243,7 @@
         "shave": "Eis mit wenig Druck direkt in kalte Schalen hobeln und die Schale drehen.",
         "shape": "Locker zu einem hohen Hügel aufbauen und nicht pressen; Luft sorgt für die weiche Textur.",
         "syrup": "Sirup in mehreren Durchgängen verteilen, damit er eindringt, ohne das Eis zusammenfallen zu lassen.",
-        "finish": "Mit Kondensmilch und optional Anko sowie Shiratama abschließen und sofort servieren."
+        "finish": "Mit Kondensmilch und optional Anko und bereits gegarten Shiratama abschließen und sofort servieren."
       }
     },
     "pt": {
@@ -277,7 +277,7 @@
         "shave": "Raspe diretamente em tigelas frias com pouca pressão, girando a tigela.",
         "shape": "Monte uma pilha alta e leve sem comprimir; o ar dá a textura macia.",
         "syrup": "Adicione o xarope em várias passadas para penetrar sem derrubar o gelo.",
-        "finish": "Finalize com leite condensado e, se quiser, anko e shiratama. Sirva imediatamente."
+        "finish": "Finalize com leite condensado e, se quiser, anko e shiratama já cozidos. Sirva imediatamente."
       }
     }
   }

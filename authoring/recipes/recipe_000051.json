@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000051",
-  "contentVersion": 4,
+  "contentVersion": 5,
   "status": "published",
   "inspirationTitle": "Emiya-san Chi no Kyou no Gohan",
   "animeReferences": [
@@ -160,11 +160,11 @@
         },
         "maiale_chashu": {
           "name": "chashu pork",
-          "note": null
+          "note": "The times assume the chashu is already braised."
         },
         "uovo_marinate": {
           "name": "marinated eggs (ajitsuke tamago)",
-          "note": null
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "germogli_di_bambu": {
           "name": "seasoned bamboo shoots (menma)",
@@ -222,11 +222,11 @@
         },
         "maiale_chashu": {
           "name": "maiale Chashu",
-          "note": null
+          "note": "I tempi presuppongono che il chashu sia già brasato."
         },
         "uovo_marinate": {
           "name": "uova marinate (Ajitsuke Tamago)",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "germogli_di_bambu": {
           "name": "germogli di bambù (menma)",
@@ -284,11 +284,11 @@
         },
         "maiale_chashu": {
           "name": "cerdo chashu",
-          "note": null
+          "note": "Los tiempos indicados presuponen que el chashu ya está braseado."
         },
         "uovo_marinate": {
           "name": "huevos marinados (ajitsuke tamago)",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "germogli_di_bambu": {
           "name": "brotes de bambú condimentados (menma)",
@@ -346,11 +346,11 @@
         },
         "maiale_chashu": {
           "name": "porc chashu",
-          "note": null
+          "note": "Les temps indiqués supposent que le chashu est déjà braisé."
         },
         "uovo_marinate": {
           "name": "œufs marinés (ajitsuke tamago)",
-          "note": null
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "germogli_di_bambu": {
           "name": "pousses de bambou assaisonnées (menma)",
@@ -408,11 +408,11 @@
         },
         "maiale_chashu": {
           "name": "Chashu-Schweinefleisch",
-          "note": null
+          "note": "Die Zeitangaben setzen bereits geschmortes Chashu voraus."
         },
         "uovo_marinate": {
           "name": "marinierte Eier (Ajitsuke Tamago)",
-          "note": null
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "germogli_di_bambu": {
           "name": "gewürzte Bambussprossen (Menma)",
@@ -470,11 +470,11 @@
         },
         "maiale_chashu": {
           "name": "porco chashu",
-          "note": null
+          "note": "Os tempos indicados pressupõem que o chashu já está estufado."
         },
         "uovo_marinate": {
           "name": "ovos marinados (ajitsuke tamago)",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação nem a marinada dos ovos."
         },
         "germogli_di_bambu": {
           "name": "rebentos de bambu temperados (menma)",

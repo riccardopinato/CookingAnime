@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000018",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "status": "published",
   "inspirationTitle": "Dragon Ball",
   "prepMinutes": 75,
@@ -141,10 +141,10 @@
       },
       "steps": {
         "step_1": "Knead flour, yeast, lukewarm water and sugar until smooth, then proof for about 1 hour until doubled. Use water that is warm rather than hot so the yeast is not damaged; the mixture should form a shaggy dough with no dry flour before kneading. Knead until the surface becomes smooth and elastic rather than simply timing the process. If the dough tears immediately when stretched, give it a short rest and knead a little longer. Judge the first proof by volume: the dough should roughly double and feel airy. In a cool room it may need longer than the stated hour.",
-        "step_2": "Mix the pork with squeezed chopped cabbage, spring onion, ginger, soy sauce and sesame oil. Mix the filling until the pork becomes slightly tacky so it holds together, but keep it refrigerated until assembly. Squeeze excess water from cabbage and mushrooms if they are wet.",
+        "step_2": "Mix the pork with chopped, squeezed cabbage, chopped shiitake, spring onion, ginger, soy sauce and sesame oil. Remove excess moisture from the cabbage and mushrooms first if they are very wet. Mix until the filling is slightly tacky and cohesive, then refrigerate it until shaping the buns.",
         "step_3": "Divide the dough, roll into discs with thinner edges and place a spoonful of filling in the centre. Keep unused portions covered while shaping so the surface does not skin over; a dry edge is difficult to pleat and seal. Keep the centre of each wrapper thicker than the rim, place filling in the middle and pleat the thin edge upward. Pinch the final opening firmly closed so meat juices stay inside during steaming.",
         "step_4": "Pleat the edges together to close each bun into a small pouch. Let shaped buns become visibly puffy before steaming, but not fully doubled; overproofed buns can wrinkle or collapse after cooking.",
-        "step_5": "Steam on parchment squares for 15–18 minutes and let stand briefly before opening the steamer. Start with active steam, keep the lid closed during cooking and verify the pork filling is safely cooked. When time is up, turn off the heat and wait 3–5 minutes before opening the lid gradually to reduce collapse."
+        "step_5": "Place the buns on squares of parchment and steam over already active steam with the lid on for about 15–18 minutes. Before serving, use a food thermometer to confirm at least 71.1°C (160°F) at the centre of the ground-pork filling; steam longer if needed. When cooked, turn off the heat, wait 3–5 minutes, then open the lid gradually to prevent the buns collapsing."
       },
       "description": "Japanese steamed buns with a soft yeast dough wrapped around a juicy pork, cabbage and mushroom filling. Proper proofing gives a light crumb, while a short covered rest after steaming prevents the buns from collapsing from a sudden temperature change.",
       "animeContext": "This recipe is inspired by the abundant steamed-bun and hearty-food imagery associated with Dragon Ball. The app does not claim that this exact nikuman filling appears in a particular episode."
@@ -199,10 +199,10 @@
       },
       "steps": {
         "step_1": "Impasta farina, lievito, acqua tiepida e zucchero fino a ottenere un impasto liscio, poi lascia lievitare circa 1 ora fino al raddoppio. Usa acqua tiepida, non calda, per non danneggiare il lievito; prima di impastare il composto deve diventare grezzo ma senza farina asciutta. Impasta finché la superficie diventa liscia ed elastica, non solo seguendo il cronometro. Se si strappa subito quando la tendi, lasciala riposare qualche minuto e lavora ancora. Valuta la prima lievitazione dal volume: l’impasto deve circa raddoppiare e risultare arioso. In un ambiente fresco può servire più dell’ora indicativa.",
-        "step_2": "Mescola il maiale con cavolo tritato e ben strizzato, cipollotto, zenzero, salsa di soia e olio di sesamo. Mescola il ripieno finché il maiale diventa leggermente appiccicoso e compatto, ma tienilo in frigorifero fino alla formatura. Strizza l’acqua in eccesso da cavolo e funghi se sono molto umidi.",
+        "step_2": "Mescola il maiale con il cavolo tritato e strizzato, gli shiitake tritati, il cipollotto, lo zenzero, la salsa di soia e l’olio di sesamo. Se cavolo e funghi sono molto umidi, asciugali prima di unirli. Lavora il ripieno finché è leggermente appiccicoso e compatto e tienilo in frigorifero fino alla formatura.",
         "step_3": "Dividi l’impasto, stendilo in dischi con i bordi più sottili e metti una cucchiaiata di ripieno al centro. Tieni coperte le porzioni che non stai lavorando, così la superficie non forma una pellicola secca difficile da piegare e sigillare. Lascia il centro di ogni disco più spesso del bordo, metti il ripieno al centro e crea le pieghe con la parte sottile verso l’alto. Pizzica bene la chiusura finale, così i succhi restano dentro durante il vapore.",
         "step_4": "Pizzica le pieghe verso il centro per chiudere ogni panino a fagottino. Lascia che i panini formati diventino visibilmente gonfi prima del vapore, ma senza arrivare a un raddoppio completo: una seconda lievitazione eccessiva può farli raggrinzire o collassare.",
-        "step_5": "Cuoci a vapore su quadratini di carta forno per 15–18 minuti e attendi un attimo prima di aprire la vaporiera. Parti con vapore già attivo, tieni il coperchio chiuso durante la cottura e verifica che il ripieno di maiale sia cotto in sicurezza. A fine tempo spegni e aspetta 3–5 minuti prima di aprire gradualmente, così riduci il rischio di collasso."
+        "step_5": "Disponi i panini su quadratini di carta forno, mettili nella vaporiera a vapore già attivo e cuoci con il coperchio chiuso per circa 15–18 minuti. Prima di servire, misura con un termometro da cucina almeno 71,1 °C al centro del ripieno di maiale macinato: prolunga la cottura se necessario. Dopo la cottura spegni, attendi 3–5 minuti e apri gradualmente per evitare che i panini si sgonfino."
       },
       "description": "Panini giapponesi al vapore con impasto lievitato soffice attorno a un ripieno succoso di maiale, cavolo e funghi. Una lievitazione corretta rende la mollica leggera, mentre il breve riposo coperto dopo il vapore evita che i panini collassino per lo sbalzo termico.",
       "animeContext": "La ricetta si ispira all’immaginario di panini al vapore e cibo sostanzioso associato a Dragon Ball. L’app non afferma che questo ripieno preciso di nikuman compaia in un episodio particolare."
@@ -257,10 +257,10 @@
       },
       "steps": {
         "step_1": "Amasa harina, levadura, agua templada y azúcar y deja levar 1 hora. Usa agua tibia, no caliente, para proteger la levadura; mezcla hasta que no quede harina seca. Amasa hasta que quede liso y elástico; si se rompe al estirar, reposa unos minutos y amasa de nuevo. Juzga la fermentación por volumen: debe casi duplicar y sentirse aireada; en frío puede necesitar más tiempo.",
-        "step_2": "Mezcla el cerdo con col escurrida, cebolleta, jengibre, soja y aceite de sésamo. Mezcla hasta que el cerdo quede ligeramente pegajoso y mantén frío; elimina exceso de agua de col y setas.",
+        "step_2": "Mezcla el cerdo con la col picada y escurrida, las setas shiitake picadas, la cebolleta, el jengibre, la salsa de soja y el aceite de sésamo. Retira antes el exceso de agua de la col y las setas si están muy húmedas. Mezcla hasta que el relleno se compacte y quede algo pegajoso, y guárdalo en el frigorífico hasta formar los bollos.",
         "step_3": "Divide la masa, forma discos con bordes finos y pon relleno en el centro. Mantén cubiertas las porciones sin usar para que no se seque el borde. Deja el centro más grueso que el borde, rellena y pliega el borde fino hacia arriba, cerrando con firmeza.",
         "step_4": "Pliega y pellizca los bordes para cerrar cada bollo. Deja que se hinchen visiblemente sin duplicar por completo; sobrefermentar puede hacerlos colapsar.",
-        "step_5": "Cuece al vapor sobre papel 15–18 minutos y espera un momento antes de abrir. Empieza con vapor activo, no abras durante la cocción y verifica el cerdo. Al terminar, apaga y espera 3–5 minutos antes de abrir gradualmente."
+        "step_5": "Coloca los bollos sobre cuadrados de papel de horno y cuécelos con el vapor ya activo y la tapa puesta unos 15–18 minutos. Antes de servir, comprueba con un termómetro de cocina que el centro del relleno de cerdo picado alcance al menos 71,1 °C; sigue cociendo si hace falta. Cuando estén cocidos, apaga el fuego, espera 3–5 minutos y abre la tapa poco a poco para que no se desinflen."
       },
       "description": "Panecillos japoneses al vapor con masa de levadura y relleno jugoso de cerdo, col y setas. Una buena fermentación da miga ligera y el reposo tras el vapor evita colapsos.",
       "animeContext": "La receta se inspira en la abundante comida y panecillos al vapor asociados a Dragon Ball; no se afirma que este relleno exacto aparezca en un episodio."
@@ -315,10 +315,10 @@
       },
       "steps": {
         "step_1": "Pétrissez farine, levure, eau tiède et sucre puis laissez lever environ 1 heure. Utilisez de l’eau tiède, non chaude, pour préserver la levure; mélangez jusqu’à disparition de la farine sèche. Pétrissez jusqu’à pâte lisse et élastique; si elle se déchire immédiatement, reposez puis pétrissez encore. Jugez la levée au volume: la pâte doit presque doubler et devenir aérienne; au frais, cela peut prendre plus longtemps.",
-        "step_2": "Mélangez le porc avec chou essoré, ciboule, gingembre, sauce soja et huile de sésame. Mélangez jusqu’à ce que le porc devienne légèrement collant et gardez au froid; retirez l’excès d’eau du chou et des champignons.",
+        "step_2": "Mélangez le porc avec le chou haché et essoré, les shiitakés hachés, la ciboule, le gingembre, la sauce soja et l’huile de sésame. Si le chou et les champignons sont très humides, retirez l’excès d’eau avant de les incorporer. Mélangez jusqu’à ce que la farce soit cohésive et légèrement collante, puis réservez-la au réfrigérateur jusqu’au façonnage.",
         "step_3": "Divisez la pâte, formez des disques aux bords fins et déposez la farce au centre. Gardez les portions non travaillées couvertes afin que le bord ne sèche pas. Gardez le centre plus épais que le bord, garnissez puis plissez le bord fin vers le haut et fermez fermement.",
         "step_4": "Pincez les plis vers le centre pour fermer chaque brioche. Laissez gonfler visiblement sans doubler complètement; une surlevée peut les faire retomber.",
-        "step_5": "Faites cuire à la vapeur sur papier 15–18 minutes puis attendez un instant avant d’ouvrir. Commencez avec vapeur active, gardez fermé et vérifiez la cuisson du porc. À la fin, coupez et attendez 3–5 minutes avant d’ouvrir progressivement."
+        "step_5": "Disposez les brioches sur des carrés de papier cuisson et faites-les cuire à vapeur déjà active, à couvert, environ 15 à 18 minutes. Avant de servir, vérifiez au thermomètre de cuisine que le centre de la farce de porc haché a atteint au moins 71,1 °C ; prolongez au besoin. Après cuisson, coupez le feu, attendez 3 à 5 minutes et ouvrez progressivement pour éviter qu’elles retombent."
       },
       "description": "Brioches japonaises vapeur à pâte levée, farcies de porc, chou et champignons. Une bonne levée allège la mie et un court repos après cuisson évite l’affaissement.",
       "animeContext": "La recette s’inspire de l’imagerie de nourriture abondante et de pains vapeur associée à Dragon Ball; aucune apparition exacte de cette farce n’est affirmée."
@@ -373,10 +373,10 @@
       },
       "steps": {
         "step_1": "Mehl, Hefe, lauwarmes Wasser und Zucker kneten und etwa 1 Stunde gehen lassen. Lauwarmes, nicht heißes Wasser verwenden, damit die Hefe aktiv bleibt; vor dem Kneten kein trockenes Mehl mehr sichtbar. Kneten, bis der Teig glatt und elastisch ist; bei sofortigem Reißen kurz ruhen lassen und weiterkneten. Die Gare nach Volumen beurteilen: der Teig soll sich etwa verdoppeln und luftig wirken; in kühler Umgebung dauert es länger.",
-        "step_2": "Schweinehack mit ausgedrücktem Kohl, Frühlingszwiebel, Ingwer, Sojasauce und Sesamöl mischen. Füllung mischen, bis das Fleisch leicht klebrig wird, und kalt halten; überschüssiges Wasser aus Kohl und Pilzen entfernen.",
+        "step_2": "Das Schweinehack mit gehacktem, ausgedrücktem Kohl, gehackten Shiitake, Frühlingszwiebel, Ingwer, Sojasauce und Sesamöl mischen. Überschüssige Feuchtigkeit aus Kohl und Pilzen vorher entfernen. Die Füllung mischen, bis sie leicht klebrig ist und zusammenhält, und bis zum Formen im Kühlschrank aufbewahren.",
         "step_3": "Teig teilen, zu Scheiben mit dünneren Rändern ausrollen und füllen. Nicht bearbeitete Portionen abdecken, damit die Oberfläche nicht austrocknet. Mitte dicker als Rand lassen, füllen und den dünnen Rand nach oben falten; Öffnung fest schließen.",
         "step_4": "Die Ränder in Falten zur Mitte ziehen und die Brötchen schließen. Geformte Buns sichtbar aufgehen lassen, aber nicht vollständig verdoppeln; Übergare kann sie zusammenfallen lassen.",
-        "step_5": "Auf Backpapier 15–18 Minuten dämpfen und vor dem Öffnen kurz warten. Mit aktivem Dampf starten, Deckel geschlossen halten und sichere Fleischgarung prüfen. Danach 3–5 Minuten warten und langsam öffnen."
+        "step_5": "Die Brötchen auf Backpapierquadrate setzen und bei bereits aktivem Dampf zugedeckt etwa 15–18 Minuten dämpfen. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern der Schweinehackfüllung messen; bei Bedarf länger dämpfen. Dann ausschalten, 3–5 Minuten warten und den Deckel langsam öffnen, damit sie nicht zusammenfallen."
       },
       "description": "Japanische gedämpfte Hefebrötchen mit saftiger Schweine-Kohl-Pilz-Füllung. Gute Gare macht die Krume leicht; kurze Ruhe nach dem Dämpfen verhindert Zusammenfallen.",
       "animeContext": "Das Rezept ist von der üppigen Essens- und Dampfbrötchen-Atmosphäre in Dragon Ball inspiriert; keine konkrete Füllung wird einer Episode zugeschrieben."
@@ -431,10 +431,10 @@
       },
       "steps": {
         "step_1": "Amasse farinha, fermento, água morna e açúcar e deixe crescer por cerca de 1 hora. Use água morna, não quente, para não danificar o fermento; misture até não restar farinha seca. Sove até ficar lisa e elástica; se rasgar imediatamente ao esticar, descanse e sove mais um pouco. Avalie a fermentação pelo volume: deve quase dobrar e ficar aerada; em ambiente frio pode levar mais tempo.",
-        "step_2": "Misture a carne suína com couve espremida, cebolinha, gengibre, soja e óleo de gergelim. Misture até o porco ficar levemente pegajoso e mantenha refrigerado; retire excesso de água do repolho e cogumelos.",
+        "step_2": "Misture a carne de porco com a couve picada e espremida, os shiitake picados, a cebolinha, o gengibre, o molho de soja e o óleo de sésamo. Se a couve e os cogumelos estiverem muito húmidos, retire primeiro o excesso de água. Misture até o recheio estar coeso e ligeiramente pegajoso e guarde no frigorífico até moldar os pães.",
         "step_3": "Divida a massa, abra discos com bordas finas e coloque o recheio no centro. Mantenha as porções não usadas cobertas para não ressecar a borda. Deixe o centro mais grosso que a borda, recheie e pregue a borda fina para cima, fechando bem.",
         "step_4": "Faça pregas e feche cada pão no centro. Deixe os pães visivelmente fofos sem dobrar totalmente; fermentação excessiva pode fazê-los murchar.",
-        "step_5": "Cozinhe no vapor sobre papel por 15–18 minutos e aguarde um instante antes de abrir. Comece com vapor ativo, mantenha fechado e confirme cocção segura do porco. Ao final, desligue e espere 3–5 minutos antes de abrir gradualmente."
+        "step_5": "Coloque os pães sobre quadrados de papel vegetal e coza com vapor já ativo e tampa posta durante cerca de 15–18 minutos. Antes de servir, confirme com um termómetro de cozinha que o centro do recheio de porco picado atingiu pelo menos 71,1 °C; prolongue a cozedura se for preciso. Depois de cozer, desligue o lume, aguarde 3–5 minutos e abra a tampa lentamente para evitar que os pães abatam."
       },
       "description": "Pães japoneses no vapor com massa fermentada e recheio suculento de porco, repolho e cogumelos. Boa fermentação deixa o miolo leve e o descanso após o vapor evita colapso.",
       "animeContext": "A receita se inspira na comida abundante e pães no vapor associados a Dragon Ball; não afirmamos que este recheio exato apareça em episódio específico."

@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000087",
-  "contentVersion": 5,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -111,11 +111,11 @@
       "animeContext": "This recipe is thematically inspired by Food Wars!, K-On!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "dischi_di_pan_di_spagna_o_meringhe_tonde_pronte": {
-          "name": "ready-made spanish or round meringue discs",
+          "name": "ready-made sponge cake rounds or round meringues",
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "fresh cream to be assembled",
+          "name": "whipping cream",
           "note": null
         },
         "zucchero_a_velo_per_panna": {
@@ -140,11 +140,11 @@
         }
       },
       "steps": {
-        "step_1": "In a bowl, work the chestnut cream with soft butter and rum with the electric whip until it becomes velvety and free of lumps.",
+        "step_1": "Beat the chestnut cream with the softened butter and either rum or milk until smooth and lump-free.",
         "step_2": "Pass it through a fine sieve to ensure fluidity in cream spaghetti.",
-        "step_3": "Place the sponge bread or meringue discs on the saucers.",
+        "step_3": "Place the sponge cake rounds or ready-made meringues on dessert plates.",
         "step_4": "Place in the center of each disc a whole chestnut in syrup.",
-        "step_5": "Cover the chestnut by creating a mountain / high cupola of whipped cream using a spatula.",
+        "step_5": "Whip the cream with the icing sugar specified for the filling. Cover the chestnuts with tall domes of whipped cream using a spatula.",
         "step_6": "Insert the chestnut cream into a sac-à-poche with a multi-hole nozzle (mouth for Mont Blanc/spaghetti).",
         "step_7": "Squeeze the chestnut cream all around the whipped cream dome creating overlapping threads to cover it entirely.",
         "step_8": "Dust the top with icing sugar to simulate the snow and lay a chestnut in syrup on top."
@@ -185,11 +185,11 @@
         }
       },
       "steps": {
-        "step_1": "In una ciotola, lavora la crema di castagne con il burro morbido e il rum con la frusta elettrica finché diventa vellutata e priva di grumi.",
+        "step_1": "Lavora la crema di castagne con il burro morbido e il rum, oppure con il latte al posto del rum, usando le fruste elettriche fino a ottenere una crema liscia.",
         "step_2": "Passala attraverso un setaccio fine per garantire la fluidità negli spaghetti di crema.",
         "step_3": "Sistema i dischi di pan di spagna o meringa sui piattini.",
         "step_4": "Metti al centro di ciascun disco una castagna sciroppata intera.",
-        "step_5": "Ricopri la castagna creando una montagnola/cupola alta di panna montata utilizzando una spatola.",
+        "step_5": "Monta la panna con lo zucchero a velo previsto per la panna. Ricopri le castagne formando cupolette alte con una spatola.",
         "step_6": "Inserisci la crema di castagne in una sac-à-poche dotata di bocchetta a fori multipli (bocchetta per Mont Blanc/spaghetti).",
         "step_7": "Spremi la crema di castagne tutt'intorno alla cupola di panna montata creando dei fili sovrapposti fino a coprirla interamente.",
         "step_8": "Spolvera la cima con zucchero a velo per simulare la neve e adagia una castagna sciroppata in cima."
@@ -201,11 +201,11 @@
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, K-On!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "dischi_di_pan_di_spagna_o_meringhe_tonde_pronte": {
-          "name": "Discos de pan de españa o merengue redondos listos",
+          "name": "discos de bizcocho o merengues redondos ya preparados",
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "crema fresca para montar",
+          "name": "nata para montar",
           "note": null
         },
         "zucchero_a_velo_per_panna": {
@@ -230,11 +230,11 @@
         }
       },
       "steps": {
-        "step_1": "En un tazón, trabaja la crema de castañas con mantequilla suave y ron con batidora eléctrica hasta que se vuelve aterciopelada y sin grumos.",
+        "step_1": "Bate la crema de castañas con la mantequilla ablandada y el ron, o con la leche en lugar del ron, hasta que no queden grumos.",
         "step_2": "Pasa la crema por un tamiz fino para que pueda salir con facilidad por la boquilla para Mont Blanc.",
         "step_3": "Coloca los discos de bizcocho o merengue en los platos.",
         "step_4": "Pon una castaña entera en almíbar en el centro de cada disco.",
-        "step_5": "Cubre la castaña creando una montaña/cúpula alta de crema montada utilizando una espátula.",
+        "step_5": "Monta la nata con el azúcar glas indicado para la nata. Cubre las castañas formando cúpulas altas con una espátula.",
         "step_6": "Inserte la crema de castañas en una sac-à-poche con una boquilla de agujeros múltiples (boqueta para Mont Blanc/spaghetti).",
         "step_7": "Aprieta la crema de castañas alrededor de la cúpula de nata montada creando hilos superpuestos hasta cubrirla completamente.",
         "step_8": "Espolvorea la parte superior con azúcar glas, como si fuera nieve, y corona con una castaña en almíbar."
@@ -246,15 +246,15 @@
       "animeContext": "Cette recette s'inspire librement de Food Wars!, K-On!. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "dischi_di_pan_di_spagna_o_meringhe_tonde_pronte": {
-          "name": "Disques de pain d'Espagne ou de meringues ronds prêts",
+          "name": "disques de génoise ou meringues rondes prêts à l’emploi",
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "crème fraîche à monter",
+          "name": "crème liquide entière à fouetter",
           "note": null
         },
         "zucchero_a_velo_per_panna": {
-          "name": "sucre à voile",
+          "name": "sucre glace",
           "note": "Pour adoucir la crème fouettée."
         },
         "crema_marmellata_di_castagne_dolci": {
@@ -275,11 +275,11 @@
         }
       },
       "steps": {
-        "step_1": "Dans un bol, il travaille la crème de châtaigne avec le beurre doux et le rhum avec le fouet électrique jusqu'à ce qu'elle devienne veloutée et sans grumeaux.",
+        "step_1": "Fouettez la crème de châtaignes avec le beurre ramolli et le rhum, ou le lait à la place du rhum, jusqu’à ce qu’elle soit lisse.",
         "step_2": "Passez-la à travers un tamis fin pour assurer la fluidité dans les spaghettis de crème.",
-        "step_3": "Installez les disques d'espagnol ou de meringue sur les soucoupes.",
+        "step_3": "Placez les disques de génoise ou les meringues sur les assiettes à dessert.",
         "step_4": "Mettez au centre de chaque disque une châtaigne entière.",
-        "step_5": "Recouvrez la châtaigne en créant un monticule/dôme haut de crème montée à l'aide d'une spatule.",
+        "step_5": "Fouettez la crème avec le sucre glace prévu pour la crème. Recouvrez chaque châtaigne d’un dôme de crème fouettée à l’aide d’une spatule.",
         "step_6": "Insérez la crème de châtaigne dans un sac-à-poche équipé d'une bouche à trous multiples (bouche pour Mont Blanc/spaghetti).",
         "step_7": "Pressez la crème de châtaigne autour du dôme de crème montée en créant des fils superposés jusqu'à la couvrir entièrement.",
         "step_8": "Il pulvérise le sommet avec du sucre à voile pour simuler la neige et adagie une châtaigne au sommet."
@@ -291,15 +291,15 @@
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, K-On! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "dischi_di_pan_di_spagna_o_meringhe_tonde_pronte": {
-          "name": "Spanplatten oder runde Ringscheiben",
+          "name": "fertige Biskuit- oder runde Baiserscheiben",
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "Frisch zu montierende Sahne",
+          "name": "Schlagsahne zum Aufschlagen",
           "note": null
         },
         "zucchero_a_velo_per_panna": {
-          "name": "Schleierzucker",
+          "name": "Puderzucker",
           "note": "Um die Schlagsahne zu süßen."
         },
         "crema_marmellata_di_castagne_dolci": {
@@ -320,11 +320,11 @@
         }
       },
       "steps": {
-        "step_1": "Kastaniencreme, weiche Butter und Rum in einer Schüssel mit dem Handrührgerät cremig und klümpchenfrei aufschlagen.",
+        "step_1": "Die Kastaniencreme mit weicher Butter und Rum oder alternativ Milch zu einer glatten, klümpchenfreien Masse aufschlagen. Die Sahne separat mit dem dafür vorgesehenen Puderzucker steif schlagen und bis zum Anrichten kalt stellen.",
         "step_2": "Die Kastaniencreme durch ein feines Sieb streichen, damit sie später problemlos durch die Mont-Blanc-Tülle gepresst werden kann.",
         "step_3": "Biskuit- oder Baiserscheiben auf Dessertteller legen.",
         "step_4": "Eine ganze kandierte Kastanie in die Mitte jeder Scheibe setzen.",
-        "step_5": "Über jeder Kastanie mit einem Spatel eine hohe Kuppel aus Schlagsahne formen.",
+        "step_5": "Die Sahne mit dem für die Füllung vorgesehenen Puderzucker steif schlagen. Über jeder Kastanie mit einem Spatel eine hohe Sahnekuppel formen.",
         "step_6": "Die Kastaniencreme in einen Spritzbeutel mit einer Mont-Blanc-Tülle mit mehreren kleinen Öffnungen füllen.",
         "step_7": "Die Creme in dünnen, sich überlappenden Fäden rund um die Sahnekuppel spritzen, bis diese ganz bedeckt ist.",
         "step_8": "Mit Puderzucker wie mit Schnee bestäuben und oben eine kandierte Kastanie aufsetzen."
@@ -336,15 +336,15 @@
       "animeContext": "Esta receita inspira-se tematicamente em Food Wars!, K-On!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "dischi_di_pan_di_spagna_o_meringhe_tonde_pronte": {
-          "name": "discos em espanhol ou meringue redondos prontos",
+          "name": "discos de pão de ló ou suspiros redondos prontos",
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "creme fresco a ser montado",
+          "name": "natas para bater",
           "note": null
         },
         "zucchero_a_velo_per_panna": {
-          "name": "açúcar gelado",
+          "name": "açúcar em pó",
           "note": "Para adoçar o creme batido."
         },
         "crema_marmellata_di_castagne_dolci": {
@@ -365,11 +365,11 @@
         }
       },
       "steps": {
-        "step_1": "Numa taça, bata o creme de castanha com a manteiga amolecida e o rum usando uma batedeira elétrica até obter uma mistura cremosa e sem grumos.",
+        "step_1": "Bata o creme de castanhas com a manteiga amolecida e o rum, ou com leite em vez do rum, até ficar liso e sem grumos.",
         "step_2": "Passe o creme de castanha por uma peneira fina para o poder espremer facilmente pelo bico de Mont Blanc.",
         "step_3": "Coloque os discos de pão de ló ou suspiro nos pratos.",
         "step_4": "Coloque no centro de cada disco uma castanha inteira em xarope.",
-        "step_5": "Cubra o castanho criando uma cúpula montanhosa / alta de creme batido usando uma espátula.",
+        "step_5": "Bata as natas com o açúcar em pó reservado para as natas. Com uma espátula, cubra as castanhas com uma cúpula alta.",
         "step_6": "Insira o creme de castanha em um saco-à- poche com um bico multi- buraco (boca para Mont Blanc/ spaghetti).",
         "step_7": "Aperte o creme de castanha ao redor da cúpula de creme batido criando linhas sobrepostas para cobri- lo inteiramente.",
         "step_8": "Polvilhe com açúcar em pó para imitar neve e coloque uma castanha em calda no topo."

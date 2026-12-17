@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000140",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "K-On!",
   "animeReferences": [
@@ -150,7 +150,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "fresh cream to be assembled",
+          "name": "whipping cream",
           "note": null
         },
         "crema_pasticcera_o_mascarpone": {
@@ -264,7 +264,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "crema fresca para montar",
+          "name": "nata para montar",
           "note": null
         },
         "crema_pasticcera_o_mascarpone": {
@@ -321,7 +321,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "crème fraîche à monter",
+          "name": "crème liquide entière à fouetter",
           "note": null
         },
         "crema_pasticcera_o_mascarpone": {
@@ -329,7 +329,7 @@
           "note": null
         },
         "zucchero_a_velo": {
-          "name": "sucre à voile",
+          "name": "sucre glace",
           "note": null
         },
         "matcha": {
@@ -378,7 +378,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "Frisch zu montierende Sahne",
+          "name": "Schlagsahne zum Aufschlagen",
           "note": null
         },
         "crema_pasticcera_o_mascarpone": {
@@ -386,7 +386,7 @@
           "note": null
         },
         "zucchero_a_velo": {
-          "name": "Schleierzucker",
+          "name": "Puderzucker",
           "note": null
         },
         "matcha": {
@@ -435,7 +435,7 @@
           "note": null
         },
         "panna_fresca_da_montare": {
-          "name": "creme fresco a ser montado",
+          "name": "natas para bater",
           "note": null
         },
         "crema_pasticcera_o_mascarpone": {
@@ -443,11 +443,11 @@
           "note": null
         },
         "zucchero_a_velo": {
-          "name": "açúcar gelado",
+          "name": "açúcar em pó",
           "note": null
         },
         "matcha": {
-          "name": "Combinação",
+          "name": "Matcha",
           "note": null
         }
       },

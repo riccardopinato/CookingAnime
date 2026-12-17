@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000049",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "status": "published",
   "inspirationTitle": "Ranma ½",
   "animeReferences": [
@@ -179,8 +179,8 @@
       "steps": {
         "prep_leaves_filling": "Usa solo hojas de kashiwa vendidas para uso culinario, nunca recogidas al aire libre. Enjuaga según el envase y forma ocho bolas de anko de 25 g.",
         "mix_dough": "Mezcla joshinko y azúcar y añade casi toda el agua poco a poco hasta una masa espesa y lisa; reserva algo de agua.",
-        "cook_mochi": "Cocina al microondas en intervalos, removiendo, hasta que la masa esté completamente cocida, muy caliente y algo translúcida, unos 3–4 minutos según potencia.",
-        "knead": "Amasa primero con espátula húmeda y luego con manos mojadas hasta quedar lisa y flexible, sin excederte.",
+        "cook_mochi": "Tapa sin cerrar herméticamente. Cocina al microondas en intervalos, removiendo, hasta que la masa esté completamente cocida, muy caliente y algo translúcida, unos 3–4 minutos según potencia.",
+        "knead": "Amasa primero con espátula húmeda y luego con las manos húmedas solo cuando se pueda tocar sin quemarse hasta quedar lisa y flexible, sin excederte.",
         "shape_fill": "Divide en ocho, forma óvalos, aplana, coloca anko y dobla en media luna sellando suavemente.",
         "wrap_serve": "Envuelve en hoja de kashiwa alimentaria; la hoja aromatiza pero no se come. Sirve el mismo día."
       }
@@ -214,8 +214,8 @@
       "steps": {
         "prep_leaves_filling": "Utilisez uniquement des feuilles de kashiwa vendues pour usage culinaire, jamais cueillies dehors. Rincez selon l’emballage et formez huit boules d’anko de 25 g.",
         "mix_dough": "Mélangez joshinko et sucre, ajoutez progressivement presque toute l’eau jusqu’à pâte épaisse et lisse, en réservant un peu.",
-        "cook_mochi": "Cuisez au micro-ondes par étapes en mélangeant jusqu’à pâte entièrement cuite, très chaude et légèrement translucide, environ 3–4 minutes selon puissance.",
-        "knead": "Pétrissez d’abord à la spatule humide puis avec les mains mouillées jusqu’à pâte lisse et souple.",
+        "cook_mochi": "Couvrez sans fermer hermétiquement. Cuisez au micro-ondes par étapes en mélangeant jusqu’à pâte entièrement cuite, très chaude et légèrement translucide, environ 3–4 minutes selon puissance.",
+        "knead": "Pétrissez d’abord à la spatule humide puis avec les mains humides seulement quand la pâte peut être touchée sans se brûler jusqu’à pâte lisse et souple.",
         "shape_fill": "Divisez en huit, aplatissez en ovales, placez l’anko et repliez en demi-lune en scellant doucement.",
         "wrap_serve": "Enveloppez de feuille de kashiwa alimentaire; la feuille parfume mais ne se mange pas. Servez le jour même."
       }
@@ -249,8 +249,8 @@
       "steps": {
         "prep_leaves_filling": "Nur für Lebensmittel verkaufte Kashiwa-Blätter verwenden, keine gesammelten Eichenblätter. Nach Packung spülen/vorbereiten und acht 25-g-Anko-Kugeln formen.",
         "mix_dough": "Joshinko und Zucker mischen, fast das gesamte Wasser schrittweise bis zu einem dicken glatten Teig einarbeiten; etwas zurückhalten.",
-        "cook_mochi": "In Mikrowellenintervallen unter Rühren insgesamt etwa 3–4 Minuten vollständig garen, bis sehr heiß und leicht durchscheinend; Packungshinweise beachten.",
-        "knead": "Mit feuchtem Spatel und später nassen Händen glatt, glänzend und formbar kneten, nicht überarbeiten.",
+        "cook_mochi": "Locker abdecken, nicht fest verschließen. In Mikrowellenintervallen unter Rühren insgesamt etwa 3–4 Minuten vollständig garen, bis sehr heiß und leicht durchscheinend; Packungshinweise beachten.",
+        "knead": "Mit feuchtem Spatel und später mit feuchten Händen erst bei sicherer Berührtemperatur glatt, glänzend und formbar kneten, nicht überarbeiten.",
         "shape_fill": "In acht Teile teilen, oval drücken, Anko einlegen und halbmondförmig schließen.",
         "wrap_serve": "In vorbereitetes Kashiwa-Blatt wickeln. Das Blatt duftet, wird aber nicht gegessen. Am besten am selben Tag servieren."
       }
@@ -284,8 +284,8 @@
       "steps": {
         "prep_leaves_filling": "Use apenas folhas de kashiwa vendidas para uso culinário, nunca folhas coletadas ao ar livre. Lave conforme a embalagem e faça oito bolas de anko de 25 g.",
         "mix_dough": "Misture joshinko e açúcar e adicione quase toda a água gradualmente até massa grossa e lisa; reserve um pouco.",
-        "cook_mochi": "Cozinhe no micro-ondas em etapas, mexendo, até totalmente cozida, muito quente e levemente translúcida, cerca de 3–4 minutos conforme a potência.",
-        "knead": "Trabalhe com espátula úmida e depois mãos molhadas até ficar lisa e maleável, sem sovar demais.",
+        "cook_mochi": "Tape sem vedar. Cozinhe no micro-ondas em etapas, mexendo, até totalmente cozida, muito quente e levemente translúcida, cerca de 3–4 minutos conforme a potência.",
+        "knead": "Trabalhe com espátula úmida e depois com as mãos húmidas só quando puder tocar sem se queimar até ficar lisa e maleável, sem sovar demais.",
         "shape_fill": "Divida em oito, forme ovais, achate, coloque anko e dobre em meia-lua fechando suavemente.",
         "wrap_serve": "Envolva em folha de kashiwa própria para alimentos; a folha perfuma mas não é comida. Sirva de preferência no mesmo dia."
       }

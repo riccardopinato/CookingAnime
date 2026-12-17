@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000041",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "status": "published",
   "inspirationTitle": "Food Wars! Shokugeki no Soma",
   "animeReferences": [
@@ -156,7 +156,7 @@
         "separate_eggs": "Separate yolks and whites into perfectly clean dry bowls. Whisk yolks with cream, salt and white pepper until smooth; any yolk or grease in the whites can prevent a stable foam.",
         "whip_whites": "Whip the whites from foamy to firm glossy peaks. Stop as soon as the peak stands upright with a slight curl; dry, grainy whites are harder to fold and produce a rough omelette.",
         "fold": "Stir one third of the whites into the yolks to lighten them, then fold the rest in two additions with a wide spatula. Turn the bowl and scoop from the bottom until no large white streaks remain.",
-        "cook_covered": "Melt butter in a 20–22 cm non-stick pan over low heat. Add the foam, level gently, cover and cook about 5–6 minutes until the base is golden and the top is just set and springy; keep the heat low so the bottom does not burn before the centre cooks.",
+        "cook_covered": "Melt butter in a 20–22 cm non-stick pan over low heat. Add the foam, level gently, cover and cook about 5–6 minutes until the base is golden and the top is just set and springy; keep the heat low so the bottom does not burn before the centre cooks. Before serving, check with a food thermometer that the centre of the egg dish reaches at least 71.1°C (160°F); keep cooking if needed.",
         "fold_serve": "Slide a spatula underneath, fold the omelette in half without pressing out the air and transfer to a warm plate. Spoon the hot tomato sauce around, not over, the centre so the soufflé stays visible; finish with chives and serve immediately."
       }
     },
@@ -211,7 +211,7 @@
         "separate_eggs": "Separa tuorli e albumi in ciotole perfettamente pulite e asciutte. Sbatti i tuorli con panna, sale e pepe bianco; anche una piccola traccia di tuorlo o grasso negli albumi rende la montata meno stabile.",
         "whip_whites": "Monta gli albumi fino a picchi sodi e lucidi. Fermati quando la punta resta in piedi con una leggera curva: albumi secchi e granulosi si incorporano male e danno un’omelette ruvida.",
         "fold": "Mescola un terzo degli albumi nei tuorli per alleggerire la base, poi incorpora il resto in due riprese con una spatola larga. Ruota la ciotola e solleva dal fondo finché non restano grandi striature bianche.",
-        "cook_covered": "Sciogli il burro in una padella antiaderente da 20–22 cm a fuoco basso. Versa la massa, livella appena, copri e cuoci circa 5–6 minuti, finché il fondo è dorato e la superficie appena rassodata ed elastica. La fiamma deve restare dolce.",
+        "cook_covered": "Sciogli il burro in una padella antiaderente da 20–22 cm a fuoco basso. Versa la massa, livella appena, copri e cuoci circa 5–6 minuti, finché il fondo è dorato e la superficie appena rassodata ed elastica. La fiamma deve restare dolce. Prima di servire, verifica con un termometro da cucina almeno 71,1 °C al centro della preparazione con le uova; prosegui la cottura se necessario.",
         "fold_serve": "Passa una spatola sotto l’omelette, piegala a metà senza schiacciare l’aria e trasferiscila su un piatto caldo. Versa la salsa di pomodoro attorno, non sopra il centro, completa con erba cipollina e servi subito."
       }
     },
@@ -266,7 +266,7 @@
         "separate_eggs": "Separa claras y yemas en cuencos limpios. Bate yemas con nata, sal y pimienta.",
         "whip_whites": "Monta claras a picos firmes y brillantes sin llegar a secarlas.",
         "fold": "Incorpora un tercio a las yemas y luego el resto con movimientos envolventes.",
-        "cook_covered": "Derrite la mantequilla en una sartén antiadherente de 20–22 cm a fuego bajo. Vierte la mezcla, nivela suavemente, tapa y cocina 5–6 minutos hasta que la base esté dorada y la superficie apenas cuajada y elástica. Mantén el fuego suave.",
+        "cook_covered": "Derrite la mantequilla en una sartén antiadherente de 20–22 cm a fuego bajo. Vierte la mezcla, nivela suavemente, tapa y cocina 5–6 minutos hasta que la base esté dorada y la superficie apenas cuajada y elástica. Mantén el fuego suave. Antes de servir, comprueba con un termómetro de cocina que el centro de la preparación con huevo alcance al menos 71,1 °C; sigue cocinando si hace falta.",
         "fold_serve": "Dobla sin aplastar, sirve en plato caliente y coloca la salsa de tomate alrededor. Termina con cebollino."
       }
     },
@@ -321,7 +321,7 @@
         "separate_eggs": "Séparez blancs et jaunes dans des bols impeccables. Fouettez les jaunes avec crème, sel et poivre.",
         "whip_whites": "Montez les blancs en pics fermes et brillants sans les dessécher.",
         "fold": "Incorporez un tiers aux jaunes puis le reste délicatement.",
-        "cook_covered": "Faites fondre le beurre dans une poêle antiadhésive de 20–22 cm à feu doux. Versez l’appareil, égalisez légèrement, couvrez et faites cuire environ 5–6 minutes, jusqu’à ce que la base soit dorée et le dessus à peine pris et souple. Gardez le feu doux.",
+        "cook_covered": "Faites fondre le beurre dans une poêle antiadhésive de 20–22 cm à feu doux. Versez l’appareil, égalisez légèrement, couvrez et faites cuire environ 5–6 minutes, jusqu’à ce que la base soit dorée et le dessus à peine pris et souple. Gardez le feu doux. Avant de servir, vérifiez à l’aide d’un thermomètre de cuisine que la préparation aux œufs atteint au moins 71,1 °C à cœur ; prolongez la cuisson si nécessaire.",
         "fold_serve": "Pliez sans écraser, transférez sur assiette chaude et versez la sauce tomate autour. Ajoutez la ciboulette."
       }
     },
@@ -376,7 +376,7 @@
         "separate_eggs": "Eiweiß und Eigelb in absolut saubere Schüsseln trennen. Eigelb mit Sahne, Salz und Pfeffer verquirlen.",
         "whip_whites": "Eiweiß zu festen glänzenden Spitzen schlagen, ohne es trocken werden zu lassen.",
         "fold": "Ein Drittel unter die Eigelbmasse rühren, Rest vorsichtig unterheben.",
-        "cook_covered": "Butter in einer beschichteten Pfanne mit 20–22 cm Durchmesser bei niedriger Hitze schmelzen. Die Masse hineingeben, leicht glatt streichen, abdecken und etwa 5–6 Minuten garen, bis der Boden goldbraun und die Oberfläche gerade gestockt und elastisch ist. Die Hitze niedrig halten.",
+        "cook_covered": "Butter in einer beschichteten Pfanne mit 20–22 cm Durchmesser bei niedriger Hitze schmelzen. Die Masse hineingeben, leicht glatt streichen, abdecken und etwa 5–6 Minuten garen, bis der Boden goldbraun und die Oberfläche gerade gestockt und elastisch ist. Die Hitze niedrig halten. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern der Eierspeise prüfen; bei Bedarf weitergaren.",
         "fold_serve": "Ohne Druck zusammenklappen, auf warmen Teller geben und Tomatensauce ringsum anrichten. Schnittlauch darüber."
       }
     },
@@ -431,7 +431,7 @@
         "separate_eggs": "Separe claras e gemas em tigelas totalmente limpas. Bata gemas com creme, sal e pimenta.",
         "whip_whites": "Bata as claras até picos firmes e brilhantes sem ressecar.",
         "fold": "Misture um terço às gemas e incorpore o restante delicadamente.",
-        "cook_covered": "Derreta a manteiga numa frigideira antiaderente de 20–22 cm em lume brando. Deite a mistura, alise ligeiramente, tape e cozinhe cerca de 5–6 minutos, até a base ficar dourada e a superfície apenas firme e elástica. Mantenha o lume brando.",
+        "cook_covered": "Derreta a manteiga numa frigideira antiaderente de 20–22 cm em lume brando. Deite a mistura, alise ligeiramente, tape e cozinhe cerca de 5–6 minutos, até a base ficar dourada e a superfície apenas firme e elástica. Mantenha o lume brando. Antes de servir, confirme com um termómetro de cozinha que o centro da preparação com ovos atingiu pelo menos 71,1 °C; prolongue a cozedura se necessário.",
         "fold_serve": "Dobre sem esmagar, transfira para prato quente e coloque o molho de tomate ao redor. Finalize com cebolinha."
       }
     }

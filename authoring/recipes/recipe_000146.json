@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000146",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -175,7 +175,7 @@
           "note": null
         },
         "wasabi_fresco_in_pasta": {
-          "name": "fresh wasabi in pasta",
+          "name": "Fresh wasabi paste",
           "note": null
         },
         "alga_nori_tagliato_a_striscioline_sottili": {
@@ -194,8 +194,8 @@
       "steps": {
         "step_1": "Rinse the sushi rice thoroughly under running cold water until the water is clear.",
         "step_2": "Cook the rice over low heat with lid for 12 minutes.",
-        "step_3": "Put in a saucepan, dissolve sugar and salt in rice vinegar by heating slightly.",
-        "step_4": "Combine the vinegar mixture with warm rice by gently rubbing it with a wooden spatula and let it cool.",
+        "step_3": "In a small saucepan, gently warm the rice vinegar and dissolve the sugar and salt in it.",
+        "step_4": "Fold the vinegar mixture into the hot rice, gently separating the grains with a wooden spatula. Let the rice cool until just warm.",
         "step_5": "Use tuna specifically suitable for raw consumption and keep it refrigerated according to the supplier's instructions. With a clean knife and board, slice the tuna 7–8 mm thick, holding the blade at a 45-degree angle.",
         "step_6": "In a bowl, mix the soy sauce with the mirin.",
         "step_7": "Marinate the tuna for 1–2 minutes in the soy-and-mirin mixture and keep it refrigerated until serving. Marinating does not make fish that is unsuitable for raw consumption safe.",
@@ -273,7 +273,7 @@
     },
     "es": {
       "title": "Maguro don — arroz con atún rojo fresco y wasabi",
-      "description": "El maguro Don dispone de rodajas de atún rojo expresamente aptas para el consumo crudo sobre arroz sushi sazonado e tiepidito. El atún se mantiene refrigerado según las indicaciones del proveedor; un breve marinado aromatizado el pescado pero no constituye un tratamiento de seguridad. Las rodajas de atún deberán estar expresamente aptas para el consumo crudo y mantenerse refrigeradas según las indicaciones del proveedor.",
+      "description": "El maguro Don dispone de rodajas de atún rojo expresamente aptas para el consumo crudo sobre arroz de sushi sazonado y templado. El atún se mantiene refrigerado según las indicaciones del proveedor; un breve marinado aromatizado el pescado pero no constituye un tratamiento de seguridad. Las rodajas de atún deberán estar expresamente aptas para el consumo crudo y mantenerse refrigeradas según las indicaciones del proveedor.",
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Midnight Diner: Tokyo Stories. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "filetto_di_tonno_rosso_per_sushi": {
@@ -324,8 +324,8 @@
       "steps": {
         "step_1": "Enjuaga cuidadosamente el arroz para sushi bajo agua fría corriente hasta que el agua sea transparente.",
         "step_2": "Cocine el arroz a fuego lento con tapa durante 12 minutos.",
-        "step_3": "Ponlo en una olla, suelta azúcar y sal en vinagre de arroz calentando ligeramente.",
-        "step_4": "Mezclar la mezcla de vinagre con el arroz caliente desgranándolo suavemente con una espátula de madera y hacer que se tierre.",
+        "step_3": "En un cazo, calienta ligeramente el vinagre de arroz y disuelve en él el azúcar y la sal.",
+        "step_4": "Incorpora la mezcla de vinagre al arroz caliente, separando suavemente los granos con una espátula de madera. Deja que el arroz se temple.",
         "step_5": "Utiliza atún expresamente apto para consumo crudo y mantenlo refrigerado según las indicaciones del proveedor. Con un cuchillo y una tabla limpios, córtalo en lonchas de 7–8 mm, inclinando la hoja 45 grados.",
         "step_6": "En un tazón, mezcla la salsa de soja con el mirin.",
         "step_7": "Aliña el atún con la mezcla de soja y mirin durante 1–2 minutos y mantenlo refrigerado hasta servir. Marinarlo no hace seguro un pescado inadecuado para consumo crudo.",
@@ -370,7 +370,7 @@
           "note": null
         },
         "wasabi_fresco_in_pasta": {
-          "name": "wasabi frais en pâtes",
+          "name": "Wasabi frais en pâte",
           "note": null
         },
         "alga_nori_tagliato_a_striscioline_sottili": {
@@ -390,11 +390,11 @@
         "step_1": "Rincer soigneusement le riz à sushi sous l'eau froide courante jusqu'à ce que l'eau soit limpide.",
         "step_2": "Faites cuire le riz à feu bas avec couvercle pendant 12 minutes.",
         "step_3": "Mettez dans une casserole, faites dissoudre le sucre et du sel dans le vinaigre de riz en réchauffant légèrement.",
-        "step_4": "Combinez le mélange de vinaigre au riz chaud en l'égrenant doucement avec une spatule en bois et en étincelant.",
+        "step_4": "Incorporez le vinaigre assaisonné au riz chaud en séparant doucement les grains à la spatule en bois. Laissez tiédir.",
         "step_5": "Utilisez uniquement du thon adapté à la consommation crue et maintenez-le au froid selon les indications du fournisseur. Avec un couteau et une planche propres, coupez-le en tranches de 7 à 8 mm, la lame inclinée à 45 degrés.",
         "step_6": "Dans un bol, mélangez la sauce soja avec la mirin.",
         "step_7": "Assaisonnez le thon pendant 1 à 2 minutes dans le mélange soja-mirin et conservez-le au froid jusqu'au service. Cette marinade ne rend pas sûr un poisson impropre à la consommation crue.",
-        "step_8": "Disposez le riz sushi dans les bols de Donburi.",
+        "step_8": "Répartissez le riz à sushi tiédi et assaisonné dans les bols à donburi.",
         "step_9": "Répartissez des lanières d'algue nori sur le riz.",
         "step_10": "Disposez les tranches de thon en éventail pour couvrir le riz.",
         "step_11": "Décorez le centre d'une petite pointe de wasabi, de cébette ciselée et de graines de sésame grillées.",
@@ -403,7 +403,7 @@
     },
     "de": {
       "title": "Maguro Don – Reisschale mit frischem Thunfisch und Wasabi",
-      "description": "Maguro Don ist eine Reisschale mit Scheiben von Rotem Thunfisch, der ausdrücklich für den Rohverzehr geeignet sein muss. Der Thunfisch wird gemäß den Lieferantenvorgaben gekühlt, der Sushi-Reis gewürzt und abgekühlt. Eine kurze Marinade verleiht Geschmack, ersetzt aber keine Maßnahmen zur Lebensmittelsicherheit. Thunfischfilets müssen ausdrücklich für den rohen Verzehr geeignet und gemäß den Angaben des Lieferanten gekühlt gehalten sein.",
+      "description": "Maguro Don ist eine Reisschale mit Scheiben von Rotem Thunfisch, der ausdrücklich für den Rohverzehr geeignet sein muss. Der Thunfisch wird gemäß den Lieferantenvorgaben gekühlt, der Sushi-Reis gewürzt und etwas abgekühlt. Eine kurze Marinade verleiht Geschmack, ersetzt aber keine Maßnahmen zur Lebensmittelsicherheit. Thunfischfilets müssen ausdrücklich für den rohen Verzehr geeignet und gemäß den Angaben des Lieferanten gekühlt gehalten sein.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Midnight Diner: Tokyo Stories inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "filetto_di_tonno_rosso_per_sushi": {
@@ -435,7 +435,7 @@
           "note": null
         },
         "wasabi_fresco_in_pasta": {
-          "name": "Wasabi frisch in Nudeln",
+          "name": "Frische Wasabipaste",
           "note": null
         },
         "alga_nori_tagliato_a_striscioline_sottili": {
@@ -459,7 +459,7 @@
         "step_5": "Nur ausdrücklich für den Rohverzehr geeigneten, sachgerecht gekühlten Thunfisch verwenden. Mit sauberem Messer und Schneidebrett in 7–8 mm dicke Scheiben schneiden; die Klinge dabei um 45 Grad neigen.",
         "step_6": "In einer Schüssel mischt man Sojasoße mit Mirin.",
         "step_7": "Den Thunfisch 1–2 Minuten in der Soja-Mirin-Mischung marinieren und bis zum Servieren gekühlt halten. Durch Marinieren wird ungeeigneter roher Fisch nicht sicher.",
-        "step_8": "Legen Sie den Sushi-Reis in die Donburi-Schüssel.",
+        "step_8": "Den gewürzten, lauwarmen Sushi-Reis auf Donburi-Schalen verteilen.",
         "step_9": "Bestreuen Sie die Oberfläche mit der Nori-Alge in Streifen.",
         "step_10": "Thunfischscheiben fächerförmig über dem Reis anordnen.",
         "step_11": "Mit einem kleinen Klecks Wasabi, gehackten Frühlingszwiebeln und geröstetem Sesam garnieren.",
@@ -500,7 +500,7 @@
           "note": null
         },
         "wasabi_fresco_in_pasta": {
-          "name": "wasabi fresco em massa",
+          "name": "Pasta de wasabi fresco",
           "note": null
         },
         "alga_nori_tagliato_a_striscioline_sottili": {
@@ -508,7 +508,7 @@
           "note": null
         },
         "porro_fresco_o_erba_cipollina_tritata": {
-          "name": "cebolinha fresca ou picada",
+          "name": "Alho-francês fresco ou cebolinho picado",
           "note": null
         },
         "semi_di_sesamo_tostato": {
@@ -520,11 +520,11 @@
         "step_1": "Enxagua completamente o arroz de sushi sob água fria até que a água esteja limpa.",
         "step_2": "Cozinhe o arroz a fogo lento com tampa por 12 minutos.",
         "step_3": "Coloque em uma panela, dissolva o açúcar e o sal no vinagre de arroz, aquecendo ligeiramente.",
-        "step_4": "Combine a mistura de vinagre com arroz quente esfregando- a suavemente com uma espátula de madeira e deixe- a esfriar.",
+        "step_4": "Envolva a mistura de vinagre no arroz quente, soltando suavemente os grãos com uma espátula de madeira. Deixe amornar.",
         "step_5": "Utilize apenas atum expressamente adequado ao consumo cru e mantenha-o refrigerado segundo as indicações do fornecedor. Com faca e tábua limpas, corte-o em fatias de 7–8 mm, inclinando a lâmina a 45 graus.",
         "step_6": "Numa tigela, misture o molho de soja com o mirin.",
         "step_7": "Tempere o atum com a mistura de soja e mirin durante 1–2 minutos e mantenha-o refrigerado até servir. A marinada não torna seguro um peixe inadequado ao consumo cru.",
-        "step_8": "Coloque o arroz de sushi quente nas tigelas do Donburi.",
+        "step_8": "Distribua o arroz de sushi temperado e morno pelas tigelas de donburi.",
         "step_9": "Polvilhe o arroz com tiras de alga nori.",
         "step_10": "Disponha as fatias de atum em leque, cobrindo o arroz.",
         "step_11": "Decore com uma pequena porção de wasabi, cebolinho picado e sementes de sésamo torradas.",

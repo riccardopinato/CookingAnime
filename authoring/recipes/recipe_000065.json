@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000065",
-  "contentVersion": 5,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Cooking Papa",
   "animeReferences": [
@@ -118,12 +118,12 @@
   "locales": {
     "en": {
       "title": "Shogayaki — ginger-glazed pork loin",
-      "description": "In the Shogayaki the thin slices of pork are floured slightly, browned in a pan and coated with a sauce based on ginger, soy, mirin and sake. The seasoning is reduced in a few moments until frosting the meat, to be served with finely cut cabbage. The ginger enters the sauce before the reduction in the pan; fresh cabbage and warm rice accompany the frosted slices.",
+      "description": "Lightly dust thin pork slices with flour, brown them in a pan and coat them with a glaze of ginger, soy, mirin and sake. Reduce the sauce briefly in the pan and serve the pork with finely shredded fresh cabbage and hot rice.",
       "animeContext": "This recipe is thematically inspired by Cooking Papa, Food Wars! - Shokugeki no Soma. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "fettine_sottili_di_lombata_o_pancia_di_maiale": {
           "name": "thin slices of loin or pork belly",
-          "note": null
+          "note": "For these thin whole-cut pork slices, check at least 63°C (145°F) with a food thermometer and rest for at least 3 minutes after cooking before serving."
         },
         "farina": {
           "name": "flour (to dust slightly)",
@@ -167,8 +167,8 @@
         "step_2": "Spread the slices of pork on a cutting board and dust them slightly with a veil of flour on both sides (this will allow the sauce to thicken and adhere perfectly to the meat).",
         "step_3": "Heat a spoonful of seed oil in a large pan over medium-high heat.",
         "step_4": "Cook the pork slices for about 1.5 to 2 minutes per side until they are golden.",
-        "step_5": "Add the ginger sauce directly above the meat in the hot pan.",
-        "step_6": "Simmer for 1 minute, gently shaking the pan, until the sauce reduces to a glossy, fragrant glaze.",
+        "step_5": "Pour the ginger sauce over the pork in the hot pan. After reducing the sauce in the next step, check with a food thermometer that the centre of the thickest whole pork slice reaches at least 63°C (145°F); cook longer if needed. Let the pork rest for at least 3 minutes after cooking before serving.",
+        "step_6": "Simmer for 1 minute, gently shaking the pan, until the sauce reduces to a glossy, fragrant glaze. Before serving, check that the thickest intact pork slice has reached at least 63°C (145°F) in the centre using a food thermometer, then let the pork rest for at least 3 minutes.",
         "step_7": "Serve the pork with a generous pile of finely shredded fresh cabbage and Kewpie mayonnaise, alongside bowls of hot steamed rice."
       }
     },
@@ -224,18 +224,18 @@
         "step_3": "Scalda un cucchiaio d'olio di semi in una padella grande a fuoco medio-alto.",
         "step_4": "Cuoci le fettine di maiale per circa 1.5 - 2 minuti per lato finché non sono ben dorate.",
         "step_5": "Aggiungi la salsa allo zenzero direttamente sopra la carne nella padella bollente.",
-        "step_6": "Fai sobbollire per 1 minuto agitando la padella finché la salsa non si riduce diventando una glassa lucida e profumata.",
+        "step_6": "Fai sobbollire per 1 minuto agitando la padella finché la salsa non si riduce diventando una glassa lucida e profumata. Prima di servire verifica almeno 63 °C al cuore della fettina più spessa con un termometro adatto, poi lascia riposare la carne per almeno 3 minuti.",
         "step_7": "Sistema il maiale affiancato da un'abbondante montagna di cavolo cappuccio fresco sminuzzato e maionese Kewpie, servendolo con ciotole di riso bianco ben caldo."
       }
     },
     "es": {
       "title": "Shogayaki — lomo de cerdo al jengibre",
-      "description": "En Shogayaki, las rodajas delgadas de cerdo se ensalzan ligeramente, rosaladas en sartén y cubiertas con una salsa de jengibre, soja, mirin y sake. El condimento se reduce en pocos momentos hasta glasear la carne, a servir con col cortada fina. El jengibre entra en la salsa antes de la reducción en la sartén; col fresca y arroz caliente acompañan a las rodajas glaseadas.",
+      "description": "Enharina ligeramente las lonchas finas de cerdo, dóralas en una sartén y glasea con una salsa de jengibre, soja, mirin y sake. Reduce la salsa unos instantes y sirve el cerdo con repollo fresco cortado fino y arroz caliente.",
       "animeContext": "Esta receta está inspirada temáticamente en Cooking Papa, Food Wars! - Shokugeki no Soma. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "fettine_sottili_di_lombata_o_pancia_di_maiale": {
           "name": "rodajas finas de chuleta o vientre de cerdo",
-          "note": null
+          "note": "Para estos filetes finos de cerdo de pieza entera, comprueba con un termómetro al menos 63 °C en el centro y déjalos reposar al menos 3 minutos tras la cocción y antes de servir."
         },
         "farina": {
           "name": "harina (para espolvorear ligeramente)",
@@ -266,7 +266,7 @@
           "note": null
         },
         "cavolo_cappuccio_grattugiato_e_maionese_giapponese_1_cavolo_cappuccio_grattugiat": {
-          "name": "col capucha rallado",
+          "name": "repollo finamente rallado",
           "note": null
         },
         "cavolo_cappuccio_grattugiato_e_maionese_giapponese_2_maionese_giapponese_kewpie": {
@@ -279,14 +279,14 @@
         "step_2": "Extiende las rodajas de cerdo sobre una tabla de cortar y espolvorear ligeramente con un velo de harina de ambos lados (esto permitirá que la salsa se espese y se adhiera perfectamente a la carne).",
         "step_3": "Calienta una cucharada de aceite de semillas en una sartén grande a fuego medio-alto.",
         "step_4": "Cocine las rodajas de cerdo durante unos 1,5 a 2 minutos por lado hasta que estén bien doradas.",
-        "step_5": "Añadir la salsa al jengibre directamente sobre la carne en la sartén caliente.",
-        "step_6": "Deja que la salsa hierva suavemente durante 1 minuto mientras mueves la sartén, hasta obtener un glaseado brillante y aromático.",
+        "step_5": "Vierte la salsa de jengibre sobre el cerdo en la sartén caliente. Tras reducir la salsa en el siguiente paso, verifica con un termómetro que el centro de la loncha entera de cerdo más gruesa alcance al menos 63 °C; sigue cocinando si hace falta. Deja reposar la carne al menos 3 minutos después de la cocción y antes de servir.",
+        "step_6": "Deja que la salsa hierva suavemente durante 1 minuto mientras mueves la sartén, hasta obtener un glaseado brillante y aromático. Antes de servir, comprueba con un termómetro que el centro de la loncha entera de cerdo más gruesa llegue al menos a 63 °C y deja reposar la carne al menos 3 minutos.",
         "step_7": "Sirve el cerdo acompañado de abundante col fresca cortada en tiras finas, mayonesa Kewpie y arroz blanco bien caliente."
       }
     },
     "fr": {
       "title": "Shogayaki — longe de porc au gingembre",
-      "description": "Dans le Shogayaki les tranches minces de porc sont infarctus légèrement, roulées dans la poêle et revêtues d'une sauce à base de gingembre, de soja, de myrin et de saké. L'assaisonnement se réduit en quelques instants jusqu'à glaçage de la viande, à servir avec du chou coupé fin. Le gingembre entre dans la sauce avant la réduction en poêle; le chou frais et le riz chaud accompagnent les tranches glacées.",
+      "description": "Farinez légèrement les fines tranches de porc, faites-les dorer à la poêle et enrobez-les d’une sauce au gingembre, au soja, au mirin et au saké. Réduisez brièvement la sauce et servez avec du chou frais émincé et du riz chaud.",
       "animeContext": "Cette recette s'inspire librement de Cooking Papa, Food Wars! - Shokugeki no Soma. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "fettine_sottili_di_lombata_o_pancia_di_maiale": {
@@ -294,7 +294,7 @@
           "note": null
         },
         "farina": {
-          "name": "farine (pour nettoyer légèrement)",
+          "name": "farine (pour saupoudrer légèrement les tranches)",
           "note": null
         },
         "zenzero_fresco_grattugiato_finemente": {
@@ -322,7 +322,7 @@
           "note": null
         },
         "cavolo_cappuccio_grattugiato_e_maionese_giapponese_1_cavolo_cappuccio_grattugiat": {
-          "name": "Chou capucin râpé",
+          "name": "chou pommé finement émincé",
           "note": null
         },
         "cavolo_cappuccio_grattugiato_e_maionese_giapponese_2_maionese_giapponese_kewpie": {
@@ -336,18 +336,18 @@
         "step_3": "Chauffez une cuillère à soupe d'huile de graines dans une grande poêle à feu moyen-haut.",
         "step_4": "Faites cuire les tranches de porc pendant environ 1,5 à 2 minutes de chaque côté jusqu'à ce qu'elles soient bien dorées.",
         "step_5": "Ajoutez la sauce au gingembre directement au-dessus de la viande dans la poêle bouillante.",
-        "step_6": "Faites bouillir pendant 1 minute en agitant la poêle jusqu'à ce que la sauce devienne un glaçage brillant et parfumé.",
+        "step_6": "Faites bouillir pendant 1 minute en agitant la poêle jusqu'à ce que la sauce devienne un glaçage brillant et parfumé. Avant de servir, vérifiez au thermomètre que la tranche entière de porc la plus épaisse atteint au moins 63 °C à cœur, puis laissez reposer la viande au moins 3 minutes.",
         "step_7": "Servez les tranches de porc avec une généreuse portion de chou frais finement émincé, de la mayonnaise Kewpie et du riz blanc bien chaud."
       }
     },
     "de": {
       "title": "Shogayaki – Schweinelende mit Ingwer",
-      "description": "Im Shogayaki werden die dünnen Schweinescheiben leicht in die Pfanne gerührt und mit einer Soße aus Ingwer, Soja, Mirin und Sake bekleidet. Der Würz wird in wenigen Augenblicken reduziert, bis das Fleisch mit fein geschnittenem Kohl serviert wird. Der Ingwer kommt in die Soße, bevor er in die Pfanne gebacken wird; frischer Kohl und heißer Reis begleiten die glasierten Scheiben.",
+      "description": "Dünne Schweinefleischscheiben leicht mit Mehl bestäuben, in der Pfanne anbraten und mit einer Sauce aus Ingwer, Soja, Mirin und Sake glasieren. Die Sauce kurz einkochen und das Fleisch zu fein geschnittenem frischem Weißkohl und warmem Reis servieren.",
       "animeContext": "Dieses Rezept ist thematisch von Cooking Papa, Food Wars! - Shokugeki no Soma inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "fettine_sottili_di_lombata_o_pancia_di_maiale": {
           "name": "dünne Scheiben aus Kotelettstränge oder Schweinebauch",
-          "note": null
+          "note": "Diese dünnen Scheiben aus einem ganzen Schweinefleischstück vor dem Servieren mit einem Küchenthermometer bei mindestens 63 °C im Kern prüfen und nach dem Garen mindestens 3 Minuten ruhen lassen."
         },
         "farina": {
           "name": "Mehl (um leicht zu stauben)",
@@ -378,7 +378,7 @@
           "note": null
         },
         "cavolo_cappuccio_grattugiato_e_maionese_giapponese_1_cavolo_cappuccio_grattugiat": {
-          "name": "Grünkohl, gerieben",
+          "name": "Weißkohl, fein gehobelt",
           "note": null
         },
         "cavolo_cappuccio_grattugiato_e_maionese_giapponese_2_maionese_giapponese_kewpie": {
@@ -391,14 +391,14 @@
         "step_2": "Legen Sie die Schweinescheiben auf einem Schneidbrett aus und stauben Sie sie leicht mit einem Schleier Mehl von beiden Seiten (das ermöglicht es der Soße, sich zu verdichten und sich perfekt an das Fleisch zu binden).",
         "step_3": "Erhitzt einen Esslöffel Samenöl in einer großen Pfanne bei mittlerer bis hoher Hitze.",
         "step_4": "Kochen Sie die Schweinescheiben für etwa 1.5 bis 2 Minuten pro Seite, bis sie gut vergoldet sind.",
-        "step_5": "Fügen Sie die Ingwersoße direkt über das Fleisch in die kochende Pfanne.",
-        "step_6": "Die Sauce unter leichtem Schwenken der Pfanne etwa 1 Minute köcheln lassen, bis sie zu einer glänzenden, aromatischen Glasur eindickt.",
+        "step_5": "Die Ingwersoße in der heißen Pfanne über das Schweinefleisch gießen. Nach dem Einkochen im nächsten Schritt mit einem Küchenthermometer mindestens 63 °C im Kern der dicksten Scheibe aus einem ganzen Schweinefleischstück prüfen; bei Bedarf weitergaren. Das Fleisch nach dem Garen und vor dem Servieren mindestens 3 Minuten ruhen lassen.",
+        "step_6": "Die Sauce unter leichtem Schwenken der Pfanne etwa 1 Minute köcheln lassen, bis sie zu einer glänzenden, aromatischen Glasur eindickt. Vor dem Servieren mit einem Küchenthermometer mindestens 63 °C im Kern der dicksten ganzen Schweinefleischscheibe prüfen und das Fleisch mindestens 3 Minuten ruhen lassen.",
         "step_7": "Das Schweinefleisch mit reichlich fein geschnittenem frischem Weißkohl und Kewpie-Mayonnaise anrichten; heißen weißen Reis dazu servieren."
       }
     },
     "pt": {
       "title": "Shogayaki — lombo de porco com gengibre",
-      "description": "No Shogayaki as fatias finas de porco são enfarinhadas ligeiramente, douradas em uma panela e revestidas com um molho baseado em gengibre, soja, mirin e sake. O tempero é reduzido em poucos momentos até que a carne seja gelada, para ser servida com repolho cortado finamente. O gengibre entra no molho antes da redução na panela; o repolho fresco e o arroz quente acompanham as fatias geladas.",
+      "description": "Passe as fatias finas de porco por um pouco de farinha, doure-as na frigideira e envolva-as num molho de gengibre, soja, mirin e saquê. Deixe o molho reduzir brevemente até ganhar brilho e sirva com repolho cortado fino e arroz quente.",
       "animeContext": "Esta receita inspira-se tematicamente em Cooking Papa, Food Wars! - Shokugeki no Soma. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "fettine_sottili_di_lombata_o_pancia_di_maiale": {
@@ -448,7 +448,7 @@
         "step_3": "Aqueça uma colher de óleo de semente em uma panela grande em fogo médio- alto.",
         "step_4": "Cozinhe as fatias de porco por cerca de 1,5 a 2 minutos por lado até que estejam douradas.",
         "step_5": "Adicione o molho de gengibre diretamente acima da carne na panela quente.",
-        "step_6": "Ferva por 1 minuto agitando a panela até que o molho seja reduzido a um glacê brilhante e perfumado.",
+        "step_6": "Ferva por 1 minuto agitando a panela até que o molho seja reduzido a um glacê brilhante e perfumado. Antes de servir, confirme com um termómetro que o centro da fatia inteira mais grossa de porco atingiu pelo menos 63 °C e deixe a carne repousar durante pelo menos 3 minutos.",
         "step_7": "Sirva a carne de porco com bastante couve fresca cortada finamente, maionese Kewpie e arroz branco bem quente."
       }
     }

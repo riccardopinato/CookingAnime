@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000145",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Non Non Biyori",
   "animeReferences": [
@@ -106,7 +106,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "yeast for desserts",
+          "name": "Baking powder",
           "note": null
         },
         "zucchero_grezzo_di_canna": {
@@ -186,7 +186,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levadura para pasteles",
+          "name": "Polvo de hornear",
           "note": null
         },
         "zucchero_grezzo_di_canna": {
@@ -226,7 +226,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levain pour desserts",
+          "name": "Levure chimique",
           "note": null
         },
         "zucchero_grezzo_di_canna": {
@@ -247,13 +247,13 @@
         }
       },
       "steps": {
-        "step_1": "Soie de farine et de levure et garde-les de côté.",
+        "step_1": "Tamisez la farine et la levure chimique puis réservez-les.",
         "step_2": "Battre des œufs, du sucre et de l'huile prévue dans la pâte jusqu'à ce que le sucre soit presque dissous.",
         "step_3": "Il intègre les ingrédients secs avec une spatule jusqu'à obtenir une pâte très dense et collante; ne pas le travailler plus que nécessaire.",
         "step_4": "Apporte beaucoup d'huile à environ 150-160°C: une température modérée permet aux crêpes de cuire à l'intérieur avant de sombrer.",
-        "step_5": "Pincez légèrement les mains et formez des boules de la taille d'une noix sans les compresser trop.",
-        "step_6": "Frottez quelques morceaux à la fois pendant 6-8 minutes, en les tournant souvent, jusqu'à ce que les caractéristiques de fissure apparaissent et la surface est bien dorée.",
-        "step_7": "Essayez sur grille ou papier absorbant et laissez tiède quelques minutes avant de servir."
+        "step_5": "Huilez légèrement vos mains et façonnez des boules de la taille d’une noix, sans trop les tasser.",
+        "step_6": "Faites frire quelques beignets à la fois 6 à 8 minutes environ, en les retournant souvent, jusqu’à ce qu’ils se fissurent, soient bien dorés et cuits au centre.",
+        "step_7": "Égouttez sur une grille ou du papier absorbant et laissez tiédir quelques minutes avant de servir."
       }
     },
     "de": {
@@ -266,7 +266,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "Kuchenhefe",
+          "name": "Backpulver",
           "note": null
         },
         "zucchero_grezzo_di_canna": {
@@ -306,7 +306,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levedura para sobremesas",
+          "name": "Fermento em pó",
           "note": null
         },
         "zucchero_grezzo_di_canna": {
@@ -331,7 +331,7 @@
         "step_2": "Bata os ovos, o açúcar e o óleo na massa até que o açúcar esteja quase dissolvido.",
         "step_3": "Incorpore ingredientes secos com uma espátula até obter uma massa muito espessa e pegajosa; não funcione mais do que precisa.",
         "step_4": "Aqueça bastante óleo a cerca de 150–160 °C, para que os bolinhos cozinhem por dentro antes de escurecerem por fora.",
-        "step_5": "Graxa levemente as mãos e forme bolas do tamanho de uma noz sem comprimi- las demais.",
+        "step_5": "Unte ligeiramente as mãos com óleo e forme bolas do tamanho de uma noz sem as comprimir demasiado.",
         "step_6": "Frite algumas peças de cada vez por 6-8 minutos, girando- as muitas vezes, até que as fissuras apareçam e a superfície esteja bem dourada.",
         "step_7": "Escorra sobre uma grelha ou papel absorvente e deixe arrefecer alguns minutos antes de servir."
       }

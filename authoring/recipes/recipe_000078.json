@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000078",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -181,7 +181,7 @@
           "note": null
         },
         "pasta_doubanjiang": {
-          "name": "Doubanjiang pasta (or spicy oil)",
+          "name": "doubanjiang paste (or chilli oil)",
           "note": null
         },
         "salsa_di_soia": {
@@ -197,20 +197,20 @@
           "note": null
         },
         "amido_scioglimento": {
-          "name": "starch melting",
+          "name": "starch for thickening the sauce",
           "note": null
         }
       },
       "steps": {
         "step_1": "Dry the shrimp well with kitchen paper.",
-        "step_2": "In a bowl, mix the shrimp with the album, the Sake and the cornstarch.",
-        "step_3": "Leave 10 minutes to rest.",
-        "step_4": "Heat 2 tablespoons of oil in the wok and skip shrimp for 1-2 minutes until they turn pink.",
+        "step_2": "In a bowl, mix the shrimp with the egg white, sake and cornstarch.",
+        "step_3": "Marinate for 10 minutes in the fridge. Discard any uncooked leftover marinade.",
+        "step_4": "Heat 2 tablespoons of oil in the wok and stir-fry the shrimp for 1–2 minutes, until pink on the outside.",
         "step_5": "Remove them from the wok and save them.",
         "step_6": "In the same wok add a little oil, fry garlic, ginger and Doubanjiang spicy pasta over low heat until they release their aromas.",
         "step_7": "Add ketchup, chicken broth, soy sauce and sugar.",
         "step_8": "Bring to a boil, then add the dissolved starch in a spoonful of water to thicken the sauce.",
-        "step_9": "Return the shrimp to the pan with the chopped spring onion and toss for 1 minute to coat them completely in the glossy, spicy sauce.",
+        "step_9": "Return the shrimp to the pan with the chopped spring onion and toss for 1 minute to coat them completely in the glossy, spicy sauce. Check the shrimp are firm and opaque all the way through; cook a little longer if needed.",
         "step_10": "Serve immediately with white rice."
       }
     },
@@ -268,20 +268,20 @@
           "note": null
         },
         "amido_scioglimento": {
-          "name": "amido scioglimento",
+          "name": "amido per addensare la salsa",
           "note": null
         }
       },
       "steps": {
         "step_1": "Asciuga bene i gamberi con carta da cucina.",
         "step_2": "In una ciotola, mescola i gamberi con l'albume, il Sake e l'amido di mais.",
-        "step_3": "Lascia riposare 10 minuti.",
+        "step_3": "Lascia riposare 10 minuti in frigorifero. Non riutilizzare la marinata cruda avanzata.",
         "step_4": "Scalda 2 cucchiai d'olio nel wok e salta i gamberi per 1-2 minuti finché diventano rosa.",
         "step_5": "Rimuovili dal wok e tienili da parte.",
         "step_6": "Nel medesimo wok unisci un filo d'olio, soffriggi a fuoco basso l'aglio, lo zenzero e la pasta piccante Doubanjiang finché sprigionano i loro aromi.",
         "step_7": "Aggiungi il ketchup, il brodo di pollo, la salsa di soia e lo zucchero.",
         "step_8": "Porta a bollore, poi unisci l'amido disciolto in un cucchiaio d'acqua per far addensare la salsa.",
-        "step_9": "Rimetti i gamberi in padella insieme al cipollotto tritato, salta per 1 minuto per avvolgerli completamente nella salsa lucida e piccante.",
+        "step_9": "Rimetti i gamberi in padella insieme al cipollotto tritato, salta per 1 minuto per avvolgerli completamente nella salsa lucida e piccante. Verifica che i gamberi siano cotti anche al centro, con polpa soda e opaca; se serve, prolunga la cottura.",
         "step_10": "Servi subito con riso bianco."
       }
     },
@@ -299,7 +299,7 @@
           "note": null
         },
         "albume_d_uovo": {
-          "name": "Albúminas de huevo",
+          "name": "clara de huevo",
           "note": null
         },
         "sake": {
@@ -311,7 +311,7 @@
           "note": null
         },
         "d_aglio_tritato": {
-          "name": "Racimos de ajo picados",
+          "name": "diente de ajo picado",
           "note": null
         },
         "cipollotto_tritato": {
@@ -339,20 +339,20 @@
           "note": null
         },
         "amido_scioglimento": {
-          "name": "Almidón disolución",
+          "name": "almidón para espesar la salsa",
           "note": null
         }
       },
       "steps": {
         "step_1": "Seca bien los camarones con papel de cocina.",
         "step_2": "En un tazón, mezcla las gambas con la clara de huevo, el Sake y el almidón de maíz.",
-        "step_3": "Deja descansar 10 minutos.",
+        "step_3": "Deja marinar 10 minutos en el frigorífico. Desecha el marinado crudo que sobre.",
         "step_4": "Calienta 2 cucharadas de aceite en el wok y salta las gambas durante 1-2 minutos hasta que se pongan rosas.",
         "step_5": "Sácalos del wok y mantenlos a un lado.",
         "step_6": "En el mismo wok une un hilo de aceite, sofree bajo fuego el ajo, el jengibre y la pasta picante Doubanjiang hasta que liberen sus aromas.",
         "step_7": "Añade ketchup, caldo de pollo, salsa de soja y azúcar.",
-        "step_8": "Lleva a embotellar, luego une el almidón disuelto en una cucharada de agua para hacer espesar la salsa.",
-        "step_9": "Pon las gambas en la sartén junto con la cebolleta picada, salta durante 1 minuto para envolverlas completamente en la salsa brillante y picante.",
+        "step_8": "Lleva la salsa a ebullición y añade el almidón disuelto en una cucharada de agua para espesarla.",
+        "step_9": "Pon las gambas en la sartén junto con la cebolleta picada, salta durante 1 minuto para envolverlas completamente en la salsa brillante y picante. Comprueba que las gambas estén firmes y opacas también en el centro; si hace falta, cocina un poco más.",
         "step_10": "Sirve de inmediato con arroz blanco."
       }
     },
@@ -370,7 +370,7 @@
           "note": null
         },
         "albume_d_uovo": {
-          "name": "Albums d'œufs",
+          "name": "blanc d’œuf",
           "note": null
         },
         "sake": {
@@ -410,20 +410,20 @@
           "note": null
         },
         "amido_scioglimento": {
-          "name": "amidon fonte",
+          "name": "amidon pour épaissir la sauce",
           "note": null
         }
       },
       "steps": {
         "step_1": "Sèche bien les crevettes avec du papier de cuisine.",
-        "step_2": "Dans un bol, il mélange les crevettes avec l'albume, le Sake et l'amidon de maïs.",
-        "step_3": "Laissez reposer 10 minutes.",
+        "step_2": "Mélangez les crevettes avec le blanc d’œuf, le saké et l’amidon de maïs.",
+        "step_3": "Laissez mariner 10 minutes au réfrigérateur. Jetez le reste de marinade crue.",
         "step_4": "Chauffez 2 cuillères à soupe d'huile dans le wok et sautez les crevettes pendant 1 à 2 minutes jusqu'à ce qu'elles deviennent roses.",
         "step_5": "Enlevez-les du wok et gardez-les de côté.",
         "step_6": "Dans le même wok, unissez un fil d'huile, faites cuire à bas feu l'ail, le gingembre et la pâte piquante Doubanjiang jusqu'à ce qu'ils libèrent leurs arômes.",
         "step_7": "Ajoutez le ketchup, le bouillon de poulet, la sauce soja et le sucre.",
-        "step_8": "Emmène à la bulle, puis ajoute l'amidon dissous dans une cuillère à soupe d'eau pour faire épaissir la sauce.",
-        "step_9": "Remettez les crevettes dans la poêle avec la cébette hachée et faites-les sauter 1 minute pour bien les enrober de sauce brillante et épicée.",
+        "step_8": "Portez à ébullition, puis ajoutez l’amidon délayé dans une cuillère à soupe d’eau pour épaissir la sauce.",
+        "step_9": "Remettez les crevettes dans la poêle avec la cébette hachée et faites-les sauter 1 minute pour bien les enrober de sauce brillante et épicée. Vérifiez que la chair des crevettes est ferme et opaque jusqu’au centre ; prolongez la cuisson si nécessaire.",
         "step_10": "Servez-vous avec du riz blanc tout de suite."
       }
     },
@@ -481,20 +481,20 @@
           "note": null
         },
         "amido_scioglimento": {
-          "name": "Stärke Auflösung",
+          "name": "Stärke zum Andicken der Sauce",
           "note": null
         }
       },
       "steps": {
         "step_1": "Trocknet die Garnelen mit Küchenpapier gut.",
-        "step_2": "In einer Schüssel mischt er die Garnelen mit Albume, Sake und Maisstärke.",
-        "step_3": "Lassen Sie 10 Minuten ruhen.",
+        "step_2": "Die Garnelen mit dem Eiweiß, Sake und Maisstärke in einer Schüssel vermischen.",
+        "step_3": "10 Minuten im Kühlschrank marinieren. Übrige rohe Marinade entsorgen.",
         "step_4": "2 Esslöffel Öl im Wok erhitzen und die Garnelen 1–2 Minuten unter Rühren braten, bis sie rosa werden.",
         "step_5": "Entferne sie aus dem Wok und halte sie beiseite.",
         "step_6": "In demselben Wok mischst du einen Ölfaden, brennst Knoblauch, Ingwer und würzige Doubanjiang-Paste nieder, bis sie ihre Aromen freisetzen.",
         "step_7": "Fügen Sie Ketchup, Hühnerbrühe, Sojasoße und Zucker hinzu.",
-        "step_8": "Bringt sie zum Blenden, dann mischen Sie die gelöste Stärke in einen Löffel Wasser, um die Soße zu verdichten.",
-        "step_9": "Legen Sie die Garnelen in die Pfanne zusammen mit der gehackten Frühlingszwiebel, springt für 1 Minute, um sie vollständig in die glänzende und würzige Soße einwickeln.",
+        "step_8": "Die Sauce zum Kochen bringen und dann die in einem Esslöffel Wasser gelöste Stärke zum Andicken zugeben.",
+        "step_9": "Legen Sie die Garnelen in die Pfanne zusammen mit der gehackten Frühlingszwiebel, springt für 1 Minute, um sie vollständig in die glänzende und würzige Soße einwickeln. Die Garnelen müssen bis zur Mitte fest und undurchsichtig sein; falls nötig, weitergaren.",
         "step_10": "Servieren Sie sofort mit weißem Reis."
       }
     },
@@ -536,7 +536,7 @@
           "note": null
         },
         "pasta_doubanjiang": {
-          "name": "Macarrão Doubanjiang (ou óleo picante)",
+          "name": "pasta de doubanjiang (ou óleo de malagueta)",
           "note": null
         },
         "salsa_di_soia": {
@@ -552,20 +552,20 @@
           "note": null
         },
         "amido_scioglimento": {
-          "name": "fusão de amido",
+          "name": "amido para engrossar o molho",
           "note": null
         }
       },
       "steps": {
         "step_1": "Seque bem os camarões com papel de cozinha.",
-        "step_2": "Numa tigela, misture os camarões com o álbum, o Sake e o amido de milho.",
-        "step_3": "Deixe 10 minutos para descansar.",
+        "step_2": "Misture o camarão com a clara de ovo, o saquê e o amido de milho numa tigela.",
+        "step_3": "Deixe marinar 10 minutos no frigorífico. Descarte a marinada crua que sobrar.",
         "step_4": "Aqueça 2 colheres de sopa de óleo no wok e salteie os camarões durante 1 a 2 minutos, até ficarem rosados.",
         "step_5": "Remova- os do wok e salve- os.",
         "step_6": "No mesmo wok adicione um pouco de azeite, frite alho, gengibre e massa picante Doubanjiang a fogo lento até que libertem seus aromas.",
         "step_7": "Adicione ketchup, caldo de frango, molho de soja e açúcar.",
         "step_8": "Traga a ebulição, em seguida, adicione o amido dissolvido em uma colher de água para espessar o molho.",
-        "step_9": "Volte a colocar os camarões na frigideira com a cebola de rama picada e salteie durante 1 minuto para os envolver completamente no molho brilhante e picante.",
+        "step_9": "Volte a colocar os camarões na frigideira com a cebola de rama picada e salteie durante 1 minuto para os envolver completamente no molho brilhante e picante. Confirme que a polpa dos camarões está firme e opaca até ao centro; prolongue a cozedura se for preciso.",
         "step_10": "Servir imediatamente com arroz branco."
       }
     }

@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000042",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "status": "published",
   "inspirationTitle": "Today's Menu for the Emiya Family",
   "animeReferences": [
@@ -207,11 +207,11 @@
       },
       "steps": {
         "prep": "Cut pork, squid, cabbage, carrot, kamaboko and shiitake into even bite-size pieces and have everything beside the stove. Champon is cooked quickly, so the mise en place should be complete before the wok heats.",
-        "mix_soup": "Mix water, chicken-stock base, oyster sauce, sake, sugar and salt until dissolved. Taste the uncooked mix only for salt balance if your stock base is safe to taste; otherwise adjust after simmering.",
+        "mix_soup": "Mix water, chicken-stock base, oyster sauce, sake, sugar and salt until dissolved. If the stock base is very concentrated, adjust the seasoning after the initial simmer.",
         "stir_fry_proteins": "Heat oil in a wok over high heat. Add pork, shrimp and squid and stir-fry 2–3 minutes until the pork changes colour and seafood is just beginning to turn opaque; do not fully overcook it at this stage.",
         "stir_fry_veg": "Add carrot, cabbage, shiitake and kamaboko and toss another 2–3 minutes. Keep the vegetables bright and slightly crisp because they continue cooking in the soup.",
         "simmer_soup": "Pour in the prepared soup and bring to a lively simmer. Add bean sprouts and cook about 2 minutes, skimming any foam; the broth should be savoury and full-bodied but not milky.",
-        "add_noodles": "Add champon noodles directly to the wok and simmer 3–4 minutes, or according to the package, so they absorb the soup. Return the seafood to perfect doneness, divide noodles and toppings between bowls and serve immediately."
+        "add_noodles": "Add champon noodles directly to the wok and simmer 3–4 minutes, or according to the package, so they absorb the soup. Finish cooking the seafood, divide noodles and toppings between bowls and serve immediately."
       }
     },
     "it": {
@@ -369,7 +369,7 @@
         "stir_fry_proteins": "Saltea cerdo, gambas y calamar a fuego fuerte 2–3 minutos sin terminar de cocinarlos.",
         "stir_fry_veg": "Añade zanahoria, col, shiitake y kamaboko y saltea 2–3 minutos manteniendo textura.",
         "simmer_soup": "Vierte el caldo, lleva a hervor vivo, añade brotes y cocina unos 2 minutos.",
-        "add_noodles": "Añade los noodles directamente y cuece 3–4 minutos o según el paquete. Sirve inmediatamente."
+        "add_noodles": "Añade los noodles directamente y cuece 3–4 minutos o según el paquete. Termina de cocinar el marisco antes de repartir en los cuencos y servir inmediatamente."
       }
     },
     "fr": {
@@ -448,7 +448,7 @@
         "stir_fry_proteins": "Sautez porc, crevettes et calamar 2–3 minutes à feu vif sans terminer leur cuisson.",
         "stir_fry_veg": "Ajoutez carotte, chou, shiitake et kamaboko et sautez 2–3 minutes en gardant du croquant.",
         "simmer_soup": "Versez le bouillon, portez à frémissement vif, ajoutez les germes et cuisez environ 2 minutes.",
-        "add_noodles": "Ajoutez les nouilles directement et mijotez 3–4 minutes ou selon l’emballage. Servez aussitôt."
+        "add_noodles": "Ajoutez les nouilles directement et mijotez 3–4 minutes ou selon l’emballage. Terminez la cuisson des fruits de mer avant de répartir dans les bols et de servir aussitôt."
       }
     },
     "de": {
@@ -527,7 +527,7 @@
         "stir_fry_proteins": "Schwein, Garnelen und Tintenfisch 2–3 Minuten bei hoher Hitze anbraten, ohne vollständig durchzugaren.",
         "stir_fry_veg": "Karotte, Kohl, Shiitake und Kamaboko 2–3 Minuten mitbraten, dabei Biss erhalten.",
         "simmer_soup": "Brühe angießen, kräftig köcheln, Sprossen zugeben und etwa 2 Minuten garen.",
-        "add_noodles": "Nudeln direkt in den Wok geben und 3–4 Minuten oder nach Packung köcheln. Sofort servieren."
+        "add_noodles": "Nudeln direkt in den Wok geben und 3–4 Minuten oder nach Packung köcheln. Die Meeresfrüchte fertig garen, dann auf die Schalen verteilen und sofort servieren."
       }
     },
     "pt": {
@@ -606,7 +606,7 @@
         "stir_fry_proteins": "Salteie porco, camarão e lula em fogo alto por 2–3 minutos sem cozinhar totalmente.",
         "stir_fry_veg": "Junte cenoura, repolho, shiitake e kamaboko e salteie 2–3 minutos mantendo textura.",
         "simmer_soup": "Adicione o caldo, leve a fervura viva, junte brotos e cozinhe cerca de 2 minutos.",
-        "add_noodles": "Coloque o macarrão diretamente no wok e cozinhe 3–4 minutos ou conforme a embalagem. Sirva imediatamente."
+        "add_noodles": "Coloque o macarrão diretamente no wok e cozinhe 3–4 minutos ou conforme a embalagem. Termine a cozedura do marisco antes de distribuir pelas taças e servir imediatamente."
       }
     }
   }
