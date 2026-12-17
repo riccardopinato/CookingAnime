@@ -7,7 +7,7 @@
 | Six locale listings | [Play draft](../docs/PLAY_LISTING_DRAFT.md) | Final approval and exact artifact language check |
 | Privacy policy | [Unpublished source-only draft](privacy-policy-draft.md) | Controller contact, public HTML URL, in-app link, exact commercial data review |
 | Data Safety | [Source evidence](../docs/PLAY_DATA_SAFETY_SOURCE_DRAFT.md) | Inventory exact signed AAB, SDK consent/network/backup; owner attestation |
-| Icon | [Existing product artwork](../assets/branding/anime_kitchen_icon.svg) | Export 512×512, check legibility and publisher sign-off |
+| Icon | [512×512 PNG candidate](play-icon.png) ([existing product source](../assets/branding/anime_kitchen_icon.svg)) | Publisher sign-off and Console validation |
 | Feature graphic | [1024×500 opaque RGB JPEG](play-feature-graphic.jpg) ([editable source](play-feature-graphic.svg)) | Visual approval |
 | Authentic emulator evidence | [Catalog and real recipe in two processes](https://github.com/riccardopinato/CookingAnime/actions/runs/49947690178/artifacts/17066619683) | [EN catalog](screenshots/en/01-catalog.jpg) and [EN recipe](screenshots/en/02-recipe.jpg) are actual emulator captures; review third-party title references and recapture against the final candidate if different; add IT and other locale sets where useful |
 
@@ -38,3 +38,5 @@ Real screenshot source: #108 Android acceptance run 49947690178, source `2d2dca0
 - Feature JPEG SHA-256 `22e3463f999be376199e037e2b4c664c5c0d6991eb66f0f10b844bbab6fa2da6`.
 - Catalog JPEG SHA-256 `6a6167eed04dee653dc68b57be2b1a096ae534ce805d7a80559bf79718291baf`.
 - Recipe JPEG SHA-256 `3c50bdfa215b3884b78acfa0252113b32eeb52cd6a047dc8f2c55e39af1976d4`.
+
+- Icon SHA-256 `36bf710f02c01eb4f935f05ea56742e75d8c2b1b0ab209f3f07b7f08966abead`; unaltered source artwork on matching neutral paper fill.
