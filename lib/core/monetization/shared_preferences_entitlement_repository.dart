@@ -7,8 +7,10 @@ class SharedPreferencesEntitlementRepository
     implements EntitlementRepository {
   SharedPreferencesEntitlementRepository(this._prefs);
 
-  static const _lifetimeKey = 'qa_sandbox_lifetime_entitlement_v1';
-  static const _verifiedAtKey = 'qa_sandbox_lifetime_verified_at_v1';
+  // A v1 sandbox restore could misclassify a pending payment as owned.
+  // Leave its data untouched, but require a new verified sandbox restore.
+  static const _lifetimeKey = 'qa_sandbox_lifetime_entitlement_v2';
+  static const _verifiedAtKey = 'qa_sandbox_lifetime_verified_at_v2';
 
   final SharedPreferences _prefs;
 

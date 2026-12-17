@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'entitlement.dart';
 import 'entitlement_provider.dart';
 import 'purchase_config.dart';
 import 'purchase_gateway.dart';
@@ -34,12 +35,29 @@ class PurchaseState {
     required this.flowStatus,
     this.offer,
     this.message,
+    this.awaitingPayment = false,
+    this.storeActionInProgress = false,
   });
 
   final PurchaseAvailability availability;
   final PurchaseFlowStatus flowStatus;
   final StoreOffer? offer;
   final String? message;
+  final bool awaitingPayment;
+  final bool storeActionInProgress;
+
+  bool get canRestore =>
+      !storeActionInProgress &&
+      availability != PurchaseAvailability.disabled &&
+      availability != PurchaseAvailability.verificationUnavailable &&
+      (flowStatus != PurchaseFlowStatus.pending || awaitingPayment);
+
+  bool get canBuy =>
+      !storeActionInProgress &&
+      !awaitingPayment &&
+      availability == PurchaseAvailability.ready &&
+      offer != null &&
+      flowStatus != PurchaseFlowStatus.pending;
 
   static const disabled = PurchaseState(
     availability: PurchaseAvailability.disabled,
@@ -58,12 +76,16 @@ class PurchaseState {
     bool clearOffer = false,
     String? message,
     bool clearMessage = false,
+    bool? awaitingPayment,
+    bool? storeActionInProgress,
   }) {
     return PurchaseState(
       availability: availability ?? this.availability,
       flowStatus: flowStatus ?? this.flowStatus,
       offer: clearOffer ? null : (offer ?? this.offer),
       message: clearMessage ? null : (message ?? this.message),
+      awaitingPayment: awaitingPayment ?? this.awaitingPayment,
+      storeActionInProgress: storeActionInProgress ?? this.storeActionInProgress,
     );
   }
 }
@@ -88,7 +110,10 @@ class PurchaseController extends Notifier<PurchaseState> {
   StreamSubscription<StorePurchaseEvent>? _subscription;
   PurchaseGateway? _gateway;
   PurchaseRuntimeConfig? _config;
+  final Set<String> _processingDelivery = {};
+  final Set<String> _deliveredTransactions = {};
   final Set<String> _deliveredAwaitingCompletion = {};
+  final Map<String, Future<void>> _completionInFlight = {};
   bool _completionRetryRunning = false;
 
   @override
@@ -123,7 +148,7 @@ class PurchaseController extends Notifier<PurchaseState> {
       onError: (Object error, StackTrace stackTrace) {
         state = state.copyWith(
           flowStatus: PurchaseFlowStatus.error,
-          message: error.toString(),
+          message: 'store_stream_failed',
         );
       },
     );
@@ -159,15 +184,13 @@ class PurchaseController extends Notifier<PurchaseState> {
 
   Future<void> buyLifetime() async {
     final gateway = _gateway;
-    if (gateway == null ||
-        state.availability != PurchaseAvailability.ready ||
-        state.offer == null ||
-        state.flowStatus == PurchaseFlowStatus.pending) {
+    if (gateway == null || !state.canBuy) {
       return;
     }
 
     state = state.copyWith(
       flowStatus: PurchaseFlowStatus.pending,
+      storeActionInProgress: true,
       clearMessage: true,
     );
 
@@ -179,39 +202,42 @@ class PurchaseController extends Notifier<PurchaseState> {
           message: 'purchase_not_started',
         );
       }
-    } catch (error) {
+    } catch (_) {
       state = state.copyWith(
         flowStatus: PurchaseFlowStatus.error,
-        message: error.toString(),
+        message: 'purchase_launch_failed',
       );
+    } finally {
+      state = state.copyWith(storeActionInProgress: false);
     }
   }
 
   Future<void> restore() async {
     final gateway = _gateway;
-    if (gateway == null ||
-        state.availability == PurchaseAvailability.disabled ||
-        state.availability == PurchaseAvailability.verificationUnavailable ||
-        state.flowStatus == PurchaseFlowStatus.pending) {
+    if (gateway == null || !state.canRestore) {
       return;
     }
 
     state = state.copyWith(
       flowStatus: PurchaseFlowStatus.pending,
+      storeActionInProgress: true,
       clearMessage: true,
     );
 
     try {
       await _retryDeliveredCompletions(gateway);
       await gateway.restorePurchases();
-      if (state.flowStatus == PurchaseFlowStatus.pending) {
+      if (state.flowStatus == PurchaseFlowStatus.pending &&
+          !state.awaitingPayment) {
         state = state.copyWith(flowStatus: PurchaseFlowStatus.idle);
       }
-    } catch (error) {
+    } catch (_) {
       state = state.copyWith(
         flowStatus: PurchaseFlowStatus.error,
-        message: error.toString(),
+        message: 'purchase_restore_failed',
       );
+    } finally {
+      state = state.copyWith(storeActionInProgress: false);
     }
   }
 
@@ -222,12 +248,24 @@ class PurchaseController extends Notifier<PurchaseState> {
     _completionRetryRunning = true;
     try {
       for (final key in _deliveredAwaitingCompletion.toList()) {
-        await gateway.completePurchase(key);
-        _deliveredAwaitingCompletion.remove(key);
+        await _completeDelivered(gateway, key);
       }
     } finally {
       _completionRetryRunning = false;
     }
+  }
+
+  /// Event delivery and a manual Restore can both retry the same acknowledgement.
+  Future<void> _completeDelivered(PurchaseGateway gateway, String key) {
+    if (!_deliveredAwaitingCompletion.contains(key)) return Future.value();
+    return _completionInFlight.putIfAbsent(key, () async {
+      try {
+        await Future<void>.sync(() => gateway.completePurchase(key));
+        _deliveredAwaitingCompletion.remove(key);
+      } finally {
+        _completionInFlight.remove(key);
+      }
+    });
   }
 
   Future<void> _handleEvent(StorePurchaseEvent event) async {
@@ -248,14 +286,18 @@ class PurchaseController extends Notifier<PurchaseState> {
 
     switch (event.status) {
       case StorePurchaseStatus.pending:
+        // A stale event cannot re-open a completed transaction.
+        if (_deliveredTransactions.contains(event.transactionKey)) return;
         state = state.copyWith(
           flowStatus: PurchaseFlowStatus.pending,
+          awaitingPayment: true,
           clearMessage: true,
         );
         return;
       case StorePurchaseStatus.canceled:
         state = state.copyWith(
           flowStatus: PurchaseFlowStatus.canceled,
+          awaitingPayment: false,
           clearMessage: true,
         );
         return;
@@ -267,6 +309,8 @@ class PurchaseController extends Notifier<PurchaseState> {
         return;
       case StorePurchaseStatus.purchased:
       case StorePurchaseStatus.restored:
+        final key = event.transactionKey;
+        if (!_processingDelivery.add(key)) return;
         try {
           final verifier = ref.read(purchaseVerifierProvider);
           if (!await verifier.verify(event)) {
@@ -276,19 +320,24 @@ class PurchaseController extends Notifier<PurchaseState> {
             );
             return;
           }
-          await ref.read(entitlementProvider.notifier).grantVerifiedLifetime(
-                verifiedAt: DateTime.now().toUtc(),
-              );
-          // Google Play: acknowledge only after successful fulfillment.
-          if (event.needsCompletion) {
-            _deliveredAwaitingCompletion.add(event.transactionKey);
-            await gateway.completePurchase(event.transactionKey);
-            _deliveredAwaitingCompletion.remove(event.transactionKey);
+          final firstDelivery = !_deliveredTransactions.contains(key);
+          if (firstDelivery ||
+              ref.read(entitlementProvider).plan != AppPlan.lifetime) {
+            await ref.read(entitlementProvider.notifier).grantVerifiedLifetime(
+                  verifiedAt: DateTime.now().toUtc(),
+                );
+            _deliveredTransactions.add(key);
+            // Google Play: acknowledge only after successful fulfillment.
+            if (firstDelivery && event.needsCompletion) {
+              _deliveredAwaitingCompletion.add(key);
+            }
           }
+          await _completeDelivered(gateway, key);
           state = state.copyWith(
             flowStatus: event.status == StorePurchaseStatus.restored
                 ? PurchaseFlowStatus.restored
                 : PurchaseFlowStatus.purchased,
+            awaitingPayment: false,
             clearMessage: true,
           );
         } catch (_) {
@@ -297,6 +346,8 @@ class PurchaseController extends Notifier<PurchaseState> {
             flowStatus: PurchaseFlowStatus.error,
             message: 'purchase_processing_failed',
           );
+        } finally {
+          _processingDelivery.remove(key);
         }
         return;
     }

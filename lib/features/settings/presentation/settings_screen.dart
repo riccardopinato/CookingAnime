@@ -87,8 +87,6 @@ class SettingsScreen extends ConsumerWidget {
         purchaseConfig.billingEnabled || entitlement.plan != AppPlan.free;
     final purchaseStatus =
         _purchaseStatusLabel(l10n, purchase.flowStatus);
-    final purchaseBusy =
-        purchase.flowStatus == PurchaseFlowStatus.pending;
 
     return Scaffold(
       appBar: AppBar(title: Text(l10n.settingsTitle)),
@@ -262,7 +260,7 @@ class SettingsScreen extends ConsumerWidget {
                 Text(l10n.lifetimeStoreUnavailable)
               else if (purchase.offer case final offer?)
                 FilledButton.icon(
-                  onPressed: purchaseBusy
+                  onPressed: !purchase.canBuy
                       ? null
                       : () => ref
                           .read(purchaseControllerProvider.notifier)
@@ -277,10 +275,7 @@ class SettingsScreen extends ConsumerWidget {
             // acknowledgement failure. It never initiates a new purchase.
             const SizedBox(height: AppSpacing.small),
             TextButton.icon(
-              onPressed: purchaseBusy ||
-                      purchase.availability == PurchaseAvailability.disabled ||
-                      purchase.availability ==
-                          PurchaseAvailability.verificationUnavailable
+              onPressed: !purchase.canRestore
                   ? null
                   : () => ref
                       .read(purchaseControllerProvider.notifier)

@@ -5,6 +5,7 @@ import 'ads_platform.dart';
 import 'ads_platform_contract.dart';
 import 'consent.dart';
 import 'consent_provider.dart';
+import 'entitlement.dart';
 import 'entitlement_provider.dart';
 
 final adsPlatformProvider = Provider<MonetizationPlatform>(
@@ -16,6 +17,7 @@ final adsConsentControllerProvider =
 
 class AdsConsentController extends Notifier<bool> {
   bool _refreshed = false;
+  bool _consentInfoUpdated = false;
   bool _disposed = false;
   Future<void>? _initialization;
 
@@ -25,14 +27,25 @@ class AdsConsentController extends Notifier<bool> {
     return false;
   }
 
-  Future<void> refresh() async {
-    if (_refreshed) return;
-    await _resolve(privacy: false);
+  bool _mayPresentAutomaticForm(bool Function()? canPresent) =>
+      !_disposed &&
+      ref.read(entitlementProvider).plan == AppPlan.free &&
+      (canPresent?.call() ?? true);
+
+  Future<void> refresh({bool Function()? canPresent}) async {
+    if (_refreshed || _disposed ||
+        (_consentInfoUpdated && !_mayPresentAutomaticForm(canPresent))) {
+      return;
+    }
+    await _resolve(privacy: false, canPresent: canPresent);
   }
 
   Future<void> showPrivacyOptions() => _resolve(privacy: true);
 
-  Future<void> _resolve({required bool privacy}) async {
+  Future<void> _resolve({
+    required bool privacy,
+    bool Function()? canPresent,
+  }) async {
     if (!ref.read(adsQaEnabledProvider) || state) return;
     final platform = ref.read(adsPlatformProvider);
     if (!platform.supported) return;
@@ -50,10 +63,21 @@ class AdsConsentController extends Notifier<bool> {
       privacyOptionsRequired: required,
     ));
     var eligible = false;
+    var deferred = false;
     try {
       if (!privacy) {
-        await platform.requestConsentInfoUpdate();
+        if (!_consentInfoUpdated) {
+          await platform.requestConsentInfoUpdate();
+          _consentInfoUpdated = true;
+        }
+        if (_disposed) return;
         required = await platform.privacyOptionsRequired();
+        // An update can finish after the user opened a recipe, switched tabs,
+        // left the app, or became entitled. Never present over that screen.
+        if (!_mayPresentAutomaticForm(canPresent)) {
+          deferred = true;
+          return;
+        }
       }
       final error = privacy
           ? await platform.showPrivacyOptionsForm()
@@ -64,7 +88,7 @@ class AdsConsentController extends Notifier<bool> {
       // Fail closed; do not use stale consent or raw provider errors.
     } finally {
       if (!_disposed) {
-        _refreshed = true;
+        if (!privacy) _refreshed = !deferred;
         consent.applyProviderResolution(ProviderConsentSnapshot(
           status: eligible
               ? ConsentProviderStatus.eligible

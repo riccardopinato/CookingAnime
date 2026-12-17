@@ -20,17 +20,44 @@ class MainNavigationScreen extends ConsumerStatefulWidget {
   ConsumerState<MainNavigationScreen> createState() => _MainNavigationScreenState();
 }
 
-class _MainNavigationScreenState extends ConsumerState<MainNavigationScreen> {
+class _MainNavigationScreenState extends ConsumerState<MainNavigationScreen>
+    with WidgetsBindingObserver {
   int _selectedIndex = 0;
+
+  bool get _canPresentConsent =>
+      mounted &&
+      _selectedIndex == 0 &&
+      (ModalRoute.isCurrentOf(context) ?? false) &&
+      (WidgetsBinding.instance.lifecycleState == null ||
+          WidgetsBinding.instance.lifecycleState == AppLifecycleState.resumed);
 
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
+  }
+
+  void _scheduleConsent() {
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) {
-        unawaited(ref.read(adsConsentControllerProvider.notifier).refresh());
+      if (_canPresentConsent) {
+        unawaited(ref
+            .read(adsConsentControllerProvider.notifier)
+            .refresh(canPresent: () => _canPresentConsent));
       }
     });
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (mounted && state == AppLifecycleState.resumed) {
+      setState(() {});
+    }
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
   }
 
   static const _screens = <Widget>[
@@ -42,6 +69,8 @@ class _MainNavigationScreenState extends ConsumerState<MainNavigationScreen> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
+    // Depend on route currency so returning from cooking can resume consent.
+    if (_canPresentConsent) _scheduleConsent();
 
     final destinations = <NavigationDestination>[
       NavigationDestination(

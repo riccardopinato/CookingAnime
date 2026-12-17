@@ -15,3 +15,38 @@ Workflow "Combined monetization QA APK", ARM64 debug, official sample ad IDs onl
 5. Before merge: exact-head CI/review + real sandbox purchase/restore and physical combined proof. Production remains separately blocked on trusted verification/revocation/refund contract, UMP message/real IDs, audience decision, exact SDK/data safety and signed Store candidate. No Play uploads or spending authorized.
 
 Automated coverage: actual sandbox grant path updates ProductLimits, existing consent tests use the real entitlement notifier, delayed ad initialization cannot permit a new request after Lifetime grant. Fake providers are not physical/provider evidence.
+
+## Cycle 10 regressions (test providers only)
+
+- Do not display an automatic UMP form over a covered route, another tab, the
+  background, or a Lifetime session. Evaluate permission to present after the
+  async provider update. When back on Explore, an eligible Free session can
+  finish consent using the refreshed information. Fail closed meanwhile;
+  Settings still offers the explicit provider privacy control as required.
+- Fulfillment and acknowledgement are idempotent per delivered transaction
+  within the controller session. Replaying a receipt must not grant again or
+  acknowledge twice, and retry after a failed acknowledgement still works.
+  Pending, failed, canceled and rejected events never confer an entitlement.
+- Guided cooking loads local state without any monetization provider. Start
+  after expiry starts a fresh duration; repeated Start cannot extend a running
+  timer. Route recreation and persisted step state remain covered.
+
+These are deterministic provider/widget checks, not observations of real UMP
+form display or network traffic, actual Play Billing, or on-device purchases.
+The exact signed-for-test setup, consent and restore scenarios above remain
+owner gates. Production checkout and real ad inventory remain disabled.
+
+Play-specific guard: the [Flutter Android adapter 0.5.5](https://pub.dev/packages/in_app_purchase_android/versions/0.5.5)
+relabels the stream from its restore query as restored; native BillingClient
+state is still authoritative. Only native PURCHASED can reach the sandbox
+verifier as owned. PENDING can be rechecked through Restore without making
+a second purchase or granting early, and acknowledgement uses a unique
+in-memory transaction key instead of an empty order ID. See
+[Google Play pending purchase handling](https://developer.android.com/google/play/billing/integrate#pending).
+The SDK-wrapper regression injects synthetic data; it does not call Play.
+
+QA cache v1 is left unchanged on disk but no longer grants Lifetime: older
+sandbox builds could save a premature entitlement from a pending restore.
+A new eligible sandbox restore writes v2. Recipe state, other preferences,
+commercial settings and production entitlement are untouched. Do not clear
+app data or uninstall to work around this; restore in the test lane.

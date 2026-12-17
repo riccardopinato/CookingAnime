@@ -17,16 +17,20 @@ import 'package:animekitchen/core/persistence/shared_preferences_provider.dart';
 class _FakeAds implements MonetizationPlatform {
   int updates = 0;
   int initializations = 0;
+  int forms = 0;
+  Completer<void>? delayedUpdate;
   bool allowed = true;
   bool failForm = false;
   Completer<void>? delayedInitialization;
   @override
   bool get supported => true;
   @override
-  Future<void> requestConsentInfoUpdate() async { updates++; }
+  Future<void> requestConsentInfoUpdate() async { updates++; await delayedUpdate?.future; }
   @override
-  Future<String?> loadAndShowConsentFormIfRequired() async =>
-      failForm ? 'test error' : null;
+  Future<String?> loadAndShowConsentFormIfRequired() async {
+    forms++;
+    return failForm ? 'test error' : null;
+  }
   @override
   Future<bool> privacyOptionsRequired() async => true;
   @override
@@ -129,6 +133,43 @@ void main() {
     expect(fake.initializations, 1);
   });
 
+  test('Lifetime grant while UMP refreshes never presents the form', () async {
+    final fake = _FakeAds()..delayedUpdate = Completer<void>();
+    final c = await container(fake);
+    final controller = c.read(adsConsentControllerProvider.notifier);
+    final refresh = controller.refresh();
+    expect(fake.updates, 1);
+    await c.read(entitlementProvider.notifier).grantVerifiedLifetime(
+        verifiedAt: DateTime.utc(2026, 12, 15));
+    fake.delayedUpdate!.complete();
+    await refresh;
+    expect(fake.forms, 0);
+    expect(await controller.initializeForRequest(), isFalse);
+  });
+
+  test('deferred UMP is fail-closed and presents once on return to Explore',
+      () async {
+    final fake = _FakeAds()..delayedUpdate = Completer<void>();
+    final c = await container(fake);
+    c.read(consentProvider.notifier).setLocalPreference(
+        AdPrivacyPreference.allowAds);
+    final controller = c.read(adsConsentControllerProvider.notifier);
+    var canPresent = true;
+    final refresh = controller.refresh(canPresent: () => canPresent);
+    canPresent = false;
+    fake.delayedUpdate!.complete();
+    await refresh;
+    expect(fake.forms, 0);
+    expect(await controller.initializeForRequest(), isFalse);
+
+    canPresent = true;
+    await controller.refresh(canPresent: () => canPresent);
+    await controller.refresh(canPresent: () => canPresent);
+    expect(fake.updates, 1);
+    expect(fake.forms, 1);
+    expect(await controller.initializeForRequest(), isTrue);
+  });
+
   test('Lifetime cannot initialize ads', () async {
     final fake = _FakeAds();
     final c = await container(fake, lifetime: true);
@@ -136,6 +177,10 @@ void main() {
         AdPrivacyPreference.allowAds);
     final controller = c.read(adsConsentControllerProvider.notifier);
     await controller.refresh();
+    // Refresh privacy info even for cached Lifetime; do not show an
+    // automatic form or initialize/request an ad.
+    expect(fake.updates, 1);
+    expect(fake.forms, 0);
     expect(await controller.initializeForRequest(), isFalse);
     expect(fake.initializations, 0);
   });

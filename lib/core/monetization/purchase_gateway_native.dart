@@ -101,30 +101,62 @@ class NativePurchaseGateway implements PurchaseGateway {
 
   void _handlePurchases(List<PurchaseDetails> purchases) {
     for (final purchase in purchases) {
-      final key = purchase.purchaseID ??
-          '${purchase.productID}:${purchase.transactionDate ?? 'no-date'}:'
-              '${identityHashCode(purchase)}';
+      final native = purchase is GooglePlayPurchaseDetails
+          ? purchase.billingClientPurchase
+          : null;
+      var status = switch (purchase.status) {
+        PurchaseStatus.pending => StorePurchaseStatus.pending,
+        PurchaseStatus.purchased => StorePurchaseStatus.purchased,
+        PurchaseStatus.restored => StorePurchaseStatus.restored,
+        PurchaseStatus.canceled => StorePurchaseStatus.canceled,
+        PurchaseStatus.error => StorePurchaseStatus.error,
+      };
+      if (status == StorePurchaseStatus.purchased ||
+          status == StorePurchaseStatus.restored) {
+        // The Android adapter relabels restore results as restored even when
+        // their underlying BillingClient purchase is pending. Only PURCHASED
+        // owns the product; a token by itself is not purchase confirmation.
+        if (native != null) {
+          status = switch (native.purchaseState) {
+            PurchaseStateWrapper.purchased =>
+              native.purchaseToken.trim().isNotEmpty ? status : StorePurchaseStatus.error,
+            PurchaseStateWrapper.pending => StorePurchaseStatus.pending,
+            PurchaseStateWrapper.unspecified_state => StorePurchaseStatus.error,
+          };
+        } else if (defaultTargetPlatform == TargetPlatform.android) {
+          status = StorePurchaseStatus.error;
+        }
+      }
 
-      if (purchase.pendingCompletePurchase) {
+      // Order IDs can be empty, especially around pending transitions. The
+      // Play token is stable across deliveries of the same transaction. Keep
+      // it in memory only, and never surface it in errors or logs.
+      final key = native != null && native.purchaseToken.trim().isNotEmpty
+          ? 'play:${native.purchaseToken}'
+          : (purchase.purchaseID?.trim().isNotEmpty ?? false)
+              ? purchase.purchaseID!
+              : '${purchase.productID}:${purchase.transactionDate ?? 'no-date'}:'
+                  '${identityHashCode(purchase)}';
+      final owned = status == StorePurchaseStatus.purchased ||
+          status == StorePurchaseStatus.restored;
+      final needsCompletion = owned && purchase.pendingCompletePurchase;
+      if (needsCompletion) {
         _pendingCompletion[key] = purchase;
+      } else if (owned) {
+        _pendingCompletion.remove(key);
       }
 
       _events.add(
         StorePurchaseEvent(
           transactionKey: key,
           productId: purchase.productID,
-          status: switch (purchase.status) {
-            PurchaseStatus.pending => StorePurchaseStatus.pending,
-            PurchaseStatus.purchased => StorePurchaseStatus.purchased,
-            PurchaseStatus.restored => StorePurchaseStatus.restored,
-            PurchaseStatus.canceled => StorePurchaseStatus.canceled,
-            PurchaseStatus.error => StorePurchaseStatus.error,
-          },
-          verificationData:
-              purchase.verificationData.serverVerificationData,
+          status: status,
+          verificationData: purchase.verificationData.serverVerificationData,
           verificationSource: purchase.verificationData.source,
-          needsCompletion: purchase.pendingCompletePurchase,
-          errorMessage: purchase.error?.message,
+          needsCompletion: needsCompletion,
+          errorMessage: status == StorePurchaseStatus.error
+              ? 'store_event_not_owned'
+              : null,
         ),
       );
     }
