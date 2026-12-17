@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000135",
-  "contentVersion": 5,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Emiya-san Chi no Kyou no Gohan",
   "animeReferences": [
@@ -107,7 +107,7 @@
       "animeContext": "This recipe is thematically inspired by Emiya-san Chi no Kyou no Gohan, Demon Slayer. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "melanzana_perline_o_corte_giapponesi": {
-          "name": "aubergine Japanese beads or shorts",
+          "name": "Perline eggplants or short Japanese eggplants",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -116,7 +116,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia": {
           "name": "Soy sauce",
@@ -136,7 +136,7 @@
         }
       },
       "steps": {
-        "step_1": "Cut the eggplant in half for the long and paste the skin with shallow diagonal cuts, so that they absorb the seasoning without flaking.",
+        "step_1": "Halve the eggplants lengthwise and score the skin with shallow diagonal cuts so they absorb the dressing without breaking apart.",
         "step_2": "Dry them well and bring the oil to about 170°C.",
         "step_3": "Fry the eggplants for 3-4 minutes, turning them once, until the pulp is soft and the skin shiny.",
         "step_4": "Drain on grid or absorbent paper without crushing them.",
@@ -160,7 +160,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia": {
           "name": "salsa di soia",
@@ -195,7 +195,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Emiya-san Chi no Kyou no Gohan, Demon Slayer. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "melanzana_perline_o_corte_giapponesi": {
-          "name": "berenjena perlas o corte japonesa",
+          "name": "Berenjenas tipo perlina o japonesas cortas",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -204,7 +204,7 @@
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia": {
           "name": "Salsa de soja",
@@ -228,7 +228,7 @@
         "step_2": "Seca bien y lleva el aceite a unos 170 °C.",
         "step_3": "Freír las berenjenas durante 3-4 minutos, girarlas una vez, hasta que la pulpa sea suave y la piel brillante.",
         "step_4": "Escúrrelas sobre una rejilla o papel absorbente sin aplastarlas.",
-        "step_5": "Lleva a bucear dashi, salsa de soja y mirin durante 1-2 minutos.",
+        "step_5": "Calienta el dashi, la salsa de soja y el mirin y deja que hiervan suavemente durante 1–2 minutos.",
         "step_6": "Pon las berenjenas calientes en un recipiente y vierte sobre él el caldo, dejándolas sazonar al menos 10 minutos.",
         "step_7": "Servir tibio o a temperatura ambiente con daikon rallado y jengibre fresco."
       }
@@ -239,7 +239,7 @@
       "animeContext": "Cette recette s'inspire librement de Emiya-san Chi no Kyou no Gohan, Demon Slayer. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "melanzana_perline_o_corte_giapponesi": {
-          "name": "Aubergine perles ou cour japonaise",
+          "name": "Aubergines de type perlina ou aubergines japonaises courtes",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -247,8 +247,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia": {
           "name": "Sauce de soja",
@@ -270,10 +270,10 @@
       "steps": {
         "step_1": "Coupez les aubergines en deux pour le long et incidez la peau avec des coupures diagonales peu profondes, de sorte qu'elles absorbent l'assaisonnement sans s'effondrer.",
         "step_2": "Essuyez-les bien et portez l'huile à environ 170°C.",
-        "step_3": "Frottez les aubergines pendant 3-4 minutes, en les tournant une fois, jusqu'à ce que la pulpe soit douce et la peau brillante.",
-        "step_4": "Scolaire sur grille ou papier absorbant sans les écraser.",
+        "step_3": "Faites frire les aubergines 3 à 4 minutes, en les retournant une fois, jusqu’à ce que la chair soit tendre et la peau brillante.",
+        "step_4": "Égouttez les aubergines sur une grille ou du papier absorbant, sans les écraser.",
         "step_5": "Porte le dashi, la sauce soja et le mirin à léger frémissement pendant 1 à 2 minutes.",
-        "step_6": "Placez les aubergines encore chaudes dans un récipient et versez-nous sur le bouillon, en les laissant savourer au moins 10 minutes.",
+        "step_6": "Placez les aubergines encore chaudes dans un récipient, versez le bouillon dessus et laissez-les s’en imprégner au moins 10 minutes.",
         "step_7": "Servis tièdes ou à température ambiante avec daikon râpé et gingembre frais."
       }
     },
@@ -283,7 +283,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Emiya-san Chi no Kyou no Gohan, Demon Slayer inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "melanzana_perline_o_corte_giapponesi": {
-          "name": "Aubergine japanische Perlen oder Hof",
+          "name": "Perline-Auberginen oder kurze japanische Auberginen",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -292,7 +292,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia": {
           "name": "Sojasoße",
@@ -312,12 +312,12 @@
         }
       },
       "steps": {
-        "step_1": "Schneiden Sie die Auberginen in der Mitte für die lange und stechen Sie die Schale mit wenig tiefen diagonalen Schnitten, so dass sie den Würz absorbieren, ohne sich zu verstümmeln.",
+        "step_1": "Die Auberginen längs halbieren und die Schale diagonal flach einritzen, damit sie die Würze aufnehmen, ohne zu zerfallen.",
         "step_2": "Trocknet sie gut und bringt Öl bei ca. 170 °C.",
         "step_3": "Frittieren Sie die Auberginen für 3-4 Minuten, drehen Sie sie einmal, bis das Fruchtfleisch weich und die Schale glänzend ist.",
-        "step_4": "Schläf sie auf Gitter oder absorbierendes Papier, ohne sie zu zerquetschen.",
-        "step_5": "Bringt dashi, Sojasauce und Mirin für 1-2 Minuten.",
-        "step_6": "Setzen Sie die noch warmen Auberginen in einen Behälter und gießen Sie sie über die Brühe und lassen Sie sie mindestens 10 Minuten schmecken.",
+        "step_4": "Auf einem Gitter oder auf Küchenpapier abtropfen lassen, ohne sie zu zerdrücken.",
+        "step_5": "Dashi, Sojasauce und Mirin 1–2 Minuten sanft köcheln lassen.",
+        "step_6": "Die noch warmen Auberginen in eine Schüssel geben, mit der Brühe übergießen und mindestens 10 Minuten ziehen lassen.",
         "step_7": "Lauwarm oder bei Zimmertemperatur mit geriebenem Daikon und frischem Ingwer servieren."
       }
     },
@@ -327,7 +327,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Emiya-san Chi no Kyou no Gohan, Demon Slayer. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "melanzana_perline_o_corte_giapponesi": {
-          "name": "berbequinha contas ou shorts japonês",
+          "name": "Beringelas do tipo perlina ou beringelas japonesas curtas",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -335,8 +335,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Coberto de Dashi",
-          "note": null
+          "name": "caldo de dashi",
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "salsa_di_soia": {
           "name": "Molho de soja",
@@ -356,10 +356,10 @@
         }
       },
       "steps": {
-        "step_1": "Cortar a berinjela ao meio para o longo e colar a pele com cortes diagonais rasos, de modo que absorvam o tempero sem descamação.",
+        "step_1": "Corte as beringelas ao meio no sentido do comprimento e faça cortes diagonais superficiais na pele para absorverem o tempero sem se desfazerem.",
         "step_2": "Seque bem e leve o óleo para cerca de 170°C.",
         "step_3": "Fritar as berinjelas por 3-4 minutos, girando- as uma vez, até que a polpa esteja macia e a pele brilhe.",
-        "step_4": "Esgote na grade ou papel absorvente sem esmagá- los.",
+        "step_4": "Deixe as beringelas escorrer sobre uma grelha ou papel absorvente, sem as esmagar.",
         "step_5": "Traga para ferver dashi, molho de soja e mirin por 1-2 minutos.",
         "step_6": "Coloque as berinjelas ainda quentes em um recipiente e derrame sobre o caldo, deixando- as aromatizar pelo menos 10 minutos.",
         "step_7": "Sirva morno ou à temperatura ambiente com daikon ralado e gengibre fresco."

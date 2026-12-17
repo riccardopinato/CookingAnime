@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000009",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "status": "published",
   "inspirationTitle": "Yuri!!! on ICE",
   "prepMinutes": 10,
@@ -94,7 +94,7 @@
         },
         "eggs": {
           "name": "Large eggs",
-          "note": null
+          "note": "For a soft finish, use only pasteurized eggs suitable for use without cooking; cook ordinary eggs through."
         },
         "steamed_rice": {
           "name": "Steamed Japanese rice",
@@ -123,9 +123,9 @@
       },
       "steps": {
         "season_broth": "Bring the dashi, soy sauce, mirin and sugar to a gentle boil in a small skillet. Keep the liquid shallow in a small pan so it concentrates around the chicken rather than turning the dish into soup.",
-        "cook_chicken": "Add the onion and chicken, cover and cook over medium heat until the chicken is cooked through and the onion has softened. Cut the thigh into even bite-size pieces and simmer about 6–8 minutes, turning once, until the thickest piece is safely cooked and the onion is translucent.",
+        "cook_chicken": "Cut the chicken thigh into even bite-size pieces. Add the onion and chicken, cover and cook over medium heat, turning once. Allow about 6–8 minutes, until the onion is translucent. Before adding the eggs, use a food thermometer to confirm at least 74°C (165°F) at the centre of the thickest piece of chicken.",
         "first_egg": "Beat the eggs lightly and pour roughly three quarters over the chicken. Cover and cook briefly so the egg begins to set. Pour the first portion in a loose spiral, cover, and let it form tender curds rather than stirring; this keeps the classic layered appearance.",
-        "finish_egg": "Add the remaining egg, turn off the heat and cover for a short rest so the surface stays soft and creamy. After adding the final egg, use residual heat only if you prefer a very soft finish; otherwise keep low heat briefly until it reaches the doneness you are comfortable eating.",
+        "finish_egg": "Add the remaining egg. If using ordinary eggs, keep cooking over low heat until the egg is set and reaches at least 71.1°C (160°F) at the coolest point, checked with a food thermometer. The 30-second timer is only a reminder, not a doneness check. For the traditional soft finish, use only pasteurized eggs suitable for use without cooking and follow the package directions.",
         "assemble": "Spoon the chicken, egg and seasoned broth over bowls of hot rice and finish with mitsuba or chives. Slide the topping onto rice immediately and spoon over the remaining pan juices; waiting in the pan dries the egg quickly."
       },
       "description": "A one-pan Japanese rice bowl of chicken and onion simmered in sweet-savoury dashi, finished with softly set egg and spooned over hot rice. Adding the egg in two stages gives both cooked curds and a glossy tender surface.",
@@ -144,7 +144,7 @@
         },
         "eggs": {
           "name": "Uova grandi",
-          "note": null
+          "note": "Per una finitura morbida, usa solo uova pastorizzate idonee al consumo senza cottura; con uova comuni cuoci del tutto."
         },
         "steamed_rice": {
           "name": "Riso giapponese cotto al vapore",
@@ -173,9 +173,9 @@
       },
       "steps": {
         "season_broth": "Porta a leggero bollore dashi, salsa di soia, mirin e zucchero in una padella piccola. Mantieni il fondo poco profondo in una padella piccola, così si concentra attorno al pollo invece di trasformare il piatto in una zuppa.",
-        "cook_chicken": "Aggiungi cipolla e pollo, copri e cuoci a fuoco medio finché il pollo è ben cotto e la cipolla morbida. Taglia la coscia in bocconi regolari e lascia sobbollire circa 6–8 minuti, girando una volta, finché il pezzo più spesso è cotto in sicurezza e la cipolla traslucida.",
+        "cook_chicken": "Taglia la coscia a bocconi regolari. Aggiungi cipolla e pollo, copri e cuoci a fuoco medio, girando una volta. Calcola circa 6–8 minuti, finché la cipolla è traslucida. Prima di aggiungere le uova, verifica con un termometro che il pollo abbia raggiunto almeno 74 °C (165 °F) al cuore del boccone più spesso.",
         "first_egg": "Sbatti appena le uova e versane circa tre quarti sul pollo. Copri e cuoci brevemente in modo che inizino a rapprendersi. Versa la prima parte a spirale, copri e lascia che formi grumi teneri senza mescolare: così resta il classico aspetto a strati.",
-        "finish_egg": "Aggiungi l’uovo rimasto, spegni il fuoco e lascia coperto per poco: la superficie deve restare morbida e cremosa. Dopo l’ultima aggiunta usa solo il calore residuo se preferisci una finitura molto morbida; altrimenti tieni ancora brevemente a fuoco basso fino al grado di cottura che consideri sicuro e gradevole.",
+        "finish_egg": "Aggiungi l’uovo rimasto. Con uova comuni, mantieni il fuoco basso finché l’uovo è ben rappreso e raggiunge almeno 71,1 °C (160 °F) nella parte più fredda, verificando con un termometro. Il timer di 30 secondi è solo un promemoria: non basta a dimostrare la cottura. Se desideri la finitura morbida tradizionale, usa solo uova pastorizzate idonee al consumo senza cottura e segui le indicazioni in etichetta.",
         "assemble": "Distribuisci pollo, uovo e fondo di cottura sul riso caldo e completa con mitsuba o erba cipollina. Fai scivolare subito il condimento sul riso e aggiungi il fondo rimasto: aspettare in padella asciuga rapidamente l’uovo."
       },
       "description": "Un donburi giapponese in una sola padella, con pollo e cipolla sobbolliti in dashi dolce-sapido, completati da uovo morbido e versati sul riso caldo. Aggiungere l’uovo in due riprese crea insieme parti rapprese e una superficie lucida e tenera.",
@@ -194,7 +194,7 @@
         },
         "eggs": {
           "name": "Huevos grandes",
-          "note": null
+          "note": "Para un acabado cremoso, usa solo huevos pasteurizados aptos para consumo sin cocción; cocina por completo los huevos normales."
         },
         "steamed_rice": {
           "name": "Arroz japonés al vapor",
@@ -223,9 +223,9 @@
       },
       "steps": {
         "season_broth": "Lleva a un hervor suave el dashi, la salsa de soja, el mirin y el azúcar en una sartén pequeña. Usa una sartén pequeña y poco líquido para concentrar el sabor alrededor del pollo.",
-        "cook_chicken": "Añade la cebolla y el pollo, tapa y cocina a fuego medio hasta que el pollo esté hecho y la cebolla tierna. Corta el pollo en piezas iguales y cocina 6–8 minutos hasta cocción segura y cebolla translúcida.",
+        "cook_chicken": "Corta el muslo en trozos del mismo tamaño. Añade la cebolla y el pollo, tapa y cocina a fuego medio, dando la vuelta una vez. Calcula unos 6–8 minutos, hasta que la cebolla esté translúcida. Antes de añadir los huevos, comprueba con un termómetro que el centro del trozo de pollo más grueso alcance al menos 74 °C (165 °F).",
         "first_egg": "Bate los huevos ligeramente y vierte unas tres cuartas partes sobre el pollo. Tapa y cocina brevemente. Vierte la primera parte en espiral, tapa y deja cuajar sin remover para conservar capas.",
-        "finish_egg": "Añade el huevo restante, apaga el fuego y deja reposar tapado unos instantes para conservar una textura cremosa. Tras añadir el resto usa calor residual para un acabado muy suave o fuego bajo breve hasta el punto de cocción deseado.",
+        "finish_egg": "Añade el huevo restante. Si usas huevos normales, cocina a fuego bajo hasta que el huevo cuaje y alcance al menos 71,1 °C (160 °F) en el punto más frío, comprobado con un termómetro. El temporizador de 30 segundos es solo un recordatorio, no una prueba de cocción. Para el acabado cremoso tradicional, usa solo huevos pasteurizados aptos para consumo sin cocción y sigue las instrucciones de la etiqueta.",
         "assemble": "Sirve el pollo, el huevo y su caldo sobre cuencos de arroz caliente y termina con mitsuba o cebollino. Desliza enseguida sobre el arroz y añade los jugos; esperar seca el huevo."
       },
       "description": "Donburi japonés de pollo y cebolla en dashi dulce-salado, terminado con huevo suave sobre arroz. Añadir el huevo en dos veces crea distintas texturas.",
@@ -244,7 +244,7 @@
         },
         "eggs": {
           "name": "Gros œufs",
-          "note": null
+          "note": "Pour un résultat crémeux, utilisez uniquement des œufs pasteurisés adaptés à une consommation sans cuisson ; cuisez complètement les œufs ordinaires."
         },
         "steamed_rice": {
           "name": "Riz japonais cuit à la vapeur",
@@ -273,9 +273,9 @@
       },
       "steps": {
         "season_broth": "Portez doucement à ébullition le dashi, la sauce soja, le mirin et le sucre dans une petite poêle. Utilisez une petite poêle et peu de liquide afin de concentrer le goût autour du poulet.",
-        "cook_chicken": "Ajoutez l’oignon et le poulet, couvrez et faites cuire à feu moyen jusqu’à cuisson complète du poulet et tendreté de l’oignon. Coupez le poulet régulièrement et mijotez 6–8 minutes jusqu’à cuisson sûre et oignon translucide.",
+        "cook_chicken": "Coupez la cuisse de poulet en morceaux réguliers. Ajoutez l’oignon et le poulet, couvrez et faites cuire à feu moyen en retournant une fois. Comptez environ 6 à 8 minutes, jusqu’à ce que l’oignon soit translucide. Avant d’ajouter les œufs, vérifiez au thermomètre que le centre du morceau de poulet le plus épais atteint au moins 74 °C (165 °F).",
         "first_egg": "Battez légèrement les œufs et versez-en environ les trois quarts sur le poulet. Couvrez et cuisez brièvement. Versez la première partie en spirale, couvrez et laissez prendre sans remuer.",
-        "finish_egg": "Ajoutez le reste d’œuf, coupez le feu et laissez reposer couvert quelques instants pour conserver une texture crémeuse. Après le reste d’œuf, utilisez la chaleur résiduelle pour un résultat très tendre ou un bref feu doux jusqu’au degré souhaité.",
+        "finish_egg": "Ajoutez le reste d’œuf. Avec des œufs ordinaires, poursuivez à feu doux jusqu’à ce que l’œuf soit bien pris et atteigne au moins 71,1 °C (160 °F) au point le plus froid, vérifié au thermomètre. Le minuteur de 30 secondes est un rappel, pas une preuve de cuisson. Pour conserver le résultat crémeux traditionnel, utilisez uniquement des œufs pasteurisés adaptés à une consommation sans cuisson et suivez les indications de l’emballage.",
         "assemble": "Répartissez poulet, œuf et jus de cuisson sur le riz chaud et terminez avec mitsuba ou ciboulette. Faites glisser aussitôt sur le riz avec le jus restant; attendre dessèche l’œuf."
       },
       "description": "Donburi japonais de poulet et oignon mijotés dans un dashi doux-salé, terminé par un œuf tendre sur riz. L’œuf ajouté en deux fois crée plusieurs textures.",
@@ -294,7 +294,7 @@
         },
         "eggs": {
           "name": "Große Eier",
-          "note": null
+          "note": "Für eine weiche Konsistenz nur pasteurisierte, zum Verzehr ohne Erhitzen geeignete Eier verwenden; gewöhnliche Eier vollständig durchgaren."
         },
         "steamed_rice": {
           "name": "Gedämpfter japanischer Reis",
@@ -323,9 +323,9 @@
       },
       "steps": {
         "season_broth": "Dashi, Sojasauce, Mirin und Zucker in einer kleinen Pfanne sanft aufkochen. Kleine Pfanne und flachen Flüssigkeitsstand verwenden, damit sich der Geschmack konzentriert.",
-        "cook_chicken": "Zwiebel und Hähnchen hinzufügen, abdecken und bei mittlerer Hitze garen, bis das Fleisch durch und die Zwiebel weich ist. Huhn gleichmäßig schneiden und 6–8 Minuten garen, bis es sicher durch und die Zwiebel glasig ist.",
+        "cook_chicken": "Die Hähnchenkeule in gleichmäßige mundgerechte Stücke schneiden. Zwiebel und Hähnchen zugeben, zugedeckt bei mittlerer Hitze garen und einmal wenden. Etwa 6–8 Minuten einplanen, bis die Zwiebel glasig ist. Vor der Zugabe der Eier mit einem Lebensmittelthermometer prüfen, dass das dickste Hähnchenstück im Kern mindestens 74 °C (165 °F) erreicht.",
         "first_egg": "Die Eier nur leicht verquirlen und etwa drei Viertel über das Hähnchen gießen. Abdecken und kurz stocken lassen. Erste Portion spiralförmig eingießen, abdecken und ohne Rühren stocken lassen.",
-        "finish_egg": "Das restliche Ei zugeben, die Hitze ausschalten und kurz zugedeckt ruhen lassen, damit die Oberfläche weich und cremig bleibt. Nach dem restlichen Ei für sehr weiches Ergebnis nur Restwärme nutzen oder kurz bei niedriger Hitze bis zum gewünschten Gargrad weitergaren.",
+        "finish_egg": "Das restliche Ei zugeben. Bei gewöhnlichen Eiern bei schwacher Hitze weitergaren, bis das Ei gestockt ist und an der kühlsten Stelle mindestens 71,1 °C (160 °F) erreicht. Mit einem Lebensmittelthermometer prüfen. Der 30-Sekunden-Timer ist nur eine Erinnerung und kein Nachweis der Garung. Für die traditionelle weiche Konsistenz nur pasteurisierte, zum Verzehr ohne Erhitzen geeignete Eier verwenden und die Packungsangaben beachten.",
         "assemble": "Hähnchen, Ei und Würzbrühe auf heißen Reis geben und mit Mitsuba oder Schnittlauch abschließen. Sofort auf den Reis gleiten lassen und Pfannensaft darübergeben; Warten trocknet das Ei."
       },
       "description": "Japanische Reisschale mit Huhn und Zwiebel in süß-herzhaftem Dashi und weich gestocktem Ei. Zweistufiges Ei sorgt für unterschiedliche Texturen.",
@@ -344,7 +344,7 @@
         },
         "eggs": {
           "name": "Ovos grandes",
-          "note": null
+          "note": "Para um acabamento cremoso, use apenas ovos pasteurizados próprios para consumo sem cozedura; cozinhe completamente os ovos comuns."
         },
         "steamed_rice": {
           "name": "Arroz japonês cozido no vapor",
@@ -373,9 +373,9 @@
       },
       "steps": {
         "season_broth": "Leve o dashi, o molho de soja, o mirin e o açúcar a uma fervura suave em uma frigideira pequena. Use uma panela pequena e pouco líquido para concentrar o sabor ao redor do frango.",
-        "cook_chicken": "Junte a cebola e o frango, tampe e cozinhe em fogo médio até o frango ficar cozido e a cebola macia. Corte o frango em pedaços iguais e cozinhe 6–8 minutos até cocção segura e cebola translúcida.",
+        "cook_chicken": "Corte a coxa de frango em pedaços do mesmo tamanho. Junte a cebola e o frango, tape e cozinhe em lume médio, virando uma vez. Conte com cerca de 6 a 8 minutos, até a cebola ficar translúcida. Antes de juntar os ovos, confirme com um termómetro que o centro do pedaço de frango mais grosso atingiu pelo menos 74 °C (165 °F).",
         "first_egg": "Bata os ovos levemente e despeje cerca de três quartos sobre o frango. Tampe e cozinhe rapidamente. Despeje a primeira parte em espiral, tampe e deixe firmar sem mexer.",
-        "finish_egg": "Acrescente o restante do ovo, desligue o fogo e deixe descansar tampado por alguns instantes para manter a textura cremosa. Após o restante do ovo, use calor residual para resultado bem macio ou fogo baixo breve até o ponto desejado.",
+        "finish_egg": "Junte o restante ovo. Com ovos comuns, mantenha em lume baixo até o ovo ficar firme e atingir pelo menos 71,1 °C (160 °F) no ponto mais frio, confirmado com um termómetro. O temporizador de 30 segundos é apenas um lembrete e não comprova a cozedura. Para o acabamento cremoso tradicional, use apenas ovos pasteurizados próprios para consumo sem cozedura e siga as instruções da embalagem.",
         "assemble": "Sirva o frango, o ovo e o caldo temperado sobre arroz quente e finalize com mitsuba ou cebolinha. Deslize imediatamente sobre o arroz com o caldo restante; esperar resseca o ovo."
       },
       "description": "Donburi japonês de frango e cebola em dashi agridoce, finalizado com ovo macio sobre arroz. Adicionar o ovo em duas etapas cria texturas diferentes.",

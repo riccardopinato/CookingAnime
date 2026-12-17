@@ -12,7 +12,7 @@
     "ads": true,
     "in_app_purchases": true,
     "cloud_sync": false,
-    "foreground_service": false,
+    "foreground_service": true,
     "sensitive_permissions": false
   },
   "links": {
@@ -80,7 +80,7 @@
       "evidence": []
     },
     "fgs_declaration": {
-      "status": "NOT_APPLICABLE",
+      "status": "NOT_VERIFIED",
       "evidence": []
     }
   }

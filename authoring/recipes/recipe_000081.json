@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000081",
-  "contentVersion": 4,
+  "contentVersion": 5,
   "status": "published",
   "inspirationTitle": "Spy x Family",
   "animeReferences": [
@@ -165,7 +165,7 @@
         "step_2": "Transfer them immediately into water and ice to block the cooking, then peel them.",
         "step_3": "Separate 1 egg and cut it in half (it will serve for the center of the sandwich).",
         "step_4": "Crush the other 3 eggs in a bowl with the fork, leaving some visible pieces.",
-        "step_5": "Add Kewpie mayonnaise, milk, sugar, a pinch of salt and pepper to the dough of eggs.",
+        "step_5": "Mix the Kewpie mayonnaise, milk, sugar, a pinch of salt and pepper into the mashed eggs.",
         "step_6": "Mix well until you get a spreadable consistency.",
         "step_7": "Spread a veil of soft butter on the slices of bread.",
         "step_8": "Place half a hard-boiled egg in the middle of the slice and cover generously with the mixture of crushed eggs.",
@@ -269,11 +269,11 @@
         "step_2": "Transfiéralas inmediatamente al agua y al hielo para bloquear la cocción, luego pelícalas.",
         "step_3": "Separa 1 huevo y córtalo por la mitad (servirá para el centro del sándwich).",
         "step_4": "Aplasta los otros 3 huevos en un tazón con el tenedor, dejando algunos trozos visibles.",
-        "step_5": "Combina la mayonesa Kewpie, la leche, el azúcar, una pizca de sal y pimienta.",
-        "step_6": "Mezcla bien hasta obtener una consistencia untada.",
+        "step_5": "Añade a los huevos machacados la mayonesa Kewpie, la leche, el azúcar, una pizca de sal y pimienta.",
+        "step_6": "Mezcla bien hasta obtener una consistencia fácil de untar.",
         "step_7": "Pon un velo de mantequilla suave en las rebanadas de pan.",
         "step_8": "Coloca medio huevo cocido en el centro de la rebanada y cúbrelo generosamente con la mezcla de huevo triturado.",
-        "step_9": "Cúbrete con la segunda rebanada de pan.",
+        "step_9": "Cubre el relleno con otra rebanada de pan.",
         "step_10": "Presiona ligeramente el sándwich, luego envuélvelo en película durante 5 minutos.",
         "step_11": "Córtalo a la mitad exactamente en el centro del huevo para revelar la sección decorativa."
       }
@@ -322,8 +322,8 @@
         "step_3": "Séparez 1 oeuf et coupez-le en deux (il servira pour le centre du sandwich).",
         "step_4": "Écrasez les 3 autres œufs dans un bol avec une fourchette, laissant quelques morceaux visibles.",
         "step_5": "Joignez à la farce d'œufs la mayonnaise Kewpie, le lait, le sucre, une pincée de sel et de poivre.",
-        "step_6": "Amalgame bien jusqu'à ce que vous obteniez une texture inaltérable.",
-        "step_7": "Spaltez un voile de beurre doux sur les tranches de pain.",
+        "step_6": "Mélangez bien jusqu’à obtenir une garniture facile à tartiner.",
+        "step_7": "Étalez une fine couche de beurre ramolli sur les tranches de pain.",
         "step_8": "Mettez un demi-œuf dur au centre de la tranche et couvrez généreusement avec le composé d'œufs écrasés.",
         "step_9": "Couvrez avec la deuxième tranche de pain.",
         "step_10": "Appuyez légèrement sur le sandwich, puis enroulez-le en film pendant 5 minutes.",
@@ -336,7 +336,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Spy x Family, Detective Conan inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "pane_per_sandwich_morbido_senza_crosta": {
-          "name": "Brot für weiches Brot ohne Kruste (Shokupan)",
+          "name": "weiches Sandwichbrot ohne Kruste (Shokupan)",
           "note": null
         },
         "uovo_grandi": {
@@ -375,9 +375,9 @@
         "step_4": "Zerquetschen Sie die anderen 3 Eier in einer Schüssel mit der Gabel und lassen Sie einige Stücke sichtbar.",
         "step_5": "Kombinieren Sie die Mayonnaise Kewpie, Milch, Zucker, eine Prise Salz und Pfeffer mit den Eiern.",
         "step_6": "Amalgam gut, bis Sie eine bestreichbare Textur zu erhalten.",
-        "step_7": "Spreize einen Schleier von weicher Butter auf die Brotscheiben.",
+        "step_7": "Die Brotscheiben dünn mit weicher Butter bestreichen.",
         "step_8": "Legen Sie ein halbes festes Ei in die Mitte der Scheibe und decken großzügig mit der Mischung aus zerquetschten Eiern.",
-        "step_9": "Bedecken Sie das zweite Stück Brot.",
+        "step_9": "Die Füllung mit der zweiten Brotscheibe abdecken.",
         "step_10": "Drücken Sie das Sandwich leicht und wickeln Sie es 5 Minuten lang in einen Film.",
         "step_11": "Schneiden Sie es in der Mitte genau in der Mitte des Eis, um den dekorativen Abschnitt zu enthüllen."
       }
@@ -425,7 +425,7 @@
         "step_2": "Transfira- os imediatamente para água e gelo para bloquear o cozimento, em seguida, descasque- os.",
         "step_3": "Separe 1 ovo e corte- o ao meio (ele servirá para o centro do sanduíche).",
         "step_4": "Esmague os outros 3 ovos em uma tigela com o garfo, deixando algumas peças visíveis.",
-        "step_5": "Adicione maionese Kewpie, leite, açúcar, uma pitada de sal e pimenta à massa de ovos.",
+        "step_5": "Junte aos ovos esmagados a maionese Kewpie, o leite, o açúcar, uma pitada de sal e pimenta.",
         "step_6": "Misture bem até obter uma consistência espalhable.",
         "step_7": "Espalhe um véu de manteiga macia nas fatias de pão.",
         "step_8": "Coloque metade de um ovo duro no meio da fatia e cubra generosamente com a mistura de ovos esmagados.",

@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000089",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Demon Slayer",
   "animeReferences": [
@@ -96,7 +96,7 @@
       "animeContext": "This recipe is thematically inspired by Demon Slayer, Fruits Basket. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "riso_glutinoso_per_dolci": {
-          "name": "Gluteny rice for sweets (Mochigome)",
+          "name": "glutinous rice for sweets (mochigome)",
           "note": null
         },
         "riso_per_sushi_normale": {
@@ -116,7 +116,7 @@
         "step_1": "Wash the glutinous rice and the normal rice together until the water becomes clear.",
         "step_2": "Cook in a rice cooker or a saucepan with 280 ml of water; if using a saucepan, simmer for 15 minutes from the boil.",
         "step_3": "Leave to rest covered for 10 minutes.",
-        "step_4": "With a wooden pestle (Kine) or a spoon, it crushes the hot rice in the pot until the grains are partially discarded and the mixture becomes sticky and compact (without reducing it completely to mashed potatoes).",
+        "step_4": "Crush the hot rice in the pot with a wooden pestle or spoon until some grains break and the mixture sticks together; do not make a smooth purée.",
         "step_5": "Divide rice into 6 oval portions with moist hands.",
         "step_6": "Take a portion of Anko red bean jam (about 40g), flatten it on the palm of your hand protected by transparent film.",
         "step_7": "Place the rice oval in the middle of Anko's dough and wrap the Anko all around the rice by helping you with the film until it is completely covered.",
@@ -181,7 +181,7 @@
       "steps": {
         "step_1": "Lava juntos el arroz glutinoso y el arroz normal hasta que el agua se límpie.",
         "step_2": "Cuece el arroz en una arrocera o en una olla con 280 ml de agua durante 15 minutos desde que empiece a hervir.",
-        "step_3": "Deja reposar durante 10 minutos.",
+        "step_3": "Deja reposar tapado durante 10 minutos.",
         "step_4": "Con un mazo de madera (kine) o una cuchara, machaca el arroz caliente en la olla hasta que los granos queden parcialmente deshechos y la masa resulte pegajosa y compacta, sin convertirla por completo en puré.",
         "step_5": "Divide el arroz en 6 porciones ovaladas con las manos húmedas.",
         "step_6": "Toma una porción de mermelada de alubias rojas Anko (cerca de 40g), aplanala en la palma de la mano protegida con película transparente.",
@@ -195,7 +195,7 @@
       "animeContext": "Cette recette s'inspire librement de Demon Slayer, Fruits Basket. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "riso_glutinoso_per_dolci": {
-          "name": "riz à base de riz (Mochigome) pour dessert",
+          "name": "riz gluant pour desserts (mochigome)",
           "note": null
         },
         "riso_per_sushi_normale": {
@@ -212,7 +212,7 @@
         }
       },
       "steps": {
-        "step_1": "Lave ensemble le riz à base d'glutinos et le riz normal jusqu'à ce que l'eau devienne claire.",
+        "step_1": "Rincez ensemble le riz gluant et le riz ordinaire jusqu’à ce que l’eau soit claire.",
         "step_2": "Fais cuire le riz au cuiseur à riz ou dans une casserole avec 280 ml d’eau pendant 15 minutes à partir de l’ébullition.",
         "step_3": "Laissez reposer couvert pendant 10 minutes.",
         "step_4": "Avec un pilon en bois (Kine) ou une cuillère à soupe écrase le riz chaud dans la marmite jusqu'à ce que les grains soient partiellement défaits et le composé devient collant et compact (sans le réduire complètement à la purée).",
@@ -228,7 +228,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer, Fruits Basket inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "riso_glutinoso_per_dolci": {
-          "name": "Muskatnussreis (Mochigome)",
+          "name": "Klebreis für Süßspeisen (Mochigome)",
           "note": null
         },
         "riso_per_sushi_normale": {
@@ -240,12 +240,12 @@
           "note": null
         },
         "farina_kinako_o_semi_di_sesamo_neri_tostati": {
-          "name": "Kinako- oder Sesamsamenmehl, geröstet (optional für Varianten)",
+          "name": "Kinako-Mehl oder geröstete schwarze Sesamsamen (optional für Varianten)",
           "note": null
         }
       },
       "steps": {
-        "step_1": "Läsen Sie glutinösen und normalen Reis zusammen, bis das Wasser klar wird.",
+        "step_1": "Klebreis und normalen Reis gemeinsam waschen, bis das Wasser klar abläuft.",
         "step_2": "Den Reis im Reiskocher oder in einem Topf mit 280 ml Wasser ab dem Aufkochen 15 Minuten garen.",
         "step_3": "Lassen Sie 10 Minuten überdacht ruhen.",
         "step_4": "Den heißen Reis im Topf mit einem Holzstößel (kine) oder einem Löffel zerdrücken, bis die Körner teilweise zerfallen und die Masse klebrig und kompakt wird, ohne sie vollständig zu pürieren.",
@@ -261,7 +261,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Demon Slayer, Fruits Basket. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "riso_glutinoso_per_dolci": {
-          "name": "Arroz de glúten para doces (Mochigome)",
+          "name": "arroz glutinoso para doces (mochigome)",
           "note": null
         },
         "riso_per_sushi_normale": {
@@ -281,7 +281,7 @@
         "step_1": "Lave o arroz glutinoso e o arroz normal juntos até que a água fique clara.",
         "step_2": "Coza o arroz numa panela elétrica de arroz ou numa panela com 280 ml de água durante 15 minutos a partir do início da fervura.",
         "step_3": "Deixe para descansar coberto por 10 minutos.",
-        "step_4": "Com um pilho de madeira (Kine) ou uma colher, ele esmaga o arroz quente no pote até que os grãos sejam parcialmente descartados e a mistura se torne pegajosa e compacta (sem reduzi- lo completamente ao purê de batatas).",
+        "step_4": "Esmague o arroz quente na panela com um pilão de madeira ou uma colher. Desfaça apenas parte dos grãos, para obter uma massa pegajosa e compacta sem a reduzir a puré.",
         "step_5": "Dividir arroz em 6 porções ovais com mãos úmidas.",
         "step_6": "Tome uma porção da geleia de feijão vermelho Anko (cerca de 40g), aplane- a na palma da mão protegida por filme transparente.",
         "step_7": "Coloque o arroz oval no meio da massa do Anko e enrole o Anko ao redor do arroz, ajudando- o com o filme até que esteja completamente coberto.",

@@ -13,4 +13,3 @@ abstract interface class MonetizationPlatform {
 
   Future<String?> showPrivacyOptionsForm();
 }
-

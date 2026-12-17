@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000032",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "status": "published",
   "inspirationTitle": "Dorohedoro",
   "animeReferences": [
@@ -173,7 +173,7 @@
         "prep_cabbage_filling": "Salt the finely chopped cabbage lightly and leave 10 minutes, then squeeze it very dry. Mix with pork, scallion, garlic, ginger, soy sauce and sesame oil, stirring in one direction until the filling becomes tacky; keep chilled until folding.",
         "fold": "Place about a teaspoon of filling in the centre of each wrapper. Moisten only the rim, fold and pleat the front edge against the flat back edge, pressing out trapped air. Keep finished dumplings covered so the wrappers do not dry.",
         "brown_bases": "Heat a non-stick skillet over medium heat with neutral oil. Arrange gyoza flat-side down in a tight ring or rows and cook 2–3 minutes until the bases are evenly golden.",
-        "steam": "Whisk water and cornstarch until completely smooth and pour around, not directly over, the gyoza. Cover immediately and steam 5–6 minutes, until the pork filling is fully cooked and most liquid has evaporated.",
+        "steam": "Whisk water and cornstarch until completely smooth and pour around, not directly over, the gyoza. Cover immediately and steam 5–6 minutes, until the pork filling is fully cooked and most liquid has evaporated. Before serving, check with a food thermometer that the centre of the ground meat reaches at least 71.1°C (160°F); keep cooking if needed.",
         "crisp_wings": "Remove the lid and continue over medium heat until the remaining starch mixture dries into a thin golden lace. Add a few drops of sesame oil around the edge and cook another 1–2 minutes until crisp and releasing from the pan.",
         "invert_serve": "Loosen the edge with a thin spatula, place a large plate over the skillet and invert in one confident motion so the crisp lace faces upward. Serve immediately while the wing is brittle."
       }
@@ -236,7 +236,7 @@
         "prep_cabbage_filling": "Sala leggermente il cavolo tritato e lascialo riposare 10 minuti, poi strizzalo molto bene. Mescola con maiale, cipollotto, aglio, zenzero, soia e olio di sesamo, lavorando sempre nello stesso verso finché il ripieno diventa appiccicoso; tienilo freddo.",
         "fold": "Metti circa un cucchiaino di ripieno al centro di ogni disco. Inumidisci solo il bordo, piega e crea le pieghe sul lembo anteriore contro quello posteriore, espellendo l’aria. Copri i gyoza già formati perché non secchino.",
         "brown_bases": "Scalda una padella antiaderente a fuoco medio con olio neutro. Disponi i gyoza con la base piatta verso il basso e cuoci 2–3 minuti, finché il fondo è dorato in modo uniforme.",
-        "steam": "Mescola acqua e amido senza grumi e versa il liquido attorno ai gyoza, non sopra. Copri subito e cuoci 5–6 minuti, finché il maiale è completamente cotto e quasi tutto il liquido è evaporato.",
+        "steam": "Mescola acqua e amido senza grumi e versa il liquido attorno ai gyoza, non sopra. Copri subito e cuoci 5–6 minuti, finché il maiale è completamente cotto e quasi tutto il liquido è evaporato. Prima di servire, verifica con un termometro da cucina che il macinato raggiunga almeno 71,1 °C al centro; prosegui la cottura se necessario.",
         "crisp_wings": "Togli il coperchio e continua a fuoco medio finché l’amido rimasto forma una cialda sottile e dorata. Aggiungi poche gocce d’olio di sesamo sul bordo e cuoci ancora 1–2 minuti, finché il pizzo è croccante e si stacca.",
         "invert_serve": "Stacca il bordo con una spatola sottile, appoggia un piatto grande sulla padella e capovolgi con un gesto deciso, lasciando il pizzo in alto. Servi subito mentre è fragile e croccante."
       }
@@ -299,7 +299,7 @@
         "prep_cabbage_filling": "Sala la col 10 minutos y exprímela muy bien. Mezcla con cerdo, cebolleta, ajo, jengibre, soja y sésamo hasta que el relleno quede pegajoso; mantén frío.",
         "fold": "Pon una cucharadita de relleno, humedece el borde, pliega y sella expulsando aire. Mantén cubiertos los gyoza.",
         "brown_bases": "Dora las bases 2–3 minutos en sartén antiadherente con aceite.",
-        "steam": "Mezcla agua y maicena, vierte alrededor, tapa y cuece 5–6 minutos hasta que el cerdo esté cocido y casi no quede líquido.",
+        "steam": "Mezcla agua y maicena, vierte alrededor, tapa y cuece 5–6 minutos hasta que el cerdo esté cocido y casi no quede líquido. Antes de servir, comprueba con un termómetro de cocina que el centro de la carne picada alcance al menos 71,1 °C; sigue cocinando si hace falta.",
         "crisp_wings": "Destapa y cocina hasta formar una fina red dorada; añade unas gotas de aceite de sésamo y deja crujir 1–2 minutos.",
         "invert_serve": "Despega el borde e invierte sobre un plato grande. Sirve inmediatamente."
       }
@@ -362,7 +362,7 @@
         "prep_cabbage_filling": "Salez le chou 10 minutes puis essorez-le très fortement. Mélangez avec porc, ciboule, ail, gingembre, soja et sésame jusqu’à texture collante; gardez froid.",
         "fold": "Déposez une cuillère de farce, humidifiez le bord, plissez et chassez l’air. Gardez les gyoza couverts.",
         "brown_bases": "Dorez les bases 2–3 minutes dans une poêle antiadhésive huilée.",
-        "steam": "Mélangez eau et fécule, versez autour, couvrez et cuisez 5–6 minutes jusqu’à cuisson complète du porc et évaporation presque totale.",
+        "steam": "Mélangez eau et fécule, versez autour, couvrez et cuisez 5–6 minutes jusqu’à cuisson complète du porc et évaporation presque totale. Avant de servir, vérifiez au thermomètre de cuisine que la viande hachée atteint au moins 71,1 °C à cœur ; prolongez la cuisson si nécessaire.",
         "crisp_wings": "Découvrez et laissez sécher en fine dentelle dorée; ajoutez quelques gouttes d’huile de sésame et croustillez 1–2 minutes.",
         "invert_serve": "Décollez les bords et retournez sur un grand plat. Servez aussitôt."
       }
@@ -425,7 +425,7 @@
         "prep_cabbage_filling": "Kohl 10 Minuten leicht salzen und sehr gut ausdrücken. Mit Schweinehack, Frühlingszwiebel, Knoblauch, Ingwer, Soja und Sesamöl klebrig rühren; kalt halten.",
         "fold": "Je einen Teelöffel Füllung auflegen, Rand befeuchten, falten und ohne Luft einschließen. Fertige Gyoza abdecken.",
         "brown_bases": "Gyoza 2–3 Minuten mit der flachen Seite in geölter Antihaftpfanne goldbraun braten.",
-        "steam": "Wasser und Stärke glatt mischen, ringsum eingießen, abdecken und 5–6 Minuten dämpfen, bis das Fleisch gar und fast alle Flüssigkeit verdampft ist.",
+        "steam": "Wasser und Stärke glatt mischen, ringsum eingießen, abdecken und 5–6 Minuten dämpfen, bis das Fleisch gar und fast alle Flüssigkeit verdampft ist. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern des Hackfleischs prüfen; bei Bedarf weitergaren.",
         "crisp_wings": "Deckel abnehmen und die Stärkemischung zu einer dünnen goldenen Kruste trocknen lassen; wenig Sesamöl zugeben und 1–2 Minuten knusprig werden lassen.",
         "invert_serve": "Rand lösen und auf einen großen Teller stürzen. Sofort servieren."
       }
@@ -488,7 +488,7 @@
         "prep_cabbage_filling": "Salgue levemente a acelga por 10 minutos e esprema muito bem. Misture com porco, cebolinha, alho, gengibre, soja e óleo de gergelim até ficar pegajoso; mantenha frio.",
         "fold": "Coloque uma colher de recheio, umedeça a borda, faça pregas e retire o ar. Mantenha os gyoza cobertos.",
         "brown_bases": "Doure as bases por 2–3 minutos em frigideira antiaderente com óleo.",
-        "steam": "Misture água e amido, despeje ao redor, tampe e cozinhe 5–6 minutos até o porco estar totalmente cozido e quase toda a água evaporar.",
+        "steam": "Misture água e amido, despeje ao redor, tampe e cozinhe 5–6 minutos até o porco estar totalmente cozido e quase toda a água evaporar. Antes de servir, confirme com um termómetro de cozinha que o centro da carne picada atingiu pelo menos 71,1 °C; prolongue a cozedura se necessário.",
         "crisp_wings": "Destampe e deixe a mistura formar uma renda fina e dourada; acrescente gotas de óleo de gergelim e deixe crocante por 1–2 minutos.",
         "invert_serve": "Solte a borda e vire sobre um prato grande. Sirva imediatamente."
       }

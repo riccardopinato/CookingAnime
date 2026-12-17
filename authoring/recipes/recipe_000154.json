@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000154",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Demon Slayer",
   "animeReferences": [
@@ -135,7 +135,7 @@
           "note": null
         },
         "tofu_fermo_sbriciolato_a_mano": {
-          "name": "tofu firm crumbled by hand",
+          "name": "firm tofu, crumbled by hand",
           "note": null
         },
         "radice_di_daikon_a_fettine": {
@@ -152,7 +152,7 @@
         },
         "brodo_kombu_dashi": {
           "name": "Kombu Dashi broth (vegetarian)",
-          "note": null
+          "note": "The times exclude making the kombu dashi. For a vegetarian dish, use fish-free dashi."
         },
         "salsa_di_soia": {
           "name": "Soy sauce",
@@ -182,7 +182,7 @@
         "step_4": "Pour the kombu dashi, bring to light boil and cook covered for about 8-10 minutes, until the roots are tender.",
         "step_5": "Season with soy sauce and mirin and taste the broth before adding more salt.",
         "step_6": "Cook the udon in a separate pot for the required time, drain well and distribute them in the bowls.",
-        "step_7": "Pour over the soup with tofu and vegetables.",
+        "step_7": "Ladle the tofu and vegetable soup over the udon.",
         "step_8": "Complete with chives and shichimi togarashi and serve very hot."
       }
     },
@@ -213,7 +213,7 @@
         },
         "brodo_kombu_dashi": {
           "name": "brodo Kombu Dashi (vegetariano)",
-          "note": null
+          "note": "Il tempo per preparare il dashi di kombu non è incluso. Per la versione vegetariana usa solo dashi senza pesce."
         },
         "salsa_di_soia": {
           "name": "salsa di soia",
@@ -249,7 +249,7 @@
     },
     "es": {
       "title": "Kenchin udon — sopa budista de udon con tofu y raíces",
-      "description": "El Kenchin Udon es una sopa de udon con tofu desmenuzado y raíces como daikon y zanahoria en caldo de kombu. Las verduras se cocinan en la base, mientras que los fideos se levantan por separado y se unen en los cuencos al servicio. Los udons se lessan por separado y se recubren con sopa con tofu y raíces, completadas con cebollina y shichimi.",
+      "description": "El kenchin udon combina fideos udon, tofu desmenuzado y raíces como el daikon y la zanahoria en un caldo de kombu. Las verduras se cuecen en el caldo y los fideos, en una olla aparte. Reparte los udon entre los cuencos, vierte la sopa por encima y termina con cebollino y shichimi.",
       "animeContext": "Esta receta está inspirada temáticamente en Demon Slayer, Yuru Camp△. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "confezioni_di_udon_freschi_o_congelati": {
@@ -274,7 +274,7 @@
         },
         "brodo_kombu_dashi": {
           "name": "caldo Kombu Dashi (vegetariano)",
-          "note": null
+          "note": "El tiempo para preparar el dashi de kombu no está incluido. Para la versión vegetariana, usa dashi sin pescado."
         },
         "salsa_di_soia": {
           "name": "Salsa de soja",
@@ -289,7 +289,7 @@
           "note": null
         },
         "erba_cipollina_e_shichimi_togarashi_1_erba_cipollina": {
-          "name": "Cebolletas",
+          "name": "cebollino",
           "note": null
         },
         "erba_cipollina_e_shichimi_togarashi_2_shichimi_togarashi": {
@@ -299,18 +299,18 @@
       },
       "steps": {
         "step_1": "Escurrir el tofu y desmenuzarlo gruesamente; cortar daikon, zanahoria y shiitake en trozos del tamaño similar.",
-        "step_2": "Calienta el aceite de sésamo en cazuela y rosola el tofu hasta que algunas partes toman color.",
+        "step_2": "Calienta el aceite de sésamo en una cazuela y saltea el tofu hasta que se dore por algunas partes.",
         "step_3": "Añade el daikon, la zanahoria y las setas shiitake, y saltea durante unos 3 minutos.",
-        "step_4": "Vierta el kombu dashi, lleva a un hervor suave y hornear cubierto durante unos 8-10 minutos, hasta que las raíces se mantienen.",
+        "step_4": "Vierte el dashi de kombu, llévalo a un hervor suave y deja cocer con la tapa puesta unos 8–10 minutos, hasta que las raíces estén tiernas.",
         "step_5": "Sazona con salsa de soja y mirin y prueba el caldo antes de añadir más sal.",
         "step_6": "Cuece los udon en una olla aparte durante el tiempo indicado, escúrrelos bien y repártelos entre los cuencos.",
-        "step_7": "Vierta sobre la sopa con tofu y verduras.",
-        "step_8": "Completa con cebollina y shichimi togarashi y sirvientes muy calientes."
+        "step_7": "Vierte la sopa de tofu y verduras sobre los fideos udon.",
+        "step_8": "Termina con cebollino y shichimi togarashi y sirve la sopa bien caliente."
       }
     },
     "fr": {
       "title": "Kenchin udon — soupe d’udon bouddhique au tofu et légumes-racines",
-      "description": "Le Kenchin Udon est une soupe d'oudon avec du tofu débridé et des racines comme daikon et carotte en bouillon de kombu. Les légumes sont cuits dans la base, tandis que les nouilles sont lissées séparément et unies dans les bols au service. Les udons sont lissés séparément et recouverts de soupe avec du tofu et des racines, complétée par de la ciboulette et des chichimi.",
+      "description": "Le kenchin udon associe des nouilles udon à du tofu émietté et à des légumes-racines, comme le daikon et la carotte, dans un bouillon de kombu. Les légumes cuisent dans le bouillon et les nouilles dans une autre casserole. Versez la soupe sur les udon et garnissez de ciboulette et de shichimi.",
       "animeContext": "Cette recette s'inspire librement de Demon Slayer, Yuru Camp△. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "confezioni_di_udon_freschi_o_congelati": {
@@ -318,7 +318,7 @@
           "note": null
         },
         "tofu_fermo_sbriciolato_a_mano": {
-          "name": "tofu serré à la main",
+          "name": "tofu ferme émietté à la main",
           "note": null
         },
         "radice_di_daikon_a_fettine": {
@@ -334,8 +334,8 @@
           "note": null
         },
         "brodo_kombu_dashi": {
-          "name": "brodo Kombu dashi (végétarien)",
-          "note": null
+          "name": "dashi de kombu (bouillon végétarien)",
+          "note": "La préparation du dashi de kombu n’est pas incluse dans le temps indiqué. Pour la version végétarienne, utilisez un dashi sans poisson."
         },
         "salsa_di_soia": {
           "name": "Sauce de soja",
@@ -359,19 +359,19 @@
         }
       },
       "steps": {
-        "step_1": "Découpe le tofu et déchire grossièrement; coupe daikon, carotte et shiitake en morceaux de taille similaire.",
-        "step_2": "Chauffez l'huile de sésame dans la casserole et roulez le tofu jusqu'à ce que certaines parties prennent la couleur.",
+        "step_1": "Égouttez le tofu et émiettez-le grossièrement. Coupez le daikon, la carotte et les shiitakés en morceaux de taille semblable.",
+        "step_2": "Faites chauffer l’huile de sésame dans une casserole et faites revenir le tofu jusqu’à ce qu’il soit doré par endroits.",
         "step_3": "Ajouter daikon, carotte et shiitake et sauter pendant environ 3 minutes.",
-        "step_4": "Versez le kombu dashi, apportez à la légère bulle et cuire couvert pendant environ 8-10 minutes, jusqu'à ce que les racines sont tendres.",
+        "step_4": "Versez le dashi de kombu, portez à léger frémissement et laissez cuire à couvert environ 8 à 10 minutes, jusqu’à ce que les légumes-racines soient tendres.",
         "step_5": "Assaisonne avec la sauce soja et le mirin ; goûte le bouillon avant d’ajouter davantage de sel.",
         "step_6": "Fais cuire les nouilles udon dans une casserole séparée pendant le temps indiqué, égoutte-les et répartis-les dans les bols.",
-        "step_7": "Versez sur la soupe avec du tofu et des légumes.",
-        "step_8": "Complétez avec ciboulette et chichimi togarashi et servez très chaud."
+        "step_7": "Versez la soupe au tofu et aux légumes sur les udon.",
+        "step_8": "Garnissez de ciboulette et de shichimi togarashi et servez bien chaud."
       }
     },
     "de": {
       "title": "Kenchin Udon – buddhistische Udon-Suppe mit Tofu und Wurzelgemüse",
-      "description": "Das Kenchin Udon ist eine Suppe aus Udon mit zerbröckeltem Tofu und Wurzeln wie Daikon und Karotte aus kombu-Brühe. Gemüse wird in der Basis gekocht, während Nudeln getrennt gekocht und in den Schüsseln im Dienst zusammengefügt werden. Die Udon-Nudeln werden separat gekocht und in Schalen mit der Suppe aus Tofu und Wurzelgemüse serviert; zum Schluss mit Schnittlauch und Shichimi garnieren.",
+      "description": "Kenchin Udon ist eine Nudelsuppe mit zerbröseltem Tofu und Wurzelgemüse wie Daikon und Karotte in Kombu-Brühe. Das Gemüse gart in der Brühe, die Udon-Nudeln werden separat gekocht. Zum Servieren die Suppe über die Nudeln in den Schalen gießen und mit Schnittlauch und Shichimi garnieren.",
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer, Yuru Camp△ inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "confezioni_di_udon_freschi_o_congelati": {
@@ -379,7 +379,7 @@
           "note": null
         },
         "tofu_fermo_sbriciolato_a_mano": {
-          "name": "Tofu still von Hand zerbröckelt",
+          "name": "fester Tofu, von Hand zerbröselt",
           "note": null
         },
         "radice_di_daikon_a_fettine": {
@@ -396,7 +396,7 @@
         },
         "brodo_kombu_dashi": {
           "name": "Kombu Dashi (vegetarische Brühe)",
-          "note": null
+          "note": "Die Zubereitung des Kombu-Dashi ist zeitlich nicht eingerechnet. Für die vegetarische Variante Dashi ohne Fisch verwenden."
         },
         "salsa_di_soia": {
           "name": "Sojasoße",
@@ -420,19 +420,19 @@
         }
       },
       "steps": {
-        "step_1": "Schütte den Tofu und zerbröckle ihn grob; schneide Daikon, Karotte und Shiitake in Stücke ähnlicher Größe.",
-        "step_2": "Erhitzt Sesamöl in Kasserolle und rostet Tofu, bis einige Teile Farbe bekommen.",
+        "step_1": "Den Tofu abtropfen lassen und grob zerbröseln. Daikon, Karotte und Shiitake in ähnlich große Stücke schneiden.",
+        "step_2": "Das Sesamöl in einem Topf erhitzen und den Tofu anbraten, bis er stellenweise goldbraun ist.",
         "step_3": "Daikon, Karotte und Shiitake zugeben und etwa 3 Minuten unter Rühren anbraten.",
         "step_4": "Das Kombu-Dashi zugießen, leicht aufkochen lassen und zugedeckt etwa 8–10 Minuten garen, bis das Wurzelgemüse weich ist.",
         "step_5": "Würze mit Sojasoße und Mirin und probiere die Brühe, bevor du noch mehr Salz hinzufügst.",
         "step_6": "Die Udon-Nudeln im separaten Topf für die angegebene Zeit garen, gründlich abgießen und auf die Schüsseln verteilen.",
-        "step_7": "Gieße mit Tofu und Gemüse über die Suppe.",
-        "step_8": "Komplett mit Schnittlauch und togarashi Schichimi und serviert sehr heiß."
+        "step_7": "Die Suppe mit Tofu und Gemüse über die Udon-Nudeln gießen.",
+        "step_8": "Mit Schnittlauch und Shichimi Togarashi garnieren und sehr heiß servieren."
       }
     },
     "pt": {
       "title": "Kenchin udon — sopa budista de udon com tofu e raízes",
-      "description": "O Kenchin Udon é uma sopa de udon com tofu desmoronado e raízes como daikon e cenoura no caldo de kombu. Os vegetais são cozidos na base, enquanto os noodles são fervidos separadamente e unidos nas tigelas de serviço. Os udon são fervidos separadamente e cobertos com sopa com tofu e raízes, completados por cebola e shichimi.",
+      "description": "O kenchin udon é uma sopa de massa udon com tofu esfarelado e raízes como o daikon e a cenoura em caldo de kombu. Coza os legumes no caldo e a massa à parte. Divida a massa pelas tigelas, deite a sopa por cima e termine com cebolinho e shichimi.",
       "animeContext": "Esta receita inspira-se tematicamente em Demon Slayer, Yuru Camp△. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "confezioni_di_udon_freschi_o_congelati": {
@@ -440,7 +440,7 @@
           "note": null
         },
         "tofu_fermo_sbriciolato_a_mano": {
-          "name": "a firma tofu desmoronou à mão",
+          "name": "tofu firme esfarelado à mão",
           "note": null
         },
         "radice_di_daikon_a_fettine": {
@@ -456,8 +456,8 @@
           "note": null
         },
         "brodo_kombu_dashi": {
-          "name": "Cofre Kombu Dashi (vegetário)",
-          "note": null
+          "name": "caldo dashi de kombu (vegetariano)",
+          "note": "O tempo para preparar o dashi de kombu não está incluído. Para a versão vegetariana, use dashi sem peixe."
         },
         "salsa_di_soia": {
           "name": "Molho de soja",
@@ -472,7 +472,7 @@
           "note": null
         },
         "erba_cipollina_e_shichimi_togarashi_1_erba_cipollina": {
-          "name": "cebolinha",
+          "name": "cebolinho",
           "note": null
         },
         "erba_cipollina_e_shichimi_togarashi_2_shichimi_togarashi": {
@@ -481,14 +481,14 @@
         }
       },
       "steps": {
-        "step_1": "Esgote o tofu e desfaça- o grossamente; corte o daikon, a cenoura e o shiitake em pedaços de tamanho semelhante.",
-        "step_2": "Aqueça o óleo de sésamo em uma panela e marrom o tofu até que algumas partes tenham cor.",
+        "step_1": "Escorra o tofu e esfarele-o grosseiramente. Corte o daikon, a cenoura e os shiitake em pedaços de tamanho semelhante.",
+        "step_2": "Aqueça o óleo de sésamo num tacho e salteie o tofu até começar a alourar em alguns pontos.",
         "step_3": "Junte o daikon, a cenoura e os shiitake e salteie durante cerca de 3 minutos.",
-        "step_4": "Despeje o dashi kombu, leve à luz e cozinhe coberto por cerca de 8-10 minutos, até que as raízes estejam tenras.",
-        "step_5": "Sazonar com molho de soja e mirin e saborear o caldo antes de adicionar mais sal.",
-        "step_6": "Cozinhe o udon em um pote separado para o tempo necessário, escorra bem e distribua- os nas tigelas.",
-        "step_7": "Verter sobre a sopa com tofu e legumes.",
-        "step_8": "Completo com cebola e shichimi togarashi e servir muito quente."
+        "step_4": "Junte o dashi de kombu e deixe levantar uma fervura suave. Tape o tacho e coza durante cerca de 8–10 minutos, até as raízes ficarem tenras.",
+        "step_5": "Tempere com molho de soja e mirin e prove o caldo antes de acrescentar mais sal.",
+        "step_6": "Coza a massa udon numa panela à parte durante o tempo indicado. Escorra-a bem e distribua-a pelas tigelas.",
+        "step_7": "Deite a sopa de tofu e legumes sobre a massa udon.",
+        "step_8": "Termine com cebolinho e shichimi togarashi e sirva a sopa bem quente."
       }
     }
   }

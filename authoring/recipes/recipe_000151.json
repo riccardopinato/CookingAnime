@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000151",
-  "contentVersion": 6,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Dragon Ball",
   "animeReferences": [
@@ -131,7 +131,7 @@
   "locales": {
     "en": {
       "title": "Chashu Bun — steamed buns stuffed with braised pork",
-      "description": "The Chashu Bun are soft sandwiches of leavened dough, shaped like a shell and steamed. After cooking they are opened and stuffed with glazed chashu pork slices, cucumber and onion. Steam sandwiches rest before cooking, then are opened and filled with frosted chashu, cucumber and onion.",
+      "description": "Chashu buns are soft steamed buns made with yeast dough. Fold each piece of dough into a shell shape and let it rest before steaming. Open the warm buns and fill them with slices of glazed chashu pork, fresh cucumber and spring onion. Allow 1 hour for rising and another 15 minutes for resting before about 12 minutes of steaming. Make the chashu in advance if not already prepared.",
       "animeContext": "This recipe is thematically inspired by Dragon Ball, Food Wars!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "farina_tipo_00": {
@@ -139,7 +139,7 @@
           "note": null
         },
         "lievito_di_birra_secco": {
-          "name": "dry beer yeast",
+          "name": "dry baker's yeast",
           "note": null
         },
         "zucchero": {
@@ -159,11 +159,11 @@
           "note": null
         },
         "maiale_chashu": {
-          "name": "Chashu pig (braised pork belly) passed into a pan",
-          "note": null
+          "name": "chashu (braised pork belly), reheated in a pan",
+          "note": "The times assume the chashu is already braised."
         },
         "salsa_della_brasatura_del_chashu_ridotta": {
-          "name": "reduced Chashu malting sauce",
+          "name": "reduced chashu braising liquid",
           "note": null
         },
         "cetriolo_a_fettine_sottili": {
@@ -180,20 +180,20 @@
         }
       },
       "steps": {
-        "step_1": "Melt the yeast and sugar in warm water.",
+        "step_1": "Dissolve the yeast and sugar in lukewarm water.",
         "step_2": "In a bowl, add flour, salt, oil and liquid.",
-        "step_3": "Knead for about 10 minutes until you get a smooth and elastic pan.",
-        "step_4": "Let rise for 1 hour until doubling.",
+        "step_3": "Knead for about 10 minutes, until the dough is smooth and elastic.",
+        "step_4": "Cover the dough and let it rise for 1 hour, until doubled in size.",
         "step_5": "Roll out the dough at about 1 cm thick and make 4 oval discs.",
-        "step_6": "Brush the surface with little oil and fold each disc in half, shaped like a shell, inserting a piece of paper oven inside to prevent it from being sold.",
-        "step_7": "Leave the sandwiches to rest for 15 minutes, then cook in the steam basket for about 12 minutes on medium heat.",
-        "step_8": "Gently open the hot sandwiches, remove the inside baking paper.",
+        "step_6": "Brush each oval lightly with oil and fold it in half like a shell. Slip a small piece of baking paper between the layers to keep them from sticking together.",
+        "step_7": "Let the buns rest for 15 minutes, then steam them in a steamer basket over medium heat for about 12 minutes.",
+        "step_8": "Gently open the warm buns and remove the baking paper.",
         "step_9": "Fill the steamed buns with chashu slices glazed in their sauce, fresh cucumber slices, spring onion and a drizzle of mayonnaise."
       }
     },
     "it": {
       "title": "Chashu Bun (Panino al Vapore Farcito con Maiale Brasato)",
-      "description": "I Chashu Bun sono panini soffici di impasto lievitato, modellati a conchiglia e cotti al vapore. Dopo la cottura vengono aperti e farciti con fettine di maiale chashu glassato, cetriolo e cipollotto. I panini a vapore riposano prima della cottura, poi vengono aperti e riempiti con chashu glassato, cetriolo e cipollotto.",
+      "description": "I Chashu Bun sono panini soffici di impasto lievitato, modellati a conchiglia e cotti al vapore. Dopo la cottura vengono aperti e farciti con fettine di maiale chashu glassato, cetriolo e cipollotto. I panini a vapore riposano prima della cottura, poi vengono aperti e riempiti con chashu glassato, cetriolo e cipollotto. Prevedi 1 ora di lievitazione e altri 15 minuti di riposo prima di circa 12 minuti di cottura al vapore. Prepara il chashu in anticipo se non lo hai già pronto.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Dragon Ball, Food Wars!. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "farina_tipo_00": {
@@ -222,7 +222,7 @@
         },
         "maiale_chashu": {
           "name": "maiale Chashu (pancia di maiale brasata) ripassato in padella",
-          "note": null
+          "note": "I tempi presuppongono che il chashu sia già brasato."
         },
         "salsa_della_brasatura_del_chashu_ridotta": {
           "name": "salsa della brasatura del Chashu ridotta",
@@ -255,7 +255,7 @@
     },
     "es": {
       "title": "Chashu bun — panecillos al vapor rellenos de cerdo braseado",
-      "description": "Los Chashu Bun son sándwiches suaves de masa leudada, moldeados con concha y cocidos al vapor. Después de la cocción se abren y rellenan con rodajas de cerdo chashu glaseado, pepino y cebolla. Los sándwiches de vapor descansan antes de la cocción, luego se abren y llenan con chashu glaseado, pepino y cebolla.",
+      "description": "Los chashu buns son panecillos suaves de masa fermentada que se cuecen al vapor. Dobla la masa en forma de concha y déjala reposar antes de la cocción. Abre los panecillos calientes y rellénalos con lonchas de cerdo chashu glaseado, pepino fresco y cebolleta. Calcula 1 hora de levado y 15 minutos más de reposo antes de unos 12 minutos al vapor. Prepara el chashu de antemano si no lo tienes listo.",
       "animeContext": "Esta receta está inspirada temáticamente en Dragon Ball, Food Wars!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "farina_tipo_00": {
@@ -263,7 +263,7 @@
           "note": null
         },
         "lievito_di_birra_secco": {
-          "name": "levadura de cerveza seca",
+          "name": "levadura seca de panadería",
           "note": null
         },
         "zucchero": {
@@ -283,11 +283,11 @@
           "note": null
         },
         "maiale_chashu": {
-          "name": "cerdo Chashu (panza de cerdo asada) repasada en sartén",
-          "note": null
+          "name": "chashu (panceta de cerdo braseada), calentado en la sartén",
+          "note": "Los tiempos indicados presuponen que el chashu ya está braseado."
         },
         "salsa_della_brasatura_del_chashu_ridotta": {
-          "name": "salsa de la brasa del Chashu reducida",
+          "name": "jugo de cocción del chashu reducido",
           "note": null
         },
         "cetriolo_a_fettine_sottili": {
@@ -306,18 +306,18 @@
       "steps": {
         "step_1": "Disuelve la levadura y el azúcar en agua tibia.",
         "step_2": "En un tazón, une harina, sal, aceite y líquido.",
-        "step_3": "Amasar durante unos 10 minutos, hasta que consigas un plato liso y elástico.",
-        "step_4": "Deja que la levadura se cubra durante 1 hora hasta que se duplique.",
-        "step_5": "Extiende la masa a aproximadamente 1 cm de espesor y obtiene 4 discos ovalados.",
-        "step_6": "Aprieta la superficie con poco aceite y dobla cada disco por la mitad, en forma de concha, insertando un trozo de papel horno en el interior para evitar que se quede.",
-        "step_7": "Deja reposar los sándwiches durante 15 minutos, luego cocínalos en la cesta de vapor durante unos 12 minutos a fuego medio.",
-        "step_8": "Abre suavemente los sándwiches calientes, elimina el papel del horno interior.",
+        "step_3": "Amasa durante unos 10 minutos, hasta que la masa quede lisa y elástica.",
+        "step_4": "Tapa la masa y déjala fermentar durante 1 hora, hasta que doble su volumen.",
+        "step_5": "Estira la masa hasta que tenga aproximadamente 1 cm de grosor y corta 4 discos ovalados.",
+        "step_6": "Pincela la superficie con un poco de aceite y dobla cada disco por la mitad en forma de concha. Coloca un trocito de papel de horno entre las dos capas para que no se peguen.",
+        "step_7": "Deja reposar los panecillos durante 15 minutos. Cuécelos en una cesta de vapor a fuego medio durante unos 12 minutos.",
+        "step_8": "Abre con cuidado los panecillos calientes y retira el papel de horno.",
         "step_9": "Rellena los panes al vapor con lonchas de chashu glaseadas con su salsa, rodajas de pepino fresco, cebolleta y un poco de mayonesa."
       }
     },
     "fr": {
       "title": "Chashu bun — brioches vapeur farcies de porc braisé",
-      "description": "Les Chashu Bun sont des sandwichs moelleux de pâte levain, façonnés en coquille et cuits à la vapeur. Après la cuisson, ils sont ouverts et farcis avec des tranches de porc chashu glacé, concombre et oignon. Les sandwiches à vapeur se reposent avant la cuisson, puis sont ouverts et remplis de chashu glacé, concombre et oignon.",
+      "description": "Les chashu buns sont de petits pains moelleux en pâte levée, cuits à la vapeur. Pliez les disques de pâte en forme de coquille et laissez-les reposer avant la cuisson. Ouvrez les pains encore chauds et garnissez-les de tranches de porc chashu laqué, de concombre et de cébette. Prévoyez 1 heure de levée puis 15 minutes de repos avant environ 12 minutes à la vapeur. Préparez le chashu à l’avance s’il n’est pas déjà prêt.",
       "animeContext": "Cette recette s'inspire librement de Dragon Ball, Food Wars!. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "farina_tipo_00": {
@@ -325,7 +325,7 @@
           "note": null
         },
         "lievito_di_birra_secco": {
-          "name": "levure de bière sèche",
+          "name": "levure de boulanger sèche",
           "note": null
         },
         "zucchero": {
@@ -345,11 +345,11 @@
           "note": null
         },
         "maiale_chashu": {
-          "name": "Cochon Chashu (panxon de porc brasé) remis en poêle",
-          "note": null
+          "name": "chashu (poitrine de porc braisée) réchauffé à la poêle",
+          "note": "Les temps indiqués supposent que le chashu est déjà braisé."
         },
         "salsa_della_brasatura_del_chashu_ridotta": {
-          "name": "Sauce de brassage du Chashu réduite",
+          "name": "jus de braisage du chashu réduit",
           "note": null
         },
         "cetriolo_a_fettine_sottili": {
@@ -368,18 +368,18 @@
       "steps": {
         "step_1": "Dissoudre la levure et le sucre dans l'eau tiède.",
         "step_2": "Dans un bol, ajoutez de la farine, du sel, de l'huile et du liquide.",
-        "step_3": "Pétrissez pendant environ 10 minutes jusqu'à ce que vous obteniez un petit pain lisse et élastique.",
+        "step_3": "Pétrissez environ 10 minutes, jusqu’à obtenir une pâte lisse et élastique.",
         "step_4": "Laissez lever couvert pendant 1 heure jusqu'au doublement.",
-        "step_5": "Allongez la pâte à environ 1 cm d'épaisseur et tirez 4 disques ovales.",
-        "step_6": "Spennelle la surface avec peu d'huile et plie chaque disque en moitié, en forme de coquille, en insérant un morceau de papier four à l'intérieur pour éviter qu'il ne se solde.",
-        "step_7": "Laissez reposer les sandwichs pendant 15 minutes, puis faites cuire dans le panier à vapeur pendant environ 12 minutes à feu moyen.",
-        "step_8": "Ouvrez doucement les sandwichs chauds, éliminez le papier four intérieur.",
+        "step_5": "Abaissez la pâte sur environ 1 cm d’épaisseur et découpez 4 disques ovales.",
+        "step_6": "Badigeonnez la surface d’un peu d’huile et pliez chaque disque en deux pour former une coquille. Glissez un morceau de papier cuisson entre les deux faces pour éviter qu’elles ne collent.",
+        "step_7": "Laissez reposer les petits pains 15 minutes, puis faites-les cuire dans un panier vapeur à feu moyen pendant environ 12 minutes.",
+        "step_8": "Ouvrez délicatement les petits pains encore chauds et retirez le papier cuisson.",
         "step_9": "Garnissez les pains vapeur de tranches de chashu nappées de sauce, de rondelles de concombre frais, de cébette et d’un filet de mayonnaise."
       }
     },
     "de": {
       "title": "Chashu Bun – gedämpfte Brötchen mit geschmortem Schweinefleisch",
-      "description": "Die Chashu Buns sind flauschige Brötchen aus Sauerteig, geformt mit Muscheln und gedämpft gekocht. Nach dem Kochen werden sie geöffnet und mit geglastem Schweineschmalz, Gurke und Zwiebel gefüllt. Die Dampfbrötchen ruhen vor dem Kochen, dann werden sie geöffnet und mit glasiertem Chashu, Gurke und Zwiebel gefüllt.",
+      "description": "Chashu Buns sind weiche, gedämpfte Brötchen aus Hefeteig. Die Teigstücke werden muschelförmig zusammengeklappt und ruhen vor dem Dämpfen. Die warmen Brötchen vorsichtig öffnen und mit glasierten Chashu-Scheiben vom Schwein, frischer Gurke und Frühlingszwiebeln füllen. 1 Stunde Gehzeit und weitere 15 Minuten Ruhezeit vor rund 12 Minuten im Dampf einplanen. Chashu bei Bedarf vorher zubereiten.",
       "animeContext": "Dieses Rezept ist thematisch von Dragon Ball, Food Wars! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "farina_tipo_00": {
@@ -387,7 +387,7 @@
           "note": null
         },
         "lievito_di_birra_secco": {
-          "name": "Trockenbierhefe",
+          "name": "Trockenbackhefe",
           "note": null
         },
         "zucchero": {
@@ -407,11 +407,11 @@
           "note": null
         },
         "maiale_chashu": {
-          "name": "Chashu-Schweine (Schweinespeck) in der Pfanne",
-          "note": null
+          "name": "Chashu (geschmorter Schweinebauch), in der Pfanne erwärmt",
+          "note": "Die Zeitangaben setzen bereits geschmortes Chashu voraus."
         },
         "salsa_della_brasatura_del_chashu_ridotta": {
-          "name": "Reduzierte Chashu-Sauce",
+          "name": "eingekochter Schmorsud vom Chashu",
           "note": null
         },
         "cetriolo_a_fettine_sottili": {
@@ -429,19 +429,19 @@
       },
       "steps": {
         "step_1": "Lösen Sie Hefe und Zucker im warmen Wasser.",
-        "step_2": "In einer Schüssel, fügen Sie Mehl, Salz, Öl und Flüssigkeit.",
-        "step_3": "Füge etwa 10 Minuten lang ein, bis du ein glattes, elastisches Päckchen bekommst.",
-        "step_4": "Lassen Sie für 1 Stunde bis zur Verdopplung bedeckt.",
-        "step_5": "Legen Sie den Teig auf ca. 1 cm dick und erhält 4 ovale Scheiben.",
-        "step_6": "Spenden Sie die Oberfläche mit wenig Öl und falten Sie jede Scheibe in der Mitte, in Form einer Schale, indem Sie ein Stück Backpapier innen, um zu verhindern, dass es fest.",
-        "step_7": "Lassen Sie die Sandwiches für 15 Minuten ruhen, dann kochen Sie sie im Dampfkorb für etwa 12 Minuten bei mittlerer Hitze.",
-        "step_8": "Öffne die warmen Sandwiches sanft, lösche das Backpapier.",
-        "step_9": "Machen Sie mit gut geglasten Chashu-Fetzen mit seiner Soße, frischen Gurke-Fetzen, Frühlingszwiebeln und einem Mayonnaisefaden."
+        "step_2": "Mehl, Salz, Öl und die Flüssigkeit in einer Schüssel vermischen.",
+        "step_3": "Etwa 10 Minuten kneten, bis der Teig glatt und elastisch ist.",
+        "step_4": "Den Teig zugedeckt 1 Stunde gehen lassen, bis sich sein Volumen verdoppelt hat.",
+        "step_5": "Den Teig etwa 1 cm dick ausrollen und 4 ovale Scheiben ausstechen.",
+        "step_6": "Die Oberfläche dünn mit Öl bestreichen und jede Scheibe wie eine Muschel zusammenklappen. Ein Stück Backpapier dazwischenlegen, damit die Teighälften nicht zusammenkleben.",
+        "step_7": "Die Brötchen 15 Minuten ruhen lassen und anschließend im Dämpfkorb bei mittlerer Hitze etwa 12 Minuten dämpfen.",
+        "step_8": "Die warmen Brötchen vorsichtig öffnen und das Backpapier entfernen.",
+        "step_9": "Die Brötchen mit Chashu-Scheiben, die mit der Sauce glasiert sind, frischen Gurkenscheiben, Frühlingszwiebeln und etwas Mayonnaise füllen."
       }
     },
     "pt": {
       "title": "Chashu bun — pãezinhos a vapor recheados com porco estufado",
-      "description": "O Chashu Bun é um sanduíche macio de massa leveda, em forma de casca e vaporizado. Após o cozimento, são abertos e recheados com fatias de porco chashu vitrificadas, pepino e cebola. Os sanduíches de vapor descansam antes de cozinhar, em seguida, são abertos e preenchidos com chashu, pepino e cebola.",
+      "description": "Os chashu buns são pãezinhos macios de massa levedada, cozidos a vapor. Dobre os discos de massa em forma de concha e deixe-os repousar antes da cozedura. Abra os pães ainda quentes e recheie-os com fatias de porco chashu glaseado, pepino fresco e cebola de rama. Conte com 1 hora para levedar e mais 15 minutos de repouso antes de cerca de 12 minutos a vapor. Prepare o chashu de antemão se ainda não estiver pronto.",
       "animeContext": "Esta receita inspira-se tematicamente em Dragon Ball, Food Wars!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "farina_tipo_00": {
@@ -449,7 +449,7 @@
           "note": null
         },
         "lievito_di_birra_secco": {
-          "name": "fermento de cerveja seca",
+          "name": "fermento de padeiro seco",
           "note": null
         },
         "zucchero": {
@@ -469,11 +469,11 @@
           "note": null
         },
         "maiale_chashu": {
-          "name": "Chashu porco (barriga de porco esmagada) passou para uma panela",
-          "note": null
+          "name": "chashu (barriga de porco estufada), aquecido na frigideira",
+          "note": "Os tempos indicados pressupõem que o chashu já está estufado."
         },
         "salsa_della_brasatura_del_chashu_ridotta": {
-          "name": "molho de malte Chashu reduzido",
+          "name": "molho reduzido da cozedura do chashu",
           "note": null
         },
         "cetriolo_a_fettine_sottili": {
@@ -490,15 +490,15 @@
         }
       },
       "steps": {
-        "step_1": "Derreta a levedura e o açúcar em água morna.",
+        "step_1": "Dissolva o fermento e o açúcar na água morna.",
         "step_2": "Em uma tigela, adicione farinha, sal, óleo e líquido.",
-        "step_3": "Amarrar por cerca de 10 minutos até obter uma panela suave e elástica.",
-        "step_4": "Deixe subir por 1 hora até duplicar.",
-        "step_5": "Role a massa com cerca de 1 cm de espessura e faça 4 discos ovais.",
-        "step_6": "Escove a superfície com pouco óleo e dobre cada disco ao meio, em forma de shell, inserindo um pedaço de forno de papel dentro para evitar que ele seja vendido.",
-        "step_7": "Deixe os sanduíches descansar por 15 minutos, e depois cozinhe na cesta de vapor por cerca de 12 minutos a fogo médio.",
-        "step_8": "Abra suavemente os sanduíches quentes, remova o papel de cozimento interno.",
-        "step_9": "Faça com fatias de Chashu bem geladas com seu molho, fatias de pepino fresco, cebola de rama e um fio de maionese."
+        "step_3": "Amasse durante cerca de 10 minutos, até obter uma massa lisa e elástica.",
+        "step_4": "Tape a massa e deixe-a levedar durante 1 hora, até duplicar de volume.",
+        "step_5": "Estenda a massa até ficar com cerca de 1 cm de espessura e corte 4 discos ovais.",
+        "step_6": "Pincele a superfície com um pouco de óleo e dobre cada disco ao meio, em forma de concha. Coloque um pedaço de papel vegetal entre as camadas para não colarem.",
+        "step_7": "Deixe os pãezinhos repousar durante 15 minutos. Coza-os num cesto a vapor em lume médio durante cerca de 12 minutos.",
+        "step_8": "Abra os pãezinhos quentes com cuidado e retire o papel vegetal.",
+        "step_9": "Recheie com fatias de chashu bem envolvidas no próprio molho, rodelas de pepino fresco, cebola de rama e um fio de maionese."
       }
     }
   }

@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000110",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -103,15 +103,15 @@
   "locales": {
     "en": {
       "title": "Motsunabe — Fukuoka-style offal and leek hotpot",
-      "description": "The Motsunabe cooks tripe or other clean offals together with cabbage, Chinese leeks and aromas in a tasty broth. The preparation of the offal requires special attention before cooking; the vegetables are added in time to remain recognizable. The nira is added in the last minutes of cooking the offal, which require careful cleaning before entering the broth.",
+      "description": "Motsunabe combines cleaned, precooked tripe or other offal with cabbage and tofu in a savoury broth. Reheat the offal according to the package directions, and add the nira in the final minutes.",
       "animeContext": "This recipe is thematically inspired by Food Wars!, Golden Kamuy. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "trippa_o_frattaglie_di_manzo_maiale_pulite": {
-          "name": "Trippe or offal of clean beef/pig",
+          "name": "cleaned, precooked beef or pork tripe or other offal",
           "note": null
         },
         "cespo_di_cavolo_cappuccio_sfogliato": {
-          "name": "Cabbage cap, peeled",
+          "name": "head of green cabbage, leaves separated",
           "note": null
         },
         "erba_cipollina_porri_cinesi": {
@@ -140,14 +140,14 @@
         "step_2": "Boil it for about 1 minute, drain and rinse: this phase eliminates impurities and part of the smell without melting the fat too much.",
         "step_3": "Prepare the broth with dashi, garlic, chilli and miso or soy sauce. Season it well, as the cabbage and tofu will dilute the flavour.",
         "step_4": "Place the cabbage on the bottom of the nabe, add tofu and offal and pour the broth until you partially cover the ingredients.",
-        "step_5": "Bring to the boil and cook the offal for about 10-15 minutes, until they become swollen and tender.",
+        "step_5": "Bring the broth to a gentle simmer and heat the precooked offal thoroughly according to the package directions. Allow about 10–15 minutes as a guide.",
         "step_6": "Add the nira cut into sticks in the last few minutes, without mixing too much.",
         "step_7": "Taste the broth, adjust the miso or soy and serve the boiling nabe directly from the pot."
       }
     },
     "it": {
       "title": "Motsunabe (Stufato di Frattaglie e Porri di Fukuoka)",
-      "description": "Il Motsunabe cuoce trippa o altre frattaglie pulite insieme a cavolo, porri cinesi e aromi in un brodo saporito. La preparazione delle frattaglie richiede particolare attenzione prima della cottura; le verdure si aggiungono per tempo in modo da rimanere riconoscibili. Il nira si aggiunge negli ultimi minuti di cottura delle frattaglie, che richiedono pulizia accurata prima di entrare nel brodo.",
+      "description": "Il Motsunabe riunisce trippa o altre frattaglie già pulite e precotte, cavolo e tofu in un brodo saporito. Le frattaglie si scaldano seguendo le istruzioni della confezione; negli ultimi minuti si aggiunge il nira.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Food Wars!, Golden Kamuy. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "trippa_o_frattaglie_di_manzo_maiale_pulite": {
@@ -184,22 +184,22 @@
         "step_2": "Sbollentale per circa 1 minuto, scolale e sciacquale: questa fase elimina impurità e parte dell’odore senza sciogli troppo il grasso.",
         "step_3": "Prepara il brodo con dashi, aglio, peperoncino e miso oppure salsa di soia, mantenendolo saporito perché cavolo e tofu lo diluiranno.",
         "step_4": "Sistema il cavolo sul fondo del nabe, aggiungi tofu e frattaglie e versa il brodo fino a coprire parzialmente gli ingredienti.",
-        "step_5": "Porta a sobbollore e cuoci le frattaglie per circa 10-15 minuti, finché diventano gonfie e tenere.",
+        "step_5": "Porta a sobbollore e riscalda bene le frattaglie già precotte secondo le indicazioni della confezione; considera 10–15 minuti indicativi.",
         "step_6": "Aggiungi il nira tagliato in bastoncini negli ultimi minuti, senza mescolare eccessivamente.",
         "step_7": "Assaggia il brodo, regola il miso o la soia e servi il nabe bollente direttamente dalla pentola."
       }
     },
     "es": {
       "title": "Motsunabe — estofado de casquería y puerros de Fukuoka",
-      "description": "El Motsunabe se cuece trippa u otros despojos limpios junto con col, puerros chinos y aromas en un caldo sabroso. La preparación de los despojos requiere especial atención antes de la cocción; las verduras se añaden a tiempo para permanecer reconocibles. El nira se añade en los últimos minutos de cocción de los despojos, que requieren limpieza precisa antes de entrar en el caldo.",
+      "description": "El motsunabe reúne callos u otras vísceras ya limpios y precocidos, repollo y tofu en un caldo sabroso. Calienta las vísceras según las indicaciones del envase y añade el nira en los últimos minutos.",
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Golden Kamuy. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "trippa_o_frattaglie_di_manzo_maiale_pulite": {
-          "name": "Trippa o despojos de ternera/cerdo limpios",
+          "name": "callos u otras vísceras de vacuno o cerdo, limpios y precocidos",
           "note": null
         },
         "cespo_di_cavolo_cappuccio_sfogliato": {
-          "name": "cespo de col, capuchón desgrasado",
+          "name": "repollo con las hojas separadas",
           "note": null
         },
         "erba_cipollina_porri_cinesi": {
@@ -235,15 +235,15 @@
     },
     "fr": {
       "title": "Motsunabe — fondue japonaise aux abats et poireaux de Fukuoka",
-      "description": "Le motsunabe fait mijoter des tripes ou d'autres abats soigneusement nettoyés avec du chou, des poireaux chinois et des arômes dans un bouillon savoureux. La préparation des abats nécessite une attention particulière avant la cuisson; les légumes s'ajoutent à temps pour rester reconnaissables. Le nira s'ajoute dans les dernières minutes de cuisson des abats, qui nécessitent un nettoyage soigné avant d'entrer dans le bouillon.",
+      "description": "Le motsunabe réunit des tripes ou d’autres abats nettoyés et précuits, du chou et du tofu dans un bouillon savoureux. Réchauffez les abats selon les indications du fabricant et ajoutez le nira dans les dernières minutes.",
       "animeContext": "Cette recette s'inspire librement de Food Wars!, Golden Kamuy. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "trippa_o_frattaglie_di_manzo_maiale_pulite": {
-          "name": "Trippes ou abats de bœuf/porc nettoyés",
+          "name": "tripes ou autres abats de bœuf ou de porc, nettoyés et précuits",
           "note": null
         },
         "cespo_di_cavolo_cappuccio_sfogliato": {
-          "name": "cespo de chou capucin",
+          "name": "chou pommé, feuilles séparées",
           "note": null
         },
         "erba_cipollina_porri_cinesi": {
@@ -269,25 +269,25 @@
       },
       "steps": {
         "step_1": "Utilisez uniquement des tripes ou abats déjà nettoyés et précuits, conformément aux instructions du fournisseur. Coupez-les en morceaux réguliers avec des ustensiles propres ; les 10 à 15 minutes de réchauffage ne suffisent pas à cuire des abats crus.",
-        "step_2": "Débollental pendant environ 1 minute, écolière et rincée: cette phase élimine les impuretés et une partie de l'odeur sans trop dissoudre la graisse.",
+        "step_2": "Blanchissez les morceaux précuits environ 1 minute, puis égouttez-les et rincez-les. Cette étape atténue les odeurs sans faire fondre trop de graisse.",
         "step_3": "Prépare le bouillon avec le dashi, l’ail, le piment et le miso ou la sauce soja. Assaisonne-le suffisamment, car le chou et le tofu en atténueront le goût.",
         "step_4": "Placez le chou sur le fond du nabe, ajoutez du tofu et des abats et versez le bouillon jusqu'à couvrir partiellement les ingrédients.",
-        "step_5": "Portez à frémissement et faites cuire les abats pendant environ 10-15 minutes, jusqu'à ce qu'ils deviennent bien chauds et tendres.",
+        "step_5": "Portez le bouillon à frémissement et réchauffez complètement les abats précuits selon les indications de l’emballage. Comptez environ 10 à 15 minutes à titre indicatif.",
         "step_6": "Ajouter le nira coupé en bâtonnets dans les dernières minutes, sans trop mélanger.",
         "step_7": "Goûtez le bouillon, règlez le miso ou le soja et servez le nabe bouillant directement à partir de la casserole."
       }
     },
     "de": {
       "title": "Motsunabe – Innereien-Lauch-Hotpot aus Fukuoka",
-      "description": "Der Motsunabe koch trippa oder andere gereinigte Schlachtnebenerzeugnisse zusammen mit Kohl, chinesischen Lauch und Aromen in einer schmackhaften Brühe. Die Zubereitung der Schlachtnebenerzeugnisse erfordert besondere Aufmerksamkeit vor dem Kochen; das Gemüse wird rechtzeitig hinzugefügt, um erkennbar zu bleiben. Das Nira wird in den letzten Minuten des Kochens der Schlachtnebenerzeugnisse hinzugefügt, die gründlich gereinigt werden müssen, bevor sie in die Brühe gelangen.",
+      "description": "Motsunabe vereint gereinigte, vorgegarte Kutteln oder andere Innereien mit Kohl und Tofu in einer kräftigen Brühe. Die Innereien nach Packungsanweisung erhitzen, den Nira erst in den letzten Minuten hinzugeben.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Golden Kamuy inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "trippa_o_frattaglie_di_manzo_maiale_pulite": {
-          "name": "Trübe oder Schlachtnebenerzeugnisse von gereinigtem Rind/Schwein",
+          "name": "bereits gereinigte und vorgegarte Kutteln oder andere Innereien vom Rind oder Schwein",
           "note": null
         },
         "cespo_di_cavolo_cappuccio_sfogliato": {
-          "name": "Kraussalat-Kautschuk (Kautschuk)",
+          "name": "Kopf Weißkohl, Blätter voneinander gelöst",
           "note": null
         },
         "erba_cipollina_porri_cinesi": {
@@ -323,19 +323,19 @@
     },
     "pt": {
       "title": "Motsunabe — guisado de miudezas e alho-francês de Fukuoka",
-      "description": "O Motsunabe cozinha tripe ou outras miudezas limpas juntamente com repolho, puerros chineses e aromas num caldo saboroso. A preparação das miudezas requer especial atenção antes de cozinhar; os legumes são adicionados a tempo para permanecer reconhecíveis. O nira é adicionado nos últimos minutos de cozimento das miudezas, que requerem limpeza cuidadosa antes de entrar no caldo.",
+      "description": "O motsunabe junta tripas ou outras miudezas já limpas e pré-cozidas, couve e tofu num caldo saboroso. Aqueça as miudezas conforme as instruções da embalagem e acrescente o nira nos minutos finais.",
       "animeContext": "Esta receita inspira-se tematicamente em Food Wars!, Golden Kamuy. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "trippa_o_frattaglie_di_manzo_maiale_pulite": {
-          "name": "Trippe ou miudeza de carne limpa/porco",
+          "name": "tripas ou outras miudezas de bovino ou suíno, já limpas e pré-cozidas",
           "note": null
         },
         "cespo_di_cavolo_cappuccio_sfogliato": {
-          "name": "Tampão de cabedal, descascado",
+          "name": "couve-repolho com as folhas separadas",
           "note": null
         },
         "erba_cipollina_porri_cinesi": {
-          "name": "Crianças/Porros chineses (Nira)",
+          "name": "cebolinho-chinês (nira)",
           "note": null
         },
         "brodo_dashi_con_aglio_e_peperoncino_1_brodo_dashi_con_aglio": {
@@ -360,7 +360,7 @@
         "step_2": "Ferva por cerca de 1 minuto, escorra e enxagua: esta fase elimina impurezas e parte do cheiro sem derreter a gordura demais.",
         "step_3": "Prepare o caldo com dashi, alho, malagueta e miso ou molho de soja. Tempere bem, pois a couve e o tofu vão suavizar o sabor.",
         "step_4": "Coloque o repolho no fundo do nabe, adicione tofu e miudezas e derrame o caldo até que você cubra parcialmente os ingredientes.",
-        "step_5": "Traga à ebulição e cozinhe as miudezas por cerca de 10-15 minutos, até que fiquem inchadas e tenras.",
+        "step_5": "Deixe o caldo levantar fervura branda e aqueça bem as miudezas pré-cozidas de acordo com a embalagem. Conte cerca de 10 a 15 minutos como referência.",
         "step_6": "Adicione o nira cortado em paus nos últimos minutos, sem misturar demais.",
         "step_7": "Prove o caldo, ajuste o miso ou a soja e sirva o nabe fervente diretamente do pote."
       }

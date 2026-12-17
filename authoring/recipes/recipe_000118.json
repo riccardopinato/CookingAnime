@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000118",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Jujutsu Kaisen",
   "animeReferences": [
@@ -136,12 +136,12 @@
         }
       },
       "steps": {
-        "step_1": "Warm the kakuni gently in its bottom until the meat is soft and the fat is shiny again; do not boil it hard.",
+        "step_1": "Gently warm the kakuni in its braising liquid until the meat is tender and the fat looks glossy again. Do not let it boil hard.",
         "step_2": "Bring the dashi to a boil and season with soy sauce and mirin, tasting before adding more salt.",
         "step_3": "In a separate pot cook the udon according to the package, then drain them very well.",
         "step_4": "Rinse the udon quickly only if required by the type used, then transfer them to the preheated bowls.",
         "step_5": "Pour the boiling broth on the udon and gently separate the threads with the chopsticks.",
-        "step_6": "Add two pieces of kakuni per serving and add a spoon of the bottom of the lard to intensify the flavor.",
+        "step_6": "Add two pieces of kakuni per serving and spoon over a little of its braising liquid for more flavor.",
         "step_7": "Complete with spring onion and a small amount of karashi on the edge of the bowl and serve immediately."
       }
     },
@@ -263,7 +263,7 @@
           "note": null
         },
         "finitura_karashi_7": {
-          "name": "karachi",
+          "name": "Karashi (moutarde japonaise)",
           "note": null
         }
       },
@@ -317,7 +317,7 @@
         "step_3": "Die Udon-Nudeln nach Packungsangabe in einem separaten Topf garen und anschließend gründlich abgießen.",
         "step_4": "Die Udon-Nudeln nur dann kurz abspülen, wenn dies für die verwendete Sorte vorgesehen ist; anschließend in vorgewärmte Schüsseln geben.",
         "step_5": "Die kochend heiße Brühe über die Udon-Nudeln gießen und die Nudelstränge behutsam mit Essstäbchen trennen.",
-        "step_6": "Pro Portion zwei Stücke Kakuni und fügen Sie einen Löffel aus dem Boden der Deuterium, um den Geschmack zu verstärken.",
+        "step_6": "Pro Portion zwei Stücke Kakuni auf die Nudeln legen und einen Löffel Schmorsud darübergeben, damit der Geschmack kräftiger wird.",
         "step_7": "Komplett mit Frühlingszwiebeln und eine kleine Menge Karashi am Rand der Schüssel und servieren Sie sofort."
       }
     },
@@ -351,7 +351,7 @@
           "note": null
         },
         "finitura_karashi_7": {
-          "name": "karashi@ info: whatsthis",
+          "name": "Karashi (mostarda japonesa)",
           "note": null
         }
       },

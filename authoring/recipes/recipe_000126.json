@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000126",
-  "contentVersion": 6,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -159,7 +159,7 @@
         "step_3": "Prepare a fluid batter with flour, egg and cold water, without working too hard.",
         "step_4": "Pass every skewer into the batter and then into the panko, pressing just to create a uniform layer.",
         "step_5": "Bring the oil to 170-175°C and fry a few skewers at a time, adjusting the times according to the ingredient.",
-        "step_6": "Drain on the grill and let stand for one minute; check that meat and shrimp are cooked in the middle.",
+        "step_6": "Drain the skewers on a wire rack and let them rest for one minute. Check that the meat and shrimp are cooked through.",
         "step_7": "Serve hot with kushikatsu sauce or tonkatsu separately, avoiding to leave the skewers immersed in the sauce."
       }
     },
@@ -263,7 +263,7 @@
         "step_3": "Prepara una masa fluida con harina, huevo y agua fría, sin trabajar demasiado.",
         "step_4": "Pasa cada brocheta por la masa y luego por el panko, presionando suavemente para lograr una cobertura uniforme.",
         "step_5": "Lleva el aceite a 170-175°C y fríe unos pocos pinchos a la vez, ajustando los tiempos según el ingrediente.",
-        "step_6": "Escurrir sobre la parrilla y dejar reposar un minuto; comprobar que la carne y el camarón están cocidos en el centro.",
+        "step_6": "Deja escurrir las brochetas sobre una rejilla y déjalas reposar un minuto. Comprueba que la carne y los camarones se hayan cocido hasta el centro.",
         "step_7": "Sirve las brochetas calientes con salsa kushikatsu o tonkatsu aparte, sin dejarlas sumergidas en ella."
       }
     },
@@ -311,11 +311,11 @@
       },
       "steps": {
         "step_1": "Couper le porc, les crevettes, l'oignon et la racine de lotus en morceaux similaires, assez petits pour cuire en même temps, et les enfiler séparément sur les brochettes.",
-        "step_2": "Essuyez bien tous les ingrédients et infarctus légèrement pour favoriser l'adhésion de la pâte.",
+        "step_2": "Épongez bien les ingrédients, puis farinez-les légèrement pour que la pâte y adhère.",
         "step_3": "Préparez une pâte fluide avec de la farine, de l'œuf et de l'eau froide, sans en faire trop.",
         "step_4": "Il passe chaque brochette dans la pâte, puis dans le panko, en appuyant juste pour créer une couche uniforme.",
         "step_5": "Apporte de l'huile à 170-175°C et frire quelques brochettes à la fois, en réglant les temps en fonction de l'ingrédient.",
-        "step_6": "Essayez sur le grill et laissez reposer une minute; vérifiez que la viande et les crevettes sont cuites au centre.",
+        "step_6": "Égouttez les brochettes sur une grille et laissez-les reposer une minute. Vérifiez que la viande et les crevettes sont cuites à cœur.",
         "step_7": "Servir chaud avec la sauce kushikatsu ou tonkatsu à part, en évitant de laisser les brochettes immergées dans la sauce."
       }
     },
@@ -389,7 +389,7 @@
           "note": null
         },
         "cipolla_e_lotus_negli_spiedini_2_radice_di_loto_negli_spiedini": {
-          "name": "Raiz de lótus em brochuras",
+          "name": "Raiz de lótus para as espetadas",
           "note": null
         },
         "farina_per_pastella": {
@@ -415,11 +415,11 @@
       },
       "steps": {
         "step_1": "Corte a carne de porco, os camarões, a cebola e a raiz de lótus em pedaços pequenos de tamanho semelhante e coloque-os separadamente em espetos.",
-        "step_2": "Seque todos os ingredientes e farinha ligeiramente para favorecer a adesão da massa.",
+        "step_2": "Seque bem os ingredientes e polvilhe-os ligeiramente com farinha para a massa aderir.",
         "step_3": "Prepare uma massa de fluido com farinha, ovo e água fria, sem trabalhar muito duro.",
         "step_4": "Passe cada espeto pela massa e depois pelo panko, pressionando ligeiramente para formar uma camada uniforme.",
         "step_5": "Aqueça o óleo a 170–175 °C e frite poucos espetos de cada vez, ajustando a duração ao ingrediente.",
-        "step_6": "Esgote a grelha e deixe- a ficar por um minuto; verifique que carne e camarão são cozidos no meio.",
+        "step_6": "Deixe os espetos escorrer sobre uma grelha e repousar um minuto. Verifique se a carne e os camarões estão bem cozinhados no centro.",
         "step_7": "Sirva os espetos quentes com molho kushikatsu ou tonkatsu à parte, sem os deixar mergulhados no molho."
       }
     }

@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000073",
-  "contentVersion": 4,
+  "contentVersion": 5,
   "status": "published",
   "inspirationTitle": "Emiya-san Chi no Kyou no Gohan",
   "animeReferences": [
@@ -164,8 +164,8 @@
         "step_4": "Drain it and rinse it under warm water.",
         "step_5": "In the clean pot add 400ml of water, Sake, Mirin, soy sauce and sugar, bring to a boil.",
         "step_6": "Combine boiled pork cubes, cover with an Otoshibuta (or a baking paper disc) and cook over very low heat for another 40 minutes until the meat is incredibly tender and soft.",
-        "step_7": "Add the boiled eggs peeled in the pot in the last 15 minutes of cooking to make them flavor in the brown background.",
-        "step_8": "Place the tender pork cubes and the egg cut in half in the bottom plates, nappa with the bottom of the cooking and accompany with a pinch of mustard Karashi."
+        "step_7": "Add the peeled hard-boiled eggs for the last 15 minutes of cooking so they absorb the flavour of the braising liquid.",
+        "step_8": "Serve the tender pork cubes and halved eggs in shallow bowls, spoon over the reduced braising liquid and add a little karashi mustard."
       }
     },
     "it": {
@@ -267,11 +267,11 @@
         "step_1": "Corta la barriga de cerdo a cubotes grandes de alrededor de 4-5 cm.",
         "step_2": "Pon el cerdo en una olla grande, cúbrelo con agua y añade el jengibre y la parte verde de las cebolletas.",
         "step_3": "Deja cocer a fuego lento durante 45 minutos para retirar parte del exceso de grasa.",
-        "step_4": "Escaléalo y enjuáguelo bajo agua tibia.",
+        "step_4": "Escurre la panceta cocida y enjuágala brevemente con agua tibia.",
         "step_5": "En la olla limpia agregas 400 ml de agua, el Sake, el Mirin, la salsa de soja y el azúcar, lo que hace hervir.",
         "step_6": "Une los cubos de cerdo hervidos, cubre con un Otoshibuta (o un disco de papel horno) y deja cocinar a fuego muy bajo durante otros 40 minutos hasta que la carne sea increíblemente tierna y suave.",
         "step_7": "Añade los huevos cocidos y pelados durante los últimos 15 minutos de cocción para que absorban el sabor del caldo oscuro.",
-        "step_8": "Arregla los cubos de cerdo muy tierna y el huevo cortado por la mitad en los platos de fondo, almohadilla con el fondo de cocción estrecho y acompaña con una pizca de mostaza Karashi."
+        "step_8": "Sirve los dados de cerdo tierno y los huevos partidos en platos hondos, báñalos con el jugo de cocción reducido y acompaña con un poco de mostaza karashi."
       }
     },
     "fr": {
@@ -284,7 +284,7 @@
           "note": null
         },
         "fettine_di_zenzero_fresco": {
-          "name": "Coquilles de gingembre frais",
+          "name": "tranches de gingembre frais",
           "note": null
         },
         "cipollotto": {
@@ -324,7 +324,7 @@
         "step_5": "Dans la casserole propre ajoutez 400 ml d'eau, le Sake, le Mirin, la sauce soja et le sucre, porte à ébullition.",
         "step_6": "Combinez les cubes de porc bouillis, couvrez avec un Otoshibuta (ou un disque de papier four) et laissez cuire à feu très bas pendant encore 40 minutes jusqu'à ce que la viande soit incroyablement tendre et douce.",
         "step_7": "Combinez les œufs durs épluchés dans la casserole dans les 15 dernières minutes de cuisson pour les faire savourer au fond brun.",
-        "step_8": "Il range les cubes de porc très tendre et l'œuf coupé en deux dans les assiettes de fond, nappa avec le fond de cuisson étroit et accompagne avec une pincée de moutarde Karashi."
+        "step_8": "Répartissez le porc tendre et les œufs coupés en deux dans des assiettes creuses. Nappez du jus de cuisson réduit et accompagnez d’un peu de moutarde karashi."
       }
     },
     "de": {
@@ -337,7 +337,7 @@
           "note": null
         },
         "fettine_di_zenzero_fresco": {
-          "name": "Ingwerschnecken, frisch",
+          "name": "Scheiben frischer Ingwer",
           "note": null
         },
         "cipollotto": {
@@ -376,8 +376,8 @@
         "step_4": "Schütte es aus und spüle es unter warmem Wasser aus.",
         "step_5": "In den sauberen Topf fügen Sie 400ml Wasser hinzu, Sake, Mirin, Sojasauce und Zucker, führt zum Kochen.",
         "step_6": "Kombinieren Sie die gekochten Schweinewürfel, decken Sie sie mit einem Otoshibuta (oder einer Backpapierscheibe) und lassen Sie sie 40 Minuten lang mit sehr geringem Feuer kochen, bis das Fleisch unglaublich zart und weich ist.",
-        "step_7": "Kombinieren Sie die gekochten Eier, die in den letzten 15 Minuten im Topf geschält wurden, um sie im braunen Boden zu würzen.",
-        "step_8": "Machen Sie die Würfel des sehr zarten Schweins und das Ei in der Mitte in den Platten geschnitten, nappa mit dem kleinen Kochfeld und begleitet mit einer Prise Senf Karashi."
+        "step_7": "Die bereits hart gekochten, geschälten Eier in den letzten 15 Minuten in den Sud geben, damit sie den Geschmack aufnehmen.",
+        "step_8": "Das zarte Schweinefleisch und die halbierten Eier in tiefen Tellern anrichten, mit dem eingekochten Sud übergießen und etwas Karashi-Senf dazugeben."
       }
     },
     "pt": {
@@ -430,7 +430,7 @@
         "step_5": "No pote limpo adicionar 400ml de água, Sake, Mirin, molho de soja e açúcar, trazer a ebulição.",
         "step_6": "Combine cubos de porco fervido, cubra com um Otoshibuta (ou um disco de papel para assar) e cozinhe a fogo muito baixo por mais 40 minutos até que a carne seja incrivelmente tenra e macia.",
         "step_7": "Adicione os ovos cozidos descascados no pote nos últimos 15 minutos de cozimento para torná- los saborosos no fundo marrom.",
-        "step_8": "Coloque os cubos de porco tenros e o ovo cortado ao meio nos pratos inferiores, nappa com o fundo do cozimento e acompanhe com uma pitada de mostarda Karashi."
+        "step_8": "Sirva os cubos de porco e os ovos cortados ao meio em pratos fundos; regue com o molho de cozedura reduzido e acompanhe com um pouco de mostarda karashi."
       }
     }
   }

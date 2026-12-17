@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000077",
-  "contentVersion": 6,
+  "contentVersion": 9,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -115,7 +115,7 @@
           "note": null
         },
         "riso_per_sushi_cotto_al_vapore": {
-          "name": "rice for steamed sushi",
+          "name": "steamed sushi rice",
           "note": null
         },
         "salsa_di_soia": {
@@ -141,7 +141,7 @@
       },
       "steps": {
         "step_1": "In a saucepan, add soy sauce, Mirin, Sake and sugar.",
-        "step_2": "Boil over low heat for 5 minutes until the sauce thickens and becomes syrupy and shiny, if the eel is frozen, completely thaw it in the refrigerator.",
+        "step_2": "Boil over low heat for 5 minutes until the sauce thickens and becomes syrupy and shiny, if the eel is frozen, completely thaw it in the refrigerator. Use only fully cooked kabayaki eel and follow the package thawing instructions, including removing any vacuum packaging beforehand if directed.",
         "step_3": "Place the fillets on a baking sheet covered with baking paper.",
         "step_4": "Brush them with the Tare sauce and heat them in a ventilated oven or under the grill at 200°C for 6-8 minutes until the surface simmers and becomes caramelized.",
         "step_5": "Fill the bowls (Donburi) with hot white rice.",
@@ -186,7 +186,7 @@
       },
       "steps": {
         "step_1": "In un pentolino, unisci salsa di soia, Mirin, Sake e zucchero.",
-        "step_2": "Fai sobbollire a fuoco basso per 5 minuti finché la salsa si addensa diventando sciropposa e lucida, Se l’anguilla è congelata, scongelala completamente in frigorifero.",
+        "step_2": "Fai sobbollire a fuoco basso per 5 minuti finché la salsa si addensa diventando sciropposa e lucida, Se l’anguilla è congelata, scongelala completamente in frigorifero. Usa soltanto anguilla kabayaki già cotta, e scongelala come indicato sulla confezione (prima rimuovi il sottovuoto se l’etichetta lo prescrive).",
         "step_3": "Adagia i filetti su una teglia rivestita di carta forno.",
         "step_4": "Spennellali con la salsa Tare e scaldali in forno ventilato o sotto il grill a 200°C per 6-8 minuti finché la superficie sobbolle e diventa caramellata.",
         "step_5": "Riempi le ciotole (Donburi) con il riso bianco caldo.",
@@ -202,7 +202,7 @@
       "ingredients": {
         "anguilla_grigliata": {
           "name": "Anguilla a la parrilla (Unagi Kabayaki, disponible congelada en las tiendas asiáticas)",
-          "note": null
+          "note": "Utiliza anguila kabayaki ya cocinada y, si está congelada, sigue las instrucciones de descongelación de su envase."
         },
         "riso_per_sushi_cotto_al_vapore": {
           "name": "arroz para sushi cocido al vapor",
@@ -230,8 +230,8 @@
         }
       },
       "steps": {
-        "step_1": "En una olla, combina salsa de soja, Mirin, Sake y azúcar.",
-        "step_2": "Deja que la salsa hierva suavemente durante 5 minutos, hasta que espese y quede brillante y almibarada. Si la anguila está congelada, descongélala por completo en el frigorífico.",
+        "step_1": "Usa anguila kabayaki ya cocinada y sigue las instrucciones de descongelación. Si viene envasada al vacío y la etiqueta indica mantenerla congelada hasta su uso, sácala de la bolsa antes de descongelarla en la nevera. Combina la salsa de soja, el mirin, el sake y el azúcar en un cazo.",
+        "step_2": "Deja que la salsa hierva suavemente durante 5 minutos mientras espesa hasta quedar brillante y almibarada. Usa anguila kabayaki ya cocinada. Si está congelada, sigue las instrucciones del envase y sácala de la bolsa al vacío antes de descongelar cuando así se indique.",
         "step_3": "Ajusta los filetes sobre una bandeja cubierta de papel de horno.",
         "step_4": "Pincela los filetes con salsa tare y caliéntalos en el horno ventilado o bajo el grill a 200 °C durante 6–8 minutos, hasta que la superficie burbujee y se caramelice.",
         "step_5": "Llena los cuencos (Donburi) con arroz blanco caliente.",
@@ -247,7 +247,7 @@
       "ingredients": {
         "anguilla_grigliata": {
           "name": "anguille grillée (Unagi Kabayaki, disponible surgelée dans les magasins asiatiques)",
-          "note": null
+          "note": "Utilisez de l’anguille kabayaki déjà cuite et, si elle est surgelée, suivez les consignes de décongélation de son emballage."
         },
         "riso_per_sushi_cotto_al_vapore": {
           "name": "riz pour sushis cuit à la vapeur",
@@ -275,14 +275,14 @@
         }
       },
       "steps": {
-        "step_1": "Dans une casserole, ajoutez de la sauce soja, Mirin, Sake et du sucre.",
-        "step_2": "Laissez mijoter la sauce 5 minutes à feu doux, jusqu'à ce qu'elle soit brillante et sirupeuse. Si l'anguille est surgelée, décongelez-la entièrement au réfrigérateur.",
+        "step_1": "Utilisez de l’anguille kabayaki déjà cuite et suivez les consignes de décongélation. Si elle est emballée sous vide avec la mention de la conserver surgelée jusqu’à son utilisation, retirez-la du sachet avant de la décongeler au réfrigérateur. Mélangez la sauce soja, le mirin, le saké et le sucre dans une casserole.",
+        "step_2": "Laissez mijoter la sauce 5 minutes à feu doux, jusqu’à ce qu’elle soit brillante et sirupeuse. Utilisez de l’anguille kabayaki déjà cuite. Si elle est surgelée, suivez les consignes sur l’emballage ; retirez-la du sachet sous vide avant la décongélation si cela est indiqué.",
         "step_3": "Adapte les filets sur une plaque recouverte de papier four.",
         "step_4": "Badigeonnez les filets de sauce tare et réchauffez-les au four ventilé ou sous le gril à 200 °C pendant 6 à 8 minutes, jusqu'à ce que la surface bouillonne et caramélise.",
         "step_5": "Remplissez les bols (Donburi) avec du riz blanc chaud.",
         "step_6": "Nappez le riz avec une cuillère à soupe de sauce Unagi Tare chaude.",
         "step_7": "Coupez les filets d'anguille en deux et installez-les doucement au-dessus du riz.",
-        "step_8": "Éponge avec un autre voile de sauce et saupoudre avec une pincée de poivre Sansho aromatique."
+        "step_8": "Badigeonnez les filets d’une fine couche supplémentaire de sauce et parsemez d’une pincée de poivre sanshō."
       }
     },
     "de": {
@@ -292,10 +292,10 @@
       "ingredients": {
         "anguilla_grigliata": {
           "name": "Grillaal (Unagi Kabayaki, in asiatischen Geschäften gefroren)",
-          "note": null
+          "note": "Bereits gegarten Kabayaki-Aal verwenden und bei Tiefkühlware die Auftauhinweise auf der Verpackung beachten."
         },
         "riso_per_sushi_cotto_al_vapore": {
-          "name": "Reis für gedämpfte Sushi",
+          "name": "gedämpfter Sushireis",
           "note": null
         },
         "salsa_di_soia": {
@@ -320,8 +320,8 @@
         }
       },
       "steps": {
-        "step_1": "In einem Topf, fügen Sie Soja-Sauce, Mirin, Sake und Zucker.",
-        "step_2": "Die Sauce bei niedriger Hitze etwa 5 Minuten sanft einkochen lassen, bis sie sirupartig und glänzend ist. Tiefgefrorenen Aal vollständig im Kühlschrank auftauen.",
+        "step_1": "Bereits gegarten Kabayaki-Aal verwenden. Die Auftauhinweise befolgen. Vakuumverpackten Fisch, der laut Etikett bis zur Verwendung tiefgefroren bleiben muss, vor dem Auftauen im Kühlschrank aus dem Beutel nehmen. Sojasauce, Mirin, Sake und Zucker in einem kleinen Topf mischen.",
+        "step_2": "Die Sauce bei niedriger Hitze etwa 5 Minuten sanft einkochen lassen, bis sie sirupartig und glänzend ist. Bereits gegarten Kabayaki-Aal verwenden. Bei Tiefkühlware die Auftauhinweise auf der Verpackung beachten; das Entfernen eines Vakuumbeutels muss gegebenenfalls vor dem Auftauen erfolgen.",
         "step_3": "Die Aalfilets auf ein mit Backpapier belegtes Backblech legen.",
         "step_4": "Die Filets mit Tare-Sauce bestreichen und im Umluftofen oder unter dem Grill bei 200 °C etwa 6–8 Minuten erhitzen, bis die Oberfläche Blasen wirft und karamellisiert.",
         "step_5": "Füllen Sie die Schalen (Donburi) mit dem warmen weißen Reis.",
@@ -340,7 +340,7 @@
           "note": null
         },
         "riso_per_sushi_cotto_al_vapore": {
-          "name": "arroz para sushi vaporizado",
+          "name": "arroz para sushi cozido a vapor",
           "note": null
         },
         "salsa_di_soia": {
@@ -366,7 +366,7 @@
       },
       "steps": {
         "step_1": "Em uma panela, adicione molho de soja, Mirin, Sake e açúcar.",
-        "step_2": "Ferva a fogo lento durante 5 minutos até que o molho se espesse e se torne xaroposo e brilhante, se a enguia estiver congelada, descongelá- la completamente na geladeira.",
+        "step_2": "Ferva a fogo lento durante 5 minutos até que o molho se espesse e se torne xaroposo e brilhante, se a enguia estiver congelada, descongelá- la completamente na geladeira. Use apenas enguia kabayaki já cozinhada e siga as instruções de descongelação; retire primeiro a embalagem a vácuo se o rótulo assim indicar.",
         "step_3": "Coloque os filetes em uma folha de cozimento coberta com papel de cozimento.",
         "step_4": "Escove- os com o molho Tare e aqueça- os em um forno ventilado ou sob a grelha a 200°C durante 6-8 minutos até que a superfície aqueça e se torne caramelizada.",
         "step_5": "Preencha as tigelas (Donburi) com arroz branco quente.",

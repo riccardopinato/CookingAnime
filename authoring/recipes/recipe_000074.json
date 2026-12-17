@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000074",
-  "contentVersion": 5,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Gintama",
   "animeReferences": [
@@ -137,7 +137,7 @@
           "note": null
         },
         "ingredienti_fisso_1_2_daikon": {
-          "name": "bald daikon and cut into thick discs",
+          "name": "peeled daikon, cut into thick rounds",
           "note": null
         },
         "uovo_sode": {
@@ -149,7 +149,7 @@
           "note": null
         },
         "tortini_di_pesce_nerimono": {
-          "name": "Nerimono fish pies (Chikuwa, Satsuma-age)",
+          "name": "nerimono fish cakes (chikuwa or satsuma-age)",
           "note": null
         },
         "fagottini_di_tofu_fritto_con_mochi": {
@@ -259,7 +259,7 @@
           "note": null
         },
         "fagottini_di_tofu_fritto_con_mochi": {
-          "name": "Fagotinas de tofu frita con mochi (Kinchaku)",
+          "name": "saquitos de tofu frito rellenos de mochi (kinchaku)",
           "note": null
         }
       },
@@ -308,11 +308,11 @@
           "note": null
         },
         "tortini_di_pesce_nerimono": {
-          "name": "Tortins de poissons noirs (Chikouwa, Satsuma-age)",
+          "name": "préparations de poisson nerimono (chikuwa ou satsuma-age)",
           "note": null
         },
         "fagottini_di_tofu_fritto_con_mochi": {
-          "name": "tofu frit avec mochi (Kinchaku)",
+          "name": "sachets de tofu frit garnis de mochi (kinchaku)",
           "note": null
         }
       },
@@ -321,9 +321,9 @@
         "step_2": "Blanchissez également les triangles de konnyaku pendant 2 minutes pour atténuer leur odeur.",
         "step_3": "Dans une grande casserole d'Oden (Donabe ou casserole importante), combinez le bouillon dashi, la sauce de soja claire, le Mirin et le sel.",
         "step_4": "Chaud à feu moyen.",
-        "step_5": "Insérez dans la casserole le Daikon fauché, le Konnyaku, les œufs durs et les gâteaux de poisson.",
+        "step_5": "Ajoutez le daikon blanchi, le konnyaku, les œufs durs et les préparations de poisson.",
         "step_6": "Laissez mijoter à feu très doux pendant 45 à 60 minutes, sans ébullition vigoureuse.",
-        "step_7": "Combinez les chaussons Kinchaku au cours des 10 dernières minutes pour adoucir le mochi à l'intérieur sans les casser.",
+        "step_7": "Ajoutez les sachets de tofu kinchaku dans les 10 dernières minutes pour ramollir le mochi à l’intérieur sans les déchirer.",
         "step_8": "Servez très chaud au centre de la table en retirant les ingrédients avec du bouillon et en accompagnant avec de la moutarde Karashi."
       }
     },
@@ -365,7 +365,7 @@
           "note": null
         },
         "fagottini_di_tofu_fritto_con_mochi": {
-          "name": "Tofu-Fagottini, gebraten mit Mochi (Kinchaku)",
+          "name": "frittierte Tofutaschen mit Mochi-Füllung (Kinchaku)",
           "note": null
         }
       },
@@ -386,7 +386,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Gintama, One Piece. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "litri_di_brodo_dashi": {
-          "name": "Coberto de Dashi",
+          "name": "caldo de dashi",
           "note": null
         },
         "salsa_di_soia_chiara": {
@@ -402,7 +402,7 @@
           "note": null
         },
         "ingredienti_fisso_1_2_daikon": {
-          "name": "Daikon careca e corte em discos grossos",
+          "name": "daikon descascado, cortado em rodelas grossas",
           "note": null
         },
         "uovo_sode": {
@@ -414,7 +414,7 @@
           "note": null
         },
         "tortini_di_pesce_nerimono": {
-          "name": "Tortas de peixe Nerimono (Chikuwa, idade Satsuma)",
+          "name": "bolinhos de peixe nerimono (chikuwa ou satsuma-age)",
           "note": null
         },
         "fagottini_di_tofu_fritto_con_mochi": {

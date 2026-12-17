@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000101",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Yuru Camp△",
   "animeReferences": [
@@ -97,7 +97,7 @@
       "animeContext": "This recipe is thematically inspired by Yuru Camp△, Log Horizon. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "riso_per_sushi_cotto_caldo": {
-          "name": "rice for hot baked sushi",
+          "name": "freshly cooked warm sushi rice",
           "note": null
         },
         "salsa_di_soia": {
@@ -118,13 +118,13 @@
         }
       },
       "steps": {
-        "step_1": "Use freshly cooked rice but warm enough to be handled; moisten and slightly salt your hands.",
+        "step_1": "Use freshly cooked rice, cooled just enough to handle comfortably. Lightly moisten and salt your hands.",
         "step_2": "Divide the rice into four portions and form compact triangles, pressing as much as necessary because they do not break during the grilling.",
         "step_3": "Mix soy sauce and mirin in a bowl and prepare a kitchen brush.",
         "step_4": "Melt half the butter in a non-stick pan and brown the oniri over medium heat for about 3 minutes per side, without moving them until a crust is formed.",
-        "step_5": "Brush one side with the mixture of soy, turn and leave caramel for about 1 minute; repeat on the other side.",
+        "step_5": "Brush one side with the soy and mirin mixture, turn and let it caramelize for about 1 minute. Repeat on the other side.",
         "step_6": "Add the remaining butter and turn the onigiri into the pan to distribute the scent without burning the sauce.",
-        "step_7": "Complete with toasted sesame and hot servants, with dry crust and still soft center."
+        "step_7": "Sprinkle with toasted sesame and serve hot, with a dry crust and soft middle."
       }
     },
     "it": {
@@ -190,7 +190,7 @@
         }
       },
       "steps": {
-        "step_1": "Usa arroz apenas cocido pero lo suficientemente tibio como para ser manipulado; humedece y sala ligeramente las manos.",
+        "step_1": "Usa arroz recién cocido, templado solo lo suficiente para poder manejarlo. Humedece y sala ligeramente las manos.",
         "step_2": "Divide el arroz en cuatro porciones y forma triángulos compactos, presionando lo suficiente para que no se rompan durante la parrilla.",
         "step_3": "Mezcla salsa de soja y mirin en un cuenco y prepara un pincel de cocina.",
         "step_4": "Derrite la mitad de la mantequilla en una sartén antiadherente y dora los onigiri a fuego medio unos 3 minutos por lado, sin moverlos hasta que se forme una costra.",
@@ -230,9 +230,9 @@
         "step_2": "Diviser le riz en quatre portions et former des triangles compacts, en appuyant assez pour qu'ils ne se cassent pas pendant le grillage.",
         "step_3": "Mélangez de la sauce soja et de la mirin dans un bol et préparez un pinceau de cuisine.",
         "step_4": "Dissoudre la moitié du beurre dans une poêle anti-adhérente et rôtir les onigiris à feu moyen pendant environ 3 minutes par côté, sans les bouger jusqu'à ce qu'une croûte se forme.",
-        "step_5": "Épinglez un côté avec le mélange de soja, tournez et laissez caraméliser pendant environ 1 minute; répétez sur l'autre côté.",
+        "step_5": "Badigeonnez une face de sauce soja au mirin, retournez et laissez caraméliser environ 1 minute. Répétez sur l’autre face.",
         "step_6": "Ajoutez le beurre restant et tournez les onigiris dans la poêle pour distribuer le parfum sans brûler la sauce.",
-        "step_7": "Complétez avec du sésame grillé et des services chauds, avec une croûte sèche et un centre encore doux."
+        "step_7": "Parsemez de sésame grillé et servez chaud, avec une croûte croustillante et un cœur moelleux."
       }
     },
     "de": {
@@ -277,7 +277,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Yuru Camp△, Log Horizon. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "riso_per_sushi_cotto_caldo": {
-          "name": "arroz para sushi assado quente",
+          "name": "arroz para sushi, acabado de cozer e ainda morno",
           "note": null
         },
         "salsa_di_soia": {
@@ -298,11 +298,11 @@
         }
       },
       "steps": {
-        "step_1": "Use arroz recém cozido, mas quente o suficiente para ser manuseado; humedeça e salga ligeiramente as mãos.",
+        "step_1": "Use arroz acabado de cozer e deixe-o amornar só até conseguir manuseá-lo. Humedeça e salgue ligeiramente as mãos.",
         "step_2": "Dividir o arroz em quatro porções e formar triângulos compactos, pressionando tanto quanto necessário porque eles não quebram durante a grelha.",
         "step_3": "Misture molho de soja e mirin numa tigela e prepare uma escova de cozinha.",
         "step_4": "Derreta metade da manteiga numa panela antiadherente e doura o oniri a fogo médio por cerca de 3 minutos por lado, sem movê- los até que se forme uma crosta.",
-        "step_5": "Escove um lado com a mistura de soja, vire e deixe o caramelo por cerca de 1 minuto; repita no outro lado.",
+        "step_5": "Pincele um lado com a mistura de soja e mirin, vire e deixe caramelizar cerca de 1 minuto. Repita do outro lado.",
         "step_6": "Junte a manteiga restante e rode os onigiri na frigideira para distribuir o aroma sem queimar o molho.",
         "step_7": "Termine com sésamo torrado e sirva quente, com crosta crocante e interior ainda macio."
       }

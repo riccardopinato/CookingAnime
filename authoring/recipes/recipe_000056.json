@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000056",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Fruits Basket",
   "animeReferences": [
@@ -123,11 +123,11 @@
   "locales": {
     "en": {
       "title": "Chirashizushi — festive sushi rice topped with fish and vegetables",
-      "description": "The Chirashizushi has on the sushi rice seasoned and warmed a mosaic of omelette strips, fish, shrimp, cucumber and salmon eggs. The preparation is above all a delicate assembly; the sea ingredients intended to be served raw require a specific verification of fitness and conservation.",
+      "description": "Chirashizushi is a mosaic of thin omelette strips, fish, cooked shrimp, cucumber and salmon roe on seasoned sushi rice that has cooled slightly. Arrange the toppings gently and assemble immediately before serving. Only use seafood expressly intended for raw consumption when serving it raw, and follow the supplier’s cold-storage instructions.",
       "animeContext": "This recipe is thematically inspired by Fruits Basket, Kimi ni Todoke. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "riso_per_sushi_cotto_e_condito_con_aceto_di_riso": {
-          "name": "rice for cooked sushi and seasoned with rice vinegar",
+          "name": "cooked sushi rice seasoned with rice vinegar",
           "note": null
         },
         "zucchero_e_sale_1_zucchero": {
@@ -139,11 +139,11 @@
           "note": null
         },
         "salmone_fresco_per_sashimi_a_cubetti": {
-          "name": "salmon suitable for sashimi, diced",
+          "name": "Diced salmon, expressly suitable for raw consumption",
           "note": null
         },
         "tonno_fresco_a_cubetti": {
-          "name": "Fresh tuna in cubes",
+          "name": "Diced tuna, expressly suitable for raw consumption",
           "note": null
         },
         "gamberi_cotti_sgusciati": {
@@ -151,7 +151,7 @@
           "note": null
         },
         "uovo": {
-          "name": "egg (to make the thin cottage kinhi tamago)",
+          "name": "eggs, for a thin kinshi tamago omelette",
           "note": null
         },
         "cetriolo_giapponese_a_fettine_sottili": {
@@ -167,7 +167,7 @@
           "note": null
         },
         "semi_di_sesamo_tostati_e_striscioline_di_alga_nori_2_striscioline_di_alga_nori": {
-          "name": "Alga nori stripes",
+          "name": "thin strips of nori seaweed",
           "note": null
         }
       },
@@ -177,7 +177,7 @@
         "step_3": "Cook a very thin omelette in a lightly oiled pan; cool and cut into fine strips (kinshi tamago).",
         "step_4": "Cover the surface of the rice with the fine omelette strips.",
         "step_5": "Arrange the diced salmon, tuna, peeled cooked shrimp and thin cucumber slices attractively on the rice. Use salmon and tuna expressly supplied as suitable for raw consumption, following the supplier's freezing and refrigeration guidance. Keep chilled and assemble just before serving; a fresh appearance does not establish safety.",
-        "step_6": "Add a little salmon roe (ikura) at the centre; sprinkle with toasted sesame seeds and thin nori strips.",
+        "step_6": "Add a little salmon roe (ikura) at the centre; sprinkle with toasted sesame seeds and thin nori strips. Only use ikura expressly suitable for serving without cooking, following the label and keeping chilled; omit if this cannot be verified.",
         "step_7": "Serve cool, with soy sauce and wasabi on the side."
       }
     },
@@ -199,11 +199,11 @@
           "note": null
         },
         "salmone_fresco_per_sashimi_a_cubetti": {
-          "name": "salmone fresco per sashimi a cubetti",
+          "name": "Salmone a cubetti, espressamente idoneo al consumo crudo",
           "note": null
         },
         "tonno_fresco_a_cubetti": {
-          "name": "tonno fresco a cubetti",
+          "name": "Tonno a cubetti, espressamente idoneo al consumo crudo",
           "note": null
         },
         "gamberi_cotti_sgusciati": {
@@ -237,13 +237,13 @@
         "step_3": "Cuoci una frittatina sottilissima in padella, lasciala raffreddare e tagliala a striscioline sottili come tagliolini.",
         "step_4": "Ricopri interamente la superficie del riso con le striscioline di frittata kinshi tamago.",
         "step_5": "Sistema artisticamente a raggiera o a mosaico i cubetti di salmone, tonno, i gamberi e le fettine di cetriolo. Usa salmone e tonno espressamente forniti come idonei al consumo crudo, rispettando le indicazioni del fornitore su abbattimento e refrigerazione; tienili al freddo e assembla solo al momento del servizio. L'aspetto fresco non dimostra la sicurezza del pesce.",
-        "step_6": "Unisci qualche cucchiaio di uova di salmone Ikura luminose al centro, spolvera con semi di sesamo tostati e striscioline di alga nori.",
+        "step_6": "Unisci qualche cucchiaio di uova di salmone Ikura luminose al centro, spolvera con semi di sesamo tostati e striscioline di alga nori. Usa solo ikura espressamente adatte a essere servite senza cottura, rispettando etichetta e conservazione al freddo; se non puoi verificarlo, omettile.",
         "step_7": "Porta in tavola fresco accompagnato da salsa di soia e wasabi."
       }
     },
     "es": {
       "title": "Chirashizushi — arroz de sushi festivo con pescado y verduras",
-      "description": "El Chirashizushi dispone sobre el arroz sushi sazonado y tipido de un mosaico de strippers de frittata, pescado, gambas, pepino y huevos de salmón. La preparación es sobre todo un ensamblaje delicado; los ingredientes de mar destinados a ser servidos crudos requieren una verificación específica de aptitud y conservación.",
+      "description": "El chirashizushi se prepara con arroz para sushi sazonado y templado, cubierto con tiras finas de tortilla, pescado, gambas cocidas, pepino y huevas de salmón. Coloca los ingredientes con cuidado justo antes de servir. Si se van a comer crudos, deben ser expresamente aptos para ello y conservarse según las indicaciones del proveedor.",
       "animeContext": "Esta receta está inspirada temáticamente en Fruits Basket, Kimi ni Todoke. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "riso_per_sushi_cotto_e_condito_con_aceto_di_riso": {
@@ -259,19 +259,19 @@
           "note": null
         },
         "salmone_fresco_per_sashimi_a_cubetti": {
-          "name": "salmón fresco para sashimi de cubitos",
+          "name": "Salmón en dados, expresamente apto para consumo crudo",
           "note": null
         },
         "tonno_fresco_a_cubetti": {
-          "name": "atún fresco de cubitos",
+          "name": "Atún en dados, expresamente apto para consumo crudo",
           "note": null
         },
         "gamberi_cotti_sgusciati": {
-          "name": "Camarones cocidos desvainados",
+          "name": "gambas cocidas y peladas",
           "note": null
         },
         "uovo": {
-          "name": "huevo (para hacer la tortilla fina kinghi tamago)",
+          "name": "huevos, para la tortilla fina kinshi tamago",
           "note": null
         },
         "cetriolo_giapponese_a_fettine_sottili": {
@@ -297,7 +297,7 @@
         "step_3": "Prepara una tortilla muy fina en una sartén ligeramente engrasada, deja enfriar y córtala en tiras finas (kinshi tamago).",
         "step_4": "Cubre la superficie del arroz con las tiras de tortilla.",
         "step_5": "Distribuye los dados de salmón y atún, las gambas cocidas y peladas y las rodajas finas de pepino. Utiliza salmón y atún expresamente aptos para consumo crudo y sigue las indicaciones del proveedor sobre congelación y refrigeración. Consérvalos fríos hasta servir: el aspecto fresco no garantiza su seguridad.",
-        "step_6": "Añade unas cucharadas de huevas de salmón (ikura) en el centro; termina con sésamo tostado y tiras de nori.",
+        "step_6": "Añade unas cucharadas de huevas de salmón (ikura) en el centro; termina con sésamo tostado y tiras de nori. Usa solo ikura expresamente aptas para servir sin cocción y respeta la etiqueta y la refrigeración; si no puedes comprobarlo, omítelas.",
         "step_7": "Sirve fresco, con salsa de soja y wasabi aparte."
       }
     },
@@ -319,11 +319,11 @@
           "note": null
         },
         "salmone_fresco_per_sashimi_a_cubetti": {
-          "name": "saumon frais pour sashimi à cubes",
+          "name": "Dés de saumon expressément adaptés à une consommation crue",
           "note": null
         },
         "tonno_fresco_a_cubetti": {
-          "name": "thon frais en cubes",
+          "name": "Dés de thon expressément adaptés à une consommation crue",
           "note": null
         },
         "gamberi_cotti_sgusciati": {
@@ -331,7 +331,7 @@
           "note": null
         },
         "uovo": {
-          "name": "oeuf (pour faire la omelette fine kinhi tamago)",
+          "name": "œufs, pour une omelette fine kinshi tamago",
           "note": null
         },
         "cetriolo_giapponese_a_fettine_sottili": {
@@ -357,13 +357,13 @@
         "step_3": "Faites cuire une omelette très fine dans une poêle légèrement huilée ; laissez refroidir et taillez de fines lanières (kinshi tamago).",
         "step_4": "Recouvrez toute la surface du riz avec les lanières d'omelette.",
         "step_5": "Disposez harmonieusement les dés de saumon et de thon, les crevettes cuites décortiquées et les fines tranches de concombre. Utilisez du saumon et du thon expressément adaptés à la consommation crue, en suivant les consignes du fournisseur sur la congélation et le maintien au froid. Assemblez juste avant de servir : l'aspect frais ne garantit pas l'innocuité.",
-        "step_6": "Déposez quelques cuillerées d'œufs de saumon (ikura) au centre ; parsemez de sésame grillé et de lanières de nori.",
+        "step_6": "Déposez quelques cuillerées d'œufs de saumon (ikura) au centre ; parsemez de sésame grillé et de lanières de nori. Utilisez uniquement des œufs de saumon ikura expressément adaptés au service sans cuisson, en suivant l’étiquette et en les gardant au froid ; à défaut, omettez-les.",
         "step_7": "Servez frais, avec de la sauce soja et du wasabi à part."
       }
     },
     "de": {
       "title": "Chirashizushi – festlicher Sushi-Reis mit Fisch und Gemüse",
-      "description": "Das Chirashizushi verfügt über gewürzten Sushi-Reis, der ein Mosaik aus Frittata-Streifen, Fisch, Garnelen, Gurke und Lachseier enthält. Die Zubereitung ist vor allem eine zarte Montage; die Meereszutaten, die roh serviert werden sollen, erfordern eine spezifische Überprüfung der Eignung und Haltbarkeit.",
+      "description": "Chirashizushi ist ein Mosaik aus dünnen Omelettstreifen, Fisch, gegarten Garnelen, Gurke und Lachsrogen auf gewürztem, etwas abgekühltem Sushi-Reis. Die Zutaten behutsam und erst kurz vor dem Servieren anrichten. Rohe Meeresprodukte nur verwenden, wenn sie ausdrücklich dafür geeignet sind, und nach den Vorgaben des Lieferanten kalt halten.",
       "animeContext": "Dieses Rezept ist thematisch von Fruits Basket, Kimi ni Todoke inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "riso_per_sushi_cotto_e_condito_con_aceto_di_riso": {
@@ -379,19 +379,19 @@
           "note": null
         },
         "salmone_fresco_per_sashimi_a_cubetti": {
-          "name": "frischer Lachs für Sashimi in Würfeln",
+          "name": "Gewürfelter Lachs, ausdrücklich für den Rohverzehr geeignet",
           "note": null
         },
         "tonno_fresco_a_cubetti": {
-          "name": "Frischer Kubus-Thunfisch",
+          "name": "Gewürfelter Thunfisch, ausdrücklich für den Rohverzehr geeignet",
           "note": null
         },
         "gamberi_cotti_sgusciati": {
-          "name": "Garnelen, geschält",
+          "name": "Gegarte, geschälte Garnelen",
           "note": null
         },
         "uovo": {
-          "name": "Ei (für die Herstellung von dünnem Frittatin kinshi Tamago)",
+          "name": "Eier für ein dünnes Kinshi-Tamago-Omelett",
           "note": null
         },
         "cetriolo_giapponese_a_fettine_sottili": {
@@ -407,7 +407,7 @@
           "note": null
         },
         "semi_di_sesamo_tostati_e_striscioline_di_alga_nori_2_striscioline_di_alga_nori": {
-          "name": "Alga nori-Kristalle",
+          "name": "Dünne Nori-Streifen",
           "note": null
         }
       },
@@ -417,13 +417,13 @@
         "step_3": "In einer leicht geölten Pfanne ein sehr dünnes Omelett ausbacken, abkühlen lassen und in feine Streifen (Kinshi Tamago) schneiden.",
         "step_4": "Die Reisoberfläche vollständig mit den Omelettstreifen bedecken.",
         "step_5": "Lachs- und Thunfischwürfel, gegarte geschälte Garnelen und dünne Gurkenscheiben dekorativ auf dem Reis anrichten. Nur Lachs und Thunfisch verwenden, die vom Lieferanten ausdrücklich für den Rohverzehr freigegeben sind; dessen Vorgaben zum Gefrieren und Kühlen einhalten. Bis zum Anrichten kalt lagern: frisches Aussehen ist kein Sicherheitsnachweis.",
-        "step_6": "Etwas Lachsrogen (Ikura) in die Mitte geben und mit geröstetem Sesam und feinen Noristreifen bestreuen.",
+        "step_6": "Etwas Lachsrogen (Ikura) in die Mitte geben und mit geröstetem Sesam und feinen Noristreifen bestreuen. Nur Ikura verwenden, die ausdrücklich ohne Garen verzehrfertig sind, dabei Etikett beachten und kühl halten; sonst weglassen.",
         "step_7": "Kühl servieren, dazu Sojasauce und Wasabi reichen."
       }
     },
     "pt": {
       "title": "Chirashizushi — arroz de sushi festivo com peixe e legumes",
-      "description": "O Chirashizushi tem no arroz sushi temperado e aquecido um mosaico de tiras de omelete, peixe, camarão, pepino e ovos de salmão. A preparação é acima de tudo uma montagem delicada; os ingredientes do mar destinados a ser servidos em bruto requerem uma verificação específica da aptidão e conservação.",
+      "description": "O chirashizushi reúne arroz para sushi temperado e morno, tiras finas de omelete, peixe, camarão cozido, pepino e ovas de salmão. Disponha os ingredientes com cuidado pouco antes de servir. Se forem consumidos crus, os produtos do mar têm de ser próprios para esse fim e conservados de acordo com as indicações do fornecedor.",
       "animeContext": "Esta receita inspira-se tematicamente em Fruits Basket, Kimi ni Todoke. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "riso_per_sushi_cotto_e_condito_con_aceto_di_riso": {
@@ -439,11 +439,11 @@
           "note": null
         },
         "salmone_fresco_per_sashimi_a_cubetti": {
-          "name": "salmão fresco para sashimi em cubos",
+          "name": "Salmão em cubos, expressamente próprio para consumo cru",
           "note": null
         },
         "tonno_fresco_a_cubetti": {
-          "name": "Atum fresco em cubos",
+          "name": "Atum em cubos, expressamente próprio para consumo cru",
           "note": null
         },
         "gamberi_cotti_sgusciati": {
@@ -451,7 +451,7 @@
           "note": null
         },
         "uovo": {
-          "name": "ovo (para fazer o kinhi tamago fino da cabana)",
+          "name": "ovos, para a omelete fina kinshi tamago",
           "note": null
         },
         "cetriolo_giapponese_a_fettine_sottili": {
@@ -467,7 +467,7 @@
           "note": null
         },
         "semi_di_sesamo_tostati_e_striscioline_di_alga_nori_2_striscioline_di_alga_nori": {
-          "name": "Linhas de alga nori",
+          "name": "tiras finas de alga nori",
           "note": null
         }
       },
@@ -477,7 +477,7 @@
         "step_3": "Prepare uma omelete muito fina numa frigideira ligeiramente untada; deixe arrefecer e corte em tiras finas (kinshi tamago).",
         "step_4": "Cubra toda a superfície do arroz com as tiras de omelete.",
         "step_5": "Disponha os cubos de salmão e atum, os camarões cozidos e descascados e as rodelas finas de pepino sobre o arroz. Utilize salmão e atum expressamente adequados ao consumo cru, seguindo as instruções do fornecedor sobre congelação e refrigeração. Mantenha-os frios até servir: o aspeto fresco não garante segurança.",
-        "step_6": "Coloque algumas colheres de ovas de salmão (ikura) ao centro e termine com sésamo tostado e tiras finas de nori.",
+        "step_6": "Coloque algumas colheres de ovas de salmão (ikura) ao centro e termine com sésamo tostado e tiras finas de nori. Use apenas ikura expressamente adequadas para servir sem cozinhar, siga o rótulo e mantenha-as refrigeradas; se não puder confirmar, omita-as.",
         "step_7": "Sirva fresco, com molho de soja e wasabi à parte."
       }
     }
