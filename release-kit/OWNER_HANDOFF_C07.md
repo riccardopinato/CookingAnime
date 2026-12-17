@@ -8,8 +8,8 @@
 | Privacy policy | [Unpublished source-only draft](privacy-policy-draft.md) | Controller contact, public HTML URL, in-app link, exact commercial data review |
 | Data Safety | [Source evidence](../docs/PLAY_DATA_SAFETY_SOURCE_DRAFT.md) | Inventory exact signed AAB, SDK consent/network/backup; owner attestation |
 | Icon | [Existing product artwork](../assets/branding/anime_kitchen_icon.svg) | Export 512×512, check legibility and publisher sign-off |
-| Feature graphic | [Original 1024×500 design source](play-feature-graphic.svg) | Render to opaque PNG/JPEG, visual approval |
-| Authentic emulator evidence | [Catalog and real recipe in two processes](https://github.com/riccardopinato/CookingAnime/actions/runs/49947690178/artifacts/17066619683) | CI artifact expires; capture final portrait listing shots from the exact candidate, EN and IT first; don't use mockups as screenshots |
+| Feature graphic | [1024×500 opaque RGB JPEG](play-feature-graphic.jpg) ([editable source](play-feature-graphic.svg)) | Visual approval |
+| Authentic emulator evidence | [Catalog and real recipe in two processes](https://github.com/riccardopinato/CookingAnime/actions/runs/49947690178/artifacts/17066619683) | [EN catalog](screenshots/en/01-catalog.jpg) and [EN recipe](screenshots/en/02-recipe.jpg) are actual emulator captures; review third-party title references and recapture against the final candidate if different; add IT and other locale sets where useful |
 
 Category candidate: **Food & Drink**. Complete the IARC questionnaire from shipped content; do not preselect an age rating or a children-directed audience. Final Ads declaration follows actual SDK requests in the approved AAB, not the no-SDK source profile. Retain original monetization decisions.
 
@@ -30,3 +30,11 @@ Category candidate: **Food & Drink**. Complete the IARC questionnaire from shipp
 4. Compare native permissions/backups/network with draft; confirm rights/evidence for artwork and editorial contents, publisher privacy/support URLs, Data Safety, ads, audience, category and IARC. If the account requires closed testing, confirm the Console prerequisite and use app-specific opt-in. This kit is neither an upload, publication nor production authority.
 
 Official references: [assets](https://support.google.com/googleplay/android-developer/answer/9866151), [privacy/app content](https://support.google.com/googleplay/android-developer/answer/9859455), [Data Safety](https://support.google.com/googleplay/android-developer/answer/10787469), [target API](https://support.google.com/googleplay/android-developer/answer/11926878), [testing](https://support.google.com/googleplay/android-developer/answer/14151465).
+
+## Asset provenance
+
+Real screenshot source: #108 Android acceptance run 49947690178, source `2d2dca079d3cad0e91d2e3fb209c003681f7b059`, same component tree as source merge `cbd3598992d1e77730c0eaa9dfccbb265206114f`; artifact 17066619683, EN API 35 debug emulator. Original `launch.png` and `launch-detail.png` hash-checked against its `navigation.json`, visually inspected, scaled from 1440×3120 to 720×1560 without crop or overlay and encoded as opaque JPEG. Visible third-party title references remain subject to publisher/rights review. Neither image asserts physical-device or signed-release QA.
+
+- Feature JPEG SHA-256 `22e3463f999be376199e037e2b4c664c5c0d6991eb66f0f10b844bbab6fa2da6`.
+- Catalog JPEG SHA-256 `6a6167eed04dee653dc68b57be2b1a096ae534ce805d7a80559bf79718291baf`.
+- Recipe JPEG SHA-256 `3c50bdfa215b3884b78acfa0252113b32eeb52cd6a047dc8f2c55e39af1976d4`.
