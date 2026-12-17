@@ -1,39 +1,57 @@
-# Cooking Anime — proposed Play Store listing (NOT APPROVED)
+# Cooking Anime — Play listing draft (not approved)
 
-Canonical package `com.riccardopinato.animekitchen`. Source reference: `main@d9eac7337f977d15827b1593747acf3179e5a6d0`.
-Draft copy only; the publisher must verify shipped recipe catalog, editorial rights and branding.
+Package `com.riccardopinato.animekitchen`; main reference `cbd3598992d1e77730c0eaa9dfccbb265206114f`. Verify claims against the final artifact and title with publisher before submission. Do not claim licensing, nutrition assurances, background alarms, account sync, ads or paid features.
 
 ## English
 
-**App title (draft):** Cooking Anime
+**Title:** Cooking Anime  
+**Short description:** Find anime-inspired recipes, cook step by step and build shopping lists.
 
-**Short description (draft):** Discover recipes inspired by dishes seen in anime.
+Explore a collection of recipes inspired by dishes seen in anime. Search and filter recipes, see ingredients and preparation steps, and save favourites. Follow one step at a time with optional timers; adjust portions before adding ingredients to your shopping list. The bundled recipe catalog is designed for offline use.
 
-**Full description (draft):**
-
-Cooking Anime is a cooking companion for discovering recipes inspired by the world of anime. Browse a growing recipe collection, read ingredients and follow cooking instructions in an easy-to-use interface.
-
-The recipe content and accompanying artwork are independently created or adapted for this app. The catalog is designed to work locally, with multiple interface languages.
-
-Cooking Anime is an independent fan-inspired cooking utility. It is not affiliated with or endorsed by anime producers, studios or rights holders.
+Independent app; not affiliated with or endorsed by anime studios or rights holders.
 
 ## Italiano
 
-**Titolo (bozza):** Cooking Anime
+**Title:** Cooking Anime  
+**Short description:** Scopri ricette ispirate agli anime, cucina passo passo e prepara la spesa.
 
-**Descrizione breve (bozza):** Scopri ricette ispirate ai piatti degli anime.
+Esplora ricette ispirate ai piatti degli anime. Cerca e filtra le ricette, consulta ingredienti e preparazione e salva i preferiti. Segui un passaggio alla volta con timer facoltativi; adatta le porzioni prima di aggiungere gli ingredienti alla lista della spesa. Il ricettario incluso è pensato per l’uso offline.
 
-**Descrizione completa (bozza):**
+App indipendente, non affiliata né approvata da studi di animazione o titolari dei diritti.
 
-Cooking Anime è un ricettario pensato per scoprire piatti ispirati al mondo degli anime. Esplora la raccolta, consulta ingredienti e preparazioni e segui le ricette con un'interfaccia semplice.
+## Español
 
-I testi e le illustrazioni del ricettario sono contenuti originali o adattati per l'app. Il catalogo è pensato per funzionare localmente, con interfaccia disponibile in più lingue.
+**Title:** Cooking Anime  
+**Short description:** Explora recetas inspiradas en el anime y cocina paso a paso.
 
-Cooking Anime è un progetto culinario indipendente ispirato agli anime: non è affiliato né approvato da studi, produttori o titolari dei diritti.
+Explora recetas inspiradas en platos de anime. Busca y filtra recetas, consulta los ingredientes y la preparación y guarda tus favoritas. Cocina paso a paso con temporizadores opcionales. Ajusta las raciones antes de añadir ingredientes a la lista de la compra. El recetario incluido está pensado para usarlo sin conexión.
 
-## Mandatory pre-publication review
+Aplicación independiente, sin afiliación ni respaldo de estudios de animación o titulares de derechos.
 
-- Do not claim official anime partnerships, licensed images, recipes attributed to copyrighted characters, Play Billing, premium purchases, ads, account sync or other unimplemented features.
-- Verify editorial source/rights for each recipe and image; assess food safety/disclaimers against actual recipe content.
-- Confirm what really ships in the final AAB; screenshots, asset graphic, languages and store classifications must reflect that artifact.
-- Publisher confirms contact, URL, price/free choice, audience, geographic availability and final listing.
+## Français
+
+**Title:** Cooking Anime  
+**Short description:** Explorez des recettes inspirées des anime et cuisinez étape par étape.
+
+Explorez des recettes inspirées de plats vus dans les anime. Recherchez et filtrez les recettes, consultez les ingrédients et les étapes, puis enregistrez vos favoris. Cuisinez étape par étape avec des minuteurs facultatifs. Adaptez le nombre de portions avant d’ajouter les ingrédients à votre liste de courses. Le recueil intégré est conçu pour une utilisation hors connexion.
+
+Application indépendante, sans affiliation ni approbation des studios d’animation ou des ayants droit.
+
+## Deutsch
+
+**Title:** Cooking Anime  
+**Short description:** Entdecke Anime-inspirierte Rezepte und koche Schritt für Schritt.
+
+Entdecke Rezepte, die von Gerichten aus Anime inspiriert sind. Suche und filtere Rezepte, lies Zutaten und Zubereitung und speichere deine Favoriten. Koche Schritt für Schritt mit optionalen Timern. Passe die Portionszahl an, bevor du Zutaten zur Einkaufsliste hinzufügst. Die integrierte Rezeptsammlung ist für die Offline-Nutzung ausgelegt.
+
+Unabhängige App; keine Verbindung zu oder Unterstützung durch Anime-Studios oder Rechteinhaber.
+
+## Português
+
+**Title:** Cooking Anime  
+**Short description:** Descubra receitas inspiradas em anime e cozinhe passo a passo.
+
+Explore receitas inspiradas em pratos de anime. Pesquise e filtre receitas, veja os ingredientes e o modo de preparo e salve as favoritas. Cozinhe passo a passo com temporizadores opcionais. Ajuste as porções antes de adicionar os ingredientes à lista de compras. O livro de receitas incluído foi pensado para uso offline.
+
+Aplicativo independente, sem vínculo ou endosso de estúdios de animação ou titulares de direitos.

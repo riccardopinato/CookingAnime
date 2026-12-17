@@ -28,3 +28,7 @@ No user login, advertisements, live subscription or billing integration are evid
 
 Sources: `README.md`, `pubspec.yaml`, `docs/PRIVACY_STORE_CHECKLIST.md`, `docs/CONTENT_RIGHTS_POLICY.md`.
 Google Play policy: https://support.google.com/googleplay/android-developer/answer/9859455
+
+## Cycle 07 reconciliation
+
+Source at `cbd3598992d1e77730c0eaa9dfccbb265206114f` retains the same direct dependency profile, package and version as the preceding source. This is not evidence of the commercial lane: before final answers compare every SDK and permission in the release AAB, font/network requests, system backup and deletion behaviour, and test billing/consent. #107 is still HOLD. See [candidate handoff](../release-kit/OWNER_HANDOFF_C07.md) and the [unpublished privacy draft](../release-kit/privacy-policy-draft.md). Do not change manifest gate states based on these papers.
