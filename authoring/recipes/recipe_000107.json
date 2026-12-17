@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000107",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -92,7 +92,7 @@
       "animeContext": "This recipe is thematically inspired by Food Wars!, Dagashi Kashi. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "spesse_di_pane_per_toast_giapponese_shokupan": {
-          "name": "thick bread for Japanese toast Shokupan",
+          "name": "thick slices of shokupan Japanese bread",
           "note": null
         },
         "burro_di_ottima_qualita_a_temperatura_ambiente": {
@@ -109,10 +109,10 @@
         }
       },
       "steps": {
-        "step_1": "Cut two slices of shokupan thick about 2\"3 cm and bring l\"ogura an to room temperature or just heat it, without letting it dry.",
+        "step_1": "Cut two slices of shokupan about 2–3 cm thick. Bring the ogura-an to room temperature or warm it slightly without drying it out.",
         "step_2": "If the anko is very compact, soften it with a teaspoon of hot water and stir until it is creamy but not liquid.",
         "step_3": "Toast the bread on both sides until the surface is well golden and crispy while the center remains soft.",
-        "step_4": "Sprinkle the butter on the still hot bread immediately, insisting also on the edges so that it is absorbed by the crumb.",
+        "step_4": "Spread the butter over the hot toast straight away, including the edges, so it soaks into the crumb.",
         "step_5": "Distribute l'ogura an in a generous and uniform layer, without crushing the bread.",
         "step_6": "If you use whipped cream, add it cold only after letting the toast cool for a minute, so it doesn't melt.",
         "step_7": "Diagonally cut and serve immediately, keeping the contrast between crispy crust, soft bread, butter and anko."
@@ -124,7 +124,7 @@
       "animeContext": "Questa ricetta è ispirata tematicamente a Food Wars!, Dagashi Kashi. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "spesse_di_pane_per_toast_giapponese_shokupan": {
-          "name": "spesse di pane per toast giapponese Shokupan",
+          "name": "fette spesse di pane giapponese Shokupan",
           "note": null
         },
         "burro_di_ottima_qualita_a_temperatura_ambiente": {
@@ -188,7 +188,7 @@
       "animeContext": "Cette recette s'inspire librement de Food Wars!, Dagashi Kashi. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "spesse_di_pane_per_toast_giapponese_shokupan": {
-          "name": "épaisses de pain pour toast japonais Shokupan",
+          "name": "tranches épaisses de pain japonais shokupan",
           "note": null
         },
         "burro_di_ottima_qualita_a_temperatura_ambiente": {
@@ -207,8 +207,8 @@
       "steps": {
         "step_1": "Coupez deux tranches de shokupan d’environ 2 à 3 cm d’épaisseur. Laissez l’ogura-an revenir à température ambiante ou réchauffez-le doucement sans le dessécher.",
         "step_2": "Si l'anko est très compact, adoucit-le avec une cuillère à café d'eau chaude et mélange jusqu'à ce qu'il revienne crémeux mais pas liquide.",
-        "step_3": "Frottez le pain des deux côtés jusqu'à ce que la surface soit bien dorée et croustillante pendant que le centre reste doux.",
-        "step_4": "Épanchez immédiatement le beurre sur le pain encore chaud, en insistant également sur les bords afin qu'il soit absorbé par la mouette.",
+        "step_3": "Faites griller le pain des deux côtés jusqu’à ce qu’il soit doré et croustillant à l’extérieur, mais moelleux au centre.",
+        "step_4": "Étalez aussitôt le beurre sur le pain chaud, jusqu’aux bords, pour qu’il pénètre dans la mie.",
         "step_5": "Distribuez l'ogura an dans une couche généreuse et uniforme, sans écraser le pain.",
         "step_6": "Si vous utilisez de la crème fouettée, ajoutez-la froide seulement après avoir laissé tièder le toast pendant une minute, de sorte qu'elle ne se dissipe pas.",
         "step_7": "Coupez en diagonale et servez immédiatement, en maintenant le contraste entre la croûte croustillante, le pain doux, le beurre et l'anko."
@@ -220,7 +220,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Dagashi Kashi inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "spesse_di_pane_per_toast_giapponese_shokupan": {
-          "name": "Dicke Brot für japanische Toast Shokupan",
+          "name": "dicke Scheiben japanisches Shokupan-Toastbrot",
           "note": null
         },
         "burro_di_ottima_qualita_a_temperatura_ambiente": {

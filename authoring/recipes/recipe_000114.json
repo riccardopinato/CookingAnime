@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000114",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Non Non Biyori",
   "animeReferences": [
@@ -182,7 +182,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Non Non Biyori, Karakkai Jozu no Takagi-san. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "noodles_somen_sottilissimi": {
-          "name": "fiodles Somen delgadas",
+          "name": "Fideos sōmen muy finos",
           "note": null
         },
         "brodo_mentsuyu_freddo_di_frigorifero": {
@@ -222,7 +222,7 @@
       "animeContext": "Cette recette s'inspire librement de Non Non Biyori, Karakkai Jozu no Takagi-san. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "noodles_somen_sottilissimi": {
-          "name": "noodles Des femmes subtiles",
+          "name": "Nouilles sōmen très fines",
           "note": null
         },
         "brodo_mentsuyu_freddo_di_frigorifero": {
@@ -250,7 +250,7 @@
         "step_1": "Préparez le mentsuyu à l'avance et refroidissez-le bien au réfrigérateur; râpez le gingembre et coupez l'cébettes juste avant le service.",
         "step_2": "Il porte à ébullition abondante de l'eau non salée et plonge les somens, en les séparant immédiatement avec les baguettes.",
         "step_3": "Faites cuire pendant environ 90 secondes ou selon l'emballage: ils doivent rester élastiques et ne pas se décomposer.",
-        "step_4": "Écoliers et laves sous l'eau courante très froide, frottant doucement avec les mains pour éliminer l'amidon superficiel.",
+        "step_4": "Égouttez et rincez les nouilles sous l’eau courante très froide, en les frottant délicatement à la main pour retirer l’amidon en surface.",
         "step_5": "Transférez-les dans l'eau et la glace pour les garder froids, sans les laisser trop longtemps immergés.",
         "step_6": "Servez de petites portions à la fois et trempez dans le mentsuyu froid avec le gingembre, la cébette et le sésame.",
         "step_7": "Si vous voulez simuler le service nagashi, faites glisser les somens dans de l'eau froide propre et ramassez-les immédiatement avec des baguettes."
@@ -262,11 +262,11 @@
       "animeContext": "Dieses Rezept ist thematisch von Non Non Biyori, Karakkai Jozu no Takagi-san inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "noodles_somen_sottilissimi": {
-          "name": "noodles Somen subtilissimi",
+          "name": "Sehr dünne Sōmen-Nudeln",
           "note": null
         },
         "brodo_mentsuyu_freddo_di_frigorifero": {
-          "name": "die Mentsuyu-Brühe kalt des Kühlschranks",
+          "name": "Gut gekühlte Mentsuyu-Brühe",
           "note": null
         },
         "zenzero_grattugiato": {
@@ -306,7 +306,7 @@
           "note": null
         },
         "brodo_mentsuyu_freddo_di_frigorifero": {
-          "name": "Sopa geladeira gelada Mentsuyu",
+          "name": "Caldo mentsuyu bem frio",
           "note": null
         },
         "zenzero_grattugiato": {

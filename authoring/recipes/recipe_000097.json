@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000097",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -115,7 +115,7 @@
           "note": null
         },
         "gamberetti_sgusciati_a_pezzetti": {
-          "name": "Shrimp (optional)",
+          "name": "peeled shrimp, chopped (optional)",
           "note": null
         },
         "farina_tipo_00_setacciata": {
@@ -123,7 +123,7 @@
           "note": null
         },
         "acqua_ghiacciata": {
-          "name": "frozen water",
+          "name": "ice-cold water",
           "note": null
         },
         "tuorlo_d_uovo": {
@@ -138,11 +138,11 @@
       "steps": {
         "step_1": "Slice onion and carrot very thin and cut shrimp into small pieces; dry everything well and dust with a spoonful of flour.",
         "step_2": "Heat the oil to about 170°C in a deep pot and set a wire rack nearby for draining the fried pieces.",
-        "step_3": "Beat the yolk into the frozen water and incorporate the flour with a few stirs: the batter must remain cold and slightly lumpy.",
+        "step_3": "Beat the egg yolk into the ice-cold water and stir in the flour briefly, leaving the batter cold and slightly lumpy.",
         "step_4": "Pour only the amount of batter needed to bind vegetables and shrimps, without turning the mixture into a heavy dough.",
         "step_5": "Shape small piles on a skimmer or between two spoons and slide gently into the oil.",
-        "step_6": "Fry a few kakiage at a time for 2-3 minutes per side, turning them once, until they are golden and light.",
-        "step_7": "Drain on grill, room immediately and serve hot with tentsuyu or salt to the matcha."
+        "step_6": "Fry a few kakiage at a time for 2-3 minutes per side, turning them once, until they are golden and light. Cook the batter through. If you have added shrimp, check that their flesh is firm and opaque.",
+        "step_7": "Drain on a wire rack, salt immediately and serve hot with tentsuyu or matcha salt."
       }
     },
     "it": {
@@ -185,7 +185,7 @@
         "step_3": "Sbatti il tuorlo nell’acqua ghiacciata e incorpora la farina con poche mescolate: la pastella deve restare fredda e leggermente grumosa.",
         "step_4": "Versa solo la quantità di pastella necessaria a legare verdure e gamberi, senza trasformare il composto in un impasto pesante.",
         "step_5": "Forma piccoli mucchietti su una schiumarola o tra due cucchiai e falli scivolare delicatamente nell’olio.",
-        "step_6": "Friggi pochi kakiage alla volta per 2-3 minuti per lato, girandoli una sola volta, finché sono dorati e leggeri.",
+        "step_6": "Friggi pochi kakiage alla volta per 2-3 minuti per lato, girandoli una sola volta, finché sono dorati e leggeri. La pastella deve essere cotta anche al centro; se hai aggiunto gamberetti, la loro polpa deve essere soda e opaca.",
         "step_7": "Scola su griglia, sala subito e servi caldo con tentsuyu o sale al matcha."
       }
     },
@@ -203,7 +203,7 @@
           "note": null
         },
         "gamberetti_sgusciati_a_pezzetti": {
-          "name": "camarones de camarón (opcional)",
+          "name": "gambas peladas en trocitos (opcional)",
           "note": null
         },
         "farina_tipo_00_setacciata": {
@@ -229,7 +229,7 @@
         "step_3": "Pon la yema en el agua helada e incorpora la harina con pocas mezclas: la masa debe permanecer fría y ligeramente grumosa.",
         "step_4": "Sólo vierte la cantidad de masa necesaria para atar verduras y camarones, sin transformar la mezcla en una masa pesada.",
         "step_5": "Forma pequeños montones en una espumadora o entre dos cucharas y deslízalos suavemente en el aceite.",
-        "step_6": "Fríe unos cuantos kakiages a la vez durante 2-3 minutos por lado, gírándolos una sola vez, hasta que sean dorados y ligeros.",
+        "step_6": "Fríe unos cuantos kakiages a la vez durante 2-3 minutos por lado, gírándolos una sola vez, hasta que sean dorados y ligeros. La masa debe quedar bien cocida; si has añadido gambas, comprueba que la carne esté firme y opaca.",
         "step_7": "Escurrir sobre la parrilla, sala de inmediato y servicio caliente con tentsuyu o sal al matcha."
       }
     },
@@ -272,9 +272,9 @@
         "step_2": "Il porte l'huile à environ 170°C dans une casserole profonde et prépare à côté une grille d'égouttage.",
         "step_3": "Claquez le jaune dans l'eau glacée et incorporez la farine avec quelques mélanges: la pâte doit rester froide et légèrement grumeuse.",
         "step_4": "Versez seulement la quantité de pâte nécessaire pour attacher les légumes et les crevettes, sans transformer le composé en une pâte lourde.",
-        "step_5": "Forme de petites pièces sur une mousse ou entre deux cuillères à soupe et glissez doucement dans l'huile.",
-        "step_6": "Frottez quelques kakiage à la fois pendant 2-3 minutes sur le côté, en les tournant une seule fois, jusqu'à ce qu'ils soient dorés et légers.",
-        "step_7": "Escolade sur le grill, salle immédiatement et servez chaud avec tentsuyu ou montez au matcha."
+        "step_5": "Façonnez de petits tas à l’aide d’une écumoire métallique ou de deux cuillères adaptées à la chaleur et faites-les glisser doucement dans l’huile.",
+        "step_6": "Faites frire quelques kakiage à la fois, environ 2 à 3 minutes de chaque côté, en les retournant une seule fois, jusqu’à ce qu’ils soient dorés et légers. Vérifiez que la pâte est cuite à cœur et, si vous avez ajouté des crevettes, que leur chair est ferme et opaque.",
+        "step_7": "Égouttez sur une grille, salez aussitôt et servez chaud avec du tentsuyu ou du sel au matcha."
       }
     },
     "de": {
@@ -291,7 +291,7 @@
           "note": null
         },
         "gamberetti_sgusciati_a_pezzetti": {
-          "name": "Garnelen in Stücken (optional)",
+          "name": "geschälte Garnelen in kleinen Stücken (optional)",
           "note": null
         },
         "farina_tipo_00_setacciata": {
@@ -316,9 +316,9 @@
         "step_2": "Bring das Öl bei ca. 170°C in einen tiefen Topf und bereite nebenan ein Abtropfgitter vor.",
         "step_3": "Werfen Sie den Eigelb in das eisige Wasser und geben Sie das Mehl mit wenigen Mischungen ein: der Teig muss kalt und leicht klumpig bleiben.",
         "step_4": "Nur so viel Teig zugeben, dass Gemüse und Garnelen zusammenhalten; die Mischung soll nicht zu einem schweren Teigklumpen werden.",
-        "step_5": "Formen Sie kleine Haufen auf einem Schaumstoff oder zwischen zwei Löffeln und lassen Sie vorsichtig in das Öl rutschen.",
-        "step_6": "Frittieren Sie ein paar Kakiage auf einmal für 2-3 Minuten pro Seite, drehen Sie sie nur einmal, bis sie goldig und leicht sind.",
-        "step_7": "Auf dem Grill, der Saal sofort und servieren Sie warm mit tentsuyu oder Salz zum Matcha."
+        "step_5": "Kleine Portionen mit einer Schaumkelle aus Metall oder zwei hitzefesten Löffeln formen und vorsichtig ins heiße Öl gleiten lassen.",
+        "step_6": "Frittieren Sie ein paar Kakiage auf einmal für 2-3 Minuten pro Seite, drehen Sie sie nur einmal, bis sie goldig und leicht sind. Den Teig vollständig durchgaren. Bei Garnelen darauf achten, dass das Fleisch fest und undurchsichtig ist.",
+        "step_7": "Auf einem Gitter abtropfen lassen, sofort salzen und heiß mit Tentsuyu oder Matchasalz servieren."
       }
     },
     "pt": {
@@ -335,7 +335,7 @@
           "note": null
         },
         "gamberetti_sgusciati_a_pezzetti": {
-          "name": "Camarão (opcional)",
+          "name": "camarão descascado, cortado em pedaços (opcional)",
           "note": null
         },
         "farina_tipo_00_setacciata": {
@@ -343,7 +343,7 @@
           "note": null
         },
         "acqua_ghiacciata": {
-          "name": "água congelada",
+          "name": "água muito fria",
           "note": null
         },
         "tuorlo_d_uovo": {
@@ -358,11 +358,11 @@
       "steps": {
         "step_1": "Corte cebola e cenoura muito finas e corte camarão em pedaços pequenos; seque tudo bem e poeira com uma colher cheia de farinha.",
         "step_2": "Traga o óleo para cerca de 170°C em um pote profundo e prepare uma grelha de escovar ao lado.",
-        "step_3": "Bata a gema na água congelada e incorpora a farinha com algumas agitações: a massa deve permanecer fria e ligeiramente grumosa.",
+        "step_3": "Bata a gema na água muito fria e envolva a farinha com poucas mexidas, mantendo a massa fria e com alguns grumos.",
         "step_4": "Verter apenas a quantidade de massa necessária para amarrar vegetais e camarão, sem transformar a mistura em uma massa pesada.",
-        "step_5": "Formar pequenas pilhas em um esquimador ou entre duas colheres e deslizar suavemente para o óleo.",
-        "step_6": "Frite alguns kakiage de cada vez por 2-3 minutos por lado, girando- os uma vez, até que estejam dourados e leves.",
-        "step_7": "Esgote na grelha, aloje imediatamente e sirva quente com tentsuyu ou sal para o matcha."
+        "step_5": "Forme pequenos montes com uma escumadeira metálica ou duas colheres resistentes ao calor e faça-os deslizar com cuidado para o óleo.",
+        "step_6": "Frite alguns kakiage de cada vez por 2-3 minutos por lado, girando- os uma vez, até que estejam dourados e leves. Cozinhe bem a massa até ao centro. Se juntou camarão, confirme que a polpa está firme e opaca.",
+        "step_7": "Escorra numa grelha, salgue de imediato e sirva quente com tentsuyu ou sal com matcha."
       }
     }
   }

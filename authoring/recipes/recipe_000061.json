@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000061",
-  "contentVersion": 6,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Food Wars! - Shokugeki no Soma",
   "animeReferences": [
@@ -209,7 +209,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "marinated eggs Ajitsuke Tamago",
-          "note": null
+          "note": "The times exclude preparing and marinating the eggs."
         },
         "mais_dolce": {
           "name": "sweet corn",
@@ -237,8 +237,8 @@
         "step_2": "Combine sake and sugar.",
         "step_3": "Then it incorporates the red miso and the white miso vigorously amalgamating with a wooden spoon to to slightly toast the miso without burning it.",
         "step_4": "Slowly add the hot chicken broth, mixing well to completely dissolve the miso.",
-        "step_5": "Boil over a sweet heat for 10-15 minutes to mix all flavors.",
-        "step_6": "In a separate pan, skip the soy sprouts with a drop of sesame oil for 2 minutes while keeping them crispy.",
+        "step_5": "Simmer gently for 10-15 minutes to mix all flavors. Before serving, check with a food thermometer that the centre of the ground meat reaches at least 71.1°C (160°F); keep cooking if needed.",
+        "step_6": "In a separate pan, sauté the soybean sprouts in a little sesame oil. The 2 minutes are a guide; cook the sprouts thoroughly before adding to the ramen.",
         "step_7": "Cook the fresh noodles in boiling water in plenty of boiling water, not salted, following the instructions of the package (about 2-3 minutes), then drain them thoroughly.",
         "step_8": "On the basis of each large bowl add the boiling broth with miso and meat.",
         "step_9": "Combine the drained noodles by making them stick in the center.",
@@ -293,7 +293,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "uova marinate Ajitsuke Tamago",
-          "note": null
+          "note": "I tempi non includono la preparazione e la marinatura delle uova."
         },
         "mais_dolce": {
           "name": "mais dolce",
@@ -321,8 +321,8 @@
         "step_2": "Unisci il sake e lo zucchero.",
         "step_3": "Poi incorpora il miso rosso e il miso bianco amalgamando energicamente con un cucchiaio di legno per tostare leggermente il miso senza bruciarlo.",
         "step_4": "Aggiungi lentamente il brodo di pollo caldo, amalgamando bene per sciogli completamente il miso.",
-        "step_5": "Fai sobbollire a fuoco dolce per 10-15 minuti per amalgamare tutti i sapori.",
-        "step_6": "In una padellina separate, salta i germogli di soia con un goccio d'olio di sesamo per 2 minuti mantenendoli croccanti.",
+        "step_5": "Fai sobbollire a fuoco dolce per 10-15 minuti per amalgamare tutti i sapori. Prima di servire, verifica con un termometro da cucina che il macinato raggiunga almeno 71,1 °C al centro; prosegui la cottura se necessario.",
+        "step_6": "In un’altra padellina salta i germogli di soia con un goccio d’olio di sesamo. I 2 minuti sono indicativi: cuocili completamente prima di aggiungerli al ramen.",
         "step_7": "Cuoci in acqua bollente i noodle freschi in abbondante acqua bollente non salata seguendo le istruzioni della confezione (circa 2-3 minuti), poi scolali accuratamente.",
         "step_8": "Sulla base di ciascuna ciotola capiente aggiungi il brodo bollente col miso e la carne.",
         "step_9": "Unisci i noodle scolati facendoli adagia al centro.",
@@ -377,7 +377,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "huevos marinados Ajitsuke Tamago",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación ni el marinado de los huevos."
         },
         "mais_dolce": {
           "name": "maíz dulce",
@@ -405,8 +405,8 @@
         "step_2": "Une el sake y el azúcar.",
         "step_3": "Luego incorpora el miso rojo y el miso blanco mezclando vigorosamente con una cuchara de madera para tostar ligeramente el miso sin quemarlo.",
         "step_4": "Añade lentamente el caldo de pollo caliente, mezclando bien para disolver completamente el miso.",
-        "step_5": "Haz que el fuego sea dulce durante 10-15 minutos para mezclar todos los sabores.",
-        "step_6": "En una sartén separada, salta los brotes de soja con una gota de aceite de sésamo durante 2 minutos manteniendo crujientes.",
+        "step_5": "Deja que hierva a fuego suave durante 10-15 minutos para mezclar todos los sabores. Antes de servir, comprueba con un termómetro de cocina que el centro de la carne picada alcance al menos 71,1 °C; sigue cocinando si hace falta.",
+        "step_6": "En otra sartén, saltea los brotes de soja con un poco de aceite de sésamo. Los 2 minutos son orientativos: cocina bien los brotes antes de añadirlos al ramen.",
         "step_7": "Cocine en agua hirviendo los fideos frescos en abundante agua hirviendo no salada siguiendo las instrucciones del envase (unos 2-3 minutos), luego escúrrelos cuidadosamente.",
         "step_8": "Sobre la base de cada tazón, añade el caldo caliente con el miso y la carne.",
         "step_9": "Añade los fideos escurridos y colócalos en el centro.",
@@ -461,7 +461,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "oeufs marinés Ajitsuke Tamago",
-          "note": null
+          "note": "Les temps indiqués ne comprennent ni la préparation ni la marinade des œufs."
         },
         "mais_dolce": {
           "name": "Maïs doux",
@@ -489,8 +489,8 @@
         "step_2": "Rassemblez le saké et le sucre.",
         "step_3": "Puis il intègre le miso rouge et le miso blanc en mélangeant vigoureusement avec une cuillère à soupe en bois pour griller légèrement le miso sans le brûler.",
         "step_4": "Ajoutez lentement le bouillon de poulet chaud, en mélangeant bien pour faire fondre complètement le miso.",
-        "step_5": "Faites glisser à feu doux pendant 10-15 minutes pour mélanger toutes les saveurs.",
-        "step_6": "Dans une chapelle séparée, saute les bourgeons de soja avec une goutte d'huile de sésame pendant 2 minutes en les gardant croustillants.",
+        "step_5": "Faites mijoter à feu doux pendant 10-15 minutes pour mélanger toutes les saveurs. Avant de servir, vérifiez au thermomètre de cuisine que la viande hachée atteint au moins 71,1 °C à cœur ; prolongez la cuisson si nécessaire.",
+        "step_6": "Dans une autre poêle, faites sauter les pousses de soja avec un peu d’huile de sésame. Les 2 minutes sont indicatives : faites cuire les pousses à cœur avant de les ajouter au ramen.",
         "step_7": "Faites cuire dans de l'eau bouillante les nouilles fraîches dans de l'eau bouillante non salée en suivant les instructions de l'emballage (environ 2-3 minutes), puis égouttez-les soigneusement.",
         "step_8": "Sur la base de chaque grand bol, ajoutez le bouillon bouillant avec le miso et la viande.",
         "step_9": "Rassemblez les nouilles en les faisant s'adapter au milieu.",
@@ -545,7 +545,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "Marinierte Eier Ajitsuke Tamago",
-          "note": null
+          "note": "Die Zeit für die Zubereitung und das Marinieren der Eier ist nicht eingerechnet."
         },
         "mais_dolce": {
           "name": "Zuckermais",
@@ -573,8 +573,8 @@
         "step_2": "Verbinden Sie den Sake und den Zucker.",
         "step_3": "Dann enthält er den roten Miso und den weißen Miso, der kräftig mit einem Holzlöffel vermengt wird, um den Miso leicht zu rösten, ohne ihn zu verbrennen.",
         "step_4": "Fügen Sie die warme Hühnerbrühe langsam hinzu und mischen Sie sie gut, um das Miso vollständig loszuwerden.",
-        "step_5": "Machen Sie 10-15 Minuten mit süßem Feuer, um alle Aromen zu vermischen.",
-        "step_6": "In einer separaten Pfanne springt die Sojasprossen mit einem Tropfen Sesamöl für 2 Minuten und hält sie knusprig.",
+        "step_5": "Bei schwacher Hitze 10–15 Minuten köcheln lassen, damit sich die Aromen verbinden. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern des Hackfleischs prüfen; bei Bedarf weitergaren.",
+        "step_6": "Sojasprossen in einer separaten Pfanne mit etwas Sesamöl anbraten. Die 2 Minuten sind ein Richtwert: Sprossen vor der Zugabe zum Ramen gründlich durchgaren.",
         "step_7": "Kochen Sie in kochendem Wasser die frischen Nudeln in reichlich heißem, ungesalzenem Wasser nach den Anweisungen der Packung (ca. 2-3 Minuten), dann spülen Sie sie gründlich.",
         "step_8": "Basierend auf jeder großen Schüssel fügen Sie die kochende Brühe mit Miso und Fleisch.",
         "step_9": "Kombinieren Sie die Noodles, indem Sie sie in der Mitte zaubern.",
@@ -629,7 +629,7 @@
         },
         "uovo_ajitsuke_tamago": {
           "name": "ovos marinados Ajitsuke Tamago",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação nem a marinada dos ovos."
         },
         "mais_dolce": {
           "name": "milho doce",
@@ -657,8 +657,8 @@
         "step_2": "Combine sake e açúcar.",
         "step_3": "Em seguida, incorpora o miso vermelho e o miso branco amalgamando vigorosamente com uma colher de madeira para torrar ligeiramente o miso sem queimá- lo.",
         "step_4": "Adicione lentamente o caldo de frango quente, misturando- se bem para dissolver completamente o miso.",
-        "step_5": "Ferva sobre um calor doce por 10-15 minutos para misturar todos os sabores.",
-        "step_6": "Numa frigideira à parte, salteie os rebentos de soja com um fio de óleo de sésamo durante 2 minutos, mantendo-os estaladiços.",
+        "step_5": "Deixe cozinhar em lume brando por 10-15 minutos para misturar todos os sabores. Antes de servir, confirme com um termómetro de cozinha que o centro da carne picada atingiu pelo menos 71,1 °C; prolongue a cozedura se necessário.",
+        "step_6": "Noutra frigideira, salteie os rebentos de soja com um pouco de óleo de sésamo. Os 2 minutos são indicativos: cozinhe-os bem antes de juntar ao ramen.",
         "step_7": "Cozinhe os macarrão frescos em água fervente em muita água fervente, não salgada, seguindo as instruções do pacote (cerca de 2-3 minutos), em seguida, escorra-os bem.",
         "step_8": "Com base em cada tigela grande, adicione o caldo fervente com miso e carne.",
         "step_9": "Combine os macarrão drenados fazendo com que fiquem no centro.",

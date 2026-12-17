@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000120",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -144,7 +144,7 @@
           "note": null
         },
         "finitura_beni_shoga_8": {
-          "name": "Shoga goods",
+          "name": "Beni shoga (pickled red ginger)",
           "note": null
         }
       },
@@ -153,9 +153,9 @@
         "step_2": "Heat a large frying pan, brown the pork and add the carrot, cabbage and any sprouts. Stir-fry until the vegetables begin to soften.",
         "step_3": "Add the noodles and a few tablespoons of water, cover for 1-2 minutes and then separate them completely.",
         "step_4": "Add the yakisoba sauce and stir-fry until excess liquid evaporates and the noodles are evenly coated; keep warm.",
-        "step_5": "Beat the eggs with milk and a pinch of salt, then cook in a clean frying pan a thin omelette still soft in the middle.",
+        "step_5": "Beat the eggs with milk and a pinch of salt. In a clean skillet, cook a thin omelette until set throughout and at least 71.1°C (160°F) at the centre, then fill it while it is still flexible.",
         "step_6": "Place a portion of yakisoba in the center of the omelet, fold the edges and reverse on the plate with the closing down.",
-        "step_7": "Complete with yakisoba sauce, Kewpie mayonnaise and aonori; add shoga or katsuobushi goods if expected.",
+        "step_7": "Complete with yakisoba sauce, Kewpie mayonnaise and aonori; add beni shoga or katsuobushi if expected.",
         "step_8": "Serve immediately before the omelet dries."
       }
     },
@@ -202,7 +202,7 @@
         "step_2": "Scalda una padella ampia, rosola il maiale e aggiungi carota, cavolo e gli eventuali germogli; salta finché le verdure iniziano ad ammorbidirsi.",
         "step_3": "Aggiungi i noodles e qualche cucchiaio d’acqua, copri per 1-2 minuti e poi separali completamente.",
         "step_4": "Condisci con salsa yakisoba e salta finché il fondo è asciutto e i noodles risultano ben rivestiti; metti da parte al caldo.",
-        "step_5": "Sbatti le uova con il latte e un pizzico di sale, poi cuoci in una padella pulita una frittatina sottile ancora morbida al centro.",
+        "step_5": "Sbatti le uova con il latte e un pizzico di sale. In una padella pulita, cuoci una frittatina sottile finché è rappresa e raggiunge almeno 71,1 °C al centro; farciscila finché è ancora flessibile.",
         "step_6": "Metti una porzione di yakisoba al centro dell’omelette, ripiega i bordi e rovescia sul piatto con la chiusura verso il basso.",
         "step_7": "Completa con salsa yakisoba, maionese Kewpie e aonori; aggiungi beni shoga o katsuobushi se previsti.",
         "step_8": "Servi immediatamente, prima che l’omelette si asciughi."
@@ -242,7 +242,7 @@
           "note": null
         },
         "finitura_beni_shoga_8": {
-          "name": "bienes shoga",
+          "name": "Beni shōga (jengibre rojo encurtido)",
           "note": null
         }
       },
@@ -251,7 +251,7 @@
         "step_2": "Calienta una sartén grande, dora el cerdo y añade la zanahoria, la col y los brotes, si los utilizas. Saltea hasta que las verduras empiecen a ablandarse.",
         "step_3": "Añadir fideos y algunas cucharadas de agua, cubrir durante 1-2 minutos y luego separarlos completamente.",
         "step_4": "Añade la salsa yakisoba y saltea hasta que se evapore el exceso de líquido y los fideos queden bien cubiertos; reserva caliente.",
-        "step_5": "Echa los huevos con leche y una pizca de sal, luego cocina en una sartén limpia una tortilla fina aún suave en el centro.",
+        "step_5": "Bate los huevos con la leche y una pizca de sal. En una sartén limpia, cuece una tortilla fina hasta que cuaje por completo y alcance al menos 71,1 °C en el centro. Rellénala mientras siga flexible.",
         "step_6": "Pon una porción de yaquisoba en el centro de la tortilla, dobla los bordes y vuelca sobre el plato con el cierre hacia abajo.",
         "step_7": "Completa con salsa yakisoba, mayonesa Kewpie y aonori; añade bienes shoga o katsoubushi si estás previsto.",
         "step_8": "Sirve inmediatamente antes de que se seque la tortilla."
@@ -287,11 +287,11 @@
           "note": null
         },
         "finitura_aonori_7": {
-          "name": "anorus",
+          "name": "Aonori (algue verte)",
           "note": null
         },
         "finitura_beni_shoga_8": {
-          "name": "biens de shoga",
+          "name": "Beni shōga (gingembre rouge mariné)",
           "note": null
         }
       },
@@ -300,8 +300,8 @@
         "step_2": "Chauffez une grande poêle, faites dorer le porc, puis ajoutez la carotte, le chou et les pousses éventuelles; faites sauter jusqu’à ce que les légumes commencent à s’attendrir.",
         "step_3": "Ajoutez les nouilles et quelques cuillères à soupe d'eau, couvrez pendant 1 à 2 minutes puis séparez-les complètement.",
         "step_4": "Ajoutez la sauce yakisoba et faites sauter jusqu’à évaporation de l’excès de liquide et jusqu’à ce que les nouilles soient bien enrobées; réservez au chaud.",
-        "step_5": "Battre les œufs avec du lait et une pincée de sel, puis cuire dans une poêle propre une omelette fine encore douce au centre.",
-        "step_6": "Placez une portion de yakisoba au centre de la karma, repliez les bords et renversez le plat avec la fermeture vers le bas.",
+        "step_5": "Battez les œufs avec le lait et une pincée de sel. Dans une poêle propre, faites cuire une omelette fine jusqu’à ce qu’elle soit prise et atteigne au moins 71,1 °C à cœur. Garnissez-la tant qu’elle reste souple.",
+        "step_6": "Déposez une portion de yakisoba au centre de l’omelette, repliez les bords et retournez-la sur l’assiette, plis vers le bas.",
         "step_7": "Complétez avec la sauce yakisoba, la mayonnaise Kewpie et les aonori; ajoutez des biens shoga ou katsuobushi si prévu.",
         "step_8": "Servez-vous immédiatement avant que l'omelette ne sèche."
       }
@@ -336,11 +336,11 @@
           "note": null
         },
         "finitura_aonori_7": {
-          "name": "Aonoren",
+          "name": "Aonori (grüne Algen)",
           "note": null
         },
         "finitura_beni_shoga_8": {
-          "name": "Güter shoga",
+          "name": "Beni Shōga (rot eingelegter Ingwer)",
           "note": null
         }
       },
@@ -349,7 +349,7 @@
         "step_2": "Eine große Pfanne erhitzen, das Schweinefleisch anbraten und Karotte, Kohl und gegebenenfalls Sprossen zugeben; unter Rühren braten, bis das Gemüse weich zu werden beginnt.",
         "step_3": "Fügen Sie die Nudeln und ein paar Löffel Wasser hinzu, decken Sie sie für 1-2 Minuten und trennen Sie sie dann vollständig.",
         "step_4": "Mit Yakisoba-Sauce würzen und unter Rühren weiterbraten, bis überschüssige Flüssigkeit verdampft und die Nudeln gleichmäßig überzogen sind; warm stellen.",
-        "step_5": "Werfen Sie die Eier mit Milch und einer Prise Salz, dann kochen Sie in einer sauberen Pfanne eine dünne, noch weiche Pfanne in der Mitte.",
+        "step_5": "Die Eier mit der Milch und einer Prise Salz verquirlen. In einer sauberen Pfanne ein dünnes Omelett garen, bis es vollständig gestockt ist und im Kern mindestens 71,1 °C erreicht. Füllen, solange es noch biegsam ist.",
         "step_6": "Legen Sie eine Portion Yakisoba in der Mitte des Omeletts, falten Sie die Ränder und stürzen Sie auf den Teller mit dem Verschluss nach unten.",
         "step_7": "Komplett mit Yakisoba-Sauce, Mayonnaise Kewpie und Aonori; fügen Sie shoga oder katsuobushi Waren, falls vorgesehen.",
         "step_8": "Servieren Sie sofort, bevor das Omelette trocken wird."
@@ -385,11 +385,11 @@
           "note": null
         },
         "finitura_aonori_7": {
-          "name": "anoros",
+          "name": "Aonori (alga verde)",
           "note": null
         },
         "finitura_beni_shoga_8": {
-          "name": "Produtos Shoga",
+          "name": "Beni shōga (gengibre vermelho em conserva)",
           "note": null
         }
       },
@@ -398,8 +398,8 @@
         "step_2": "Aqueça uma frigideira grande, aloure a carne de porco e junte a cenoura, a couve e, se usar, os rebentos; salteie até os legumes começarem a amolecer.",
         "step_3": "Adicione os macarrão e algumas colheres de água, cubra por 1-2 minutos e separe- os completamente.",
         "step_4": "Sazonar com molho de yakisoba e pular até que o fundo esteja seco e os macarrão estejam bem revestidos; deixe de lado o calor.",
-        "step_5": "Bata os ovos com leite e uma pitada de sal, depois cozinhe numa frigideira limpa uma omeleta fina ainda macia no meio.",
-        "step_6": "Coloque uma porção de yakisoba no centro da omelete, dobre as bordas e inverta a placa com o fechamento.",
+        "step_5": "Bata os ovos com o leite e uma pitada de sal. Numa frigideira limpa, cozinhe uma omeleta fina até ficar firme em toda a superfície e atingir pelo menos 71,1 °C no centro. Recheie-a enquanto ainda estiver flexível.",
+        "step_6": "Coloque uma porção de yakisoba no centro da omeleta, dobre as bordas e vire-a para o prato, com as dobras voltadas para baixo.",
         "step_7": "Completo com molho yakisoba, maionese Kewpie e aonori; adicione produtos shoga ou katsuobushi se esperado.",
         "step_8": "Servir imediatamente antes da omeleta secar."
       }

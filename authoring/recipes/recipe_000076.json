@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000076",
-  "contentVersion": 6,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Demon Slayer (Kimetsu no Yaiba)",
   "animeReferences": [
@@ -135,11 +135,11 @@
       "animeContext": "This recipe is thematically inspired by Demon Slayer (Kimetsu no Yaiba), Spirited Away. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "tofu_fermo": {
-          "name": "tofu firma (Momen Tofu)",
+          "name": "firm tofu (momen tofu)",
           "note": null
         },
         "amido_di_mais": {
-          "name": "maize starch (Katakuriko)",
+          "name": "cornstarch",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -148,7 +148,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia": {
           "name": "Soy sauce",
@@ -180,7 +180,7 @@
         }
       },
       "steps": {
-        "step_1": "Wrap the tofu pan in kitchen paper and rest on a weight for 15 minutes to remove excess water.",
+        "step_1": "Wrap the block of tofu in kitchen paper and place a weight on top for 15 minutes to remove excess water.",
         "step_2": "Cut it to 4 or 6 large cubes.",
         "step_3": "In a saucepan, heat the Dashi broth with soy sauce, Mirin and sugar until it reaches a slight boil.",
         "step_4": "Turn it off and keep it warm.",
@@ -201,7 +201,7 @@
           "note": null
         },
         "amido_di_mais": {
-          "name": "amido di mais (Katakuriko)",
+          "name": "amido di mais",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -210,7 +210,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia": {
           "name": "salsa di soia",
@@ -263,7 +263,7 @@
           "note": null
         },
         "amido_di_mais": {
-          "name": "almidón de maíz (Katakuriko)",
+          "name": "almidón de maíz",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -272,7 +272,7 @@
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia": {
           "name": "Salsa de soja",
@@ -304,10 +304,10 @@
         }
       },
       "steps": {
-        "step_1": "Envuelve el trozo de tofu en papel de cocina y apoya sobre un peso durante 15 minutos para eliminar el exceso de agua.",
+        "step_1": "Envuelve el bloque de tofu en papel de cocina y ponle un peso encima durante 15 minutos para quitar el exceso de agua.",
         "step_2": "Córtalo luego a 4 ó 6 cubos grandes.",
         "step_3": "En una olla, calienta el caldo Dashi con la salsa de soja, el Mirin y el azúcar hasta que llega a hervir ligeramente.",
-        "step_4": "Apágalo y mantén el calor.",
+        "step_4": "Apaga el fuego y mantén el caldo caliente.",
         "step_5": "Pasa cada cubo de tofu en el almidón de maíz y se une uniformemente a todos los lados.",
         "step_6": "Freír en aceite caliente a 180°C durante 3-4 minutos hasta que la corteza exterior se vuelva blanca y crujiente.",
         "step_7": "Arregla los cubos de tofu frito caliente en tazones individuales.",
@@ -325,7 +325,7 @@
           "note": null
         },
         "amido_di_mais": {
-          "name": "amidon de maïs (Katakuriko)",
+          "name": "amidon de maïs",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -333,8 +333,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia": {
           "name": "Sauce de soja",
@@ -383,11 +383,11 @@
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer (Kimetsu no Yaiba), Spirited Away inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "tofu_fermo": {
-          "name": "Tofu still (Momen Tofu)",
+          "name": "fester Tofu (Momen-Tofu)",
           "note": null
         },
         "amido_di_mais": {
-          "name": "Maisstärke (Katakuriko)",
+          "name": "Maisstärke",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -396,7 +396,7 @@
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia": {
           "name": "Sojasoße",
@@ -428,15 +428,15 @@
         }
       },
       "steps": {
-        "step_1": "Wickle den Tofu-Brot in Küchenpapier und lege 15 Minuten lang auf ein Gewicht, um überschüssiges Wasser zu entfernen.",
+        "step_1": "Den Tofublock mit Küchenpapier umwickeln und 15 Minuten lang von oben beschweren, damit überschüssiges Wasser austritt.",
         "step_2": "Schneide es dann auf 4 oder 6 große Würfel.",
-        "step_3": "In einem Topf erwärmt Dashi-Brühe mit Sojasoße, Mirin und Zucker, bis sie leicht fluchen.",
-        "step_4": "Mach aus und halte dich warm.",
+        "step_3": "In einem kleinen Topf Dashi, Sojasauce, Mirin und Zucker erhitzen, bis die Mischung leicht köchelt.",
+        "step_4": "Den Herd ausschalten und die Brühe warm halten.",
         "step_5": "Jeder Tofuwürfel wird in Maisstärke eingelegt und gleichmäßig auf allen Seiten geklebt.",
         "step_6": "Braten Sie in heißem Öl bei 180°C für 3-4 Minuten, bis das äußere Crosticin weiß und knusprig wird.",
         "step_7": "Machen Sie die Würfel warm gebratenen Tofu in einzelnen Schüsseln.",
         "step_8": "Fügen Sie die warme Brühe vorsichtig um den Tofu hinzu (ohne sie vollständig zu bedecken, um die Kruste nicht zu erweichen).",
-        "step_9": "Bewahren Sie die Spitze jedes Würfels mit einer geriebenen Daikon-Flocke, einer Prise Ingwer, Frühlingszwiebeln und Katsuobushi-Flocken."
+        "step_9": "Jeden Würfel mit etwas geriebenem Daikon, einer Prise Ingwer, Frühlingszwiebeln und Katsuobushi-Flocken garnieren."
       }
     },
     "pt": {
@@ -445,11 +445,11 @@
       "animeContext": "Esta receita inspira-se tematicamente em Demon Slayer (Kimetsu no Yaiba), Spirited Away. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "tofu_fermo": {
-          "name": "tofu firma (Momen Tofu)",
+          "name": "tofu firme (momen tofu)",
           "note": null
         },
         "amido_di_mais": {
-          "name": "amido de milho (Katakuriko)",
+          "name": "amido de milho",
           "note": null
         },
         "olio_di_semi_per_friggere": {
@@ -457,8 +457,8 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Coberto de Dashi",
-          "note": null
+          "name": "caldo de dashi",
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "salsa_di_soia": {
           "name": "Molho de soja",
@@ -490,7 +490,7 @@
         }
       },
       "steps": {
-        "step_1": "Enrole a panela de tofu no papel de cozinha e descanse em um peso por 15 minutos para remover o excesso de água.",
+        "step_1": "Envolva o bloco de tofu em papel de cozinha e coloque um peso por cima durante 15 minutos para retirar a água em excesso.",
         "step_2": "Corte para 4 ou 6 cubos grandes.",
         "step_3": "Numa panela, aqueça o caldo Dashi com molho de soja, Mirin e açúcar até que alcance uma leve ebulição.",
         "step_4": "Desligue- o e mantenha- o aquecido.",

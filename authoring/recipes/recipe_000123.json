@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000123",
-  "contentVersion": 9,
+  "contentVersion": 11,
   "status": "published",
   "inspirationTitle": "Barakamon",
   "animeReferences": [
@@ -111,7 +111,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "flavored dashi broth with soy sauce",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",
@@ -129,10 +129,10 @@
       "steps": {
         "step_1": "If the cooked rice is very starchy, rinse it briefly under cold water and drain it to keep the zosui light.",
         "step_2": "Cut the chicken into thin strips and bring the dashi, soy sauce and mirin to a gentle simmer.",
-        "step_3": "Add the chicken and cook for about 4-5 minutes, or until cooked through, skimming off any foam.",
+        "step_3": "Add the chicken and cook for about 4–5 minutes, skimming any foam. Use a food thermometer to check that the thickest strips reach at least 74°C (165°F) at the centre; cook longer if needed.",
         "step_4": "Add the rice and simmer for another 4-5 minutes, stirring gently so the grains do not break apart.",
         "step_5": "Beat the egg lightly, leaving some streaks, and pour it over the surface in a thin stream.",
-        "step_6": "Turn off the heat, cover for about 1 minute and allow the egg to finish setting with the residual heat.",
+        "step_6": "Cover for about 1 minute over low heat, until the egg ribbons are fully set. Keep cooking gently if any egg remains runny; the timer is only a guide.",
         "step_7": "Finish with spring onion and serve immediately, while the rice is soft but the grains have not fallen apart."
       }
     },
@@ -151,7 +151,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "brodo dashi insaporito con salsa di soia",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",
@@ -169,10 +169,10 @@
       "steps": {
         "step_1": "Se il riso cotto è molto amidaceo, sciacqualo rapidamente sotto acqua fredda e scolalo: lo zosui resterà più leggero.",
         "step_2": "Taglia il pollo in striscioline sottili e porta il dashi a leggero bollore con salsa di soia e mirin.",
-        "step_3": "Aggiungi il pollo e cuoci per circa 4-5 minuti, o finché è ben cotto, rimuovendo l'eventuale schiuma.",
+        "step_3": "Aggiungi il pollo e cuocilo per circa 4–5 minuti, togliendo l’eventuale schiuma. Con un termometro verifica che le striscioline più spesse raggiungano almeno 74 °C al cuore. Prosegui la cottura se necessario.",
         "step_4": "Unisci il riso e fai sobbollire per altri 4-5 minuti, mescolando delicatamente per non rompere i chicchi.",
         "step_5": "Sbatti leggermente l'uovo senza renderlo completamente omogeneo e versalo a filo sulla superficie.",
-        "step_6": "Spegni il fuoco, copri per circa 1 minuto e lascia che l'uovo termini la cottura con il calore residuo.",
+        "step_6": "Copri e cuoci a fuoco basso per circa 1 minuto, finché i fili d’uovo sono completamente rappresi. Se resta uovo liquido, continua a cuocere dolcemente: il timer è indicativo.",
         "step_7": "Completa con il cipollotto previsto dalla ricetta e servi subito, quando il riso è morbido ma non sfatto."
       }
     },
@@ -191,7 +191,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "caldo dashi condimentado con salsa de soja",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",
@@ -209,10 +209,10 @@
       "steps": {
         "step_1": "Si el arroz cocido tiene mucho almidón, enjuágalo brevemente bajo agua fría y escúrrelo; así el zosui quedará más ligero.",
         "step_2": "Corta el pollo en tiras finas y lleva el dashi con salsa de soja y mirin a un hervor suave.",
-        "step_3": "Añade el pollo y cocina unos 4-5 minutos, o hasta que esté bien cocido, retirando la espuma si aparece.",
+        "step_3": "Añade el pollo y cuécelo unos 4–5 minutos, retirando la espuma. Comprueba con un termómetro que el centro de las tiras más gruesas alcance al menos 74 °C; sigue cocinando si hace falta.",
         "step_4": "Incorpora el arroz y deja hervir suavemente otros 4-5 minutos, removiendo con cuidado para no romper los granos.",
         "step_5": "Bate el huevo ligeramente, sin homogeneizarlo del todo, y viértelo en un hilo fino sobre la superficie.",
-        "step_6": "Apaga el fuego, tapa durante aproximadamente 1 minuto y deja que el huevo termine de cuajar con el calor residual.",
+        "step_6": "Tapa y cuece a fuego bajo alrededor de 1 minuto, hasta que el huevo cuaje por completo. Si queda huevo líquido, continúa la cocción suave; el temporizador es orientativo.",
         "step_7": "Termina con cebolleta y sirve enseguida, cuando el arroz esté tierno pero los granos aún mantengan su forma."
       }
     },
@@ -231,7 +231,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "bouillon dashi assaisonné de sauce soja",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",
@@ -249,10 +249,10 @@
       "steps": {
         "step_1": "Si le riz cuit est très amidonné, rincez-le brièvement à l’eau froide et égouttez-le; le zosui restera plus léger.",
         "step_2": "Émincez le poulet en fines lanières et portez le dashi, la sauce soja et le mirin à léger frémissement.",
-        "step_3": "Ajoutez le poulet et laissez cuire environ 4 à 5 minutes, ou jusqu'à cuisson complète, en écumant si nécessaire.",
+        "step_3": "Ajoutez le poulet et faites-le cuire environ 4 à 5 minutes en écumant si besoin. Vérifiez au thermomètre que les lanières les plus épaisses atteignent au moins 74 °C à cœur. Prolongez la cuisson si nécessaire.",
         "step_4": "Incorporez le riz et laissez frémir encore 4 à 5 minutes en remuant doucement pour ne pas écraser les grains.",
         "step_5": "Battez légèrement l’œuf sans le rendre complètement homogène, puis versez-le en mince filet à la surface.",
-        "step_6": "Éteignez le feu, couvrez environ 1 minute et laissez l’œuf finir de cuire grâce à la chaleur résiduelle.",
+        "step_6": "Couvrez et laissez cuire à feu doux environ 1 minute, jusqu’à ce que les filaments d’œuf soient bien pris. Poursuivez doucement la cuisson si l’œuf reste liquide ; le minuteur est indicatif.",
         "step_7": "Parsemez de cébette et servez aussitôt, quand le riz est tendre mais encore distinct."
       }
     },
@@ -271,7 +271,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "Dashi-Brühe mit Sojasauce",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "Mirin",
@@ -289,10 +289,10 @@
       "steps": {
         "step_1": "Sehr stärkehaltigen gekochten Reis kurz mit kaltem Wasser abspülen und gut abtropfen lassen, damit die Suppe leichter bleibt.",
         "step_2": "Das Hähnchen in feine Streifen schneiden und die Dashi-Brühe mit Sojasauce und Mirin leicht zum Köcheln bringen.",
-        "step_3": "Das Hähnchen zugeben und etwa 4–5 Minuten oder bis zum vollständigen Durchgaren kochen; entstehenden Schaum abschöpfen.",
+        "step_3": "Das Hähnchen etwa 4–5 Minuten garen und bei Bedarf den Schaum abschöpfen. Prüfen, dass die dicksten Streifen im Kern mindestens 74 °C erreichen; nötigenfalls weitergaren.",
         "step_4": "Den Reis zugeben und weitere 4–5 Minuten sanft köcheln lassen. Vorsichtig rühren, damit die Reiskörner nicht zerfallen.",
         "step_5": "Das Ei nur leicht verquirlen und in einem dünnen Strahl über die Oberfläche gießen.",
-        "step_6": "Die Hitze ausschalten, den Topf etwa 1 Minute abdecken und das Ei durch die Restwärme fertig stocken lassen.",
+        "step_6": "Zugedeckt etwa 1 Minute bei niedriger Hitze weitergaren, bis die Eierfäden vollständig gestockt sind. Ist noch Ei flüssig, sanft weitergaren; der Timer dient nur als Orientierung.",
         "step_7": "Mit Frühlingszwiebeln garnieren und sofort servieren, solange der Reis weich ist, die Körner aber noch Form haben."
       }
     },
@@ -311,7 +311,7 @@
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_1_brodo_dashi_insaporito_con_salsa_di_so": {
           "name": "caldo de dashi aromatizado com molho de soja",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "brodo_dashi_insaporito_con_soia_e_mirin_2_mirin": {
           "name": "mirin",
@@ -329,10 +329,10 @@
       "steps": {
         "step_1": "Se o arroz cozido tiver muito amido, passe-o rapidamente por água fria e escorra-o; assim o zosui fica mais leve.",
         "step_2": "Corte o frango em tiras finas e leve o dashi com molho de soja e mirin a uma fervura suave.",
-        "step_3": "Junte o frango e cozinhe cerca de 4–5 minutos, ou até estar bem cozinhado, retirando a espuma que se formar.",
+        "step_3": "Junte o frango e cozinhe-o cerca de 4–5 minutos, retirando a espuma. Confirme com um termómetro que o centro das tiras mais grossas atinge pelo menos 74 °C. Prolongue a cozedura, se necessário.",
         "step_4": "Adicione o arroz e deixe cozinhar suavemente mais 4–5 minutos, mexendo com cuidado para não desfazer os grãos.",
         "step_5": "Bata o ovo ligeiramente, sem o homogeneizar por completo, e verta-o em fio sobre a superfície.",
-        "step_6": "Desligue o lume, tape durante cerca de 1 minuto e deixe o ovo terminar de cozinhar com o calor residual.",
+        "step_6": "Tape e cozinhe em lume brando cerca de 1 minuto, até que os fios de ovo fiquem completamente firmes. Se ainda houver ovo líquido, continue a cozinhar suavemente; o tempo é indicativo.",
         "step_7": "Finalize com cebola de rama e sirva de imediato, quando o arroz estiver macio, mas os grãos ainda mantiverem a forma."
       }
     }

@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000086",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -162,11 +162,11 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "yeast for desserts",
+          "name": "baking powder",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "semolate sugar",
+          "name": "granulated sugar",
           "note": null
         },
         "burro_per_la_padella": {
@@ -184,7 +184,7 @@
       },
       "steps": {
         "step_1": "In a bowl, work the egg yolks with milk and vanilla.",
-        "step_2": "Sift the flour and yeast and add them to the egg yolks mixing until a smooth batter is obtained.",
+        "step_2": "Sift the flour and baking powder, then mix into the yolks until smooth.",
         "step_3": "In a very clean bowl, mount the egg whites with the electric whips, adding sugar in three shots until you get a shiny and stable meringue, with firm but not dry peaks.",
         "step_4": "Embed 1/3 of the meringue into the egg yolks batter with the spatula to soften it.",
         "step_5": "Then add the rest of the meringue by gently amalgamating from the bottom upwards so that the mixture is not disassembled.",
@@ -193,7 +193,7 @@
         "step_8": "Add 1 teaspoon of water to the bottom of the pan and cover immediately with a high lid.",
         "step_9": "Cook for 5-6 minutes on minimum heat.",
         "step_10": "Add a second layer of batter over the pancakes, cover and cook another 2 minutes.",
-        "step_11": "Gently turn the pancakes, add another teaspoon of water, cover and cook for another 5 minutes.",
+        "step_11": "Gently turn the pancakes, add another teaspoon of water, cover and cook for another 5 minutes. Treat the time as a guide and continue on low heat if needed, until the centre is fully set with no raw batter.",
         "step_12": "Serve immediately hot and soft sprinkled with icing sugar and maple syrup."
       }
     },
@@ -254,7 +254,7 @@
         "step_8": "Unisci 1 cucchiaino d'acqua al fondo della padella e copri immediatamente con un coperchio alto.",
         "step_9": "Cuoci per 5-6 minuti a fuoco minimo.",
         "step_10": "Unisci un secondo strato di pastella sopra i pancake, copri e lascia cuocere altri 2 minuti.",
-        "step_11": "Gira delicatamente i pancake, unisci un altro cucchiaino d'acqua, copri e lascia cuocere per altri 5 minuti.",
+        "step_11": "Gira delicatamente i pancake, unisci un altro cucchiaino d'acqua, copri e lascia cuocere per altri 5 minuti. Il tempo è indicativo: prosegui a fuoco basso se necessario, finché il centro non ha più pastella cruda.",
         "step_12": "Servi subito caldi e soffici spolverati di zucchero a velo e sciroppo d'acero."
       }
     },
@@ -268,7 +268,7 @@
           "note": null
         },
         "albumi_d_uovo_freschi_e_freddi": {
-          "name": "Albúminas de huevo frescas y frías",
+          "name": "claras de huevo frescas y frías",
           "note": null
         },
         "latte_intero": {
@@ -284,11 +284,11 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levadura para pasteles",
+          "name": "polvo de hornear",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "azúcar semilado",
+          "name": "azúcar granulado",
           "note": null
         },
         "burro_per_la_padella": {
@@ -306,7 +306,7 @@
       },
       "steps": {
         "step_1": "En un tazón, trabaja las yemas con leche y vainilla.",
-        "step_2": "Colocar la harina y la levadura y unirlos a las yemas mediante la mezcla hasta obtener una masa lisa.",
+        "step_2": "Tamiza la harina y el polvo de hornear e incorpóralos a las yemas hasta obtener una masa lisa.",
         "step_3": "En un tazón muy limpio, monta las claras con unas varillass eléctricos, añadiendo el azúcar en tres tomas hasta obtener un merengue brillante y estable, con picos firmes pero sin secarse.",
         "step_4": "Inserta 1/3 del merengue en la masa de yemas con la espátula para suavizarla.",
         "step_5": "Incorpora el resto del merengue con movimientos envolventes de abajo arriba para no perder el aire de la mezcla.",
@@ -314,8 +314,8 @@
         "step_7": "Crea colinas altas de pasta.",
         "step_8": "Une 1 cucharadita de agua al fondo de la sartén y cubre inmediatamente con una tapa alta.",
         "step_9": "Cocine durante 5-6 minutos a fuego mínimo.",
-        "step_10": "Une una segunda capa de masa sobre los panqueques, cubre y deja hornear otros 2 minutos.",
-        "step_11": "Gira suavemente los panqueques, une otra cucharadita de agua, cubre y deja cocer durante otros 5 minutos.",
+        "step_10": "Añade una segunda capa de masa sobre las tortitas, tapa la sartén y cuece otros 2 minutos.",
+        "step_11": "Gira suavemente los panqueques, une otra cucharadita de agua, cubre y deja cocer durante otros 5 minutos. El tiempo es orientativo: sigue a fuego bajo si es necesario, hasta que el centro quede cuajado y sin masa cruda.",
         "step_12": "Sirve calientes y suaves con azúcar y jarabe de arce."
       }
     },
@@ -329,7 +329,7 @@
           "note": null
         },
         "albumi_d_uovo_freschi_e_freddi": {
-          "name": "blancs d'oeuf frais et frais",
+          "name": "blancs d’œufs frais et froids",
           "note": null
         },
         "latte_intero": {
@@ -345,11 +345,11 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levain pour desserts",
+          "name": "levure chimique",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "sucre en poudre, en granulés ou sous d'autres formes solides, d'une teneur en poids de matières grasses provenant du lait et d'une teneur en poids de matières grasses égale ou supérieure à 40% mais n'excédant pas 10%",
+          "name": "sucre semoule",
           "note": null
         },
         "burro_per_la_padella": {
@@ -357,7 +357,7 @@
           "note": null
         },
         "zucchero_a_velo_e_sciroppo_d_acero_per_servire_1_zucchero_a_velo": {
-          "name": "sucre à voile",
+          "name": "sucre glace",
           "note": null
         },
         "zucchero_a_velo_e_sciroppo_d_acero_per_servire_2_sciroppo_d_acero_per_servire": {
@@ -367,7 +367,7 @@
       },
       "steps": {
         "step_1": "Dans un bol, il travaille les jaunes d'œufs avec du lait et de la vanille.",
-        "step_2": "Fouillez la farine et la levure et joignez-les aux jaunes d'œufs en mélangeant jusqu'à obtenir une pâte lisse.",
+        "step_2": "Tamisez la farine et la levure chimique et incorporez-les aux jaunes jusqu’à obtenir une pâte lisse.",
         "step_3": "Dans un bol très propre, montez les blancs avec les fouets électriques, en ajoutant le sucre en trois prises jusqu'à obtenir un meringue brillant et stable, avec des pics fermes mais non secs.",
         "step_4": "Il intègre 1/3 de la meringue dans la pâte de jaune d'œuf avec la spatule pour la ramollir.",
         "step_5": "Puis ajoutez le reste de la meringue en mélangeant doucement du bas vers le haut pour ne pas démonter le composé.",
@@ -376,7 +376,7 @@
         "step_8": "Joignez 1 cuillère à café d'eau au fond de la poêle et couvrez immédiatement avec un couvercle haut.",
         "step_9": "Faites cuire pendant 5-6 minutes à feu minimum.",
         "step_10": "Joignez une deuxième couche de pâte au-dessus des pancakes, couvrez et laissez cuire encore 2 minutes.",
-        "step_11": "Tournez doucement les pancakes, ajoutez une autre cuillère à café d'eau, couvrez et laissez cuire pendant encore 5 minutes.",
+        "step_11": "Tournez doucement les pancakes, ajoutez une autre cuillère à café d'eau, couvrez et laissez cuire pendant encore 5 minutes. Le temps est indicatif : prolongez à feu doux si nécessaire, jusqu’à ce que le centre soit pris, sans pâte crue.",
         "step_12": "Servez-vous immédiatement chauds et doux saupoudrés de sucre à voile et de sirop d'érable."
       }
     },
@@ -390,7 +390,7 @@
           "note": null
         },
         "albumi_d_uovo_freschi_e_freddi": {
-          "name": "Frische und kalte Eier",
+          "name": "frisches, gekühltes Eiweiß",
           "note": null
         },
         "latte_intero": {
@@ -406,11 +406,11 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "Kuchenhefe",
+          "name": "Backpulver",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "Semolatzucker",
+          "name": "Kristallzucker",
           "note": null
         },
         "burro_per_la_padella": {
@@ -418,7 +418,7 @@
           "note": null
         },
         "zucchero_a_velo_e_sciroppo_d_acero_per_servire_1_zucchero_a_velo": {
-          "name": "Schleierzucker",
+          "name": "Puderzucker",
           "note": null
         },
         "zucchero_a_velo_e_sciroppo_d_acero_per_servire_2_sciroppo_d_acero_per_servire": {
@@ -428,16 +428,16 @@
       },
       "steps": {
         "step_1": "In einer Schüssel arbeitet die Eigelb mit Milch und Vanille.",
-        "step_2": "Seidenmehl und Hefe und mischen sie mit Eigelb, bis sie einen glatten Teig erhalten.",
+        "step_2": "Mehl und Backpulver sieben und unter die Eigelbmasse rühren, bis ein glatter Teig entsteht.",
         "step_3": "In einer sehr sauberen Schüssel, montieren Sie die Alben mit den elektrischen Peitschen, fügen Sie den Zucker in drei Drehungen, bis Sie eine glänzende und stabile Meringa, mit festen, aber nicht trockenen Spitzen.",
         "step_4": "Ein Drittel des Eischnees mit einem Teigschaber unter die Eigelbmasse heben, um sie aufzulockern.",
         "step_5": "Den restlichen Eischnee vorsichtig von unten nach oben unterheben, damit die Masse luftig bleibt.",
         "step_6": "Schnüren Sie eine Pfanne mit wenig Butter mit sehr geringem Feuer.",
-        "step_7": "Erstellen Sie Hügel hoch aus Pastell.",
+        "step_7": "Hohe Häufchen aus Pfannkuchenteig in die Pfanne setzen.",
         "step_8": "Kombinieren Sie 1 Teelöffel Wasser am Boden der Pfanne und decken Sie sich sofort mit einem hohen Deckel ab.",
         "step_9": "Kochen Sie für 5-6 Minuten bei minimalem Feuer.",
-        "step_10": "Verbinden Sie eine zweite Schicht Pastell über den Pfannkuchen, decken und backen Sie noch 2 Minuten.",
-        "step_11": "Drehen Sie vorsichtig die Pfannkuchen, fügen Sie einen anderen Teelöffel Wasser, decken und lassen Sie für weitere 5 Minuten kochen.",
+        "step_10": "Eine zweite Schicht Teig auf die Pancakes geben, die Pfanne wieder abdecken und weitere 2 Minuten garen.",
+        "step_11": "Drehen Sie vorsichtig die Pfannkuchen, fügen Sie einen anderen Teelöffel Wasser, decken und lassen Sie für weitere 5 Minuten kochen. Die Zeit ist ein Richtwert; bei Bedarf bei schwacher Hitze weitergaren, bis die Mitte fest und frei von rohem Teig ist.",
         "step_12": "Servieren Sie sofort warm und weich mit Schleierzucker und Ahornsirup."
       }
     },
@@ -467,11 +467,11 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levedura para sobremesas",
+          "name": "fermento químico em pó",
           "note": null
         },
         "zucchero_semolato": {
-          "name": "açúcar semolado",
+          "name": "açúcar granulado",
           "note": null
         },
         "burro_per_la_padella": {
@@ -479,7 +479,7 @@
           "note": null
         },
         "zucchero_a_velo_e_sciroppo_d_acero_per_servire_1_zucchero_a_velo": {
-          "name": "açúcar gelado",
+          "name": "açúcar em pó",
           "note": null
         },
         "zucchero_a_velo_e_sciroppo_d_acero_per_servire_2_sciroppo_d_acero_per_servire": {
@@ -489,16 +489,16 @@
       },
       "steps": {
         "step_1": "Em uma tigela, trabalhe as gemas de ovo com leite e baunilha.",
-        "step_2": "Tameie a farinha e a levedura e adicione- as às gemas de ovo misturando até que se obtenha uma massa suave.",
+        "step_2": "Peneire a farinha e o fermento químico e junte às gemas até obter uma massa lisa.",
         "step_3": "Numa tigela muito limpa, monte as claras de ovo com os batedeira elétrica, adicionando açúcar em três doses até obter uma meringue brilhante e estável, com picos firmes mas não secos.",
         "step_4": "Incorpore 1/3 da meringue na massa das gemas de ovo com a espátula para amolecê- la.",
         "step_5": "Em seguida, adicione o resto da meringue amalgamando suavemente do fundo para cima para que a mistura não seja desmontada.",
         "step_6": "Graxa uma panela antiadherente com um pouco de manteiga a fogo muito baixo.",
-        "step_7": "Crie colinas altas de bateria.",
+        "step_7": "Coloque porções altas de massa na frigideira.",
         "step_8": "Adicione 1 colher de chá de água ao fundo da panela e cubra imediatamente com uma tampa alta.",
         "step_9": "Cozinhe por 5-6 minutos com o calor mínimo.",
         "step_10": "Adicione uma segunda camada de massa sobre as panquecas, cubra e cozinhe mais 2 minutos.",
-        "step_11": "Vire suavemente as panquecas, adicione outra colher de chá de água, cubra e cozinhe por mais 5 minutos.",
+        "step_11": "Vire suavemente as panquecas, adicione outra colher de chá de água, cubra e cozinhe por mais 5 minutos. O tempo é indicativo: cozinhe em lume brando por mais tempo, se necessário, até o centro firmar e não restar massa crua.",
         "step_12": "Servir imediatamente quente e suave com açúcar gelado e xarope de arce."
       }
     }

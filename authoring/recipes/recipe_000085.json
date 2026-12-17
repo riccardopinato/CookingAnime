@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000085",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Demon Slayer",
   "animeReferences": [
@@ -97,7 +97,7 @@
       "animeContext": "This recipe is thematically inspired by Demon Slayer, Samurai Champloo. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "farina_di_warabimochi": {
-          "name": "Warabimochi flour (or tavolic starch/potatoes)",
+          "name": "warabimochi flour (or tapioca or potato starch)",
           "note": null
         },
         "zucchero": {
@@ -118,11 +118,11 @@
         }
       },
       "steps": {
-        "step_1": "Put Warabimochi flour, sugar and water in a non-stick saucepan until the starch melts completely without lumps.",
+        "step_1": "Whisk the warabimochi flour, sugar and cold water until smooth in a nonstick saucepan, before applying heat.",
         "step_2": "Put the saucepan on medium-low heat and mix continuously with a silicone spatula.",
         "step_3": "The mixture will pass from opaque white liquid to a transparent, glossy and very elastic gelled mass (about 5-7 minutes).",
         "step_4": "Prepare a large bowl with water and ice cubes.",
-        "step_5": "Transfer the hot gelatinous mixture to a spoonful of ice water to make it firm and cool instantly.",
+        "step_5": "Drop spoonfuls of the hot gel into the bowl of ice water to firm and cool them quickly.",
         "step_6": "Break or cut the cold gelatinous mixture into translucent cubes with your hands directly into cold water.",
         "step_7": "Drain the cubes of Warabi Mochi, place them on the saucers and dust thoroughly with Kinako flour and flows of sweet Kuromitsu syrup."
       }
@@ -169,7 +169,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Demon Slayer, Samurai Champloo. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "farina_di_warabimochi": {
-          "name": "harina de Warabimochi (o almidón de tapioca/papate)",
+          "name": "harina para warabimochi (o almidón de tapioca o de patata)",
           "note": null
         },
         "zucchero": {
@@ -181,7 +181,7 @@
           "note": null
         },
         "farina_di_soia_tosta": {
-          "name": "harina de soja dura (Kinako)",
+          "name": "harina de soja tostada (kinako)",
           "note": null
         },
         "sciroppo_di_zucchero_nero_giapponese": {
@@ -196,7 +196,7 @@
         "step_4": "Prepara un tazón grande con agua y cubitos de hielo.",
         "step_5": "Pasa cucharadas de la masa gelatinosa caliente al agua con hielo para que cuaje y se enfríe rápidamente.",
         "step_6": "Corta o separa la masa gelatinosa ya fría en dados translúcidos directamente dentro del agua fría.",
-        "step_7": "Escurrir los cubos de Warabi Mochi, colocarlos en los platillos y espolvorear abundantemente con la harina de Kinako y la cola de jarabe de Kuromitsu dulce."
+        "step_7": "Escurre los dados, repártelos en los platos, espolvorea con kinako y riega con jarabe kuromitsu."
       }
     },
     "fr": {
@@ -205,7 +205,7 @@
       "animeContext": "Cette recette s'inspire librement de Demon Slayer, Samurai Champloo. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "farina_di_warabimochi": {
-          "name": "farine de Warabimochi (ou amidon de tapioca/patate)",
+          "name": "farine pour warabimochi (ou fécule de tapioca ou de pomme de terre)",
           "note": null
         },
         "zucchero": {
@@ -228,11 +228,11 @@
       "steps": {
         "step_1": "Mettez la farine de Warabimochi, le sucre et l'eau dans une marmite antiadhésive à froid jusqu'à ce que l'amidon se dissout complètement sans grumeaux.",
         "step_2": "Pon la casserole sur le feu moyen à bas et amalgame continuellement avec une spatule en silicone.",
-        "step_3": "Le mélange passera d'un liquide blanc opaque à une masse glacée transparente, brillante et très élastique (environ 5 à 7 minutes).",
+        "step_3": "Au bout d’environ 5 à 7 minutes, le mélange blanc opaque devient une masse gélifiée, transparente, brillante et très élastique.",
         "step_4": "Préparez un grand bol avec de l'eau et des glaçons.",
         "step_5": "Transférez le composé gélatineux chaud à la cuillère dans l'eau glacée pour le faire refroidir et refroidir instantanément.",
         "step_6": "Il casse ou coupe le composé gélatineux froid avec des cubes translucides avec les mains directement dans l'eau froide.",
-        "step_7": "Égoutte les cubes de warabi mochi, répartis-les sur les assiettes et saupoudre généreusement de kinako et de sirop de kuromitsu."
+        "step_7": "Égouttez les dés, répartissez-les dans les assiettes, saupoudrez de kinako puis arrosez de sirop kuromitsu."
       }
     },
     "de": {
@@ -241,7 +241,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer, Samurai Champloo inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "farina_di_warabimochi": {
-          "name": "Warabimochimehl (oder Tapiokastärke/Kartoffelmehl)",
+          "name": "Warabimochi-Mehl (oder Tapioka- oder Kartoffelstärke)",
           "note": null
         },
         "zucchero": {
@@ -262,13 +262,13 @@
         }
       },
       "steps": {
-        "step_1": "Legen Sie Warabimochi Mehl, Zucker und Wasser kalt in einen klebrigen Amalgamtopf, bis sich die Stärke vollständig ohne Klumpen auflöst.",
+        "step_1": "Warabimochi-Mehl, Zucker und kaltes Wasser im beschichteten Topf klümpchenfrei verrühren, bevor der Topf erhitzt wird.",
         "step_2": "Legen Sie den Topf auf mittlerem bis niedrigem Feuer und Amalgam kontinuierlich mit einem Silikonspachtel.",
         "step_3": "Die zunächst milchig-weiße Flüssigkeit wird nach etwa 5–7 Minuten zu einer durchsichtigen, glänzenden und elastischen Gelmasse.",
         "step_4": "Bereite eine große Schüssel mit Wasser und Eiswürfeln vor.",
         "step_5": "Legen Sie die heiße Geleeverbindung in Löffel in das Eiswasser, um es sofort zu kühlen und abzukühlen.",
         "step_6": "Brechen oder schneiden Sie die kalte Geleeverbindung in durchsichtige Würfel mit den Händen direkt im kalten Wasser.",
-        "step_7": "Schütte die Würfel von Warabi Mochi, setz sie auf die Untertassen und staube sie reichlich mit dem Mehl Kinako und mit dem süßen Kuromitsu Sirup."
+        "step_7": "Die Warabi-Mochi-Würfel abtropfen lassen, auf Dessertteller verteilen, mit Kinako bestäuben und mit Kuromitsu-Sirup beträufeln."
       }
     },
     "pt": {
@@ -277,7 +277,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Demon Slayer, Samurai Champloo. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "farina_di_warabimochi": {
-          "name": "Farinha de Warabimochi (ou amido/ potatos tavolicos)",
+          "name": "farinha para warabimochi (ou amido de tapioca ou de batata)",
           "note": null
         },
         "zucchero": {
@@ -298,13 +298,13 @@
         }
       },
       "steps": {
-        "step_1": "Coloque farinha, açúcar e água de Warabimochi numa panela antiadherente até que o amido derreta completamente sem grumos.",
+        "step_1": "Num tacho antiaderente, misture a farinha para warabimochi, o açúcar e a água a frio até não restarem grumos.",
         "step_2": "Coloque a panela no fogo médio- baixo e misture continuamente com uma espátula de silicone.",
-        "step_3": "A mistura passará do líquido branco opaco para uma massa gelada transparente, brilhante e muito elástica (cerca de 5-7 minutos).",
+        "step_3": "Ao fim de cerca de 5–7 minutos, a mistura branca e opaca torna-se num gel transparente, brilhante e elástico.",
         "step_4": "Prepare uma tigela grande com água e cubos de gelo.",
-        "step_5": "Transferir a mistura gelatinosa quente para uma colher cheia de água gelada para torná- la firme e esfriar instantaneamente.",
+        "step_5": "Deite colheradas da mistura gelatinosa quente na tigela de água com gelo para arrefecer e firmar rapidamente.",
         "step_6": "Quebre ou corte a mistura gelatinosa fria em cubos translúcidos com as mãos diretamente em água fria.",
-        "step_7": "Esgote os cubos de Warabi Mochi, coloque- os nos discos e poeira bem com farinha de Kinako e fluxos de xarope de Kuromitsu doce."
+        "step_7": "Escorra os cubos, coloque-os em pratos de sobremesa, polvilhe com kinako e regue com xarope kuromitsu."
       }
     }
   }

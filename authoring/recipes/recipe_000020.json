@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000020",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "status": "published",
   "inspirationTitle": "Kanon",
   "prepMinutes": 75,
@@ -171,7 +171,7 @@
         }
       },
       "steps": {
-        "make_batter": "Bate huevo, azúcar y leche. Incorpora harina y levadura tamizadas solo hasta eliminar harina seca.",
+        "make_batter": "Bate huevo, azúcar y leche. Incorpora harina y levadura química tamizadas solo hasta eliminar harina seca.",
         "rest_batter": "Cubre y refrigera aproximadamente 1 hora. Remueve suavemente antes de cocinar y ajusta con muy poca leche solo si espesó demasiado.",
         "heat_mould": "Precalienta el molde a fuego medio-bajo y engrasa apenas. Una gota debe chisporrotear sin quemarse.",
         "fill_mould": "Llena alrededor del 60%, coloca anko en el centro sin tocar bordes y cubre con poca masa.",
@@ -209,7 +209,7 @@
         }
       },
       "steps": {
-        "make_batter": "Fouettez œuf, sucre et lait. Incorporez farine et levure tamisées juste jusqu’à disparition de la farine sèche.",
+        "make_batter": "Fouettez œuf, sucre et lait. Incorporez farine et levure chimique tamisées juste jusqu’à disparition de la farine sèche.",
         "rest_batter": "Couvrez et réfrigérez environ 1 heure. Mélangez doucement avant cuisson et détendez avec très peu de lait seulement si nécessaire.",
         "heat_mould": "Préchauffez le moule à feu moyen-doux et huilez très légèrement. Une goutte doit grésiller sans brûler.",
         "fill_mould": "Remplissez à environ 60%, placez l’anko au centre sans toucher les bords puis recouvrez d’un peu de pâte.",
@@ -285,7 +285,7 @@
         }
       },
       "steps": {
-        "make_batter": "Bata ovo, açúcar e leite. Incorpore farinha e fermento peneirados apenas até sumir a farinha seca.",
+        "make_batter": "Bata ovo, açúcar e leite. Incorpore farinha e fermento químico peneirados apenas até sumir a farinha seca.",
         "rest_batter": "Cubra e leve à geladeira por cerca de 1 hora. Mexa suavemente antes de assar e ajuste com pouquíssimo leite somente se engrossar muito.",
         "heat_mould": "Pré-aqueça a forma em fogo médio-baixo e unte muito levemente. Uma gota deve chiar sem escurecer imediatamente.",
         "fill_mould": "Preencha cerca de 60%, coloque anko no centro sem tocar as bordas e cubra com pouca massa.",

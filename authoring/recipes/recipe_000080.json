@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000080",
-  "contentVersion": 6,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Emiya-san Chi no Kyou no Gohan",
   "animeReferences": [
@@ -105,7 +105,7 @@
           "note": null
         },
         "sale_marino_grosso": {
-          "name": "Large sea salt",
+          "name": "coarse sea salt",
           "note": null
         },
         "daikon_grattugiato": {
@@ -127,7 +127,7 @@
         "step_3": "Sprinkle generously with coarse salt and let 10 minutes rest.",
         "step_4": "Pat the fish dry with paper towels to remove the moisture released by the salt.",
         "step_5": "Cook the fish on a hot grill or on the oven plate at 220°C for about 6-7 minutes per side.",
-        "step_6": "Continue cooking until the skin is golden and crisp, with a few lightly charred spots.",
+        "step_6": "Continue cooking until the skin is golden and crisp, with a few lightly charred spots. Use a food thermometer to check at least 63°C (145°F) in the thickest part of the flesh.",
         "step_7": "Place whole fish on elongated rectangular plates.",
         "step_8": "Serve with a mound of freshly grated daikon, a little soy sauce and a lemon wedge."
       }
@@ -164,7 +164,7 @@
         "step_3": "Spolvera generosamente di sale grosso e lascia riposare 10 minuti.",
         "step_4": "Asciuga l'umidità rilasciata dal sale con carta assorbente.",
         "step_5": "Cuoci i pesci su una griglia rovente o sulla piastra del forno a 220°C per circa 6-7 minuti per lato.",
-        "step_6": "Finché la pelle diventa dorata, croccante e si formano leggere bruciacchiature.",
+        "step_6": "Finché la pelle diventa dorata, croccante e si formano leggere bruciacchiature. Con un termometro verifica almeno 63 °C nella parte più spessa della polpa.",
         "step_7": "Sistema i pesci interi su piatti rettangolari allungati.",
         "step_8": "Accompagna con una montagna di Daikon fresco grattugiato leggermente irrorato con un goccio di salsa di soia ed uno spicchio di limone."
       }
@@ -201,7 +201,7 @@
         "step_3": "Espolvorea generosamente de sal gruesa y deja reposar 10 minutos.",
         "step_4": "Seca la humedad de la sal con papel absorbente.",
         "step_5": "Asa el pescado en una parrilla caliente o en el horno a 220 °C durante aproximadamente 6–7 minutos por lado.",
-        "step_6": "Continúa hasta que la piel esté dorada y crujiente, con algunas marcas tostadas.",
+        "step_6": "Continúa hasta que la piel esté dorada y crujiente, con algunas marcas tostadas. Comprueba con un termómetro al menos 63 °C en la parte más gruesa de la carne.",
         "step_7": "Coloca los pescados enteros en platos rectangulares alargados.",
         "step_8": "Acompaña con daikon fresco rallado, unas gotas de salsa de soja y una rodaja de limón."
       }
@@ -238,7 +238,7 @@
         "step_3": "Il pulvérise généreusement de gros sel et laisse reposer 10 minutes.",
         "step_4": "Sèche l'humidité libérée par le sel avec du papier absorbant.",
         "step_5": "Faites cuire les poissons sur une grille brûlante ou sur la plaque du four à 220°C pendant environ 6 à 7 minutes par côté.",
-        "step_6": "Aussi longtemps que la peau devient dorée, croustillante et que de légères brûlures se forment.",
+        "step_6": "Poursuivez la cuisson jusqu’à ce que la peau soit dorée et croustillante, avec quelques marques légèrement grillées. Vérifiez au thermomètre que la chair atteint au moins 63 °C dans sa partie la plus épaisse.",
         "step_7": "Installez les poissons entiers sur des plats rectangulaires allongés.",
         "step_8": "Sers avec une généreuse portion de daikon frais râpé, légèrement arrosé de sauce soja, et un quartier de citron."
       }
@@ -253,7 +253,7 @@
           "note": null
         },
         "sale_marino_grosso": {
-          "name": "Großes Meersalz",
+          "name": "grobes Meersalz",
           "note": null
         },
         "daikon_grattugiato": {
@@ -275,7 +275,7 @@
         "step_3": "Den Fisch großzügig mit grobem Salz bestreuen und 10 Minuten ruhen lassen.",
         "step_4": "Trocknen Sie die vom Salz freigesetzte Feuchtigkeit mit absorbierendem Papier.",
         "step_5": "Den Fisch auf einem heißen Grill oder im Ofen bei 220 °C etwa 6–7 Minuten pro Seite garen.",
-        "step_6": "Weitergaren, bis die Haut goldbraun und knusprig ist und sich leichte Röstaromen bilden.",
+        "step_6": "Weitergaren, bis die Haut goldbraun und knusprig ist und sich leichte Röstaromen bilden. Mit einem Küchenthermometer mindestens 63 °C an der dicksten Stelle des Fischfleischs prüfen.",
         "step_7": "Die ganzen Fische auf länglichen rechteckigen Tellern anrichten.",
         "step_8": "Mit frisch geriebenem Daikon, etwas Sojasauce und einer Zitronenspalte servieren."
       }
@@ -290,7 +290,7 @@
           "note": null
         },
         "sale_marino_grosso": {
-          "name": "Grande sal do mar",
+          "name": "sal marinho grosso",
           "note": null
         },
         "daikon_grattugiato": {
@@ -312,7 +312,7 @@
         "step_3": "Espolvore generosamente com sal grosso e deixe descansar 10 minutos.",
         "step_4": "Seca a umidade liberada pelo sal com papel absorvente.",
         "step_5": "Cozinhe o peixe numa grelha quente ou na placa do forno a 220°C por cerca de 6-7 minutos por lado.",
-        "step_6": "Desde que a pele se torne dourada, crocante e leve queimaduras formam.",
+        "step_6": "Continue a cozinhar até a pele ficar dourada e estaladiça, com algumas marcas tostadas. Confirme com um termómetro pelo menos 63 °C na parte mais espessa da polpa.",
         "step_7": "Coloque peixe inteiro em placas retangulares alongadas.",
         "step_8": "Acompanhe com daikon fresco ralado, umas gotas de molho de soja e uma rodela de limão."
       }

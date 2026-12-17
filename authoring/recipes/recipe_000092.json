@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000092",
-  "contentVersion": 6,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Gintama",
   "animeReferences": [
@@ -149,7 +149,7 @@
         "step_2": "Cut the pancetta, carrot and spring onion into thin pieces. Keep the soy sauce, granulated dashi, pepper and sesame oil beside the wok.",
         "step_3": "Heat the wok over high heat and brown the bacon without other fats until it releases part of its fat and gets color.",
         "step_4": "Add the carrot and stir-fry it for about 1 minute over high heat.",
-        "step_5": "Add the sprouts and spring onion and stir-fry vigorously for about 2 minutes. The sprouts should soften slightly but remain crisp.",
+        "step_5": "Add the soy sprouts and spring onion and stir-fry over high heat. Cook until the sprouts are thoroughly cooked and hot throughout; 2 minutes is only a guide.",
         "step_6": "Season with soy sauce and dashi, mix for a few seconds and turn off before water is formed on the bottom.",
         "step_7": "Complete with black pepper and sesame oil and serve immediately."
       }
@@ -197,7 +197,7 @@
         "step_2": "Taglia pancetta, carota e cipollotto in pezzi sottili e prepara salsa di soia, dashi granulare, pepe e olio di sesamo accanto al wok.",
         "step_3": "Scalda il wok a fuoco alto e rosola la pancetta senza altri grassi finché rilascia parte del suo grasso e prende colore.",
         "step_4": "Aggiungi la carota e saltala per circa 1 minuto, mantenendo il fuoco alto.",
-        "step_5": "Unisci germogli e cipollotto e salta energicamente per circa 2 minuti: i germogli devono ammorbidirsi appena ma conservare mordente.",
+        "step_5": "Aggiungi i germogli di soia e il cipollotto e saltali a fuoco alto, mescolando. Prosegui finché i germogli sono ben cotti e caldi dappertutto, senza affidarti ai soli 2 minuti indicativi.",
         "step_6": "Condisci con salsa di soia e dashi, mescola per pochi secondi e spegni prima che si formi acqua sul fondo.",
         "step_7": "Completa con pepe nero e olio di sesamo e servi immediatamente."
       }
@@ -243,9 +243,9 @@
       "steps": {
         "step_1": "Lava los brotes de soja en agua fría, escólelos muy bien y séquelos: tienen que entrar en la sartén casi secos para permanecer crujientes.",
         "step_2": "Corta tocino, zanahoria y cebolleta en trozos delgados y prepara salsa de soja, dashi granular, pimienta y aceite de sésamo junto al wok.",
-        "step_3": "Calienta el wok a fuego alto y frota el tocino sin más grasa hasta que libera parte de su grasa y toma color.",
+        "step_3": "Calienta el wok a fuego fuerte y dora la panceta sin añadir grasa, hasta que suelte parte de su grasa y tome color.",
         "step_4": "Añade la zanahoria y salta durante aproximadamente 1 minuto, manteniendo el fuego alto.",
-        "step_5": "Mezclar brotes y cebolleta y saltar enérgicamente durante unos 2 minutos: los brotes deben suavizarse apenas pero conservar mordiente.",
+        "step_5": "Añade los brotes de soja y la cebolleta y saltéalos a fuego alto. Sigue hasta que los brotes estén completamente cocinados y calientes por todas partes; 2 minutos es solo una referencia.",
         "step_6": "Sazona con salsa de soja y dashi, mezcla durante unos segundos y apaga antes de que se forme agua en el fondo.",
         "step_7": "Completa con pimienta negra y aceite de sésamo y sirve inmediatamente."
       }
@@ -290,10 +290,10 @@
       },
       "steps": {
         "step_1": "Il lave les germes de soja dans l'eau froide, les égouttez très bien et sèchez-les: ils doivent entrer dans une poêle presque sèche pour rester croustillants.",
-        "step_2": "Coupez la poitrine de porc, la carotte et la cébette en fines lamelles. Préparez la sauce soja, le dashi, le poivre et l'huile de sésame à côté du wok.",
-        "step_3": "Chauffez le wok à feu haut et roulez le bacon sans autre graisse jusqu'à ce qu'il libère une partie de sa graisse et prend de la couleur.",
+        "step_2": "Coupez la poitrine de porc, la carotte et la cébette en fines lamelles. Préparez la sauce soja, le dashi en granulés, le poivre et l’huile de sésame à côté du wok.",
+        "step_3": "Chauffez le wok à feu vif et faites revenir la poitrine de porc sans matière grasse ajoutée, jusqu’à ce qu’elle rende un peu de graisse et dore.",
         "step_4": "Ajoutez la carotte et sautez-la pendant environ 1 minute, en maintenant le feu haut.",
-        "step_5": "Combinez des bourgeons et des cébettes et sautez vigoureusement pendant environ 2 minutes: les bourgeons doivent s'adoucir à peine mais conserver mordent.",
+        "step_5": "Ajoutez les pousses de soja et les cébettes et faites sauter à feu vif. Faites cuire les pousses complètement, jusqu’à ce qu’elles soient bien chaudes à cœur ; les 2 minutes sont indicatives.",
         "step_6": "Assaisonnez avec de la sauce soja et des dashi, mélangez pendant quelques secondes et éteignez avant que l'eau ne se forme sur le fond.",
         "step_7": "Complétez avec du poivre noir et de l'huile de sésame et servez-vous immédiatement."
       }
@@ -324,7 +324,7 @@
           "note": null
         },
         "brodo_granulare_dashi_o_pollo": {
-          "name": "Granatbrühe Dashi oder Huhn",
+          "name": "Dashi-Granulat oder Hühnerbrühe in Granulatform",
           "note": null
         },
         "pepe_nero_macinato_fresco_e_1_cucchiaino_di_olio_d_1_pepe_nero_macinato_fresco": {
@@ -338,10 +338,10 @@
       },
       "steps": {
         "step_1": "Wasche die Sojasprossen in kaltem Wasser, streue sie sehr gut und trockne sie ab: sie müssen in die Pfanne fast trocken gehen, um knusprig zu bleiben.",
-        "step_2": "Schneide Speck, Karotte und Frühlingszwiebel in dünne Stücke und backe Sojasoße, Dashi-Granulat, Pfeffer und Sesamöl neben dem Wok.",
-        "step_3": "Erhitzt den Wok mit hohem Fokus und rostet den Speck ohne andere Fette, bis er einen Teil seines Fetts freisetzt und Farbe annimmt.",
-        "step_4": "Fügen Sie die Karotte hinzu und springen Sie für ca. 1 Minute, halten Sie das Feuer hoch.",
-        "step_5": "Kombinieren Sie Knospen und Frühlingszwiebeln und springen Sie kräftig für ungefähr 2 Minuten: die Knospen müssen gerade erweichen, aber beißen.",
+        "step_2": "Speck, Karotte und Frühlingszwiebel in dünne Stücke schneiden. Sojasauce, Dashi-Granulat, Pfeffer und Sesamöl neben dem Wok bereitstellen.",
+        "step_3": "Den Wok stark erhitzen und den Schweinebauch ohne zusätzliches Fett anbraten, bis er etwas Fett abgibt und Farbe annimmt.",
+        "step_4": "Die Karotte zugeben und bei starker Hitze etwa 1 Minute unter Rühren anbraten.",
+        "step_5": "Sojasprossen und Frühlingszwiebeln zugeben und bei starker Hitze unter Rühren braten. Die Sprossen vollständig durchgaren und überall gut erhitzen; 2 Minuten sind nur ein Richtwert.",
         "step_6": "Würze mit Sojasoße und Dashi, mische für ein paar Sekunden und schalte aus, bevor Wasser auf dem Boden entsteht.",
         "step_7": "Komplett mit schwarzem Pfeffer und Sesamöl und sofort servieren."
       }
@@ -372,7 +372,7 @@
           "note": null
         },
         "brodo_granulare_dashi_o_pollo": {
-          "name": "Dashi ou caldo granular de frango",
+          "name": "caldo granulado de dashi ou de frango",
           "note": null
         },
         "pepe_nero_macinato_fresco_e_1_cucchiaino_di_olio_d_1_pepe_nero_macinato_fresco": {
@@ -387,10 +387,10 @@
       "steps": {
         "step_1": "Lave os brotos de soja em água fria, escorra-os muito bem e seque- os: eles devem entrar na panela quase seca para permanecer crocante.",
         "step_2": "Corte o bacon, a cenoura e a cebola de rama em pedaços finos. Deixe o molho de soja, o dashi granulado, a pimenta e o óleo de sésamo ao lado do wok.",
-        "step_3": "Aqueça o wok a fogo alto e dobre o bacon sem outras gorduras até que ele liberte parte da sua gordura e obtenha cor.",
-        "step_4": "Adicione a cenoura e sal por cerca de 1 minuto, mantendo o fogo alto.",
-        "step_5": "Combinar botões e cebola de rama e saltar vigorosamente por cerca de 2 minutos: os botões devem suavizar apenas, mas continuar mordendo.",
-        "step_6": "Sazonar com molho de soja e dashi, misturar por alguns segundos e desligar antes que a água se forme no fundo.",
+        "step_3": "Aqueça o wok em lume forte e doure a barriga de porco sem adicionar gordura, até libertar parte da sua gordura e ganhar cor.",
+        "step_4": "Junte a cenoura e salteie cerca de 1 minuto em lume forte.",
+        "step_5": "Junte os rebentos de soja e a cebola de rama e salteie em lume forte, mexendo. Cozinhe até os rebentos ficarem completamente cozinhados e bem quentes; 2 minutos são apenas uma referência.",
+        "step_6": "Tempere com molho de soja e dashi, mexa durante alguns segundos e desligue o lume antes que se acumule água no fundo do wok.",
         "step_7": "Completar com pimenta preta e óleo de sésamo e servir imediatamente."
       }
     }

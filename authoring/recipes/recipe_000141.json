@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000141",
-  "contentVersion": 5,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Gintama",
   "animeReferences": [
@@ -103,7 +103,7 @@
   "locales": {
     "en": {
       "title": "Kurogoma Pudding — black sesame pudding",
-      "description": "Kurogoma Pudding is a soft pudding of milk, cream and black sesame paste, firmed with gelatin. The mixture is heated without boiling, filtered and left to rest in the refrigerator, then garnished with toasted sesame. The black sesame mixture is filtered before firming in the glasses, which are decorated with cream and toasted seeds.",
+      "description": "Kurogoma Pudding is a soft pudding of milk, cream and black sesame paste, firmed with gelatin. The mixture is heated without boiling, filtered and left to rest in the refrigerator, then garnished with toasted sesame. The black sesame mixture is filtered before firming in the glasses, which are decorated with cream and toasted seeds. Soak the gelatin for about 10 minutes; heat the mixture without boiling and, once it has cooled slightly, let it set for at least 3 hours in the refrigerator.",
       "animeContext": "This recipe is thematically inspired by Gintama, Saiki K.. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "pasta_di_sesamo_nero": {
@@ -123,7 +123,7 @@
           "note": null
         },
         "gelatina_in_fogli": {
-          "name": "Jelly in sheets (fish glue)",
+          "name": "Leaf gelatin",
           "note": null
         },
         "panna_montata_e_sesamo_nero_tostata_per_guarnire_1_panna_montata": {
@@ -147,7 +147,7 @@
     },
     "it": {
       "title": "Kurogoma Pudding (Budino al Sesamo Nero)",
-      "description": "Il Kurogoma Pudding è un budino morbido di latte, panna e pasta di sesamo nero, rassodato con gelatina. Il composto viene scaldato senza bollire, filtrato e lasciato riposare in frigorifero, poi guarnito con sesamo tostato. Il composto al sesamo nero viene filtrato prima di rassodare nei bicchierini, che si decorano con panna e semi tostati.",
+      "description": "Il Kurogoma Pudding è un budino morbido di latte, panna e pasta di sesamo nero, rassodato con gelatina. Il composto viene scaldato senza bollire, filtrato e lasciato riposare in frigorifero, poi guarnito con sesamo tostato. Il composto al sesamo nero viene filtrato prima di rassodare nei bicchierini, che si decorano con panna e semi tostati. Lascia in ammollo la gelatina per circa 10 minuti; scalda il composto senza bollire e, dopo averlo lasciato intiepidire, fallo rassodare in frigorifero per almeno 3 ore.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Gintama, Saiki K.. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "pasta_di_sesamo_nero": {
@@ -191,7 +191,7 @@
     },
     "es": {
       "title": "Kurogoma pudding — pudin de sésamo negro",
-      "description": "El Kurogoma Pudding es un pudín suave de leche, nata y pasta de sésamo negro, engrasado con gelatina. El compuesto se calienta sin hervir, filtrado y dejado reposar en la nevera, luego guarnecido con sésamo tostado. El compuesto de sésamo negro se filtra antes de enderezar en los vasos, que se decoran con crema y semillas tostadas.",
+      "description": "El Kurogoma Pudding es un pudín suave de leche, nata y pasta de sésamo negro, engrasado con gelatina. El compuesto se calienta sin hervir, filtrado y dejado reposar en la nevera, luego guarnecido con sésamo tostado. El compuesto de sésamo negro se filtra antes de enderezar en los vasos, que se decoran con crema y semillas tostadas. Remoja la gelatina unos 10 minutos; calienta la mezcla sin hervir y, cuando se temple, deja cuajar al menos 3 horas en la nevera.",
       "animeContext": "Esta receta está inspirada temáticamente en Gintama, Saiki K.. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "pasta_di_sesamo_nero": {
@@ -211,7 +211,7 @@
           "note": null
         },
         "gelatina_in_fogli": {
-          "name": "gelatina en hojas (cola de pescado)",
+          "name": "Gelatina en hojas",
           "note": null
         },
         "panna_montata_e_sesamo_nero_tostata_per_guarnire_1_panna_montata": {
@@ -219,7 +219,7 @@
           "note": null
         },
         "panna_montata_e_sesamo_nero_tostata_per_guarnire_2_sesamo_nero_tostato_per_guarn": {
-          "name": "Albahaca negra tostada para guarnición",
+          "name": "Sésamo negro tostado para decorar",
           "note": null
         }
       },
@@ -229,13 +229,13 @@
         "step_3": "Calienta a fuego bajo y remueve con unas varillas hasta obtener una mezcla uniforme y disolver el azúcar, sin que llegue a hervir.",
         "step_4": "Saca el fuego, aprieta bien la gelatina e incrustala hasta que esté completamente derretida.",
         "step_5": "Cuela la mezcla por un colador fino para eliminar residuos y conseguir una textura más suave.",
-        "step_6": "Vierta en las copas, deja encoger y mudate a la nevera por al menos 3 horas.",
+        "step_6": "Vierte la mezcla en vasitos, deja que se temple y refrigérala durante al menos 3 horas.",
         "step_7": "Guarniciones con poca crema montada y sésamo negra tostada sólo en el momento del servicio."
       }
     },
     "fr": {
       "title": "Crème dessert kurogoma au sésame noir",
-      "description": "Le Kurogoma Pudding est un pudding doux de lait, crème et pâte de sésame noir, rasé avec de la gélatine. Le mélange est chauffé sans bouillir, filtré et laissé reposer au réfrigérateur, puis garni avec du sésame grillé. Le composé au sésame noir est filtré avant de se raser dans les verres, qui se décorent avec de la crème et des graines grillées.",
+      "description": "Le Kurogoma Pudding est un pudding doux de lait, crème et pâte de sésame noir, rasé avec de la gélatine. Le mélange est chauffé sans bouillir, filtré et laissé reposer au réfrigérateur, puis garni avec du sésame grillé. Le composé au sésame noir est filtré avant de se raser dans les verres, qui se décorent avec de la crème et des graines grillées. Faites tremper la gélatine environ 10 minutes ; chauffez le mélange sans le faire bouillir puis, une fois tiédi, laissez-le prendre au moins 3 heures au réfrigérateur.",
       "animeContext": "Cette recette s'inspire librement de Gintama, Saiki K.. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "pasta_di_sesamo_nero": {
@@ -255,7 +255,7 @@
           "note": null
         },
         "gelatina_in_fogli": {
-          "name": "gélatine en feuilles (colle de poisson)",
+          "name": "Gélatine en feuilles",
           "note": null
         },
         "panna_montata_e_sesamo_nero_tostata_per_guarnire_1_panna_montata": {
@@ -263,7 +263,7 @@
           "note": null
         },
         "panna_montata_e_sesamo_nero_tostata_per_guarnire_2_sesamo_nero_tostato_per_guarn": {
-          "name": "Carvi noir grillé pour garnir",
+          "name": "Sésame noir grillé pour la garniture",
           "note": null
         }
       },
@@ -273,13 +273,13 @@
         "step_3": "Chauffage bas en mélangeant avec le fouet jusqu'à ce que le composé soit uniforme et que le sucre soit dissous, sans parvenir à ébullition.",
         "step_4": "Enlevez le feu, pressez bien la gélatine et mettez-la jusqu'à ce qu'elle soit complètement dissoute.",
         "step_5": "Filtrer le composé à travers une passoire fine pour éliminer tout résidu et obtenir une texture plus lisse.",
-        "step_6": "Versez dans les verres, laissez tièder et emménagez au réfrigérateur pendant au moins 3 heures.",
+        "step_6": "Versez dans de petits verres, laissez tiédir et placez-les au réfrigérateur au moins 3 heures.",
         "step_7": "Garnissez avec peu de crème fouettée et de sésame noir grillé seulement au moment du service."
       }
     },
     "de": {
       "title": "Kurogoma-Pudding – Pudding mit schwarzem Sesam",
-      "description": "Kurogoma Pudding ist ein weicher Pudding aus Milch, Sahne und schwarzer Sesampaste, mit Gelee gehärtet. Die Verbindung wird ohne Kochen erhitzt, gefiltert und im Kühlschrank ruhen gelassen und dann mit geröstetem Sesam gegrillt. Die Verbindung mit schwarzem Sesam wird gefiltert, bevor sie in den Gläsern, die mit Sahne und gerösteten Samen dekoriert werden, gehärtet wird.",
+      "description": "Kurogoma Pudding ist ein weicher Pudding aus Milch, Sahne und schwarzer Sesampaste, mit Gelee gehärtet. Die Verbindung wird ohne Kochen erhitzt, gefiltert und im Kühlschrank ruhen gelassen und dann mit geröstetem Sesam gegrillt. Die Verbindung mit schwarzem Sesam wird gefiltert, bevor sie in den Gläsern, die mit Sahne und gerösteten Samen dekoriert werden, gehärtet wird. Gelatine etwa 10 Minuten einweichen; die Masse erhitzen, jedoch nicht kochen. Nach kurzem Abkühlen mindestens 3 Stunden im Kühlschrank fest werden lassen.",
       "animeContext": "Dieses Rezept ist thematisch von Gintama, Saiki K. inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "pasta_di_sesamo_nero": {
@@ -299,11 +299,11 @@
           "note": null
         },
         "gelatina_in_fogli": {
-          "name": "Gelatine in Blättern (Fischblatt)",
+          "name": "Blattgelatine",
           "note": null
         },
         "panna_montata_e_sesamo_nero_tostata_per_guarnire_1_panna_montata": {
-          "name": "Schlagsahne",
+          "name": "bereits aufgeschlagene Sahne zum Garnieren",
           "note": null
         },
         "panna_montata_e_sesamo_nero_tostata_per_guarnire_2_sesamo_nero_tostato_per_guarn": {
@@ -323,7 +323,7 @@
     },
     "pt": {
       "title": "Pudim kurogoma de sésamo preto",
-      "description": "O pudim Kurogoma é um pudim macio de leite, creme e pasta de sésamo preto, reafirmado com gelatina. A mistura é aquecida sem ebulição, filtrada e deixada para descansar na geladeira, depois decorada com sésamo torrado. A mistura de sésamo preto é filtrada antes de ficar firme nos copos, que são decorados com creme e sementes torradas.",
+      "description": "O pudim Kurogoma é um pudim macio de leite, creme e pasta de sésamo preto, reafirmado com gelatina. A mistura é aquecida sem ebulição, filtrada e deixada para descansar na geladeira, depois decorada com sésamo torrado. A mistura de sésamo preto é filtrada antes de ficar firme nos copos, que são decorados com creme e sementes torradas. Demolhe a gelatina cerca de 10 minutos; aqueça a mistura sem ferver e, depois de a deixar amornar, leve ao frigorífico pelo menos 3 horas para firmar.",
       "animeContext": "Esta receita inspira-se tematicamente em Gintama, Saiki K.. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "pasta_di_sesamo_nero": {
@@ -343,7 +343,7 @@
           "note": null
         },
         "gelatina_in_fogli": {
-          "name": "Gelatina em folhas (cola de peixe)",
+          "name": "Gelatina em folhas",
           "note": null
         },
         "panna_montata_e_sesamo_nero_tostata_per_guarnire_1_panna_montata": {
@@ -361,7 +361,7 @@
         "step_3": "Aqueça em lume brando, mexendo com umas varas até a mistura ficar homogénea e o açúcar se dissolver, sem deixar ferver.",
         "step_4": "Retire do calor, aperte bem a gelatina e incorpore- a até que seja completamente dissolvida.",
         "step_5": "Filtrar a mistura através de um filtro fino para remover quaisquer resíduos e obter uma textura mais suave.",
-        "step_6": "Coloque os copos, deixe esfriar e transfira para o frigorífico por pelo menos 3 horas.",
+        "step_6": "Verta a mistura em pequenos copos, deixe arrefecer um pouco e leve ao frigorífico durante pelo menos 3 horas.",
         "step_7": "Decorar com pequeno creme batido e sésamo preto torrado apenas no momento do serviço."
       }
     }

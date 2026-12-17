@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000134",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "La collina dei papaveri",
   "animeReferences": [
@@ -131,18 +131,18 @@
           "note": null
         },
         "cipollotto_e_alga_nori_a_striscioline_2_alga_nori_a_striscioline": {
-          "name": "Alga nori with stripes",
+          "name": "Nori cut into strips",
           "note": null
         }
       },
       "steps": {
         "step_1": "Prepare the Japanese rice and serve it hot, then let it rest a minute in the bowl to disperse the most intense steam.",
-        "step_2": "Drain the shirasu well and check that there is no excess liquid; if they are very salty, taste them before adding more soy sauce.",
+        "step_2": "Drain the cooked shirasu well. Taste them for salt before adding any extra soy sauce.",
         "step_3": "Prepare the garnishes before assembling: grate the ginger, finely slice the spring onion and cut the nori into strips.",
         "step_4": "Spread the cooked shirasu whitebait evenly over the rice without pressing them down.",
         "step_5": "Make a shallow well in the middle and gently add a pasteurized egg yolk suitable for eating without cooking. Do not use an unpasteurized raw yolk.",
         "step_6": "Add ginger, spring onion and nori in small separate quantities, so each bite can be adjusted as desired.",
-        "step_7": "Pour the soy sauce flushed just before eating and partially mix the yolk with rice and shirasu, keeping different textures in the bowl."
+        "step_7": "Drizzle the soy sauce over the bowl just before eating. Mix the yolk lightly with the rice and shirasu so the different textures stay distinct."
       }
     },
     "it": {
@@ -181,7 +181,7 @@
       },
       "steps": {
         "step_1": "Prepara il riso giapponese e servilo ben caldo, poi lascialo riposare un minuto nella ciotola per disperdere il vapore più intenso.",
-        "step_2": "Scola bene gli shirasu e controlla che non ci sia liquido in eccesso; se sono molto salati, assaggiali prima di aggiungere altra salsa di soia.",
+        "step_2": "Scola bene gli shirasu già cotti. Assaggiali per valutarne la sapidità prima di aggiungere altra salsa di soia.",
         "step_3": "Prepara le guarnizioni prima dell’assemblaggio: grattugia lo zenzero, affetta finemente il cipollotto e taglia il nori a striscioline.",
         "step_4": "Distribuisci i bianchetti in modo uniforme sopra il riso senza comprimerli.",
         "step_5": "Crea un incavo al centro e adagia delicatamente il tuorlo da uovo pastorizzato idoneo al consumo senza cottura; evita di usare un tuorlo crudo non pastorizzato.",
@@ -191,7 +191,7 @@
     },
     "es": {
       "title": "Shirasu don — arroz con chanquetes y huevo",
-      "description": "El Shirasu Don combina arroz japonés caliente, blanquecitos ya cocidos y una yema obtenida a partir de huevo pasteurizado adecuado para el consumo previsto. Los ingredientes se disponen en el tazón justo antes del servicio, con salsa de soja añadida a hilo. El shirasu ya cocido se dispone sobre el arroz con yema pasteurizada adecuado para el consumo sin cocción, añadiendo soja sólo al servicio.",
+      "description": "El Shirasu Don combina arroz japonés caliente, pequeños pescados shirasu ya cocidos y una yema obtenida a partir de huevo pasteurizado adecuado para el consumo previsto. Los ingredientes se disponen en el tazón justo antes del servicio, con salsa de soja añadida a hilo. El shirasu ya cocido se dispone sobre el arroz con yema pasteurizada adecuado para el consumo sin cocción, añadiendo soja sólo al servicio.",
       "animeContext": "Esta receta está inspirada temáticamente en La collina dei papaveri, Midnight Diner. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "riso_giapponese_caldo_cotto_al_vapore": {
@@ -199,7 +199,7 @@
           "note": null
         },
         "shirasu": {
-          "name": "shirasu (blanquetas hervidas o al vapor)",
+          "name": "Shirasu (pescaditos ya hervidos o cocidos al vapor)",
           "note": null
         },
         "tuorlo_d_uovo_fresco": {
@@ -219,23 +219,23 @@
           "note": null
         },
         "cipollotto_e_alga_nori_a_striscioline_2_alga_nori_a_striscioline": {
-          "name": "Alga nori",
+          "name": "Alga nori cortada en tiras",
           "note": null
         }
       },
       "steps": {
         "step_1": "Prepara el arroz japonés y sírvele bien caliente, luego déjalo descansar un minuto en el tazón para dispersar el vapor más intenso.",
-        "step_2": "Escurrir bien los shirasu y comprobar que no hay exceso de líquido; si son muy salados, pruébalos antes de añadir más salsa de soja.",
+        "step_2": "Escurre bien los shirasu ya cocidos. Pruébalos antes de añadir más salsa de soja para comprobar cuán salados están.",
         "step_3": "Prepara los acompañamientos: ralla el jengibre, corta fina la cebolleta y corta el nori en tiras.",
         "step_4": "Reparte los pescaditos shirasu cocidos sobre el arroz sin aplastarlos.",
         "step_5": "Haz un pequeño hueco en el centro y coloca una yema pasteurizada apta para consumo sin cocción. No utilices una yema cruda sin pasteurizar.",
         "step_6": "Añade jengibre, cebolleta y nori en pequeñas cantidades separadas, así cada bocado se puede ajustar al gusto.",
-        "step_7": "Verter la salsa de soja de hilo sólo inmediatamente antes de comer y mezclar parcialmente la yema con arroz y shirasu, manteniendo diferentes texturas en el tazón."
+        "step_7": "Añade la salsa de soja en un hilo justo antes de comer y mezcla ligeramente la yema con el arroz y los shirasu para conservar las distintas texturas."
       }
     },
     "fr": {
       "title": "Shirasu don — bol de riz aux petits poissons shirasu et à l’œuf",
-      "description": "Le Shirasu Don associe du riz japonais chaud à de petits poissons shirasu déjà cuits et à un jaune d'œuf issu d'un œuf pasteurisé adapté à l'usage prévu. Disposez les ingrédients dans le bol juste avant de servir et ajoutez un filet de sauce soja. Le shirasu déjà cuit vous disposez sur le riz avec jaune pâteux apte à la consommation sans cuisson, en ajoutant du soja uniquement au service.",
+      "description": "Le Shirasu Don associe du riz japonais chaud à des shirasu déjà cuits et à un jaune d’œuf pasteurisé, adapté à la consommation sans cuisson. Assemblez le bol juste avant de servir et ajoutez un filet de sauce soja au dernier moment.",
       "animeContext": "Cette recette s'inspire librement de La collina dei papaveri, Midnight Diner. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "riso_giapponese_caldo_cotto_al_vapore": {
@@ -243,7 +243,7 @@
           "note": null
         },
         "shirasu": {
-          "name": "shirasu (blanches bouillies ou à la vapeur)",
+          "name": "Shirasu (petits poissons déjà bouillis ou cuits à la vapeur)",
           "note": null
         },
         "tuorlo_d_uovo_fresco": {
@@ -263,18 +263,18 @@
           "note": null
         },
         "cipollotto_e_alga_nori_a_striscioline_2_alga_nori_a_striscioline": {
-          "name": "alga nori a strisciline",
+          "name": "Algue nori en lanières",
           "note": null
         }
       },
       "steps": {
         "step_1": "Préparez le riz japonais et servez-le bien chaud, puis laissez-le reposer une minute dans le bol pour disperser la vapeur la plus intense.",
-        "step_2": "Essayez bien les shirasu et vérifiez qu'il n'y a pas d'excès de liquide; s'ils sont très salés, goûtez-les avant d'ajouter une autre sauce de soja.",
+        "step_2": "Égouttez bien les shirasu déjà cuits. Goûtez-les avant d’ajouter de la sauce soja pour vérifier s’ils sont déjà salés.",
         "step_3": "Préparez les garnitures : râpez le gingembre, émincez la cébette et coupez le nori en lanières.",
         "step_4": "Répartissez les petits poissons shirasu cuits sur le riz sans les écraser.",
         "step_5": "Faites un petit creux au centre et déposez délicatement un jaune d'œuf pasteurisé adapté à la consommation sans cuisson. N'utilisez pas de jaune cru non pasteurisé.",
         "step_6": "Ajouter du gingembre, de la cébette et du nori en petites quantités séparées, de sorte que chaque bouchée peut être réglée à volonté.",
-        "step_7": "Versez la sauce de soja à fil juste avant de manger et mélangez partiellement le jaune avec du riz et du shirasu, en maintenant différentes textures dans le bol."
+        "step_7": "Versez un filet de sauce soja juste avant de manger. Mélangez légèrement le jaune au riz et aux shirasu pour conserver les différentes textures."
       }
     },
     "de": {
@@ -287,7 +287,7 @@
           "note": null
         },
         "shirasu": {
-          "name": "Shirasu (gekochte oder Dampfblanken)",
+          "name": "Shirasu (bereits gekochte oder gedämpfte kleine Fische)",
           "note": null
         },
         "tuorlo_d_uovo_fresco": {
@@ -307,18 +307,18 @@
           "note": null
         },
         "cipollotto_e_alga_nori_a_striscioline_2_alga_nori_a_striscioline": {
-          "name": "Alga nori a striscioline",
+          "name": "Nori-Alge in Streifen",
           "note": null
         }
       },
       "steps": {
         "step_1": "Bereiten Sie den japanischen Reis vor und servieren Sie ihn warm, dann lassen Sie ihn eine Minute in der Schüssel ruhen, um den intensiveren Dampf zu zerstreuen.",
-        "step_2": "Lassen Sie die Shirasu gut abtropfen und überprüfen Sie, ob es keine überschüssige Flüssigkeit gibt; wenn sie sehr salzig sind, probieren Sie sie, bevor Sie noch mehr Sojasauce hinzufügen.",
+        "step_2": "Die bereits gegarten Shirasu gut abtropfen lassen. Vor zusätzlicher Sojasoße probieren, wie salzig sie bereits sind.",
         "step_3": "Die Garnituren vorbereiten: Ingwer reiben, Frühlingszwiebel fein schneiden und Nori in Streifen schneiden.",
         "step_4": "Die gegarten Shirasu-Kleinfische gleichmäßig auf dem Reis verteilen, ohne sie zu zerdrücken.",
         "step_5": "In der Mitte eine kleine Mulde formen und vorsichtig pasteurisiertes, zum Rohverzehr geeignetes Eigelb hineinlegen. Kein unpasteurisiertes rohes Eigelb verwenden.",
         "step_6": "Fügen Sie Ingwer, Frühlingszwiebel und Nori in kleinen Mengen getrennt, so kann jeder Bissen nach Belieben eingestellt werden.",
-        "step_7": "Gießen Sie die Soja-Sauce nur kurz vor dem Essen ein und mischen Sie den Eigelb teilweise mit Reis und Shirasu, wobei verschiedene Bestände in der Schüssel zu halten sind."
+        "step_7": "Die Sojasoße erst direkt vor dem Essen in einem dünnen Strahl darübergeben. Das Eigelb nur leicht mit dem Reis und den Shirasu vermengen, damit die unterschiedlichen Texturen erhalten bleiben."
       }
     },
     "pt": {
@@ -331,7 +331,7 @@
           "note": null
         },
         "shirasu": {
-          "name": "Shirasu (queimado ou vaporizado)",
+          "name": "Shirasu (peixes pequenos já cozidos em água ou a vapor)",
           "note": null
         },
         "tuorlo_d_uovo_fresco": {
@@ -351,18 +351,18 @@
           "note": null
         },
         "cipollotto_e_alga_nori_a_striscioline_2_alga_nori_a_striscioline": {
-          "name": "Alga nori com listras",
+          "name": "Alga nori cortada em tiras",
           "note": null
         }
       },
       "steps": {
         "step_1": "Prepare o arroz japonês e sirva- o quente, depois deixe- o descansar um minuto na tigela para dispersar o vapor mais intenso.",
-        "step_2": "Esgote bem o shirasu e verifique que não há excesso de líquido; se estiverem muito salgados, experimente- os antes de adicionar mais molho de soja.",
+        "step_2": "Escorra bem os shirasu já cozidos. Prove-os antes de acrescentar mais molho de soja, para avaliar o sal.",
         "step_3": "Prepare as guarnições: rale o gengibre, corte finamente o cebola de rama e o nori em tiras.",
         "step_4": "Distribua os pequenos peixes shirasu cozidos sobre o arroz, sem os esmagar.",
         "step_5": "Faça uma pequena cavidade ao centro e coloque delicadamente uma gema pasteurizada própria para consumo sem cozedura. Não utilize gema crua não pasteurizada.",
         "step_6": "Adicione gengibre, cebola de rama e nori em pequenas quantidades separadas, para que cada mordida possa ser ajustada conforme desejado.",
-        "step_7": "Verter o molho de soja fluído pouco antes de comer e misturar parcialmente a gema com arroz e shirasu, mantendo diferentes texturas na tigela."
+        "step_7": "Regue com um fio de molho de soja imediatamente antes de comer. Envolva ligeiramente a gema com o arroz e os shirasu, conservando as diferentes texturas."
       }
     }
   }

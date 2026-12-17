@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000125",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Lucky Star",
   "animeReferences": [
@@ -149,7 +149,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Lucky Star, Sound! Euphonium. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "impasto_impasto_brioche_per_choco_cornet_1": {
-          "name": "Amasar bollos para Choco Cornet",
+          "name": "Masa de brioche para choco cornet",
           "note": null
         },
         "farcitura_crema_al_cioccolato_densa_2": {
@@ -186,7 +186,7 @@
           "note": null
         },
         "finitura_uovo_sbattuto_per_spennellare_3": {
-          "name": "œuf claqué pour exploser",
+          "name": "Œuf battu pour la dorure",
           "note": null
         }
       },
@@ -207,7 +207,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Lucky Star, Sound! Euphonium inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "impasto_impasto_brioche_per_choco_cornet_1": {
-          "name": "Brioche-Paste für Choco Cornet",
+          "name": "Briocheteig für Choco Cornet",
           "note": null
         },
         "farcitura_crema_al_cioccolato_densa_2": {
@@ -215,7 +215,7 @@
           "note": null
         },
         "finitura_uovo_sbattuto_per_spennellare_3": {
-          "name": "Ei gestoßen, um zu entschärfen",
+          "name": "Verquirltes Ei zum Bestreichen",
           "note": null
         }
       },
@@ -244,7 +244,7 @@
           "note": null
         },
         "finitura_uovo_sbattuto_per_spennellare_3": {
-          "name": "ovo batido para escovar",
+          "name": "Ovo batido para pincelar",
           "note": null
         }
       },

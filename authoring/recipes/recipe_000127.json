@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000127",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Food Wars!",
   "animeReferences": [
@@ -93,7 +93,7 @@
   "locales": {
     "en": {
       "title": "Mizumochi / Raindrop Cake — clear water jelly",
-      "description": "The Mizumochi, or Raindrop Cake, is a very delicate water gelatin thickened with agar-agar and molded in transparent forms. After the firming it is immediately used with kinako and kuromitsu added to the side in order not to hide its appearance. The transparent gelatin must be completely firmed in the refrigerator before being disformed, with kinako and kuromitsu served to the side.",
+      "description": "The Mizumochi, or Raindrop Cake, is a very delicate water gelatin thickened with agar-agar and molded in transparent forms. After the firming it is immediately used with kinako and kuromitsu added to the side in order not to hide its appearance. The transparent gelatin must be completely firmed in the refrigerator before being disformed, with kinako and kuromitsu served to the side. After dissolving the agar over heat and cooling the mixture slightly, allow around 2–4 hours in the refrigerator. Unmould only once completely set.",
       "animeContext": "This recipe is thematically inspired by Food Wars!, Demon Slayer. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "mochi_d_acqua_acqua_minerale_a_basso_residuo_fisso_1": {
@@ -129,7 +129,7 @@
     },
     "it": {
       "title": "Mizumochi / Raindrop Cake (Mochi d'Acqua Trasparente)",
-      "description": "Il Mizumochi, o Raindrop Cake, è una gelatina d’acqua molto delicata addensata con agar-agar e modellata in forme trasparenti. Dopo il rassodamento si serve subito con kinako e kuromitsu aggiunti a lato per non nasconderne l’aspetto. La gelatina trasparente deve rassodarsi completamente in frigorifero prima di essere sformata, con kinako e kuromitsu serviti a lato.",
+      "description": "Il Mizumochi, o Raindrop Cake, è una gelatina d’acqua molto delicata addensata con agar-agar e modellata in forme trasparenti. Dopo il rassodamento si serve subito con kinako e kuromitsu aggiunti a lato per non nasconderne l’aspetto. La gelatina trasparente deve rassodarsi completamente in frigorifero prima di essere sformata, con kinako e kuromitsu serviti a lato. Dopo aver sciolto l’agar sul fuoco e lasciato intiepidire, calcola circa 2–4 ore in frigorifero; sforma solo quando la gelatina è completamente rassodata.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Food Wars!, Demon Slayer. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "mochi_d_acqua_acqua_minerale_a_basso_residuo_fisso_1": {
@@ -165,7 +165,7 @@
     },
     "es": {
       "title": "Mizumochi / raindrop cake — gelatina transparente de agua",
-      "description": "El Mizumochi, o Raindrop Cake, es una gelatina de agua muy delicada espesada con agar-agar y moldeada en formas transparentes. Después de la consolidación se utiliza inmediatamente con kinako y kuromitsu añadidos al lado para no ocultar su aspecto. La gelatina transparente debe estar completamente en la nevera antes de ser deformada, con kinako y kuromitsu servidos al lado.",
+      "description": "El Mizumochi, o Raindrop Cake, es una gelatina de agua muy delicada espesada con agar-agar y moldeada en formas transparentes. Después de la consolidación se utiliza inmediatamente con kinako y kuromitsu añadidos al lado para no ocultar su aspecto. La gelatina transparente debe estar completamente en la nevera antes de ser deformada, con kinako y kuromitsu servidos al lado. Tras disolver el agar al fuego y dejar templar la mezcla, calcula unas 2–4 horas en la nevera. Desmolda solo cuando esté completamente firme.",
       "animeContext": "Esta receta está inspirada temáticamente en Food Wars!, Demon Slayer. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "mochi_d_acqua_acqua_minerale_a_basso_residuo_fisso_1": {
@@ -201,7 +201,7 @@
     },
     "fr": {
       "title": "Mizumochi / raindrop cake — gelée d’eau transparente",
-      "description": "Le Mizumochi, ou Raindrop Cake, est une gélatine d'eau très délicate épaissie avec agar-agar et façonnée dans des formes transparentes. Après le raffermage, il est utilisé immédiatement avec kinako et kuromitsu ajoutés sur le côté pour ne pas en cacher l'aspect. La gélatine transparente doit être complètement refroidie au réfrigérateur avant d'être déformée, avec du kinako et du kuromitsu servis sur le côté.",
+      "description": "Le Mizumochi, ou Raindrop Cake, est une gélatine d'eau très délicate épaissie avec agar-agar et façonnée dans des formes transparentes. Après le raffermage, il est utilisé immédiatement avec kinako et kuromitsu ajoutés sur le côté pour ne pas en cacher l'aspect. La gélatine transparente doit être complètement refroidie au réfrigérateur avant d'être déformée, avec du kinako et du kuromitsu servis sur le côté. Après avoir dissous l’agar à chaud et laissé tiédir, comptez 2 à 4 heures environ au réfrigérateur. Ne démoulez qu’après la prise complète.",
       "animeContext": "Cette recette s'inspire librement de Food Wars!, Demon Slayer. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "mochi_d_acqua_acqua_minerale_a_basso_residuo_fisso_1": {
@@ -237,7 +237,7 @@
     },
     "de": {
       "title": "Mizumochi / Raindrop Cake – glasklares Wassergelee",
-      "description": "Der Mizumochi oder Raindrop Cake ist eine sehr zarte Wassergelatine, die mit Agar-Agar verdichtet und in durchsichtige Formen geformt ist. Nach der Verjüngung wird sie sofort mit Kinako und Kuromitsu verwendet, um ihr Aussehen nicht zu verbergen. Die durchsichtige Gelee muss sich vor der Verformung vollständig im Kühlschrank verstopfen, mit Kinako und Kuromitsu, die auf der Seite serviert werden.",
+      "description": "Der Mizumochi oder Raindrop Cake ist eine sehr zarte Wassergelatine, die mit Agar-Agar verdichtet und in durchsichtige Formen geformt ist. Nach der Verjüngung wird sie sofort mit Kinako und Kuromitsu verwendet, um ihr Aussehen nicht zu verbergen. Die durchsichtige Gelee muss sich vor der Verformung vollständig im Kühlschrank verstopfen, mit Kinako und Kuromitsu, die auf der Seite serviert werden. Nach dem Auflösen des Agars beim Erhitzen die Masse etwas abkühlen lassen und etwa 2–4 Stunden Kühlzeit einplanen. Erst ganz fest aus der Form lösen.",
       "animeContext": "Dieses Rezept ist thematisch von Food Wars!, Demon Slayer inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "mochi_d_acqua_acqua_minerale_a_basso_residuo_fisso_1": {
@@ -273,7 +273,7 @@
     },
     "pt": {
       "title": "Mizumochi / raindrop cake — gelatina de água transparente",
-      "description": "O Mizumochi, ou Raindrop Cake, é uma gelatina de água muito delicada engrossada com agar- agar e moldada em formas transparentes. Após a confirmação é imediatamente usada com kinako e kuromitsu adicionados ao lado para não esconder sua aparência. A gelatina transparente deve ser completamente reafirmada no frigorífico antes de ser disformed, com kinako e kuromitsu servidos para o lado.",
+      "description": "O Mizumochi, ou Raindrop Cake, é uma gelatina de água muito delicada engrossada com agar- agar e moldada em formas transparentes. Após a confirmação é imediatamente usada com kinako e kuromitsu adicionados ao lado para não esconder sua aparência. A gelatina transparente deve ser completamente reafirmada no frigorífico antes de ser disformed, com kinako e kuromitsu servidos para o lado. Depois de dissolver o ágar ao lume e deixar amornar, conte com cerca de 2–4 horas no frigorífico. Desenforme só quando estiver totalmente firme.",
       "animeContext": "Esta receita inspira-se tematicamente em Food Wars!, Demon Slayer. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "mochi_d_acqua_acqua_minerale_a_basso_residuo_fisso_1": {

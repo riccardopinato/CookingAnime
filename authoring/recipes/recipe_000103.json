@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000103",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "K-On!",
   "animeReferences": [
@@ -131,15 +131,15 @@
           "note": null
         },
         "cialde_o_bastoncini_pocky_al_matcha_per_guarnire": {
-          "name": "waffles or pocky sticks to the matcha to garnish",
+          "name": "crisp wafers or matcha Pocky sticks, to garnish",
           "note": null
         }
       },
       "steps": {
-        "step_1": "Prepare and cool in advance matcha and shiratama gelatin; mount the soft cream and keep the ice cream in the freezer until the last one.",
+        "step_1": "Prepare and chill the matcha jelly and the shiratama separately in advance. Whip the cream to soft peaks and keep the ice cream in the freezer until serving.",
         "step_2": "Cut the gelatin into regular cubes and divide l'anko into two portions, so the layers will be balanced in the two glasses.",
         "step_3": "Put a thin layer of corn flakes on the bottom of the glasses, avoiding crushing them.",
-        "step_4": "Add gelatin to the matcha, anko and a first spoonful of whipped cream, leaving the layers visible.",
+        "step_4": "Layer the matcha jelly cubes, anko and a first spoonful of whipped cream, leaving the layers visible.",
         "step_5": "Repeat the layers if the height of the glass allows, without filling it completely.",
         "step_6": "Add an ice cream ball to the matcha only at the time of service.",
         "step_7": "Complete with shiratama, waffle or Pocky and a small tuft of cream; serve immediately so that the crispy part does not lose consistency."
@@ -207,7 +207,7 @@
           "note": null
         },
         "dango_o_shiratama_piccolini": {
-          "name": "tango o shiratama pequeños",
+          "name": "dango o shiratama pequeños",
           "note": null
         },
         "panna_montata_zuccherata": {
@@ -219,7 +219,7 @@
           "note": null
         },
         "cialde_o_bastoncini_pocky_al_matcha_per_guarnire": {
-          "name": "waffles o palillos puntky al matcha para guarnecer",
+          "name": "barquillos o palitos Pocky de matcha para decorar",
           "note": null
         }
       },
@@ -251,7 +251,7 @@
           "note": null
         },
         "dango_o_shiratama_piccolini": {
-          "name": "danse ou shiratama petits",
+          "name": "petits dango ou shiratama",
           "note": null
         },
         "panna_montata_zuccherata": {
@@ -263,12 +263,12 @@
           "note": null
         },
         "cialde_o_bastoncini_pocky_al_matcha_per_guarnire": {
-          "name": "gaufrettes ou bâtonnets à peine au matcha pour garnir",
+          "name": "gaufrettes ou bâtonnets Pocky au matcha pour décorer",
           "note": null
         }
       },
       "steps": {
-        "step_1": "Préparez et refroidissez à l'avance la gélatine au matcha et shiratama; montez la crème douce et gardez la glace dans le congélateur jusqu'au dernier.",
+        "step_1": "Préparez et refroidissez à l’avance la gelée au matcha et les shiratama, séparément. Montez légèrement la crème et laissez la glace au congélateur jusqu’au service.",
         "step_2": "Coupez la gélatine en cubes réguliers et divisez l'anko en deux portions, de sorte que les couches seront équilibrées dans les deux verres.",
         "step_3": "Mettez sur le fond des verres une fine couche de corn flakes, en évitant de les écraser.",
         "step_4": "Ajouter de la gelée au matcha, anko et une première cuillère à soupe de crème fouettée, laissant les couches visibles.",
@@ -307,7 +307,7 @@
           "note": null
         },
         "cialde_o_bastoncini_pocky_al_matcha_per_guarnire": {
-          "name": "Quacky Waffeln oder Stöcke mit Matcha zum Garnieren",
+          "name": "Waffelröllchen oder Matcha-Pocky zum Garnieren",
           "note": null
         }
       },
@@ -315,7 +315,7 @@
         "step_1": "Matcha-Gelee und Shiratama rechtzeitig zubereiten und kühlen; die Sahne leicht aufschlagen und das Eis bis zum Anrichten im Gefrierfach lassen.",
         "step_2": "Das Gelee in gleichmäßige Würfel schneiden und die Anko-Paste auf zwei Portionen verteilen.",
         "step_3": "Legen Sie eine dünne Schicht von Corn Flakes auf den Boden der Gläser, um zu vermeiden, sie zu zerquetschen.",
-        "step_4": "Fügen Sie Gelee zu Matcha, Anko und einen ersten Esslöffel Schlagsahne, so dass die Schichten sichtbar.",
+        "step_4": "Matcha-Geleewürfel, Anko und einen ersten Löffel Schlagsahne so einschichten, dass die Schichten sichtbar bleiben.",
         "step_5": "Wiederholen Sie die Schichten, wenn die Höhe des Glases es erlaubt, ohne es vollständig zu füllen.",
         "step_6": "Erst unmittelbar vor dem Servieren eine Kugel Matcha-Eis hinzufügen.",
         "step_7": "Mit Shiratama, einer Waffel oder Pocky und etwas Schlagsahne garnieren; sofort servieren, damit die knusprige Schicht nicht durchweicht."
@@ -327,7 +327,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em K-On!, Gintama. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "gelato_al_te_verde_matcha": {
-          "name": "fósforo de sorvete de chá verdea",
+          "name": "gelado de chá verde matcha",
           "note": null
         },
         "anko": {
@@ -351,7 +351,7 @@
           "note": null
         },
         "cialde_o_bastoncini_pocky_al_matcha_per_guarnire": {
-          "name": "waffles ou pocky pega para o matcha para decorar",
+          "name": "bolachas finas ou palitos Pocky de matcha para decorar",
           "note": null
         }
       },
@@ -359,7 +359,7 @@
         "step_1": "Prepare e arrefeça antecipadamente a gelatina de matcha e os shiratama; bata levemente as natas e mantenha o gelado no congelador até servir.",
         "step_2": "Corte a gelatina em cubos regulares e divida l'anko em duas porções, para que as camadas sejam equilibradas nos dois copos.",
         "step_3": "Coloque uma fina camada de flocos de milho no fundo dos copos, evitando esmagá- los.",
-        "step_4": "Adicione gelatina ao matcha, anko e uma primeira colher de creme batido, deixando as camadas visíveis.",
+        "step_4": "Acrescente em camadas os cubos de gelatina de matcha, o anko e uma primeira colher de natas batidas.",
         "step_5": "Repita as camadas se a altura do vidro permitir, sem preenchê- lo completamente.",
         "step_6": "Adicione uma bola de sorvete ao matcha apenas no momento do serviço.",
         "step_7": "Finalize com shiratama, uma bolacha crocante ou Pocky e um pouco de chantilly; sirva de imediato para preservar a textura crocante."

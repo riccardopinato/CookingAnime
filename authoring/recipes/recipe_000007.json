@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000007",
-  "contentVersion": 3,
+  "contentVersion": 5,
   "status": "published",
   "inspirationTitle": "One Piece",
   "prepMinutes": 20,
@@ -249,10 +249,10 @@
         "heat_pan": "Calienta bien la plancha para takoyaki y engrasa cada cavidad. Calienta hasta que una gota chisporrotee y engrasa también la superficie entre cavidades.",
         "fill_moulds": "Llena las cavidades casi hasta el borde con la masa. Llena por completo y deja algo de masa sobre la superficie; ese exceso se incorpora al girar.",
         "add_fillings": "Añade a cada cavidad un trozo de pulpo junto con un poco de beni shoga, tenkasu y cebolleta. Usa cubos pequeños de pulpo; demasiado relleno dificulta el giro y puede dejar el centro frío.",
-        "turn_balls": "Cuando la base se firme, gira poco a poco las piezas con palillos, metiendo la masa sobrante hacia dentro hasta formar bolas doradas. Empieza con un giro de 90° cuando el borde esté firme, mete la masa suelta debajo y sigue girando poco a poco.",
+        "turn_balls": "Cuando la base se firme, gira poco a poco las piezas con palillos, metiendo la masa sobrante hacia dentro hasta formar bolas doradas. Empieza con un giro de 90° cuando el borde esté firme, mete la masa suelta debajo y sigue girando poco a poco. No esperes a que un lado se endurezca antes del primer giro.",
         "finish": "Sirve calientes con salsa takoyaki, mayonesa japonesa y katsuobushi. Comprueba que el pulpo esté caliente y la superficie dorada; añade las salsas solo al servir."
       },
-      "description": "Takoyaki estilo Osaka, dorado por fuera y muy suave dentro, con pulpo, jengibre encurtido y tenkasu. La piastra caliente y los giros progresivos crean la forma.",
+      "description": "Takoyaki estilo Osaka, dorado por fuera y muy suave dentro, con pulpo, jengibre encurtido y tenkasu. La plancha caliente y los giros progresivos crean la forma.",
       "animeContext": "El takoyaki es una asociación recurrente en One Piece a través de Hatchan (Hachi), ligado a un negocio de takoyaki. La receta sigue el snack real de Osaka."
     },
     "fr": {
@@ -304,7 +304,7 @@
         "heat_pan": "Faites bien chauffer la plaque à takoyaki et huilez généreusement chaque cavité. Chauffez jusqu’à grésillement immédiat et huilez aussi les zones entre les cavités.",
         "fill_moulds": "Versez la pâte presque jusqu’au bord des cavités. Remplissez complètement et laissez déborder un peu de pâte; elle sera incorporée lors du retournement.",
         "add_fillings": "Ajoutez dans chaque cavité un morceau de poulpe avec un peu de beni shoga, de tenkasu et de ciboule. Utilisez de petits dés de poulpe; trop de garniture gêne la rotation et peut laisser le cœur froid.",
-        "turn_balls": "Lorsque la base prend, faites tourner progressivement les pièces avec des piques en bois en rabattant la pâte débordante jusqu’à obtenir des boules dorées. Commencez par un quart de tour dès que le bord prend, rentrez la pâte libre dessous puis poursuivez les rotations.",
+        "turn_balls": "Lorsque la base prend, faites tourner progressivement les pièces avec des piques en bois en rabattant la pâte débordante jusqu’à obtenir des boules dorées. Commencez par un quart de tour dès que le bord prend, rentrez la pâte libre dessous puis poursuivez les rotations. N’attendez pas qu’un côté durcisse avant le premier tour.",
         "finish": "Servez chaud avec sauce takoyaki, mayonnaise japonaise et katsuobushi. Vérifiez poulpe chaud et surface dorée; n’ajoutez les sauces qu’au service."
       },
       "description": "Takoyaki de style Osaka, dorés dehors et très fondants dedans, avec poulpe, gingembre mariné et tenkasu. Une plaque très chaude et des rotations progressives forment les sphères.",
@@ -359,7 +359,7 @@
         "heat_pan": "Die Takoyaki-Pfanne stark erhitzen und jede Mulde gut einfetten. So heiß vorheizen, dass ein Tropfen sofort zischt, und auch die Flächen zwischen den Mulden ölen.",
         "fill_moulds": "Die Mulden fast bis zum Rand mit Teig füllen. Mulden vollständig füllen und etwas Teig bewusst überlaufen lassen; dieser wird beim Drehen eingearbeitet.",
         "add_fillings": "In jede Mulde Oktopus sowie etwas Beni Shoga, Tenkasu und Frühlingszwiebel geben. Kleine Oktopuswürfel verwenden; zu viel Füllung erschwert das Drehen und lässt den Kern kalt.",
-        "turn_balls": "Sobald die Unterseite fest wird, die Stücke mit Holzstäbchen schrittweise drehen und überschüssigen Teig nach innen schieben, bis runde goldbraune Kugeln entstehen. Sobald der Rand fest ist, zunächst etwa 90° drehen, losen Teig unterschieben und schrittweise weiterdrehen.",
+        "turn_balls": "Sobald die Unterseite fest wird, die Stücke mit Holzstäbchen schrittweise drehen und überschüssigen Teig nach innen schieben, bis runde goldbraune Kugeln entstehen. Sobald der Rand fest ist, zunächst etwa 90° drehen, losen Teig unterschieben und schrittweise weiterdrehen. Mit der ersten Drehung nicht warten, bis eine Seite hart wird.",
         "finish": "Heiß mit Takoyaki-Sauce, japanischer Mayonnaise und Katsuobushi servieren. Prüfen, dass Oktopus heiß und Oberfläche gleichmäßig gebräunt ist; Sauce erst beim Servieren zugeben."
       },
       "description": "Osaka-Takoyaki: außen gebräunt, innen sehr weich mit Dashi-Teig, Oktopus, Ingwer und Tenkasu. Eine heiße gut geölte Platte und schrittweises Drehen formen die Kugeln.",
@@ -414,7 +414,7 @@
         "heat_pan": "Aqueça bem a chapa de takoyaki e unte generosamente cada cavidade. Aqueça até uma gota chiar imediatamente e unte também a superfície entre as cavidades.",
         "fill_moulds": "Encha as cavidades quase até a borda com a massa. Encha completamente e deixe um pouco de massa transbordar; ela será incorporada ao girar.",
         "add_fillings": "Coloque em cada cavidade um pedaço de polvo com um pouco de beni shoga, tenkasu e cebolinha. Use cubos pequenos de polvo; recheio demais dificulta girar e pode deixar o centro frio.",
-        "turn_balls": "Quando a base começar a firmar, gire aos poucos com palitos de madeira, recolhendo a massa excedente até formar bolas douradas. Comece com giro de 90° assim que a borda firmar, coloque massa solta para baixo e continue girando aos poucos.",
+        "turn_balls": "Quando a base começar a firmar, gire aos poucos com palitos de madeira, recolhendo a massa excedente até formar bolas douradas. Comece com giro de 90° assim que a borda firmar, coloque massa solta para baixo e continue girando aos poucos. Não espere que um lado endureça antes da primeira volta.",
         "finish": "Sirva quente com molho takoyaki, maionese japonesa e katsuobushi. Verifique se o polvo está quente e a superfície dourada; coloque os molhos apenas ao servir."
       },
       "description": "Takoyaki estilo Osaka, dourado por fora e muito macio por dentro, com polvo, gengibre e tenkasu. Chapa bem quente e giros progressivos formam as esferas.",

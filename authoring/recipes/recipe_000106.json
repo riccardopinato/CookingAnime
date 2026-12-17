@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000106",
-  "contentVersion": 5,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "My Neighbor Totoro",
   "animeReferences": [
@@ -27,7 +27,7 @@
     "animeNote": "Associations derive from the source review; 'inspired' never claims a verified on-screen recipe."
   },
   "prepMinutes": 15,
-  "cookMinutes": 25,
+  "cookMinutes": 75,
   "servings": 2,
   "difficulty": "easy",
   "contentOrigin": "adapted",
@@ -73,27 +73,27 @@
   "locales": {
     "en": {
       "title": "Yaki-Imo — Japanese roasted sweet potatoes",
-      "description": "The Yaki-Imo is obtained by slowly cooking the Japanese sweet potatoes with the peel. The prolonged cooking concentrates the sweetness and leaves the flesh soft, to be consumed hot without filling. The paper preserves the steam during rest, completing the softness of the sweet potato before opening and dividing it.",
+      "description": "Yaki-imo are Japanese sweet potatoes slowly baked with their skins on. The long bake brings out their sweetness and makes the flesh soft enough to serve hot without any filling. Allow about 60–75 minutes in the oven, then 5–10 minutes of resting in the closed parcels (see the steps).",
       "animeContext": "This recipe is thematically inspired by My Neighbor Totoro, Yuru Camp△. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
-          "name": "Japanese sweet potatoes with purple/yellow paste (Satsumaimo)",
+          "name": "Japanese sweet potatoes with purple or yellow flesh (satsumaimo)",
           "note": null
         }
       },
       "steps": {
         "step_1": "Choose similar sizes, wash them carefully without peeling them and dry them well.",
-        "step_2": "Bucherella the skin in some places with a toothpick to facilitate a uniform cooking.",
+        "step_2": "Prick the skin in several places with a toothpick so the potatoes cook evenly.",
         "step_3": "For a creamier pulp, wrap each potato in freshly moist kitchen paper and then in aluminium; for a dry skin, use only aluminium.",
-        "step_4": "Cook in a static oven at 180-190°C for about 60-75 minutes, turning the paperwork in half cooking.",
+        "step_4": "Bake in a conventional oven at 180–190°C for about 60–75 minutes, turning the parcels over halfway through.",
         "step_5": "Check by sticking a toothpick into the thickest point: it must enter without resistance and the pulp must be soft to the center.",
         "step_6": "Leave to stand closed in the paper for 5-10 minutes, so the steam completes the cooking.",
-        "step_7": "Open, divide in half and serve hot; the salt is optional and should only be added to the service."
+        "step_7": "Open, divide in half and serve hot; the salt is optional and should only be added to the service. For leftovers, open the foil and refrigerate promptly; do not leave the potatoes wrapped in foil at room temperature."
       }
     },
     "it": {
       "title": "Sweet Potato Yaki-Imo",
-      "description": "Lo Yaki-Imo si ottiene cuocendo lentamente le patate dolci giapponesi satsumaimo con la buccia. La cottura prolungata concentra la dolcezza e lascia la polpa morbida, da consumare calda senza necessità di ripieno. Il cartoccio conserva il vapore durante il riposo, completando la morbidezza della patata dolce prima di aprirla e dividerla.",
+      "description": "Lo Yaki-Imo si ottiene cuocendo lentamente le patate dolci giapponesi satsumaimo con la buccia. La cottura prolungata concentra la dolcezza e lascia la polpa morbida, da consumare calda senza necessità di ripieno. Il cartoccio conserva il vapore durante il riposo, completando la morbidezza della patata dolce prima di aprirla e dividerla. Prevedi circa 60–75 minuti di cottura in forno, poi 5–10 minuti di riposo nel cartoccio chiuso (vedi i passaggi).",
       "animeContext": "Questa ricetta è ispirata tematicamente a My Neighbor Totoro, Yuru Camp△. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
@@ -108,16 +108,16 @@
         "step_4": "Cuoci in forno statico a 180-190°C per circa 60-75 minuti, girando i cartocci a metà cottura.",
         "step_5": "Verifica infilando uno stecchino nel punto più spesso: deve entrare senza resistenza e la polpa deve risultare morbida fino al centro.",
         "step_6": "Lascia riposare chiuse nel cartoccio per 5-10 minuti, così il vapore completa la cottura.",
-        "step_7": "Apri, dividi a metà e servi calde; il sale è facoltativo e va aggiunto solo al servizio."
+        "step_7": "Apri, dividi a metà e servi calde; il sale è facoltativo e va aggiunto solo al servizio. Per gli avanzi, apri il cartoccio e metti le patate in frigorifero senza lasciarle a temperatura ambiente avvolte nell’alluminio."
       }
     },
     "es": {
       "title": "Yaki-imo — boniatos asados japoneses",
-      "description": "El Yaki-Imo se obtiene cocinando lentamente las batatas japonesas aceitadas con la piel. La cocción prolongada concentra la dulzura y deja la pulpa suave, para consumir caliente sin necesidad de relleno. El cartujo conserva el vapor durante el descanso, completando la suavidad de la patata dulce antes de abrirla y dividirla.",
+      "description": "El yaki-imo se prepara asando lentamente boniatos japoneses con piel. La cocción prolongada concentra el dulzor y ablanda la pulpa. Se sirven calientes, sin relleno. Cuenta con unos 60–75 minutos de horno y otros 5–10 minutos de reposo en los paquetes cerrados (consulta los pasos).",
       "animeContext": "Esta receta está inspirada temáticamente en My Neighbor Totoro, Yuru Camp△. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
-          "name": "Batatas japonesas de pasta azul/amarilla (Satsumaimo)",
+          "name": "boniatos japoneses de pulpa morada o amarilla (satsumaimo)",
           "note": null
         }
       },
@@ -128,12 +128,12 @@
         "step_4": "Ásalos en horno convencional a 180–190 °C durante 60–75 minutos, girando los paquetes a mitad de cocción.",
         "step_5": "Compruebe poniendo un palillo en el punto más grueso: debe entrar sin resistencia y la pulpa debe ser suave hasta el centro.",
         "step_6": "Déjalos reposar envueltos durante 5–10 minutos para que el vapor termine la cocción.",
-        "step_7": "Abra, divida por la mitad y sirva caliente; la sal es opcional y sólo se debe añadir al servicio."
+        "step_7": "Abra, divida por la mitad y sirva caliente; la sal es opcional y sólo se debe añadir al servicio. Para guardar las sobras, abre el envoltorio y refrigéralas enseguida; no dejes los boniatos envueltos en papel de aluminio a temperatura ambiente."
       }
     },
     "fr": {
       "title": "Yaki-imo — patates douces rôties à la japonaise",
-      "description": "Le Yaki-Imo est obtenu en faisant cuire lentement les patates douces japonaises avec la peau. La cuisson prolongée concentre la douceur et laisse la pulpe douce, à consommer chaude sans avoir besoin de farce. Le cartoon conserve la vapeur pendant le repos, complétant la douceur de la patate douce avant de l'ouvrir et de la diviser.",
+      "description": "Les yaki-imo sont des patates douces japonaises cuites lentement au four avec leur peau. La cuisson concentre leur douceur et donne une chair tendre, à servir chaude, sans garniture. Comptez environ 60 à 75 minutes au four, puis 5 à 10 minutes de repos dans les papillotes fermées (voir la préparation).",
       "animeContext": "Cette recette s'inspire librement de My Neighbor Totoro, Yuru Camp△. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
@@ -143,21 +143,21 @@
       },
       "steps": {
         "step_1": "Choisissez des tailles similaires, lavez-les avec soin sans les peler et sèchez-les bien.",
-        "step_2": "Elle percute la peau à certains endroits avec une tige pour favoriser une cuisson uniforme.",
+        "step_2": "Piquez la peau à plusieurs endroits avec un cure-dent pour une cuisson régulière.",
         "step_3": "Pour une pulpe plus crémeuse, enveloppez chaque pomme de terre dans du papier de cuisine humide puis en aluminium; pour une peau plus sèche, utilisez seulement de l'aluminium.",
-        "step_4": "Faites cuire au four statique à 180-190°C pendant environ 60-75 minutes, en tournant les porte-papiers à mi-cuisine.",
-        "step_5": "Vérifiez en enfonçant une tige au point le plus souvent: elle doit entrer sans résistance et la pulpe doit être souple jusqu'au centre.",
+        "step_4": "Enfournez à 180–190 °C en chaleur statique pour environ 60 à 75 minutes, en retournant les papillotes à mi-cuisson.",
+        "step_5": "Piquez la partie la plus épaisse avec un cure-dent : il doit s’enfoncer sans résistance et la chair doit être tendre jusqu’au cœur.",
         "step_6": "Laissez reposer enfermé dans le papier pendant 5-10 minutes, de sorte que la vapeur complète la cuisson.",
-        "step_7": "Ouvrir, diviser en deux et servir au chaud; le sel est facultatif et ne doit être ajouté qu'au service."
+        "step_7": "Ouvrir, diviser en deux et servir au chaud; le sel est facultatif et ne doit être ajouté qu'au service. Pour les restes, ouvrez la papillote et réfrigérez rapidement ; ne laissez pas les patates douces enveloppées dans l’aluminium à température ambiante."
       }
     },
     "de": {
       "title": "Yaki-Imo – japanische Ofen-Süßkartoffeln",
-      "description": "Das Yaki-Imo wird durch langsames Kochen der japanischen Süsskartoffeln mit der Schale gewonnen. Die lange Küche konzentriert die Süße und lässt das Fruchtfleisch weich, warm zu verzehren, ohne dass es gefüllt werden muss. Die Karte bewahrt den Dampf während der Ruhe, indem sie die Weichheit der süßen Kartoffel ergänzt, bevor sie geöffnet und geteilt wird.",
+      "description": "Für Yaki-Imo werden japanische Süßkartoffeln langsam mit Schale gebacken. Dabei werden sie süßer und das Fruchtfleisch wird weich. Heiß und ohne Füllung servieren. Etwa 60–75 Minuten Backzeit einplanen, danach 5–10 Minuten Ruhezeit im geschlossenen Päckchen (siehe Zubereitung).",
       "animeContext": "Dieses Rezept ist thematisch von My Neighbor Totoro, Yuru Camp△ inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
-          "name": "Japanischer Lila-Pasta-Kartoffel (Satsumaimo)",
+          "name": "japanische Süßkartoffeln mit violettem oder gelbem Fruchtfleisch (Satsumaimo)",
           "note": null
         }
       },
@@ -166,29 +166,29 @@
         "step_2": "Die Schale an einigen Stellen mit einem Zahnstocher einstechen, damit die Kartoffeln gleichmäßig garen.",
         "step_3": "Für ein cremigeres Fruchtfleisch wickeln Sie jede Kartoffel in frisch feuchtem Küchenpapier und dann in Aluminium um; für eine trockenere Schale verwenden Sie nur Aluminium.",
         "step_4": "Im vorgeheizten Ofen bei 180–190 °C etwa 60–75 Minuten backen und die Päckchen nach der Hälfte der Zeit wenden.",
-        "step_5": "Prüfen Sie, indem Sie einen Stift in die dickste Stelle stecken: Sie muss ohne Widerstand eindringen und das Fruchtfleisch muss bis zur Mitte weich sein.",
+        "step_5": "Die dickste Stelle mit einem Holzspieß prüfen: Er muss ohne Widerstand hineingleiten und das Fruchtfleisch soll bis zur Mitte weich sein.",
         "step_6": "Die Päckchen geschlossen 5–10 Minuten ruhen lassen, damit der Dampf die Garung abschließt.",
-        "step_7": "Öffnen, teilen in der Mitte und warme Servieren; das Salz ist optional und sollte nur zum Service hinzugefügt werden."
+        "step_7": "Öffnen, teilen in der Mitte und warme Servieren; das Salz ist optional und sollte nur zum Service hinzugefügt werden. Für Reste die Folie öffnen und die Süßkartoffeln zügig in den Kühlschrank stellen. Nicht in geschlossener Folie bei Raumtemperatur stehen lassen."
       }
     },
     "pt": {
       "title": "Yaki-imo — batata-doce assada à japonesa",
-      "description": "O Yaki- Imo é obtido cozindo lentamente as batatas- doces japonesas com a casca. O cozimento prolongado concentra a doçura e deixa a carne macia, para ser consumida quente sem preenchimento. O papel preserva o vapor durante o repouso, completando a suavidade da batata- doce antes de abri- lo e dividi- lo.",
+      "description": "O yaki-imo prepara-se assando lentamente batata-doce japonesa com a casca. A cozedura prolongada concentra a doçura e deixa a polpa macia. Sirva quente, sem recheio. Conte com cerca de 60–75 minutos no forno e mais 5–10 minutos de repouso dentro dos embrulhos fechados (consulte os passos).",
       "animeContext": "Esta receita inspira-se tematicamente em My Neighbor Totoro, Yuru Camp△. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "patata_dolci_giapponesi_a_pasta_viola_gialla": {
-          "name": "Batatas doces japonesas com pasta roxa/ amarela (Satsumaimo)",
+          "name": "batatas-doces japonesas de polpa roxa ou amarela (satsumaimo)",
           "note": null
         }
       },
       "steps": {
         "step_1": "Escolha batatas-doces satsumaimo de tamanho semelhante, lave-as bem sem descascar e seque-as.",
-        "step_2": "Bucherella a pele em alguns lugares com um palito de dentes para facilitar um cozimento uniforme.",
+        "step_2": "Pique a casca em alguns pontos com um palito para que cozinhe por igual.",
         "step_3": "Para uma polpa mais cremosa, enrole cada batata em papel de cozinha recém- úmido e, em seguida, em alumínio; para uma pele seca, use apenas alumínio.",
         "step_4": "Asse no forno convencional a 180–190 °C durante 60–75 minutos, virando os embrulhos a meio da cozedura.",
-        "step_5": "Verifique colando um palito de dentes no ponto mais grosso: ele deve entrar sem resistência e a polpa deve ser suave ao centro.",
+        "step_5": "Espete um palito na parte mais grossa: deve entrar sem resistência e a polpa deve estar macia até ao centro.",
         "step_6": "Deixe para ficar fechado no papel por 5-10 minutos, para que o vapor complete o cozimento.",
-        "step_7": "Abrir, dividir ao meio e servir quente; o sal é opcional e só deve ser adicionado ao serviço."
+        "step_7": "Abrir, dividir ao meio e servir quente; o sal é opcional e só deve ser adicionado ao serviço. Para guardar sobras, abra o embrulho e leve ao frigorífico sem demora; não deixe as batatas envolvidas em alumínio à temperatura ambiente."
       }
     }
   }

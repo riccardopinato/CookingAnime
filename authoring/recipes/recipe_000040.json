@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000040",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "status": "published",
   "inspirationTitle": "K-On!",
   "animeReferences": [
@@ -296,7 +296,7 @@
         }
       },
       "steps": {
-        "make_yolk_batter": "Fouettez jaunes et 20 g de sucre. Dissolvez le matcha tamisé dans le lait tiède, ajoutez huile puis farine.",
+        "make_yolk_batter": "Fouettez jaunes et 20 g de sucre. Dissolvez le matcha tamisé dans le lait tiède, mélangez avec l’huile puis incorporez aux jaunes. Tamisez la farine et mélangez juste assez pour lisser la pâte.",
         "whip_meringue": "Montez les blancs et ajoutez les 50 g de sucre restants en trois fois jusqu’à pics moyens-fermes brillants.",
         "fold": "Incorporez un tiers de meringue puis le reste délicatement jusqu’à disparition des traces blanches.",
         "bake": "Étalez dans un moule de 28 cm et cuisez à 170°C 11–12 minutes, surface souple.",
