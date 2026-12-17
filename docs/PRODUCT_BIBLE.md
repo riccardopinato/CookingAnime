@@ -103,7 +103,7 @@ Initial preferred model:
 - no ads while actively following a recipe/timer;
 - one-time Remove Ads/Lifetime before considering a subscription.
 
-Exact pricing/provider/store integration is out of scope until F4.
+F4B QA candidate: official in_app_purchase transport, product remove_ads_lifetime, store-supplied price, debug Android only, no production verification or live commerce. Actual sandbox purchase and restore are required before merge. Production verification and refund/revocation handling remain open. F4C adds opt-in debug Android test-only adaptive banner above Explore; no overlay, no cooking or background ads, UMP privacy options and ProductLimits entitlement gate. Actual combined purchase and zero-ad-request evidence remains required; no production traffic. Exact commercial price and audience treatment remain owner decisions.
 
 ## Out of scope now
 

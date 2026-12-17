@@ -224,3 +224,71 @@ class EmulatorEntryPointTest(unittest.TestCase):
     def test_short_png_is_not_visual_evidence(self):
         with self.assertRaisesRegex(ValueError, "incomplete emulator PNG"):
             gate.png_size(self.screenshot()[:-12])
+
+
+class EmulatorSdkBoundaryTest(unittest.TestCase):
+    """Test the scaffold, not Gradle's merged manifest or real Play/UMP behavior."""
+    workflow = "riccardopinato/CookingAnime/.github/workflows/android-emulator-acceptance.yml"
+    android = "{http://schemas.android.com/apk/res/android}"
+    tools = "{http://schemas.android.com/tools}"
+    blocked = {"com.android.vending.BILLING", "com.google.android.gms.permission.AD_ID"}
+
+    def setUp(self):
+        import plistlib
+        self.sandbox = TemporaryDirectory()
+        self.addCleanup(self.sandbox.cleanup)
+        self.root = Path(self.sandbox.name)
+        main = self.root / "android/app/src/main/AndroidManifest.xml"
+        main.parent.mkdir(parents=True)
+        main.write_text('<manifest><application/></manifest>')
+        self.debug = self.root / "android/app/src/debug/AndroidManifest.xml"
+        self.debug.parent.mkdir(parents=True)
+        self.initial = ('<manifest xmlns:android="http://schemas.android.com/apk/res/android">'
+                        '<uses-permission android:name="android.permission.INTERNET"/></manifest>')
+        self.debug.write_text(self.initial)
+        ios = self.root / "ios/Runner/Info.plist"
+        ios.parent.mkdir(parents=True)
+        ios.write_bytes(plistlib.dumps({"CFBundleName": "x"}))
+
+    def bootstrap(self, *, enabled=True, workflow=None):
+        import os
+        import runpy
+        config = Path(__file__).resolve().parents[1] / "configure_ads_qa.py"
+        env = {"GITHUB_WORKFLOW_REF": (workflow or self.workflow) + "@refs/pull/107/merge"}
+        if enabled:
+            env["COOKING_EMULATOR_OFFLINE"] = "1"
+        old = Path.cwd()
+        try:
+            os.chdir(self.root)
+            with patch.dict(os.environ, env, clear=True):
+                runpy.run_path(str(config), run_name="__main__")
+        finally:
+            os.chdir(old)
+
+    def test_only_emulator_debug_removes_inherited_permissions(self):
+        self.bootstrap()
+        self.bootstrap()
+        nodes = ET.parse(self.debug).findall("uses-permission")
+        self.assertCountEqual([n.get(self.android + "name") for n in nodes
+                               if n.get(self.tools + "node") == "remove"], self.blocked)
+        self.assertEqual([n.get(self.android + "name") for n in nodes
+                          if not n.get(self.tools + "node")], ["android.permission.INTERNET"])
+        main = ET.parse(self.root / "android/app/src/main/AndroidManifest.xml")
+        self.assertFalse(main.findall("uses-permission"))
+        self.assertEqual(len(main.findall("application/meta-data")), 2)
+
+    def test_combined_qa_keeps_the_unmodified_debug_manifest(self):
+        self.bootstrap(enabled=False, workflow="riccardopinato/CookingAnime/.github/workflows/billing-sandbox-proof.yml")
+        self.assertEqual(self.debug.read_text(), self.initial)
+
+    def test_other_workflow_cannot_accidentally_enable_emulator_overlay(self):
+        with self.assertRaisesRegex(ValueError, "emulator workflow"):
+            self.bootstrap(workflow=self.workflow + ".untrusted")
+        self.assertEqual(self.debug.read_text(), self.initial)
+
+    def test_explicit_debug_permission_is_never_silently_removed(self):
+        self.debug.write_text(self.initial.replace("android.permission.INTERNET", "com.android.vending.BILLING"))
+        before = self.debug.read_bytes()
+        with self.assertRaisesRegex(ValueError, "explicit permission"):
+            self.bootstrap()
+        self.assertEqual(self.debug.read_bytes(), before)

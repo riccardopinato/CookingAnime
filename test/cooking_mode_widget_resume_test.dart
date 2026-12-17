@@ -25,16 +25,32 @@ const _recipe = Recipe(
   ],
 );
 
-Widget _app() => const MaterialApp(
-  locale: Locale('it'),
-  localizationsDelegates: [
+const _timerRecipe = Recipe(
+  id: 'recipe_ui_resume',
+  contentVersion: 1,
+  contentOrigin: RecipeContentOrigin.original,
+  title: 'Riso di prova',
+  animeSource: 'Test',
+  prepMinutes: 5,
+  cookMinutes: 10,
+  servings: 2,
+  difficulty: RecipeDifficulty.easy,
+  ingredients: [
+    RecipeIngredient(id: 'rice', name: 'Riso', quantity: 150, unit: 'g'),
+  ],
+  steps: [RecipeStep(id: 'cook', text: 'Cuoci il riso.', timerSeconds: 30)],
+);
+
+Widget _app([Recipe recipe = _recipe]) => MaterialApp(
+  locale: const Locale('it'),
+  localizationsDelegates: const [
     AppLocalizations.delegate,
     GlobalMaterialLocalizations.delegate,
     GlobalWidgetsLocalizations.delegate,
     GlobalCupertinoLocalizations.delegate,
   ],
   supportedLocales: AppLocalizations.supportedLocales,
-  home: CookingModeScreen(recipe: _recipe, servings: 4),
+  home: CookingModeScreen(recipe: recipe, servings: 4),
 );
 
 void main() {
@@ -81,6 +97,60 @@ void main() {
 
     await tester.pumpWidget(const SizedBox.shrink());
     await tester.pump();
+  });
+
+  testWidgets('Start after an expired restored timer begins a new countdown',
+      (tester) async {
+    SharedPreferences.setMockInitialValues({
+      'cooking_progress_v1_recipe_ui_resume':
+          '{"stepId":"cook","timerStepId":"cook","remainingSeconds":30,'
+          '"deadlineEpochMs":1}',
+    });
+    tester.view.physicalSize = const Size(800, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    await tester.pumpWidget(_app(_timerRecipe));
+    await tester.pumpAndSettle();
+    expect(find.text('00:00'), findsOneWidget);
+    final start = find.text('Avvia');
+    await tester.ensureVisible(start);
+    await tester.pumpAndSettle();
+    await tester.tap(start);
+    await tester.pump();
+    expect(find.text('00:30'), findsOneWidget);
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('cooking_progress_v1_recipe_ui_resume'),
+        contains('"remainingSeconds":30'));
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump();
+  });
+
+  testWidgets('Start cannot extend a running restored countdown',
+      (tester) async {
+    final deadline = DateTime.now().add(const Duration(minutes: 1))
+        .millisecondsSinceEpoch;
+    SharedPreferences.setMockInitialValues({
+      'cooking_progress_v1_recipe_ui_resume':
+          '{"stepId":"cook","timerStepId":"cook","remainingSeconds":30,'
+          '"deadlineEpochMs":$deadline}',
+    });
+    tester.view.physicalSize = const Size(800, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    await tester.pumpWidget(_app(_timerRecipe));
+    await tester.pumpAndSettle();
+    final startButton = find.ancestor(
+      of: find.text('Avvia'),
+      matching: find.byWidgetPredicate((widget) => widget is FilledButton),
+    );
+    expect(tester.widget<FilledButton>(startButton).onPressed, isNull);
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump();
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('cooking_progress_v1_recipe_ui_resume'),
+        contains('"deadlineEpochMs":$deadline'));
   });
 
   testWidgets('stale step ids do not corrupt restored cooking session',
