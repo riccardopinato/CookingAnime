@@ -32,6 +32,7 @@ class _FakePurchaseGateway implements PurchaseGateway {
   bool validReceipt = true;
   bool cancelWithoutProduct = false;
   bool failCompletionOnce = false;
+  bool offline = false;
   Completer<void>? delayedCompletion;
 
   void emit(StorePurchaseStatus status, {String key = 'purchase-1'}) {
@@ -56,6 +57,7 @@ class _FakePurchaseGateway implements PurchaseGateway {
 
   @override
   Future<StoreOffer?> loadOffer(String productId) async {
+    if (offline) throw StateError('synthetic offline');
     if (delayedOffer != null) return delayedOffer!.future;
     return const StoreOffer(
       productId: _productId,
@@ -95,6 +97,7 @@ class _FakePurchaseGateway implements PurchaseGateway {
   @override
   Future<void> restorePurchases() async {
     restores++;
+    if (offline) throw StateError('synthetic offline');
     if (emitRestore) {
       _events.add(
         const StorePurchaseEvent(
@@ -451,6 +454,113 @@ void main() {
     await _flushAsyncWork();
     expect(c.read(entitlementProvider).plan, AppPlan.lifetime);
     expect(gateway.completions, 1);
+  });
+
+  test('offline offer and restore do not revoke verified sandbox cache',
+      () async {
+    SharedPreferences.setMockInitialValues({
+      'qa_sandbox_lifetime_entitlement_v2': true,
+      'qa_sandbox_lifetime_verified_at_v2': '2026-12-19T00:00:00Z',
+      'unrelated_recipe_fixture': 'preserve',
+    });
+    final prefs = await SharedPreferences.getInstance();
+    final gateway = _FakePurchaseGateway()..offline = true;
+    final c = _container(
+      prefs: prefs,
+      gateway: gateway,
+      sandboxVerification: true,
+    );
+    addTearDown(c.dispose);
+    final controller = c.read(purchaseControllerProvider.notifier);
+    await _flushAsyncWork();
+    expect(c.read(purchaseControllerProvider).availability,
+        PurchaseAvailability.unavailable);
+
+    await controller.buyLifetime();
+    await controller.restore();
+
+    expect(c.read(purchaseControllerProvider).flowStatus,
+        PurchaseFlowStatus.error);
+    expect(c.read(entitlementProvider).plan, AppPlan.lifetime);
+    expect(c.read(entitlementProvider).source, EntitlementSource.offlineCache);
+    expect(c.read(productLimitsProvider).canRequestAds, isFalse);
+    expect(prefs.getBool('qa_sandbox_lifetime_entitlement_v2'), isTrue);
+    expect(prefs.getString('unrelated_recipe_fixture'), 'preserve');
+    expect(gateway.buys, 0);
+    expect(gateway.restores, 1);
+    expect(gateway.completions, 0);
+  });
+
+  test('offline restore preserves pending until verified restore, no re-buy',
+      () async {
+    final prefs = await SharedPreferences.getInstance();
+    final gateway = _FakePurchaseGateway();
+    final c = _container(
+      prefs: prefs,
+      gateway: gateway,
+      sandboxVerification: true,
+    );
+    addTearDown(c.dispose);
+    final controller = c.read(purchaseControllerProvider.notifier);
+    await _flushAsyncWork();
+    gateway.emit(StorePurchaseStatus.pending, key: 'restore-1');
+    await _flushAsyncWork();
+    gateway.offline = true;
+
+    await controller.restore();
+    await controller.buyLifetime();
+
+    expect(c.read(purchaseControllerProvider).awaitingPayment, isTrue);
+    expect(c.read(entitlementProvider).plan, AppPlan.free);
+    expect(prefs.containsKey('qa_sandbox_lifetime_entitlement_v2'), isFalse);
+    expect(gateway.buys, 0);
+    expect(gateway.completions, 0);
+
+    gateway.offline = false;
+    await controller.restore();
+    await _flushAsyncWork();
+
+    expect(c.read(purchaseControllerProvider).flowStatus,
+        PurchaseFlowStatus.restored);
+    expect(c.read(purchaseControllerProvider).awaitingPayment, isFalse);
+    expect(c.read(entitlementProvider).plan, AppPlan.lifetime);
+    expect(gateway.restores, 2);
+    expect(gateway.completionKeys, ['restore-1']);
+  });
+
+  test('explicit QA revocation clears only sandbox cache and stays revoked',
+      () async {
+    SharedPreferences.setMockInitialValues({
+      'qa_sandbox_lifetime_entitlement_v2': true,
+      'qa_sandbox_lifetime_verified_at_v2': '2026-12-19T00:00:00Z',
+      'unrelated_recipe_fixture': 'preserve',
+    });
+    final prefs = await SharedPreferences.getInstance();
+    final gateway = _FakePurchaseGateway()..offline = true;
+    final c = _container(
+      prefs: prefs,
+      gateway: gateway,
+      sandboxVerification: true,
+    );
+    addTearDown(c.dispose);
+    final entitlement = c.read(entitlementProvider.notifier);
+    expect(c.read(entitlementProvider).plan, AppPlan.lifetime);
+
+    await entitlement.clearCachedForQa();
+
+    expect(c.read(entitlementProvider).plan, AppPlan.free);
+    expect(prefs.containsKey('qa_sandbox_lifetime_entitlement_v2'), isFalse);
+    expect(prefs.containsKey('qa_sandbox_lifetime_verified_at_v2'), isFalse);
+    expect(prefs.getString('unrelated_recipe_fixture'), 'preserve');
+    final restarted = _container(
+      prefs: prefs,
+      gateway: gateway,
+      sandboxVerification: true,
+    );
+    addTearDown(restarted.dispose);
+    expect(restarted.read(entitlementProvider).plan, AppPlan.free);
+    expect(restarted.read(productLimitsProvider).canRequestAds, isFalse);
+    expect(gateway.completions, 0);
   });
 
   test('invalid sandbox receipt cannot grant entitlement', () async {
