@@ -101,6 +101,57 @@ void main() {
     expect(await controller.initializeForRequest(), isFalse);
   });
 
+  test('explicit local denial overrides an eligible provider', () async {
+    final fake = _FakeAds();
+    final c = await container(fake);
+    final controller = c.read(adsConsentControllerProvider.notifier);
+    c.read(consentProvider.notifier).setLocalPreference(
+          AdPrivacyPreference.blockAds,
+        );
+
+    await controller.refresh();
+
+    expect(c.read(consentProvider).provider.status,
+        ConsentProviderStatus.eligible);
+    expect(c.read(consentProvider).localPreference,
+        AdPrivacyPreference.blockAds);
+    expect(c.read(productLimitsProvider).canRequestAds, isFalse);
+    expect(await controller.initializeForRequest(), isFalse);
+    expect(fake.initializations, 0);
+  });
+
+  test('offline consent refresh after restart cannot reuse prior eligibility',
+      () async {
+    final online = _FakeAds();
+    final first = await container(online);
+    final firstController = first.read(adsConsentControllerProvider.notifier);
+    first.read(consentProvider.notifier).setLocalPreference(
+          AdPrivacyPreference.allowAds,
+        );
+    await firstController.refresh();
+    expect(await firstController.initializeForRequest(), isTrue);
+
+    final offline = _FakeAds()..delayedUpdate = Completer<void>();
+    final restarted = await container(offline);
+    final restartedController =
+        restarted.read(adsConsentControllerProvider.notifier);
+    expect(restarted.read(consentProvider).localPreference,
+        AdPrivacyPreference.allowAds);
+    expect(restarted.read(productLimitsProvider).canRequestAds, isFalse);
+
+    final refresh = restartedController.refresh();
+    expect(offline.updates, 1);
+    offline.delayedUpdate!.completeError(StateError('synthetic offline'));
+    await refresh;
+
+    expect(offline.forms, 0);
+    expect(restarted.read(consentProvider).provider.status,
+        ConsentProviderStatus.blocked);
+    expect(restarted.read(productLimitsProvider).canRequestAds, isFalse);
+    expect(await restartedController.initializeForRequest(), isFalse);
+    expect(offline.initializations, 0);
+  });
+
   test('form error fails closed even when provider reports allowed', () async {
     final fake = _FakeAds()..failForm = true;
     final c = await container(fake);
