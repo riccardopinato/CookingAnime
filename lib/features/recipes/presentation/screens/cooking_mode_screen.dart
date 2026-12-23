@@ -155,8 +155,16 @@ class _CookingModeScreenState extends State<CookingModeScreen>
   void _startTimer(RecipeStep step) {
     final duration = step.timerSeconds;
     if (duration == null || duration <= 0) return;
-    final remaining = _timerStepId == step.id
-        ? (_effectiveRemaining ?? duration)
+    final previous = _effectiveRemaining;
+    if (_timerStepId == step.id &&
+        _deadlineEpochMs != null &&
+        (previous ?? 0) > 0) {
+      return; // A second tap must not move an active deadline.
+    }
+    final remaining = _timerStepId == step.id &&
+            previous != null &&
+            previous > 0
+        ? previous
         : duration;
     if (_timerStepId != null &&
         _timerStepId != step.id &&
@@ -403,7 +411,11 @@ class _CookingModeScreenState extends State<CookingModeScreen>
                               spacing: 8,
                               children: [
                                 FilledButton.tonalIcon(
-                                  onPressed: step.timerSeconds == null || step.timerSeconds! <= 0
+                                  onPressed: step.timerSeconds == null ||
+                                          step.timerSeconds! <= 0 ||
+                                          (_timerStepId == step.id &&
+                                              _deadlineEpochMs != null &&
+                                              (remaining ?? 0) > 0)
                                       ? null
                                       : () => _startTimer(step),
                                   icon: const Icon(Icons.play_arrow_rounded),
