@@ -8,7 +8,7 @@ Snapshot: `main@d9eac7337f977d15827b1593747acf3179e5a6d0` (9 December 2026).
 - Flutter local-first recipe catalog, using bundled versioned JSON assets and recipe artwork. Navigation and cooking features must be confirmed against the exact release artifact.
 - `shared_preferences` stores small user-owned state and the local ad-privacy preference. Determine the actual keys, retention, reset, backup and deletion UX before making binding claims.
 - The F4A consent seam is fail-closed when unresolved. It is **not** evidence that live UMP or advertising is present.
-- The current inspected `pubspec.yaml` contains Riverpod, Flutter localization, SharedPreferences, wakelock and Google Fonts; **no mounted AdMob or Play Billing SDK** and no app-account provider is declared in scoped source.
+- The current inspected `pubspec.yaml` contains Riverpod, Flutter localization, SharedPreferences, wakelock and Google Fonts; **F4C QA candidate mounts Google Mobile Ads/UMP; no mounted Play Billing SDK** and no app-account provider is declared in scoped source.
 - Google Fonts behavior, any external network loads, embedded/transitive SDKs and generated native manifests require investigation; do not assume completely offline/no shared data until tested.
 - All planned advertising, paid Pro features and revenue integrations are future scope and **must not be claimed as active** in Play listings.
 
@@ -24,7 +24,7 @@ Snapshot: `main@d9eac7337f977d15827b1593747acf3179e5a6d0` (9 December 2026).
 
 ## State authority
 
-No user login, advertisements, live subscription or billing integration are evidenced in the inspected direct dependencies, but **absence of a direct package is not proof of no data processing**. The `data_safety` Release Kit gate remains NOT_VERIFIED.
+No user login, live subscription or billing integration evidenced. F4C candidate includes Mobile Ads/UMP SDK with sample identities and debug-only request gate. Audit merged manifest, SDK startup/measurement, identifiers, network and exact AAB before declaring Data Safety; disabled ad requests do not prove absence of SDK processing. The `data_safety` Release Kit gate remains NOT_VERIFIED.
 
 Sources: `README.md`, `pubspec.yaml`, `docs/PRIVACY_STORE_CHECKLIST.md`, `docs/CONTENT_RIGHTS_POLICY.md`.
 Google Play policy: https://support.google.com/googleplay/android-developer/answer/9859455

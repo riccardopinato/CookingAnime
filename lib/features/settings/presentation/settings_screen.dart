@@ -3,6 +3,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/locale_preference.dart';
+import '../../../core/monetization/ads_config.dart';
+import '../../../core/monetization/ads_consent_controller.dart';
 import '../../../core/monetization/consent.dart';
 import '../../../core/monetization/consent_provider.dart';
 import '../../../core/preferences/preferences_providers.dart';
@@ -52,6 +54,8 @@ class SettingsScreen extends ConsumerWidget {
     final localePreference = ref.watch(localePreferenceProvider);
     final themePreference = ref.watch(themePreferenceProvider);
     final consentState = ref.watch(consentProvider);
+    final adsQa = ref.watch(adsQaEnabledProvider);
+    final privacyBusy = ref.watch(adsConsentControllerProvider);
 
     final selectedPrivacy = consentState.hasLocalChoice
         ? <AdPrivacyPreference>{consentState.localPreference}
@@ -180,6 +184,13 @@ class SettingsScreen extends ConsumerWidget {
                   .setLocalPreference(selection.single);
             },
           ),
+          if (adsQa && consentState.provider.privacyOptionsRequired)
+            TextButton(
+              onPressed: privacyBusy ? null : () => ref
+                  .read(adsConsentControllerProvider.notifier)
+                  .showPrivacyOptions(),
+              child: Text(l10n.providerPrivacyOptions),
+            ),
           if (consentState.hasLocalChoice)
             Align(
               alignment: Alignment.centerLeft,
