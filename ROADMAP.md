@@ -312,7 +312,9 @@ Exit:
 - PASS: tests prove local allow alone cannot reach the ad-request path;
 - PASS: no ad/billing SDK or production identifier added in F4A.
 
-### F4B — Entitlement + one-time purchase seam — NEXT
+### F4B — Entitlement + one-time purchase seam — QA CANDIDATE / NOT VERIFIED
+
+15 December 2026: port of PR #11 onto `cd1cd34c4507e398565bd2828d8b10efac96ab98`, preserving newer catalog, guided cooking and shopping changes. All existing scope and exit gates retained. Sandbox receipt-presence checks are QA-only, not production verification. Both environment flags are disabled outside debug Android; sandbox cache cannot grant production entitlement. Reject unverified receipts without acknowledgement. CI, exact APK identity, actual license tester purchase/restore, production verification/revocation/refund contract and separate F4C AdMob/UMP remain open. No Store publication or expenditure authorized.
 
 Delivers:
 - keep the existing provider-agnostic entitlement contract as the UI source of truth;
