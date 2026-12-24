@@ -1,6 +1,6 @@
 # Cooking Anime — Data Safety source inventory (draft, NOT VERIFIED)
 
-Snapshot: `main@d9eac7337f977d15827b1593747acf3179e5a6d0` (9 December 2026).
+Integration preview: `main@7982d3567c903c24e3ca7b9f1bb181509ef9a016` + commercial QA `89c0ffdec6e6dc99b7c1f7339817c5097da8b709`. HOLD; no current combined artifact.
 **Not a final legal privacy policy or completed Play Data Safety form.**
 
 ## Product facts supported by repository
@@ -8,7 +8,7 @@ Snapshot: `main@d9eac7337f977d15827b1593747acf3179e5a6d0` (9 December 2026).
 - Flutter local-first recipe catalog, using bundled versioned JSON assets and recipe artwork. Navigation and cooking features must be confirmed against the exact release artifact.
 - `shared_preferences` stores small user-owned state and the local ad-privacy preference. Determine the actual keys, retention, reset, backup and deletion UX before making binding claims.
 - The F4A consent seam is fail-closed when unresolved. It is **not** evidence that live UMP or advertising is present.
-- The current inspected `pubspec.yaml` contains Riverpod, Flutter localization, SharedPreferences, wakelock and Google Fonts; **no mounted AdMob or Play Billing SDK** and no app-account provider is declared in scoped source.
+- The current inspected `pubspec.yaml` contains Riverpod, Flutter localization, SharedPreferences, wakelock and Google Fonts; **combined F4B/F4C QA candidate mounts in_app_purchase and Google Mobile Ads/UMP**, with debug-only opt-in runtime gates, production disabled and no app-account provider declared in scoped source.
 - Google Fonts behavior, any external network loads, embedded/transitive SDKs and generated native manifests require investigation; do not assume completely offline/no shared data until tested.
 - All planned advertising, paid Pro features and revenue integrations are future scope and **must not be claimed as active** in Play listings.
 
@@ -24,10 +24,14 @@ Snapshot: `main@d9eac7337f977d15827b1593747acf3179e5a6d0` (9 December 2026).
 
 ## State authority
 
-No user login, advertisements, live subscription or billing integration are evidenced in the inspected direct dependencies, but **absence of a direct package is not proof of no data processing**. The `data_safety` Release Kit gate remains NOT_VERIFIED.
+No user login, live ads, or subscription evidenced. Both SDKs are packaged; inspect merged manifest, startup/measurement, identifiers, network, exact AAB and transitive SDKs before any declaration. Disabled ad requests do not prove absence of SDK processing. The `data_safety` Release Kit gate remains NOT_VERIFIED.
 
 Sources: `README.md`, `pubspec.yaml`, `docs/PRIVACY_STORE_CHECKLIST.md`, `docs/CONTENT_RIGHTS_POLICY.md`.
 Google Play policy: https://support.google.com/googleplay/android-developer/answer/9859455
+
+## Evidence boundaries
+
+The [old combined debug build](https://github.com/riccardopinato/CookingAnime/actions/runs/49789704827/artifacts/16996266460) includes BILLING, AD_ID, Ad Services and generic FOREGROUND_SERVICE. Review FGS on the actual AAB; a manifest entry does not prove a running service. The offline x86-64 emulator job removes the two inherited BILLING and AD_ID permissions only in its generated debug overlay. Its APK still includes SDKs and is not evidence for the combined ARM64 manifest, consent, billing or release.
 
 ## Cycle 07 reconciliation
 
