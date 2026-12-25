@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000142",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Hyouka",
   "animeReferences": [
@@ -229,7 +229,7 @@
       "animeContext": "Cette recette s'inspire librement de Hyouka, Fruits Basket. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "farina_di_riso_glutinoso": {
-          "name": "farine de riz spiritueuse (Mochiko/Shiratamako)",
+          "name": "Farine de riz gluant (mochiko ou shiratamako)",
           "note": null
         },
         "acqua": {
@@ -254,9 +254,9 @@
         }
       },
       "steps": {
-        "step_1": "Diviser l'anko en six boules égales et les garder couvertes; nettoyer le plan de travail avec de l'amidon de maïs ou de fécule.",
+        "step_1": "Divisez l’anko en six boules égales et gardez-les couvertes. Saupoudrez le plan de travail d’amidon de maïs ou de fécule.",
         "step_2": "Mélangez farine de riz gluant, sucre, matcha et eau dans un récipient adapté au micro-ondes jusqu'à disparition des grumeaux secs.",
-        "step_3": "Couvrez en laissant une éruption et faites cuire à 600 W pendant environ 90 secondes.",
+        "step_3": "Couvrez en laissant une petite ouverture pour la vapeur et faites cuire au micro-ondes à 600 W pendant environ 90 secondes.",
         "step_4": "Mélanger avec une spatule humide et cuire encore environ 60 secondes, jusqu'à ce que la pâte soit brillante, élastique et uniformément cuit.",
         "step_5": "Transférez immédiatement la masse chaude sur le plateau pulvérisé, couvrez-la avec un autre amidon et laissez-la tièder suffisamment pour pouvoir la manipuler.",
         "step_6": "Diviser en six portions, les aplatir en disques et amincir légèrement les bords.",
@@ -295,7 +295,7 @@
         }
       },
       "steps": {
-        "step_1": "Teilen Sie die Anko in sechs gleiche Bälle und halten Sie sie bedeckt; stauben Sie die Arbeitsfläche mit Maisstärke.",
+        "step_1": "Das Anko in sechs gleich große Kugeln teilen und abdecken. Die Arbeitsfläche mit Maisstärke oder anderer Speisestärke bestäuben.",
         "step_2": "Klebreismehl, Zucker, Matcha und Wasser in einer mikrowellengeeigneten Schüssel verrühren, bis keine trockenen Klümpchen mehr vorhanden sind.",
         "step_3": "Die Schüssel mit einer Abdeckung versehen, dabei eine Öffnung für den Dampf lassen, und bei 600 Watt etwa 90 Sekunden erhitzen.",
         "step_4": "Mit einem nassen Spachtel mischen und noch ca. 60 Sekunden kochen, bis der Teig glänzend, elastisch und gleichmäßig gekocht ist.",
@@ -311,7 +311,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Hyouka, Fruits Basket. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "farina_di_riso_glutinoso": {
-          "name": "Farinha de arroz de glúten (Mochiko/ Shiratamako)",
+          "name": "Farinha de arroz glutinoso (mochiko ou shiratamako)",
           "note": null
         },
         "acqua": {

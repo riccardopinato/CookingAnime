@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000016",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "status": "published",
   "inspirationTitle": "Haikyuu!!",
   "prepMinutes": 20,
@@ -111,7 +111,7 @@
       "steps": {
         "step_1": "Cut the chicken into 3–4 cm pieces and marinate for 20 minutes with soy sauce, sake, ginger and garlic. Keep pieces close to 3–4 cm so they fry at the same rate; leave a little skin on each piece because it protects the meat and becomes especially crisp. Marinate in the refrigerator, not at room temperature, and keep the time moderate so soy sauce seasons without making the exterior overly salty. Drain excess liquid before coating.",
         "step_2": "Coat each piece generously in potato starch. Coat immediately before frying and squeeze a little starch onto uneven folds of skin; loose dry patches create the characteristic craggy karaage crust.",
-        "step_3": "Fry in small batches so the oil stays near the target temperature. The first fry should cook the chicken through gently without taking the crust past pale gold. Fry at about 160°C for 4 minutes, drain and rest for 2 minutes. Rest on a wire rack, not paper, for several minutes; air circulation prevents the underside from steaming while carryover heat moves toward the centre. Raise the oil temperature and fry only until the exterior turns deep golden and audibly crisp, usually under 1–2 minutes. The chicken must already be safely cooked before this fast finishing step.",
+        "step_3": "For the first fry, cook small batches at about 160°C for around 4 minutes, until pale gold. Drain and rest 2 minutes on a wire rack, not on paper. Use a food thermometer to confirm at least 74°C (165°F) in the centre of the thickest piece of chicken; keep cooking if needed.",
         "step_4": "Fry again at about 180°C for 1 minute until deeply crisp and serve with lemon. Season only after tasting because the marinade is salty, and serve with lemon immediately while the crust is dry and brittle."
       },
       "description": "Japanese fried chicken made from marinated thigh pieces coated in potato starch and fried twice for a crisp, craggy shell around juicy meat. The short rest between fries lets internal heat finish the centre while the second fry drives off surface moisture.",
@@ -156,7 +156,7 @@
       "steps": {
         "step_1": "Taglia il pollo a bocconcini da 3–4 cm e marinalo per 20 minuti con salsa di soia, sake, zenzero e aglio. Mantieni i bocconi intorno a 3–4 cm, così cuociono allo stesso ritmo; lascia un po’ di pelle su ogni pezzo perché protegge la carne e diventa molto croccante. Marina in frigorifero, non a temperatura ambiente, e non prolungare troppo: la soia deve insaporire senza rendere l’esterno eccessivamente salato. Scola il liquido in eccesso prima della fecola.",
         "step_2": "Passa ogni bocconcino nella fecola di patate facendola aderire bene. Passa nella fecola subito prima della frittura e premi un po’ di amido nelle pieghe della pelle: piccole zone irregolari e asciutte creano la tipica crosta frastagliata.",
-        "step_3": "Friggi poche porzioni alla volta, così l’olio resta vicino alla temperatura prevista. La prima frittura deve cuocere il pollo con delicatezza senza portare la crosta oltre un dorato chiaro. Friggi a circa 160°C per 4 minuti, scola e lascia riposare 2 minuti. Lascia riposare su una griglia, non sulla carta, per alcuni minuti: l’aria evita che la parte inferiore si ammorbidisca e il calore residuo raggiunge il centro. Alza la temperatura dell’olio e friggi solo finché l’esterno diventa ben dorato e chiaramente croccante, in genere meno di 1–2 minuti. Il pollo deve essere già cotto in sicurezza prima di questa finitura rapida.",
+        "step_3": "Per la prima frittura, cuoci poche porzioni alla volta a circa 160 °C per 4 minuti indicativi, fino a doratura chiara. Scola e lascia riposare 2 minuti su una griglia, non su carta. Controlla con un termometro da cucina che il centro del boccone di pollo più spesso raggiunga almeno 74 °C; prosegui la cottura se necessario.",
         "step_4": "Fai una seconda frittura a circa 180°C per 1 minuto finché è molto croccante e servi con limone. Condisci solo dopo aver assaggiato perché la marinata è già sapida e servi subito con limone, finché la crosta è asciutta e fragile."
       },
       "description": "Pollo fritto giapponese con bocconi di coscia marinati, rivestiti di fecola e fritti in due tempi per ottenere una crosta irregolare e croccante attorno a carne succosa. Il breve riposo tra le fritture completa il calore al centro e la seconda elimina l’umidità superficiale.",
@@ -201,7 +201,7 @@
       "steps": {
         "step_1": "Corta el pollo en trozos de 3–4 cm y marina 20 minutos con soja, sake, jengibre y ajo. Corta piezas de 3–4 cm para cocción uniforme y deja algo de piel para proteger la carne. Marina en refrigeración y no demasiado tiempo; escurre el exceso antes de cubrir.",
         "step_2": "Reboza cada trozo abundantemente con fécula de patata. Cubre justo antes de freír y presiona algo de fécula en los pliegues para crear la corteza irregular típica.",
-        "step_3": "Fríe en tandas pequeñas para mantener temperatura; la primera fritura cocina sin dorar demasiado. Fríe a 160°C unos 4 minutos, escurre y deja reposar 2 minutos. Reposa en rejilla, no sobre papel, para evitar vapor y permitir que el calor llegue al centro. Sube la temperatura y fríe solo 1–2 minutos hasta dorado intenso; el pollo ya debe estar cocido de forma segura.",
+        "step_3": "Para la primera fritura, fríe en tandas pequeñas a unos 160 °C durante unos 4 minutos, hasta que el rebozado quede ligeramente dorado. Escurre y deja reposar 2 minutos sobre una rejilla, no sobre papel. Comprueba con un termómetro de cocina que el centro del trozo de pollo más grueso alcance al menos 74 °C; sigue cocinando si hace falta.",
         "step_4": "Fríe de nuevo a 180°C durante 1 minuto y sirve con limón. Prueba antes de añadir sal y sirve enseguida con limón mientras la corteza está seca y crujiente."
       },
       "description": "Pollo frito japonés de muslo marinado, cubierto de fécula y frito dos veces para lograr una corteza crujiente y carne jugosa. El reposo entre frituras ayuda al centro y la segunda elimina humedad.",
@@ -246,7 +246,7 @@
       "steps": {
         "step_1": "Coupez le poulet en morceaux de 3–4 cm et marinez 20 minutes avec soja, saké, gingembre et ail. Coupez des morceaux de 3–4 cm pour une cuisson régulière et gardez un peu de peau. Marinez au réfrigérateur et sans excès de durée; égouttez le surplus avant l’enrobage.",
         "step_2": "Enrobez chaque morceau généreusement de fécule de pomme de terre. Enrobez juste avant friture et pressez un peu de fécule dans les plis pour obtenir la croûte irrégulière.",
-        "step_3": "Faites frire par petites quantités pour maintenir la température; la première friture cuit sans trop colorer. Faites frire à 160°C environ 4 minutes, égouttez et laissez reposer 2 minutes. Reposez sur grille, pas sur papier, pour éviter la vapeur sous la croûte et répartir la chaleur. Montez la température et refaites frire moins de 1–2 minutes jusqu’à belle couleur; le poulet doit déjà être cuit.",
+        "step_3": "Pour la première friture, faites frire par petites quantités à environ 160 °C pendant 4 minutes indicatives, jusqu’à une légère coloration. Égouttez et laissez reposer 2 minutes sur une grille, pas sur du papier. Vérifiez au thermomètre de cuisine qu’il fait au moins 74 °C au cœur du morceau de poulet le plus épais ; prolongez la cuisson si nécessaire.",
         "step_4": "Faites une seconde friture à 180°C pendant 1 minute et servez avec du citron. Goûtez avant de saler et servez aussitôt avec citron pendant que la croûte est sèche."
       },
       "description": "Poulet frit japonais, morceaux de cuisse marinés, enrobés de fécule et frits deux fois pour une croûte croustillante et une chair juteuse. Le repos entre les fritures répartit la chaleur.",
@@ -291,7 +291,7 @@
       "steps": {
         "step_1": "Hähnchen in 3–4-cm-Stücke schneiden und 20 Minuten mit Sojasauce, Sake, Ingwer und Knoblauch marinieren. Stücke etwa 3–4 cm groß schneiden und etwas Haut dranlassen, damit alles gleichmäßig gart. Im Kühlschrank marinieren und nicht zu lange; überschüssige Flüssigkeit vor dem Panieren abtropfen lassen.",
         "step_2": "Jedes Stück großzügig in Kartoffelstärke wenden. Direkt vor dem Frittieren Stärke auftragen und in Hautfalten drücken, damit die typische unregelmäßige Kruste entsteht.",
-        "step_3": "In kleinen Portionen frittieren, damit die Temperatur stabil bleibt; die erste Runde soll garen, aber nur hell bräunen. Bei etwa 160°C 4 Minuten frittieren, abtropfen lassen und 2 Minuten ruhen lassen. Auf einem Gitter statt Papier ruhen lassen, damit kein Dampf die Unterseite weich macht. Öltemperatur erhöhen und nur 1–2 Minuten tief goldbraun nachfrittieren; das Huhn muss bereits sicher gar sein.",
+        "step_3": "Für den ersten Frittiergang kleine Portionen bei etwa 160 °C rund 4 Minuten hellgolden frittieren. Abtropfen lassen und 2 Minuten auf einem Gitter statt auf Papier ruhen lassen. Mit einem Küchenthermometer mindestens 74 °C im dicksten Hähnchenstück prüfen; bei Bedarf weitergaren.",
         "step_4": "Noch einmal bei etwa 180°C 1 Minute frittieren und mit Zitrone servieren. Vor zusätzlichem Salzen probieren und sofort mit Zitrone servieren, solange die Kruste trocken ist."
       },
       "description": "Japanisches frittiertes Huhn aus marinierten Schenkelstücken mit Stärkekruste und zweistufigem Frittieren für knusprige Hülle und saftiges Fleisch.",
@@ -336,7 +336,7 @@
       "steps": {
         "step_1": "Corte o frango em pedaços de 3–4 cm e marine 20 minutos com soja, saquê, gengibre e alho. Corte pedaços de 3–4 cm para cozinhar por igual e mantenha um pouco de pele. Marine na geladeira e sem tempo excessivo; escorra o líquido antes de empanar.",
         "step_2": "Passe cada pedaço generosamente na fécula de batata. Empane logo antes de fritar e pressione fécula nas dobras para formar a crosta irregular.",
-        "step_3": "Frite em pequenas porções para manter a temperatura; a primeira fritura cozinha sem dourar demais. Frite a cerca de 160°C por 4 minutos, escorra e descanse 2 minutos. Descanse em grade, não em papel, para evitar vapor e distribuir o calor. Aumente a temperatura e frite só 1–2 minutos até dourar bem; o frango já deve estar cozido com segurança.",
+        "step_3": "Para a primeira fritura, frite pequenas porções a cerca de 160 °C durante cerca de 4 minutos, até ficarem ligeiramente douradas. Escorra e deixe repousar 2 minutos numa grelha, não em papel. Confirme com um termómetro de cozinha que o centro do pedaço mais grosso de frango atingiu pelo menos 74 °C; prolongue a cozedura se necessário.",
         "step_4": "Frite novamente a 180°C por 1 minuto e sirva com limão. Prove antes de adicionar sal e sirva imediatamente com limão enquanto a crosta está seca."
       },
       "description": "Frango frito japonês de coxa marinada, coberto com fécula e frito em duas etapas para crosta crocante e carne suculenta.",

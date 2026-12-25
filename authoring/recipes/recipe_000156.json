@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000156",
-  "contentVersion": 9,
+  "contentVersion": 11,
   "status": "published",
   "inspirationTitle": "Ramen Daisuki Koizumi-san",
   "animeReferences": [
@@ -130,7 +130,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "Light Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "sake_giapponese": {
           "name": "Japanese sake",
@@ -183,7 +183,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "brodo Dashi leggero",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "sake_giapponese": {
           "name": "sake giapponese",
@@ -236,7 +236,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "Caldo Dashi ligero",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "sake_giapponese": {
           "name": "Sake japonés",
@@ -251,7 +251,7 @@
           "note": null
         },
         "burro_di_malga": {
-          "name": "manteca de malta",
+          "name": "Mantequilla alpina",
           "note": null
         },
         "mais_dolce_e_cipollotto_fresco_per_guarnire_1_mais_dolce": {
@@ -268,7 +268,7 @@
         "step_2": "Cubre con tapa y cocina a fuego vivo durante 3-4 minutos hasta que las almejas se abran. Utiliza almejas vivas y depuradas de un proveedor fiable. Desecha las conchas rotas o que no se cierren al tocarlas y, tras cocinarlas bien, las que sigan cerradas. No uses líquido de almejas desechadas.",
         "step_3": "Filtra cuidadosamente el líquido liberado de las almejas y mantenlo a un lado junto con los moluscos abiertos.",
         "step_4": "Mezcla el jugo de almejas con el caldo Dashi, añade la salsa de soja clara y un poco de sal.",
-        "step_5": "Calienta bien el caldo en las almejas sin que se reduzca excesivamente.",
+        "step_5": "Calienta bien el caldo de almejas sin que se reduzca excesivamente.",
         "step_6": "Cocine los fideos para ramen en abundante agua hirviendo durante 2 minutos y escurrir.",
         "step_7": "Reparte los fideos en los cuencos y cúbrelos con caldo caliente en las almejas.",
         "step_8": "Coloca encima las almejas con sus conchas, el maíz dulce y la cebolleta fresca. Añade una nuez de mantequilla para enriquecer el caldo al derretirse."
@@ -289,7 +289,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "bouillon dashi léger",
-          "note": null
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "sake_giapponese": {
           "name": "saké japonais",
@@ -342,7 +342,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "Dashi-Brühe leicht",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "sake_giapponese": {
           "name": "Japanischer Sake",
@@ -375,7 +375,7 @@
         "step_3": "Filtern Sie die von den Muscheln freigesetzte Flüssigkeit sorgfältig und halten Sie sie zusammen mit den geöffneten Weichtieren beiseite.",
         "step_4": "Kombinieren Sie den Saft der Muscheln mit der Dashi-Brühe, fügen Sie die helle Sojasoße und eine Prise Salz hinzu.",
         "step_5": "Erhitzt die Brühe gut auf die Muscheln, ohne sie übermäßig zu reduzieren.",
-        "step_6": "Kochen Sie die Ramen-Nudeln in reichlich kochendem Wasser für 2 Minuten und spülen.",
+        "step_6": "Die Ramen-Nudeln 2 Minuten in reichlich kochendem Wasser garen und anschließend abgießen.",
         "step_7": "Geben Sie die Nudeln in die Schüssel und decken Sie sie mit der heißen Suppe an die Muscheln.",
         "step_8": "Adagia über den Muscheln in der Schale, Mais und Frühlingszwiebel frisch; komplett mit einer Nuss Butter, die die Meeresbrühe schmelzen wird."
       }
@@ -395,7 +395,7 @@
         },
         "brodo_dashi_leggero": {
           "name": "Caldo de dashi leve",
-          "note": null
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "sake_giapponese": {
           "name": "Saquê japonês",

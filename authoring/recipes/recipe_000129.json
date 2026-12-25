@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000129",
-  "contentVersion": 7,
+  "contentVersion": 9,
   "status": "published",
   "inspirationTitle": "Demon Slayer",
   "animeReferences": [
@@ -108,7 +108,7 @@
       "animeContext": "This recipe is thematically inspired by Demon Slayer, Jujutsu Kaisen. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "tagliolini_soba": {
-          "name": "Noodles Soba (buckwheat)",
+          "name": "Soba noodles (buckwheat noodles)",
           "note": null
         },
         "pancia_o_lonza_di_maiale_affettata_sottilissima": {
@@ -116,12 +116,12 @@
           "note": null
         },
         "porro_grande": {
-          "name": "Large leek (cut into 3 cm spools)",
+          "name": "Large leek, cut into 3 cm lengths",
           "note": null
         },
         "brodo_dashi": {
           "name": "Dashi broth",
-          "note": null
+          "note": "The times exclude making the dashi."
         },
         "salsa_di_soia": {
           "name": "Soy sauce",
@@ -168,7 +168,7 @@
         },
         "brodo_dashi": {
           "name": "brodo Dashi",
-          "note": null
+          "note": "I tempi non includono la preparazione del dashi."
         },
         "salsa_di_soia": {
           "name": "salsa di soia",
@@ -202,7 +202,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Demon Slayer, Jujutsu Kaisen. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "tagliolini_soba": {
-          "name": "Cortasoles Soba (grano sarraceno)",
+          "name": "Fideos soba de trigo sarraceno",
           "note": null
         },
         "pancia_o_lonza_di_maiale_affettata_sottilissima": {
@@ -210,12 +210,12 @@
           "note": null
         },
         "porro_grande": {
-          "name": "Puerro grande (cortado en carretes de 3 cm)",
+          "name": "Puerro grande, cortado en trozos de 3 cm",
           "note": null
         },
         "brodo_dashi": {
           "name": "Caldo Dashi",
-          "note": null
+          "note": "Los tiempos no incluyen la preparación del dashi."
         },
         "salsa_di_soia": {
           "name": "Salsa de soja",
@@ -249,7 +249,7 @@
       "animeContext": "Cette recette s'inspire librement de Demon Slayer, Jujutsu Kaisen. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "tagliolini_soba": {
-          "name": "Sarrasin Soba (grain de sarrasin)",
+          "name": "Nouilles soba au sarrasin",
           "note": null
         },
         "pancia_o_lonza_di_maiale_affettata_sottilissima": {
@@ -257,12 +257,12 @@
           "note": null
         },
         "porro_grande": {
-          "name": "grand poireau (coupé en rouleaux de 3 cm)",
+          "name": "Gros poireau, coupé en tronçons de 3 cm",
           "note": null
         },
         "brodo_dashi": {
-          "name": "Brode dashi",
-          "note": null
+          "name": "bouillon dashi",
+          "note": "Le temps de préparation du dashi n’est pas inclus."
         },
         "salsa_di_soia": {
           "name": "Sauce de soja",
@@ -296,7 +296,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer, Jujutsu Kaisen inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "tagliolini_soba": {
-          "name": "Telolini Soba (Jungweizen)",
+          "name": "Soba-Nudeln aus Buchweizen",
           "note": null
         },
         "pancia_o_lonza_di_maiale_affettata_sottilissima": {
@@ -304,12 +304,12 @@
           "note": null
         },
         "porro_grande": {
-          "name": "Lauch groß (mit 3 cm Röcke geschnitten)",
+          "name": "Große Lauchstange, in 3 cm lange Stücke geschnitten",
           "note": null
         },
         "brodo_dashi": {
           "name": "Dashi-Brühe",
-          "note": null
+          "note": "Die Zeit für die Zubereitung der Dashi-Brühe ist nicht eingerechnet."
         },
         "salsa_di_soia": {
           "name": "Sojasoße",
@@ -343,7 +343,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Demon Slayer, Jujutsu Kaisen. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "tagliolini_soba": {
-          "name": "Macarrão Soba (buckwheat)",
+          "name": "Massa soba de trigo-sarraceno",
           "note": null
         },
         "pancia_o_lonza_di_maiale_affettata_sottilissima": {
@@ -351,12 +351,12 @@
           "note": null
         },
         "porro_grande": {
-          "name": "Porro grande (cortado em rolos de 3 cm)",
+          "name": "Alho-francês grande, cortado em pedaços de 3 cm",
           "note": null
         },
         "brodo_dashi": {
-          "name": "Coberto de Dashi",
-          "note": null
+          "name": "caldo de dashi",
+          "note": "Os tempos indicados não incluem a preparação do dashi."
         },
         "salsa_di_soia": {
           "name": "Molho de soja",

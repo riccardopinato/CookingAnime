@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000119",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Demon Slayer",
   "animeReferences": [
@@ -117,7 +117,7 @@
       "animeContext": "This recipe is thematically inspired by Demon Slayer, Emiya-san Chi no Kyou no Gohan. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "tofu_fermo_sbriciolato": {
-          "name": "tofu firm crumbled",
+          "name": "crumbled firm tofu",
           "note": null
         },
         "daikon": {
@@ -141,8 +141,8 @@
           "note": null
         },
         "kombu_dashi": {
-          "name": "kombu Dashi (alga broth)",
-          "note": null
+          "name": "kombu dashi (kelp stock)",
+          "note": "The times exclude making the kombu dashi. For a vegetarian dish, use fish-free dashi."
         },
         "salsa_di_soia_e_1_di_sake_1_salsa_di_soia": {
           "name": "Soy sauce",
@@ -156,10 +156,10 @@
       "steps": {
         "step_1": "Drain the tofu and crumble it coarsely; cut daikon, carrot, gobo and shiitake into small and uniform pieces.",
         "step_2": "If you use fresh gobo, briefly put it in the water after cutting and then drain it well.",
-        "step_3": "Heat sesame oil in casserole and brown before the roots and mushrooms for 3-4 minutes.",
+        "step_3": "Heat the sesame oil in a saucepan. First sauté the root vegetables and mushrooms for 3–4 minutes.",
         "step_4": "Add the tofu and mix gently to cover it with oil without reducing it to cream.",
         "step_5": "Pour the kombu dashi, bring to light boil and remove the foam that emerges.",
-        "step_6": "Bake over low heat for about 15 minutes, until the roots are tender but not undone.",
+        "step_6": "Simmer over low heat for about 15 minutes, until the root vegetables are tender but still hold their shape.",
         "step_7": "Season with sake and soy sauce, taste and serve hot; avoid katsuobushi if you want to keep the preparation strictly vegetarian."
       }
     },
@@ -194,7 +194,7 @@
         },
         "kombu_dashi": {
           "name": "kombu Dashi (brodo di alga)",
-          "note": null
+          "note": "Il tempo per preparare il dashi di kombu non è incluso. Per la versione vegetariana usa solo dashi senza pesce."
         },
         "salsa_di_soia_e_1_di_sake_1_salsa_di_soia": {
           "name": "salsa di soia",
@@ -221,7 +221,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Demon Slayer, Emiya-san Chi no Kyou no Gohan. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "tofu_fermo_sbriciolato": {
-          "name": "tofu quieto desmenuzado",
+          "name": "tofu firme desmenuzado",
           "note": null
         },
         "daikon": {
@@ -245,8 +245,8 @@
           "note": null
         },
         "kombu_dashi": {
-          "name": "kombu Dashi (cola de alga)",
-          "note": null
+          "name": "dashi de kombu (caldo de alga kombu)",
+          "note": "El tiempo para preparar el dashi de kombu no está incluido. Para la versión vegetariana, usa dashi sin pescado."
         },
         "salsa_di_soia_e_1_di_sake_1_salsa_di_soia": {
           "name": "Salsa de soja",
@@ -259,21 +259,21 @@
       },
       "steps": {
         "step_1": "Escurrir el tofu y desmenuzarlo gruesamente; cortar daikon, zanahoria, gobo y shiitake en piezas pequeñas y uniformes.",
-        "step_2": "Si usas gobo fresco, ponlo brevemente en el agua después del corte y luego cúbrelo bien.",
+        "step_2": "Si usas gobo fresco, déjalo unos instantes en agua después de cortarlo y luego escúrrelo bien.",
         "step_3": "Calienta el aceite de sésamo en una cazuela y rehoga las raíces y las setas durante 3–4 minutos.",
         "step_4": "Añadir el tofu y mezclar suavemente para vestirlo de aceite sin convertirlo en crema.",
         "step_5": "Vierte el kombu dashi, lleva a un hervor suave y quita la espuma que aflora.",
-        "step_6": "Cocine a fuego lento durante unos 15 minutos, hasta que las raíces sean tiernas pero no deshagadas.",
+        "step_6": "Cuece a fuego lento durante unos 15 minutos, hasta que las raíces estén tiernas pero no se deshagan.",
         "step_7": "Sazona con sake y salsa de soja, prueba y sirve caliente; evita el katsuobushi para mantener la sopa estrictamente vegetariana."
       }
     },
     "fr": {
       "title": "Kenchinjiru — soupe bouddhique végétarienne au tofu et aux légumes-racines",
-      "description": "Le Kenchinjiru est une soupe végétale de racines japonaises, de champignons et de tofus déchiqueté. Les ingrédients sont d'abord savourés dans la casserole et ensuite fait bouillir dans le bouillon, qui se complète avec de la sauce de soja et du saké. Le kombu dashi accompagne racines et tofu sans katsuobushi, pour maintenir végétarienne cette version de la soupe.",
+      "description": "Le kenchinjiru est une soupe japonaise de légumes-racines, de champignons et de tofu émietté. Faites revenir les ingrédients avant de les laisser mijoter dans le bouillon, puis assaisonnez de sauce soja et de saké. Pour garder cette version végétarienne, utilisez du dashi de kombu sans katsuobushi.",
       "animeContext": "Cette recette s'inspire librement de Demon Slayer, Emiya-san Chi no Kyou no Gohan. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "tofu_fermo_sbriciolato": {
-          "name": "tofu à l'arrêt ébrouillé",
+          "name": "tofu ferme émietté",
           "note": null
         },
         "daikon": {
@@ -297,8 +297,8 @@
           "note": null
         },
         "kombu_dashi": {
-          "name": "kombu dashi (boue d'algue)",
-          "note": null
+          "name": "dashi de kombu (bouillon d’algue kombu)",
+          "note": "La préparation du dashi de kombu n’est pas incluse dans le temps indiqué. Pour la version végétarienne, utilisez un dashi sans poisson."
         },
         "salsa_di_soia_e_1_di_sake_1_salsa_di_soia": {
           "name": "Sauce de soja",
@@ -310,22 +310,22 @@
         }
       },
       "steps": {
-        "step_1": "Découpe le tofu et écrase-le grossièrement; coupe daikon, carotte, gobo et shiitake en petits morceaux et uniformes.",
+        "step_1": "Égouttez le tofu et émiettez-le grossièrement. Coupez le daikon, la carotte, le gobo et les shiitakés en petits morceaux de taille égale.",
         "step_2": "Si vous utilisez du gobo frais, mettez-le brièvement dans l'eau après la coupe et puis égouttez-le bien.",
-        "step_3": "Chauffez l'huile de sésame en casserole et roulez d'abord les racines et les champignons pendant 3-4 minutes.",
+        "step_3": "Faites chauffer l’huile de sésame dans une casserole et faites d’abord revenir les légumes-racines et les champignons pendant 3 à 4 minutes.",
         "step_4": "Ajouter le tofu et mélanger doucement pour le revêtir d'huile sans le réduire en crème.",
-        "step_5": "Versez le kombu dashi, apportez à la légère bulle et retirez la mousse qui affleure.",
-        "step_6": "Faites cuire à faible feu pendant environ 15 minutes, jusqu'à ce que les racines soient tenues mais pas défaites.",
+        "step_5": "Versez le dashi de kombu, portez à léger frémissement et écumez la surface.",
+        "step_6": "Laissez mijoter à feu doux environ 15 minutes, jusqu’à ce que les légumes-racines soient tendres sans se défaire.",
         "step_7": "Assaisonnez avec du saké et de la sauce soja, goûtez et servez chaud; évitez le katsuobushi si vous voulez maintenir la préparation strictement végétarienne."
       }
     },
     "de": {
       "title": "Kenchinjiru – buddhistische Gemüsesuppe mit Tofu und Wurzelgemüse",
-      "description": "Kenchinjiru ist eine pflanzliche Suppe aus japanischen Wurzeln, Pilzen und Tofus zerbröckelt. Die Zutaten werden zuerst in einer Kasserolle gewürzt und dann in der Brühe getrunken, die mit Sojasoße und Sake ergänzt wird. Die kombu Dashi begleitet Wurzeln und Tofu ohne Katsuobushi, um diese vegetarische Version der Suppe zu erhalten.",
+      "description": "Kenchinjiru ist eine japanische Suppe aus Wurzelgemüse, Pilzen und zerbröseltem Tofu. Die Zutaten werden zuerst im Topf angebraten und köcheln dann in der Brühe. Zum Schluss mit Sojasauce und Sake abschmecken. Das Kombu-Dashi wird ohne Katsuobushi zubereitet, damit diese Variante vegetarisch bleibt.",
       "animeContext": "Dieses Rezept ist thematisch von Demon Slayer, Emiya-san Chi no Kyou no Gohan inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "tofu_fermo_sbriciolato": {
-          "name": "Tofu stille zerbröcchiolat",
+          "name": "zerbröselter fester Tofu",
           "note": null
         },
         "daikon": {
@@ -349,8 +349,8 @@
           "note": null
         },
         "kombu_dashi": {
-          "name": "kombu Dashi (Algabrühe)",
-          "note": null
+          "name": "Kombu-Dashi (Algenbrühe)",
+          "note": "Die Zubereitung des Kombu-Dashi ist zeitlich nicht eingerechnet. Für die vegetarische Variante Dashi ohne Fisch verwenden."
         },
         "salsa_di_soia_e_1_di_sake_1_salsa_di_soia": {
           "name": "Sojasoße",
@@ -363,7 +363,7 @@
       },
       "steps": {
         "step_1": "Tofu abtropfen lassen und grob zerbröseln; Daikon, Karotte, Gobo und Shiitake in kleine, gleichmäßige Stücke schneiden.",
-        "step_2": "Wenn Sie frische Gobos verwenden, legen Sie sie kurz nach dem Schneiden ins Wasser und spülen Sie sie dann gut ab.",
+        "step_2": "Frisches Gobo nach dem Schneiden kurz in Wasser legen und dann gut abtropfen lassen.",
         "step_3": "Sesamöl im Topf erhitzen und Wurzelgemüse und Pilze zuerst 3–4 Minuten anbraten.",
         "step_4": "Fügen Sie Tofu hinzu und mischen Sie vorsichtig, um es mit Öl zu kleiden, ohne es in Creme zu reduzieren.",
         "step_5": "Das Kombu-Dashi zugießen, leicht aufkochen lassen und den entstehenden Schaum abschöpfen.",
@@ -373,11 +373,11 @@
     },
     "pt": {
       "title": "Kenchinjiru — sopa vegetariana budista com tofu e raízes",
-      "description": "Kenchinjiru é uma sopa de vegetais de raízes japonesas, cogumelos e tofu desmoronado. Os ingredientes são primeiro aromatizados em uma panela e depois fervidos no caldo, que é completado com molho de soja e saquê. O kombu dashi acompanha raízes e tofu sem katsuobushi, para manter vegetariana esta versão da sopa.",
+      "description": "O kenchinjiru é uma sopa japonesa de raízes, cogumelos e tofu esfarelado. Refogue os ingredientes antes de os deixar cozer em lume brando no caldo. Tempere no fim com molho de soja e saqué. Nesta versão vegetariana, o dashi de kombu não leva katsuobushi.",
       "animeContext": "Esta receita inspira-se tematicamente em Demon Slayer, Emiya-san Chi no Kyou no Gohan. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "tofu_fermo_sbriciolato": {
-          "name": "a firma tofu desmoronou",
+          "name": "tofu firme esfarelado",
           "note": null
         },
         "daikon": {
@@ -401,8 +401,8 @@
           "note": null
         },
         "kombu_dashi": {
-          "name": "kombu Dashi (cofre de algas)",
-          "note": null
+          "name": "dashi de kombu (caldo de alga kombu)",
+          "note": "O tempo para preparar o dashi de kombu não está incluído. Para a versão vegetariana, use dashi sem peixe."
         },
         "salsa_di_soia_e_1_di_sake_1_salsa_di_soia": {
           "name": "Molho de soja",
@@ -414,12 +414,12 @@
         }
       },
       "steps": {
-        "step_1": "Esgote o tofu e desfaça- o grossamente; corte o daikon, a cenoura, o gobo e o shiitake em pedaços pequenos e uniformes.",
+        "step_1": "Escorra o tofu e esfarele-o grosseiramente. Corte o daikon, a cenoura, o gobo e os shiitake em pedaços pequenos de tamanho uniforme.",
         "step_2": "Se você usar gobo fresco, coloque- o brevemente na água após o corte e, em seguida, escorra-o bem.",
         "step_3": "Aqueça o óleo de sésamo numa caçarola e refogue as raízes e os cogumelos durante 3–4 minutos.",
         "step_4": "Adicione o tofu e misture suavemente para cobri- lo com óleo sem reduzi- lo ao creme.",
-        "step_5": "Verter o kombu dashi, trazer à luz ferver e remover a espuma que emerge.",
-        "step_6": "Cozinhe a fogo baixo por cerca de 15 minutos, até que as raízes estejam tenras, mas não desfeitos.",
+        "step_5": "Junte o dashi de kombu, deixe levantar uma fervura suave e retire a espuma que se formar à superfície.",
+        "step_6": "Cozinhe em lume brando durante cerca de 15 minutos, até as raízes ficarem tenras sem se desfazerem.",
         "step_7": "Tempere com saquê e molho de soja, prove e sirva quente. Evite o katsuobushi se quiser manter o prato estritamente vegetariano."
       }
     }

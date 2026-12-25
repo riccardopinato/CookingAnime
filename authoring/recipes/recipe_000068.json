@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000068",
-  "contentVersion": 6,
+  "contentVersion": 9,
   "status": "published",
   "inspirationTitle": "Doraemon",
   "animeReferences": [
@@ -163,7 +163,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "yeast for desserts",
+          "name": "baking powder",
           "note": null
         },
         "3_cucchiai_d_acqua": {
@@ -194,10 +194,10 @@
       "steps": {
         "step_1": "Work the egg yolks with sugar and cornstarch.",
         "step_2": "Warm the milk with the vanilla without boiling, then slowly pour it into the egg yolks while whisking.",
-        "step_3": "Put it back on the fire and let it thicken over low heat by always mixing.",
-        "step_4": "Cool covered with contact film.",
+        "step_3": "Return to low heat and stir constantly until the custard thickens and a food thermometer reads at least 71.1°C (160°F).",
+        "step_4": "Transfer the custard to a shallow container, cover its surface directly with food-safe film and cool it promptly. Keep refrigerated until filling the pancakes.",
         "step_5": "Work the eggs with sugar and honey until they become clear.",
-        "step_6": "Melt the yeast in the water and add it to the eggs.",
+        "step_6": "Stir the baking powder into the water and add it to the eggs.",
         "step_7": "Sift in the flour and fold it gently into the batter.",
         "step_8": "Place the dough in the fridge for 15 minutes.",
         "step_9": "Heat a non-stick pan slightly greased with oil and clean with absorbent paper.",
@@ -259,8 +259,8 @@
       "steps": {
         "step_1": "Lavora i tuorli con lo zucchero e l'amido di mais.",
         "step_2": "Scalda il latte con la vaniglia senza far bollire, poi aggiungilo a filo sui tuorli amalgamando.",
-        "step_3": "Rimetti sul fuoco e fai addensare a fuoco basso amalgamando sempre.",
-        "step_4": "Fai raffreddare coperto con pellicola a contatto.",
+        "step_3": "Rimetti sul fuoco basso, mescolando senza sosta finché la crema si addensa e raggiunge almeno 71,1 °C, verificati con un termometro alimentare.",
+        "step_4": "Trasferisci la crema in un contenitore basso, coprila con pellicola alimentare a contatto e raffreddala rapidamente. Conservala in frigorifero fino alla farcitura.",
         "step_5": "Lavora le uova con lo zucchero e il miele finché non diventano chiare.",
         "step_6": "Sciogli il lievito nell'acqua ed uniscilo alle uova.",
         "step_7": "Setaccia la farina e incorporala delicatamente.",
@@ -293,7 +293,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levadura para pasteles",
+          "name": "polvo de hornear",
           "note": null
         },
         "3_cucchiai_d_acqua": {
@@ -324,10 +324,10 @@
       "steps": {
         "step_1": "Trabaja las yemas con azúcar y almidón de maíz.",
         "step_2": "Calienta la leche con la vainilla sin hervir; viértela poco a poco sobre las yemas mientras remueves.",
-        "step_3": "Devuelve la mezcla al fuego y remueve constantemente a fuego bajo hasta que espese.",
-        "step_4": "Deja que se enfríe cubierto con película de contacto.",
+        "step_3": "Devuelve la mezcla al fuego bajo y remueve sin parar hasta que la crema espese y alcance al menos 71,1 °C, comprobados con un termómetro.",
+        "step_4": "Antes de servir, comprueba con un termómetro de cocina que el centro de la preparación con huevo alcance al menos 71,1 °C; sigue cocinando si hace falta. Pasa la crema a un recipiente poco profundo, cubre su superficie con film alimentario y enfríala rápidamente. Refrigérala hasta el momento de rellenar.",
         "step_5": "Trabaja los huevos con azúcar y miel hasta que se aclaren.",
-        "step_6": "Disuelve la levadura en el agua y añádela a los huevos.",
+        "step_6": "Disuelve el polvo de hornear en el agua y añádelo a los huevos.",
         "step_7": "Tamiza la harina e incorpórala suavemente a la masa.",
         "step_8": "Descansa la masa en la nevera durante 15 minutos.",
         "step_9": "Calienta una sartén antiadherente ligeramente unta de aceite y limpia con papel absorbente.",
@@ -358,7 +358,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levain pour desserts",
+          "name": "levure chimique",
           "note": null
         },
         "3_cucchiai_d_acqua": {
@@ -388,17 +388,17 @@
       },
       "steps": {
         "step_1": "Travaille les jaunes d'œufs avec du sucre et de l'amidon de maïs.",
-        "step_2": "Réchauffez le lait avec de la vanille sans faire bouillir, puis ajoutez-le sur les jaunes d'œufs.",
-        "step_3": "Remettez la préparation sur feu doux et remuez sans arrêt jusqu'à ce qu'elle épaississe.",
-        "step_4": "Faire refroidir couvert de film de contact.",
+        "step_2": "Faites chauffer le lait avec la vanille sans le faire bouillir, puis versez-le en filet sur les jaunes tout en fouettant.",
+        "step_3": "Remettez sur feu doux et remuez sans arrêt jusqu’à ce que la crème épaississe et atteigne au moins 71,1 °C au thermomètre.",
+        "step_4": "Avant de servir, vérifiez à l’aide d’un thermomètre de cuisine que la préparation aux œufs atteint au moins 71,1 °C à cœur ; prolongez la cuisson si nécessaire. Versez la crème dans un récipient peu profond, posez un film alimentaire directement à sa surface et refroidissez-la rapidement. Gardez-la au réfrigérateur jusqu’au montage.",
         "step_5": "Travaillez vos œufs avec du sucre et du miel jusqu'à ce qu'ils soient clairs.",
-        "step_6": "Dissoudre la levure dans l'eau et ajouter les œufs.",
+        "step_6": "Mélangez la levure chimique à l’eau, puis ajoutez-la aux œufs.",
         "step_7": "Tamisez la farine et incorporez-la délicatement à la pâte.",
         "step_8": "Faites reposer la pâte dans le frigo pendant 15 minutes.",
         "step_9": "Chauffez une poêle anti-adhérente légèrement huileuse et propre avec du papier absorbant.",
         "step_10": "Versez une pâte et formez un disque de 8 cm.",
         "step_11": "Lorsque les bulles apparaissent à la surface, tournez et laissez cuire pendant encore 30 secondes.",
-        "step_12": "Faites refroidir les disques, mettez une cuiller à soupe généreuse au milieu d'un disque et fermez à sandwich en appuyant doucement sur les bords pour le sceller."
+        "step_12": "Laissez refroidir les petites crêpes. Déposez une cuillerée généreuse de crème pâtissière au centre d’un disque, couvrez avec un second disque et pressez doucement les bords."
       }
     },
     "de": {
@@ -423,7 +423,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "Kuchenhefe",
+          "name": "Backpulver",
           "note": null
         },
         "3_cucchiai_d_acqua": {
@@ -454,10 +454,10 @@
       "steps": {
         "step_1": "Die Eigelb werden mit Zucker und Maisstärke bearbeitet.",
         "step_2": "Die Milch mit Vanille erwärmen, ohne sie aufzukochen, und unter ständigem Rühren langsam zur Eigelbmischung gießen.",
-        "step_3": "Die Mischung wieder auf den Herd stellen und bei niedriger Hitze unter ständigem Rühren eindicken lassen.",
-        "step_4": "Lassen Sie es mit Kontaktfilm bedeckt abkühlen.",
+        "step_3": "Die Mischung bei schwacher Hitze unter ständigem Rühren andicken und mit einem Küchenthermometer mindestens 71,1 °C prüfen.",
+        "step_4": "Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern der Eierspeise prüfen; bei Bedarf weitergaren. Die Creme in einen flachen Behälter geben, direkt auf der Oberfläche mit lebensmittelechter Folie abdecken und zügig abkühlen. Bis zum Füllen im Kühlschrank aufbewahren.",
         "step_5": "Er arbeitet seine Eier mit Zucker und Honig, bis sie klar sind.",
-        "step_6": "Lösen Sie die Hefe im Wasser und fügen Sie sie mit den Eiern.",
+        "step_6": "Das Backpulver mit dem Wasser verrühren und zur Eimischung geben.",
         "step_7": "Sie sieben das Mehl und geben es vorsichtig ein.",
         "step_8": "Den Teig 15 Minuten im Kühlschrank ausruhen lassen.",
         "step_9": "Erhitzen Sie eine leicht mit Öl fettige und saubere Pfanne mit absorbierendem Papier.",
@@ -488,7 +488,7 @@
           "note": null
         },
         "lievito_per_dolci": {
-          "name": "levedura para sobremesas",
+          "name": "fermento químico em pó",
           "note": null
         },
         "3_cucchiai_d_acqua": {
@@ -519,10 +519,10 @@
       "steps": {
         "step_1": "Trabalhe as gemas de ovo com açúcar e amido de milho.",
         "step_2": "Aqueça o leite com baunilha sem deixar ferver; verta-o pouco a pouco sobre as gemas, mexendo sempre.",
-        "step_3": "Coloque- o de volta no fogo e deixe- o espessá- lo a fogo baixo, sempre misturando.",
-        "step_4": "Deixe arrefecer com película aderente encostada diretamente à superfície do creme.",
+        "step_3": "Volte a colocar em lume brando e mexa sem parar até o creme engrossar e atingir pelo menos 71,1 °C, confirmados com um termómetro. Depois de cozinhado, transfira o creme para um recipiente raso, arrefeça-o rapidamente e guarde-o no frigorífico até rechear.",
+        "step_4": "Passe o creme para um recipiente raso, cubra a superfície com película aderente própria para alimentos e arrefeça-o rapidamente. Guarde no frigorífico até rechear.",
         "step_5": "Trabalhe os ovos com açúcar e mel até que fiquem claros.",
-        "step_6": "Derreta a levedura na água e adicione- a aos ovos.",
+        "step_6": "Misture o fermento químico em pó na água e junte-o aos ovos.",
         "step_7": "Peneire a farinha e incorpore-a delicadamente na massa.",
         "step_8": "Coloque a massa no frigorífico por 15 minutos.",
         "step_9": "Aqueça uma panela antiadherente ligeiramente engraxada com óleo e limpa com papel absorvente.",

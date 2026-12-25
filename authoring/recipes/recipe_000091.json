@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000091",
-  "contentVersion": 5,
+  "contentVersion": 9,
   "status": "published",
   "inspirationTitle": "Emiya-san Chi no Kyou no Gohan",
   "animeReferences": [
@@ -137,7 +137,7 @@
           "note": null
         },
         "aburaage": {
-          "name": "aburaage (fried tofu browse) cut into strips",
+          "name": "aburaage (fried tofu sheet), sliced into strips",
           "note": null
         },
         "salsa_di_soia": {
@@ -158,9 +158,9 @@
         "step_2": "Slice the rehydrated shiitakes, the carrot and l'aburaage; cut the chicken into uniform dice of about 1,5 cm.",
         "step_3": "Pour the rice into the pot or cooker and add dashi, soy sauce, mirin and sake, respecting the level of liquid provided for rice.",
         "step_4": "Distribute chicken, shiitake, carrot and aburaage on top without mixing: the ingredients will steam while the rice absorbs the seasoning.",
-        "step_5": "Brings to a light boil, covers, lowers to a minimum and cook for about 15 minutes without lifting the lid; in cooking use the normal cycle.",
+        "step_5": "Bring to a gentle boil, cover, lower the heat and cook about 15 minutes without lifting the lid. If using a rice cooker, select its normal rice cycle.",
         "step_6": "Turn off and let stand covered for 10 minutes, so the moisture is redistributed and the grains finish cooking.",
-        "step_7": "It stretches from the bottom upwards with a spatula, gently incorporating the condiments without crushing the rice, and hot servants."
+        "step_7": "Use a food thermometer to check the centre of the largest chicken pieces has reached at least 74°C (165°F). Cook longer and recheck if needed. Then fluff the rice with a spatula, gently fold in the toppings and serve hot."
       }
     },
     "it": {
@@ -212,7 +212,7 @@
         "step_4": "Distribuisci sopra pollo, shiitake, carota e aburaage senza mescolare: gli ingredienti cuoceranno a vapore mentre il riso assorbe il condimento.",
         "step_5": "Porta a leggero bollore, copri, abbassa al minimo e cuoci per circa 15 minuti senza sollevare il coperchio; in cuociriso usa il ciclo normale.",
         "step_6": "Spegni e lascia riposare coperto per 10 minuti, così l’umidità si ridistribuisce e i chicchi terminano la cottura.",
-        "step_7": "Sgrana dal basso verso l’alto con una spatola, incorporando delicatamente i condimenti senza schiacciare il riso, e servi caldo."
+        "step_7": "Controlla con un termometro che i pezzi di pollo più grandi raggiungano almeno 74 °C al cuore. Se serve, continua la cottura e ricontrolla. Poi sgrana il riso con una spatola, incorpora delicatamente gli ingredienti e servi caldo."
       }
     },
     "es": {
@@ -264,7 +264,7 @@
         "step_4": "Distribuir sobre pollo, shiitake, zanahoria y aburaage sin mezclar: los ingredientes cocinarán al vapor mientras el arroz absorbe el condimento.",
         "step_5": "Lleva a un hervor suave, tapa, reduce el fuego al mínimo y cuece unos 15 minutos sin levantar la tapa; en una arrocera utiliza el programa normal.",
         "step_6": "Apaga y deja reposar durante 10 minutos, por lo que la humedad se redistribuye y los granos terminan la cocción.",
-        "step_7": "Desgrana de abajo hacia arriba con una espátula, incorporando suavemente los condimentos sin aplastar el arroz, y sirviendo caliente."
+        "step_7": "Comprueba con un termómetro que el centro de los trozos de pollo más grandes llegue al menos a 74 °C. Si hace falta, cocina un poco más y vuelve a comprobarlo. Separa los granos con una espátula, mezcla con cuidado y sirve caliente."
       }
     },
     "fr": {
@@ -310,18 +310,18 @@
         }
       },
       "steps": {
-        "step_1": "Rincer le riz dans plus d'eau jusqu'à ce que l'eau devienne presque claire, puis l'avaler pendant 15 minutes: le repos évite que le fond ne devienne collant pendant la cuisson.",
-        "step_2": "Affiche les shiitakes réhydrates, la carotte et le shiitake; coupe le poulet en dés uniformes d'environ 1,5 cm.",
+        "step_1": "Rincez le riz plusieurs fois jusqu’à ce que l’eau soit presque claire, puis laissez-le s’égoutter 15 minutes.",
+        "step_2": "Émincez les shiitakés réhydratés, la carotte et l’aburaage, puis coupez le poulet en dés réguliers d’environ 1,5 cm.",
         "step_3": "Verse le riz dans une casserole ou un cuiseur à riz et ajoute le dashi, la sauce soja, le mirin et le saké, en respectant le niveau de liquide indiqué pour le riz.",
         "step_4": "Distribuez sur poulet, shiitake, carotte et aburaage sans mélange: les ingrédients cuire à la vapeur pendant que le riz absorbe l'assaisonnement.",
-        "step_5": "Elle porte à légère ébullition, couvre, abaisse au minimum et cuisine pendant environ 15 minutes sans soulever le couvercle; dans la cuisson, elle utilise le cycle normal.",
+        "step_5": "Portez à léger frémissement, couvrez, baissez le feu au minimum et laissez cuire environ 15 minutes sans soulever le couvercle. Au cuiseur à riz, choisissez le cycle normal.",
         "step_6": "Éteignez et laissez reposer couvert pendant 10 minutes, ainsi l'humidité se redistribue et les grains terminent la cuisson.",
-        "step_7": "Égrenez de bas en haut avec une spatule, en incorporant délicatement les condiments sans écraser le riz, et servez chaud."
+        "step_7": "Vérifiez au thermomètre que les plus gros dés de poulet atteignent au moins 74 °C à cœur. Prolongez la cuisson et contrôlez de nouveau au besoin. Puis égrainez le riz à la spatule, incorporez la garniture et servez chaud."
       }
     },
     "de": {
       "title": "Takikomi Gohan – aromatisierter Reis mit Gemüse",
-      "description": "Der Takikoki Gohan kocht den japanischen Reis direkt zusammen mit Dashi-Brühe, Hühnchen und Gemüse. Die Zutaten werden vor dem Kochen über den Reis gelegt und erst nach der Ruhe integriert, um die Absorption der Flüssigkeit nicht zu beeinträchtigen. Die Ruhe mit einem überdachten Topf verteilt die Feuchtigkeit in den Reis; erst nach den Körnern werden sie getrocknet, ohne die Gewürze zu zerquetschen.",
+      "description": "Der Takikoki Gohan kocht den japanischen Reis direkt zusammen mit Dashi-Brühe, Hühnchen und Gemüse. Die Zutaten werden vor dem Kochen über den Reis gelegt und erst nach der Ruhe integriert, um die Absorption der Flüssigkeit nicht zu beeinträchtigen. Die Ruhe mit einem überdachten Topf verteilt die Feuchtigkeit in den Reis; erst nach den Körnern werden sie getrocknet, ohne die Gewürze zu zerquetschen. Mit einem Küchenthermometer mindestens 74 °C im dicksten Hähnchenstück prüfen; bei Bedarf weitergaren.",
       "animeContext": "Dieses Rezept ist thematisch von Emiya-san Chi no Kyou no Gohan, Demon Slayer inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "riso_giapponese_a_grano_corto": {
@@ -366,14 +366,14 @@
         "step_2": "Die eingeweichten Shiitake, die Karotte und den Aburaage in Scheiben schneiden; das Hähnchen in gleichmäßige Würfel von etwa 1,5 cm schneiden.",
         "step_3": "Reis in einen Topf oder Reiskocher geben, Dashi, Sojasauce, Mirin und Sake hinzufügen und die für die Reismenge vorgesehene Flüssigkeitsmenge beachten.",
         "step_4": "Verteilen Sie Huhn, Shiitake, Karotte und Aburaage, ohne zu mischen: die Zutaten werden mit Dampf kochen, während der Reis die Würze absorbiert.",
-        "step_5": "Kurz aufkochen lassen, abdecken, die Hitze auf die niedrigste Stufe reduzieren und etwa 15 Minuten garen, ohne den Deckel anzuheben. Im Reiskocher das normale Programm verwenden.",
+        "step_5": "Kurz aufkochen lassen, abdecken, die Hitze auf die niedrigste Stufe reduzieren und etwa 15 Minuten garen, ohne den Deckel vorher anzuheben. Im Reiskocher das normale Programm verwenden. Am Ende des Garens mit einem Küchenthermometer prüfen, dass das dickste Hähnchenstück im Kern mindestens 74 °C erreicht. Bei Bedarf weitergaren und erneut messen, bevor der Reis im nächsten Schritt ruht.",
         "step_6": "Den Herd ausschalten und den Reis 10 Minuten zugedeckt ruhen lassen, damit sich die Feuchtigkeit verteilt und die Körner fertig garen.",
-        "step_7": "Den Reis mit einem Reisspatel vorsichtig von unten nach oben auflockern, die Zutaten untermischen und warm servieren."
+        "step_7": "Mit einem Küchenthermometer mindestens 74 °C im Kern der größten Hähnchenstücke prüfen. Falls nötig, weitergaren und erneut messen. Den Reis dann vorsichtig mit einem Spatel auflockern, die Zutaten unterheben und heiß servieren."
       }
     },
     "pt": {
       "title": "Takikomi gohan — arroz temperado cozido com legumes",
-      "description": "O Takikomi Gohan cozinha arroz japonês diretamente junto com caldo de dashi, frango e legumes. Os ingredientes são colocados sobre o arroz antes de cozinhar e incorporados apenas após o repouso, a fim de não comprometer a absorção do líquido. O repouso coberto do pote redistribui a umidade no arroz; somente depois que os grãos são derretidos sem esmagar os condimentos.",
+      "description": "O Takikomi Gohan cozinha arroz japonês diretamente junto com caldo de dashi, frango e legumes. Os ingredientes são colocados sobre o arroz antes de cozinhar e incorporados apenas após o repouso, a fim de não comprometer a absorção do líquido. O repouso coberto do pote redistribui a umidade no arroz; somente depois que os grãos são derretidos sem esmagar os condimentos. Confirme com um termómetro de cozinha que o centro do pedaço mais grosso de frango atingiu pelo menos 74 °C; prolongue a cozedura se necessário.",
       "animeContext": "Esta receita inspira-se tematicamente em Emiya-san Chi no Kyou no Gohan, Demon Slayer. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "riso_giapponese_a_grano_corto": {
@@ -381,7 +381,7 @@
           "note": null
         },
         "brodo_dashi": {
-          "name": "Coberto de Dashi",
+          "name": "caldo de dashi",
           "note": null
         },
         "petto_di_pollo_tagliato_a_dadini": {
@@ -397,7 +397,7 @@
           "note": null
         },
         "aburaage": {
-          "name": "aburage (fried tofu browse) cortado em tiras",
+          "name": "aburaage (folha de tofu frito), cortado em tiras",
           "note": null
         },
         "salsa_di_soia": {
@@ -418,9 +418,9 @@
         "step_2": "Corte os shiitakes rehidratados, a cenoura e l' aburaage; corte o frango em dados uniformes de cerca de 1,5 cm.",
         "step_3": "Coloque o arroz numa panela ou panela de arroz elétrica, junte dashi, molho de soja, mirin e sake e respeite a proporção de líquido indicada para o arroz.",
         "step_4": "Distribua o frango, os shiitake, a cenoura e o aburaage sobre o arroz sem mexer; irão cozinhar a vapor enquanto o arroz absorve o tempero.",
-        "step_5": "Traz a uma leve ebulição, coberturas, baixa ao mínimo e cozinhe por cerca de 15 minutos sem levantar a tampa; ao cozinhar use o ciclo normal.",
+        "step_5": "Deixe levantar uma fervura suave, tape, reduza o lume ao mínimo e cozinhe cerca de 15 minutos sem levantar a tampa antes de terminar. Na panela elétrica de arroz, use o programa normal. No fim da cozedura, confirme com um termómetro que o centro do pedaço mais grosso de frango atingiu pelo menos 74 °C. Se necessário, cozinhe mais e volte a medir, antes de deixar o arroz repousar no passo seguinte.",
         "step_6": "Desligue e deixe ficar coberta por 10 minutos, para que a umidade seja redistribuída e os grãos terminem de cozinhar.",
-        "step_7": "Solte o arroz suavemente com uma espátula, misturando os ingredientes sem esmagar os grãos, e sirva quente."
+        "step_7": "Confirme com um termómetro pelo menos 74 °C no centro dos pedaços maiores de frango. Se necessário, cozinhe mais e volte a medir. Solte o arroz com uma espátula, envolva os ingredientes e sirva quente."
       }
     }
   }

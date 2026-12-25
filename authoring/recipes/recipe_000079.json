@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000079",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Isekai Shokudo (Restaurant to Another World)",
   "animeReferences": [
@@ -140,11 +140,11 @@
   "locales": {
     "en": {
       "title": "Kani Cream Korokke — creamy crab croquettes",
-      "description": "Kani Cream Korokke are crisp, breaded croquettes filled with a rich mixture of crab, onion and thick béchamel. Chill the filling until firm enough to shape, coat the oval croquettes and fry until golden. Drain and serve hot with tonkatsu sauce; the crunchy crust contrasts with the creamy centre.",
+      "description": "Kani Cream Korokke are crisp, breaded croquettes filled with a rich mixture of crab, onion and thick béchamel. Chill the filling until firm enough to shape, coat the oval croquettes and fry until golden. Drain and serve hot with tonkatsu sauce; the crunchy crust contrasts with the creamy centre. Allow at least 1 hour for the filling to firm up in the refrigerator before shaping, breading and frying.",
       "animeContext": "This recipe is thematically inspired by Isekai Shokudo (Restaurant to Another World), Spy x Family. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "polpa_di_granchio": {
-          "name": "Crab pulp (or finely chopped Surimi)",
+          "name": "cooked crab meat (or finely chopped ready-to-eat surimi)",
           "note": null
         },
         "cipolla_tritata_finissimamente": {
@@ -201,17 +201,17 @@
         "step_6": "With slightly oiled hands, divide the cold mixture into 8 oval portions.",
         "step_7": "Pass each croquette into the flour, then into the beaten egg and finally into the Panko making it stick well.",
         "step_8": "Fry in plenty of hot oil at 180°C for 3 minutes until golden and crispy.",
-        "step_9": "Drain and agial on absorbent paper.",
+        "step_9": "Drain the croquettes on kitchen paper.",
         "step_10": "Serve with Tonkatsu sauce."
       }
     },
     "it": {
       "title": "Kani Cream Korokke (Crocchette Cremose al Granchio)",
-      "description": "Le Kani Cream Korokke racchiudono un ripieno cremoso di granchio, cipolla e besciamella in una panatura croccante. Il composto viene raffreddato prima di formare le crocchette; dopo la frittura si servono calde con salsa tonkatsu. Il cuore cremoso di granchio contrasta con la panatura dorata: dopo la frittura le crocchette si scolano e si servono con tonkatsu.",
+      "description": "Le Kani Cream Korokke racchiudono un ripieno cremoso di granchio, cipolla e besciamella in una panatura croccante. Il composto viene raffreddato prima di formare le crocchette; dopo la frittura si servono calde con salsa tonkatsu. Il cuore cremoso di granchio contrasta con la panatura dorata: dopo la frittura le crocchette si scolano e si servono con tonkatsu. Per poterle modellare, lascia rassodare il ripieno in frigorifero per almeno 1 ora prima della panatura e della frittura.",
       "animeContext": "Questa ricetta è ispirata tematicamente a Isekai Shokudo (Restaurant to Another World), Spy x Family. Il collegamento resta dichiarato come ispirazione: non viene attribuita una comparsa precisa senza una verifica diretta.",
       "ingredients": {
         "polpa_di_granchio": {
-          "name": "polpa di granchio (o Surimi tritato finemente)",
+          "name": "polpa di granchio cotta (oppure surimi pronto al consumo, tritato fine)",
           "note": null
         },
         "cipolla_tritata_finissimamente": {
@@ -274,15 +274,15 @@
     },
     "es": {
       "title": "Kani cream korokke — croquetas cremosas de cangrejo",
-      "description": "Las Kani Cream Korokke son croquetas de cobertura crujiente y relleno cremoso de cangrejo, cebolla y bechamel espesa. Enfría el relleno hasta que pueda moldearse, empana las croquetas ovaladas y fríelas hasta que estén doradas. Escurre y sirve calientes con salsa tonkatsu; el exterior crujiente contrasta con el interior suave.",
+      "description": "Las Kani Cream Korokke son croquetas de cobertura crujiente y relleno cremoso de cangrejo, cebolla y bechamel espesa. Enfría el relleno hasta que pueda moldearse, empana las croquetas ovaladas y fríelas hasta que estén doradas. Escurre y sirve calientes con salsa tonkatsu; el exterior crujiente contrasta con el interior suave. Deja que el relleno se endurezca al menos 1 hora en la nevera antes de formar, empanar y freír.",
       "animeContext": "Esta receta está inspirada temáticamente en Isekai Shokudo (Restaurant to Another World), Spy x Family. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "polpa_di_granchio": {
-          "name": "pulpa de cangrejo (o surimi picado finamente)",
+          "name": "carne de cangrejo cocida (o surimi listo para comer, picado fino)",
           "note": null
         },
         "cipolla_tritata_finissimamente": {
-          "name": "Cebolleta picada finamente",
+          "name": "cebolla bien picada",
           "note": null
         },
         "burro": {
@@ -335,17 +335,17 @@
         "step_6": "Con las manos ligeramente aceitadas, divide el compuesto frío en 8 porciones ovaladas.",
         "step_7": "Pasa cada croqueta en la harina, luego en el huevo batido y finalmente en el Panko haciendo que se adhiera bien.",
         "step_8": "Freír en abundante aceite caliente a 180°C durante 3 minutos hasta que dore y crujiente.",
-        "step_9": "Escolale y adagiale sobre papel absorbente.",
+        "step_9": "Escurre las croquetas sobre papel absorbente.",
         "step_10": "Sirve con salsa Tonkatsu."
       }
     },
     "fr": {
       "title": "Kani cream korokke — croquettes fondantes au crabe",
-      "description": "Les Kani Cream Korokke sont des croquettes panées et croustillantes, garnies d'un mélange crémeux de crabe, d'oignon et de béchamel épaisse. Refroidissez la farce pour pouvoir la façonner, panez les croquettes ovales et faites-les frire jusqu'à ce qu'elles soient dorées. Égouttez et servez chaudes avec une sauce tonkatsu.",
+      "description": "Les Kani Cream Korokke sont des croquettes panées et croustillantes, garnies d'un mélange crémeux de crabe, d'oignon et de béchamel épaisse. Refroidissez la farce pour pouvoir la façonner, panez les croquettes ovales et faites-les frire jusqu'à ce qu'elles soient dorées. Égouttez et servez chaudes avec une sauce tonkatsu. Laissez la farce raffermir au moins 1 heure au réfrigérateur avant de former, de paner et de frire les croquettes.",
       "animeContext": "Cette recette s'inspire librement de Isekai Shokudo (Restaurant to Another World), Spy x Family. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "polpa_di_granchio": {
-          "name": "pulpe de crabe (ou Surimi haché finement)",
+          "name": "chair de crabe cuite (ou surimi prêt à consommer, finement haché)",
           "note": null
         },
         "cipolla_tritata_finissimamente": {
@@ -373,7 +373,7 @@
           "note": null
         },
         "noce_moscata": {
-          "name": "noyer muscade",
+          "name": "noix de muscade",
           "note": null
         },
         "farina_00_2": {
@@ -385,7 +385,7 @@
           "note": null
         },
         "panko": {
-          "name": "Panko (chapelure japonais)",
+          "name": "panko (chapelure japonaise)",
           "note": null
         },
         "olio_per_friggere": {
@@ -400,23 +400,23 @@
         "step_4": "Combinez la pulpe de crabe, règle de sel, poivre et noix de muscade.",
         "step_5": "Étalez la préparation dans un plat peu profond, couvrez de film alimentaire au contact et réfrigérez au moins 1 heure, jusqu'à ce qu'elle soit assez ferme pour être façonnée.",
         "step_6": "Avec les mains légèrement huilées, divisez le composé froid en 8 portions ovales.",
-        "step_7": "Il passe chaque croquette dans la farine, puis dans l'œuf claqué, puis dans le Panko, le faisant bien adhérer.",
+        "step_7": "Passez chaque croquette dans la farine, puis dans l’œuf battu et enfin dans le panko, en le faisant bien adhérer.",
         "step_8": "Fritez en huile chaude à 180°C pendant 3 minutes jusqu'à ce que vous soyez dorés et croquants.",
-        "step_9": "Scolaire et apaisant sur papier absorbant.",
+        "step_9": "Égouttez les croquettes sur du papier absorbant.",
         "step_10": "Sers avec de la sauce Tonkatsu."
       }
     },
     "de": {
       "title": "Kani Cream Korokke – cremige Krabbenkroketten",
-      "description": "Kani Cream Korokke sind knusprig panierte Kroketten mit einer cremigen Füllung aus Krabbenfleisch, Zwiebeln und dicker Béchamelsauce. Die Masse wird gut gekühlt, zu ovalen Kroketten geformt, paniert und goldbraun frittiert. Abtropfen lassen und heiß mit Tonkatsu-Sauce servieren; die Kruste kontrastiert mit der weichen Füllung.",
+      "description": "Kani Cream Korokke sind knusprig panierte Kroketten mit einer cremigen Füllung aus Krabbenfleisch, Zwiebeln und dicker Béchamelsauce. Die Masse wird gut gekühlt, zu ovalen Kroketten geformt, paniert und goldbraun frittiert. Abtropfen lassen und heiß mit Tonkatsu-Sauce servieren; die Kruste kontrastiert mit der weichen Füllung. Die Füllung vor Formen, Panieren und Frittieren mindestens 1 Stunde im Kühlschrank fest werden lassen.",
       "animeContext": "Dieses Rezept ist thematisch von Isekai Shokudo (Restaurant to Another World), Spy x Family inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "polpa_di_granchio": {
-          "name": "Krabbenfleisch (oder fein gehackte Surimi)",
+          "name": "gegartes Krabbenfleisch (oder verzehrfertiges Surimi, fein gehackt)",
           "note": null
         },
         "cipolla_tritata_finissimamente": {
-          "name": "Frühlingszwiebeln",
+          "name": "sehr fein gehackte Zwiebel",
           "note": null
         },
         "burro": {
@@ -448,11 +448,11 @@
           "note": null
         },
         "uovo_sbattute": {
-          "name": "Geworfene Eier",
+          "name": "verquirlte Eier",
           "note": null
         },
         "panko": {
-          "name": "Panko (Japanischer Pony)",
+          "name": "Panko (japanisches Paniermehl)",
           "note": null
         },
         "olio_per_friggere": {
@@ -462,24 +462,24 @@
       },
       "steps": {
         "step_1": "Die Butter in einer Pfanne schmelzen und die gehackte Zwiebel bei niedriger Hitze glasig dünsten, ohne sie zu bräunen.",
-        "step_2": "Mischen Sie das Mehl und lassen Sie es für 2 Minuten mischen (Roux).",
+        "step_2": "Das Mehl unterrühren und die Mehlschwitze unter Rühren 2 Minuten garen.",
         "step_3": "Die warme Milch unter ständigem Rühren mit dem Schneebesen langsam zugießen, bis eine sehr dicke, glatte Béchamelcreme entstanden ist.",
         "step_4": "Kombinieren Sie das Krabbenfleisch mit Salz, Pfeffer und Muskatnuss.",
         "step_5": "Die Masse flach auf einem Blech verteilen, mit lebensmittelechter Frischhaltefolie direkt auf der Oberfläche abdecken und mindestens 1 Stunde im Kühlschrank fest werden lassen, bis sie formbar ist.",
         "step_6": "Mit leicht geölten Händen, teilen Sie die kalte Verbindung in 8 ovale Portionen.",
-        "step_7": "Er fährt jede Nudel in Mehl, dann ins zerstoßene Ei und schließlich in den Panko, indem er sie festhält.",
+        "step_7": "Jede Krokette zuerst in Mehl, dann in verquirltem Ei und zuletzt in Panko wenden; die Panade gut andrücken.",
         "step_8": "Frittieren Sie in reichlich heißem Öl bei 180°C für 3 Minuten, bis Sie goldig und knusprig sind.",
-        "step_9": "Schläfig und auf absorbierendem Papier haftend.",
+        "step_9": "Die Kroketten auf Küchenpapier abtropfen lassen.",
         "step_10": "Servieren mit Tonkatsu-Sauce."
       }
     },
     "pt": {
       "title": "Kani cream korokke — croquetes cremosos de caranguejo",
-      "description": "As Kani Cream Korokke são croquetes panados e estaladiços, recheados com uma mistura cremosa de caranguejo, cebola e béchamel espesso. Arrefece o recheio até poder ser moldado, passa os croquetes ovais pelo panado e frita até dourar. Escorre e serve quente com molho tonkatsu; a crosta crocante contrasta com o interior cremoso.",
+      "description": "As Kani Cream Korokke são croquetes panados e estaladiços, recheados com uma mistura cremosa de caranguejo, cebola e béchamel espesso. Arrefece o recheio até poder ser moldado, passa os croquetes ovais pelo panado e frita até dourar. Escorre e serve quente com molho tonkatsu; a crosta crocante contrasta com o interior cremoso. Deixe o recheio firmar pelo menos 1 hora no frigorífico antes de moldar, panar e fritar.",
       "animeContext": "Esta receita inspira-se tematicamente em Isekai Shokudo (Restaurant to Another World), Spy x Family. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "polpa_di_granchio": {
-          "name": "Pulpa de crabe (ou Surimi picado finamente)",
+          "name": "carne de caranguejo cozida (ou surimi pronto a consumir, bem picado)",
           "note": null
         },
         "cipolla_tritata_finissimamente": {
@@ -519,7 +519,7 @@
           "note": null
         },
         "panko": {
-          "name": "Panko (Pães japonesas)",
+          "name": "panko (pão ralado japonês)",
           "note": null
         },
         "olio_per_friggere": {
@@ -536,7 +536,7 @@
         "step_6": "Com mãos ligeiramente oleadas, divida a mistura fria em 8 porções ovais.",
         "step_7": "Passe cada croqueta para a farinha, em seguida, para o ovo batido e finalmente para o Panko fazendo- o colar bem.",
         "step_8": "Fritar em muito óleo quente a 180°C durante 3 minutos até dourado e crocante.",
-        "step_9": "Esgote e age no papel absorvente.",
+        "step_9": "Escorra os croquetes sobre papel absorvente.",
         "step_10": "Servir com molho Tonkatsu."
       }
     }

@@ -16,11 +16,11 @@ jobs:
     steps:
       - name: Checkout Cooking Anime
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Checkout pinned reusable Core engine (candidate, no runtime dependency)
+      - name: Checkout pinned reusable Core engine (canonical main, no runtime dependency)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: riccardopinato/App-Factory-Core
-          ref: b1a7131ad26ffc5773de717fd693be10d872d13e
+          ref: 4b50878de664a05540b10be2290159d791129f3b
           path: build/fasttrack4_core
           persist-credentials: false
       - name: Test real recipe adapter and source-only delta

@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000104",
-  "contentVersion": 6,
+  "contentVersion": 9,
   "status": "published",
   "inspirationTitle": "Kiki - Consegne a domicilio",
   "animeReferences": [
@@ -141,7 +141,7 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "egg beaten",
+          "name": "beaten egg",
           "note": null
         },
         "panko_giapponese": {
@@ -159,8 +159,8 @@
       },
       "steps": {
         "step_1": "Cut the kabocha squash into pieces and steam for about 15 minutes, until tender.",
-        "step_2": "Then crush it with a potato crusher holding the skin and eliminating excess moisture.",
-        "step_3": "Burn onion and minced meat in butter until well cooked and season with salt and pepper.",
+        "step_2": "Mash the squash with a potato masher, keeping the skin and removing excess moisture.",
+        "step_3": "Sauté the onion and ground meat in butter. Use a food thermometer to confirm that the ground meat has reached at least 71.1°C (160°F), then season with salt and pepper.",
         "step_4": "Add the meat to the pumpkin puree, mix well and let cool the dough.",
         "step_5": "Shape 6 oval and crushed croquettes.",
         "step_6": "Pass each croquette into the flour, then into the beaten egg and finally into the panko pressing well.",
@@ -213,7 +213,7 @@
       "steps": {
         "step_1": "Taglia la zucca a pezzi e cuocila al vapore per circa 15 minuti, finché diventa tenera.",
         "step_2": "Poi schiacciala con uno schiacciapatate tenendo la buccia ed eliminando l'umidità in eccesso.",
-        "step_3": "Rosola la cipolla e la carne macinata nel burro finché ben cotte e insaporite con sale e pepe.",
+        "step_3": "Rosola la cipolla e la carne macinata nel burro. Verifica almeno 71,1 °C nel macinato con un termometro, quindi condisci con sale e pepe.",
         "step_4": "Unisci la carne alla purea di zucca, amalgama bene e lascia raffreddare l'impasto.",
         "step_5": "Forma 6 crocchette ovali e schiacciate.",
         "step_6": "Passa ciascuna crocchetta nella farina, poi nell'uovo sbattuto e infine nel panko premendo bene.",
@@ -231,7 +231,7 @@
           "note": null
         },
         "macinato_di_maiale_o_manzo": {
-          "name": "Triturado de cerdo o carne de vacuno",
+          "name": "carne picada de cerdo o de vacuno",
           "note": null
         },
         "cipolla_tritata_finemente": {
@@ -266,8 +266,8 @@
       "steps": {
         "step_1": "Corta la calabaza en trozos y cuécela al vapor unos 15 minutos, hasta que esté tierna.",
         "step_2": "Machaca la calabaza con un prensapatatas, conservando la piel y eliminando el exceso de humedad.",
-        "step_3": "Dora la cebolla y la carne picada en mantequilla hasta que estén bien cocidas; sazona con sal y pimienta.",
-        "step_4": "Junta la carne con el puré de calabaza, mezcla bien y deja enfriar la masa.",
+        "step_3": "Sofríe la cebolla y la carne picada en mantequilla. Comprueba con un termómetro al menos 71,1 °C en la carne y sazona con sal y pimienta.",
+        "step_4": "Antes de mezclar la carne picada con el puré, verifica con un termómetro de cocina que la carne alcance al menos 71,1 °C; si hace falta, cocina un poco más y vuelve a medir. Mézclala con el puré de calabaza y deja enfriar la masa.",
         "step_5": "Forma 6 croquetas ovaladas y aplastadas.",
         "step_6": "Pasa cada croqueta en la harina, luego en el huevo batido y finalmente en el panko apretando bien.",
         "step_7": "Freír en abundante aceite caliente a 170°C hasta dorado crujiente completo (unos 3 minutos por lado).",
@@ -284,7 +284,7 @@
           "note": null
         },
         "macinato_di_maiale_o_manzo": {
-          "name": "moulu de porc ou de bœuf",
+          "name": "viande de porc ou de bœuf hachée",
           "note": null
         },
         "cipolla_tritata_finemente": {
@@ -300,11 +300,11 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "Oeuf claqué",
+          "name": "œuf battu",
           "note": null
         },
         "panko_giapponese": {
-          "name": "panko japonais",
+          "name": "panko (chapelure japonaise)",
           "note": null
         },
         "olio_di_semi_per_friggere_e_salsa_tonkatsu_per_ser_1_olio_di_semi_per_friggere": {
@@ -318,11 +318,11 @@
       },
       "steps": {
         "step_1": "Coupez la courge kabocha en morceaux et faites-la cuire à la vapeur environ 15 minutes, jusqu'à ce qu'elle soit tendre.",
-        "step_2": "Puis écrasez-la avec un presse-papiers en tenant la peau et en éliminant l'humidité excédentaire.",
-        "step_3": "Rousse l'oignon et la viande hachée dans le beurre jusqu'à ce qu'elles soient bien cuites et saupoudrées de sel et de poivre.",
+        "step_2": "Écrasez la courge au presse-purée, en conservant la peau et en éliminant l’excès d’eau.",
+        "step_3": "Faites revenir l’oignon et la viande hachée dans le beurre. Vérifiez au thermomètre que la viande atteint au moins 71,1 °C, puis salez et poivrez.",
         "step_4": "Joignez la viande à la purée de citrouille, mélangez bien et laissez refroidir la pâte.",
         "step_5": "Forme 6 croquettes ovales et écrasées.",
-        "step_6": "Il passe chaque croquette dans la farine, puis dans l'œuf claqué et enfin dans le panko en appuyant bien.",
+        "step_6": "Passez les croquettes dans la farine, puis dans l’œuf battu et enfin dans le panko, en pressant légèrement.",
         "step_7": "Fritez en huile chaude abondante à 170°C jusqu'à ce que la dorure croustillante complète (environ 3 minutes par côté).",
         "step_8": "Sers chauds avec de la sauce tonkatsu."
       }
@@ -337,7 +337,7 @@
           "note": null
         },
         "macinato_di_maiale_o_manzo": {
-          "name": "Schweine- oder Rindfleischmühle",
+          "name": "Schweine- oder Rinderhackfleisch",
           "note": null
         },
         "cipolla_tritata_finemente": {
@@ -353,11 +353,11 @@
           "note": null
         },
         "uovo_sbattuto": {
-          "name": "Eier, die geschlagen wurden",
+          "name": "verquirltes Ei",
           "note": null
         },
         "panko_giapponese": {
-          "name": "Japanischer Panko",
+          "name": "Panko (japanisches Paniermehl)",
           "note": null
         },
         "olio_di_semi_per_friggere_e_salsa_tonkatsu_per_ser_1_olio_di_semi_per_friggere": {
@@ -372,8 +372,8 @@
       "steps": {
         "step_1": "Kabocha-Kürbis in Stücke schneiden und etwa 15 Minuten dämpfen, bis er weich ist.",
         "step_2": "Den Kürbis mit einem Kartoffelstampfer zerdrücken, die Schale dabei belassen und überschüssige Feuchtigkeit entfernen.",
-        "step_3": "Zwiebel und Hackfleisch in Butter anbraten, bis das Fleisch vollständig gegart ist; mit Salz und Pfeffer würzen.",
-        "step_4": "Verbinden Sie das Fleisch mit Kürbispüree, Amalgam gut und lassen Sie den Teig abkühlen.",
+        "step_3": "Zwiebel und Hackfleisch in Butter anbraten. Mit dem Küchenthermometer mindestens 71,1 °C im Hackfleisch prüfen, dann mit Salz und Pfeffer würzen.",
+        "step_4": "Bevor das Hackfleisch zum Kürbispüree kommt, mit einem Küchenthermometer prüfen, dass das Fleisch mindestens 71,1 °C erreicht hat. Bei Bedarf weitergaren und erneut messen. Dann das Fleisch mit dem Kürbispüree vermengen und die Masse abkühlen lassen.",
         "step_5": "Form 6 ovale und gequetschte Kroketten.",
         "step_6": "Jede Krokette erst in Mehl, dann in verquirltem Ei und schließlich in Panko wenden und die Panade leicht andrücken.",
         "step_7": "Frittieren Sie in reichlich warmes Öl bei 170°C bis zur vollständigen knusprige Vergoldung (ca. 3 Minuten pro Seite).",
@@ -390,7 +390,7 @@
           "note": null
         },
         "macinato_di_maiale_o_manzo": {
-          "name": "Porco molhado ou carne de bovino",
+          "name": "carne picada de porco ou de bovino",
           "note": null
         },
         "cipolla_tritata_finemente": {
@@ -410,7 +410,7 @@
           "note": null
         },
         "panko_giapponese": {
-          "name": "Panko japonês",
+          "name": "panko (pão ralado japonês)",
           "note": null
         },
         "olio_di_semi_per_friggere_e_salsa_tonkatsu_per_ser_1_olio_di_semi_per_friggere": {
@@ -424,9 +424,9 @@
       },
       "steps": {
         "step_1": "Corte a abóbora em pedaços e coza-a a vapor durante cerca de 15 minutos, até ficar macia.",
-        "step_2": "Em seguida, esmague- o com um triturador de batata segurando a pele e eliminando o excesso de umidade.",
-        "step_3": "Refogue a cebola e a carne picada na manteiga até a carne ficar bem cozinhada; tempere com sal e pimenta.",
-        "step_4": "Adicione a carne ao purê de abóbora, misture bem e deixe esfriar a massa.",
+        "step_2": "Esmague a abóbora com um esmagador de batatas, mantendo a casca e retirando a humidade em excesso.",
+        "step_3": "Refogue a cebola e a carne picada na manteiga. Confirme com um termómetro pelo menos 71,1 °C na carne e tempere com sal e pimenta.",
+        "step_4": "Antes de juntar a carne picada ao puré, confirme com um termómetro de cozinha que atingiu pelo menos 71,1 °C; se necessário, cozinhe mais e volte a medir. Junte a carne ao puré de abóbora, mexa bem e deixe a mistura arrefecer.",
         "step_5": "Forma 6 croquetas ovais e esmagadas.",
         "step_6": "Passe cada croqueta para a farinha, depois para o ovo batido e finalmente para o panko pressionando bem.",
         "step_7": "Fritar em óleo quente abundante a 170°C até doramento crocante completo (cerca de 3 minutos por lado).",

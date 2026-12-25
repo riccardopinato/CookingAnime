@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000122",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Grand Blue",
   "animeReferences": [
@@ -87,7 +87,7 @@
       "animeContext": "This recipe is thematically inspired by Grand Blue, Free!. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "anguria_fresca_a_cubetti_ghiacciati": {
-          "name": "fresh watermelon with ice cubes",
+          "name": "Well-chilled watermelon, cubed",
           "note": null
         },
         "palline_di_mochi_shiratama": {
@@ -143,7 +143,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Grand Blue, Free!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "anguria_fresca_a_cubetti_ghiacciati": {
-          "name": "sandía fresca de cubos congelados",
+          "name": "Sandía bien fría, en cubos",
           "note": null
         },
         "palline_di_mochi_shiratama": {
@@ -171,7 +171,7 @@
       "animeContext": "Cette recette s'inspire librement de Grand Blue, Free!. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "anguria_fresca_a_cubetti_ghiacciati": {
-          "name": "pastèque fraîche aux cubes glacés",
+          "name": "Pastèque bien froide, en dés",
           "note": null
         },
         "palline_di_mochi_shiratama": {
@@ -179,15 +179,15 @@
           "note": null
         },
         "sciroppo_di_seltz_o_sprite": {
-          "name": "Seltz ou soda au citron",
-          "note": "Il utilise une boisson bien froide; la soude au citron rend le dessert plus doux."
+          "name": "Eau gazeuse ou limonade au citron",
+          "note": "Utilisez une boisson bien froide. La limonade au citron donnera un dessert plus sucré."
         }
       },
       "steps": {
-        "step_1": "Préparez les shiratamas en mélangeant farine de riz et eau peu à peu jusqu'à obtenir une pâte douce et modelable.",
+        "step_1": "Préparez les shiratama en ajoutant l’eau petit à petit à la farine de riz gluant jusqu’à obtenir une pâte souple et facile à façonner.",
         "step_2": "Il forme de petites boules, cuire dans de l'eau bouillante jusqu'à ce qu'elles remontent à flot et continue pendant 1 à 2 minutes; refroidissez-les immédiatement dans l'eau et la glace.",
         "step_3": "Coupez la pastèque en cubes ou en petites boules, éliminez les graines et refroidissez-la bien au réfrigérateur.",
-        "step_4": "Essayez les shiratamas et sèchez-les légèrement pour ne pas diluer la boisson.",
+        "step_4": "Égouttez les shiratama et épongez-les légèrement pour ne pas diluer la boisson.",
         "step_5": "Distribuez pastèque et shiratama dans des verres très froids.",
         "step_6": "Ajouter Seltz froid ou un soda transparent au citron seulement au moment du service.",
         "step_7": "Servez-vous immédiatement avec une cuillère à café ou une paille large; maintenez le dessert froid mais ne laissez pas les shiratama immergés pendant des heures."
@@ -199,7 +199,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Grand Blue, Free! inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "anguria_fresca_a_cubetti_ghiacciati": {
-          "name": "frischer Wassermelone mit eisigen Würfeln",
+          "name": "Gut gekühlte Wassermelone in Würfeln",
           "note": null
         },
         "palline_di_mochi_shiratama": {
@@ -207,7 +207,7 @@
           "note": null
         },
         "sciroppo_di_seltz_o_sprite": {
-          "name": "Zitronen-Seltz oder Zitrone-Sauce",
+          "name": "Sprudelwasser oder Zitronenlimonade",
           "note": "Verwenden Sie ein gut kaltes Getränk; Zitronensoda macht das Dessert süßer."
         }
       },
@@ -227,7 +227,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Grand Blue, Free!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "anguria_fresca_a_cubetti_ghiacciati": {
-          "name": "melancia fresca com cubos de gelo",
+          "name": "Melancia bem fria, em cubos",
           "note": null
         },
         "palline_di_mochi_shiratama": {

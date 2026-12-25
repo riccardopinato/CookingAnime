@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000095",
-  "contentVersion": 6,
+  "contentVersion": 9,
   "status": "published",
   "inspirationTitle": "Ramen Daisuki Koizumi-san",
   "animeReferences": [
@@ -135,7 +135,7 @@
           "note": null
         },
         "sale_marino_fino": {
-          "name": "sea salt up",
+          "name": "fine sea salt",
           "note": null
         },
         "sake_e_1_cucchiaino_di_olio_di_sesamo_chiaro_1_sake": {
@@ -151,11 +151,11 @@
           "note": null
         },
         "succo_di_yuzu_fresco_2_scorza_grattugiata": {
-          "name": "grated zest",
+          "name": "grated zest for the broth (the final fresh zest is a separate garnish)",
           "note": "to be incorporated into the broth; the final fresh peel remains a separate seal"
         },
         "guarnizioni_fettine_di_petto_di_pollo_cotto_a_bass": {
-          "name": "chicken chest cooked at low temperature",
+          "name": "fully cooked chicken breast",
           "note": null
         },
         "germogli_di_bambu": {
@@ -163,7 +163,7 @@
           "note": null
         },
         "uovo_sodo_barzotto": {
-          "name": "Hard-boiled egg",
+          "name": "hard-boiled egg (for a soft yolk, only a suitable pasteurized egg)",
           "note": null
         },
         "scorza_di_yuzu_fresca": {
@@ -172,9 +172,9 @@
         }
       },
       "steps": {
-        "step_1": "Prepare in advance chicken, menma, egg stew and yuzu peel; bring to a boil a separate pot of water for noodles.",
+        "step_1": "Set out the fully cooked chicken, menma, yuzu zest and an egg boiled until both yolk and white are firm. For a soft yolk, use only a pasteurized egg labelled suitable without cooking. Bring a separate pot of water to the boil for the noodles.",
         "step_2": "Heat the filtered chicken broth with salt and sake until a slight bite and taste: it must be clear, savoury but not aggressive.",
-        "step_3": "Turn off the heat and incorporate yuzu juice and sesame oil only to the last, to preserve the citrus aromas.",
+        "step_3": "Turn off the heat and incorporate yuzu juice and sesame oil only to the last, to preserve the citrus aromas. Stir in the grated zest allocated for the broth; keep the garnish zest separate.",
         "step_4": "Cook the noodles in boiling water according to the thickness, draining them when they are still elastic; shake them well to eliminate excess water.",
         "step_5": "Distribute noodles in preheated bowls and pour the yuzu broth immediately.",
         "step_6": "Add the chicken, menma bamboo shoots and half an egg, leaving some of the noodles visible.",
@@ -215,7 +215,7 @@
           "note": "da incorporare nel brodo; la scorza fresca finale resta una guarnizione separata"
         },
         "guarnizioni_fettine_di_petto_di_pollo_cotto_a_bass": {
-          "name": "petto di pollo cotto a bassa temperatura",
+          "name": "petto di pollo già completamente cotto",
           "note": null
         },
         "germogli_di_bambu": {
@@ -223,7 +223,7 @@
           "note": null
         },
         "uovo_sodo_barzotto": {
-          "name": "uovo sodo barzotto",
+          "name": "uovo sodo (per il tuorlo morbido, solo pastorizzato idoneo secondo etichetta)",
           "note": null
         },
         "scorza_di_yuzu_fresca": {
@@ -232,9 +232,9 @@
         }
       },
       "steps": {
-        "step_1": "Prepara in anticipo pollo, menma, uovo barzotto e scorza di yuzu; porta a bollore una pentola separata d’acqua per i noodles.",
+        "step_1": "Tieni pronti il pollo già cotto, il menma, la scorza e un uovo con albume e tuorlo sodi. Per una finitura barzotta, usa soltanto un uovo pastorizzato dichiarato adatto senza cottura. Porta a bollore una pentola d’acqua separata per i noodles.",
         "step_2": "Scalda il brodo di pollo filtrato con sale e sake fino a un leggero sobbollore e assaggia: deve risultare limpido, sapido ma non aggressivo.",
-        "step_3": "Spegni il fuoco e incorpora succo di yuzu e olio di sesamo solo all’ultimo, per preservare gli aromi agrumati.",
+        "step_3": "Spegni il fuoco e incorpora succo di yuzu e olio di sesamo solo all’ultimo, per preservare gli aromi agrumati. Aggiungi anche la scorza grattugiata riservata al brodo; tieni a parte quella per guarnire.",
         "step_4": "Cuoci i noodles nell’acqua bollente secondo lo spessore, scolandoli quando sono ancora elastici; scuotili bene per eliminare l’acqua in eccesso.",
         "step_5": "Distribuisci i noodles nelle ciotole preriscaldate e versa subito il brodo allo yuzu.",
         "step_6": "Aggiungi pollo, menma e mezzo uovo lasciando una parte dei noodles visibile.",
@@ -243,7 +243,7 @@
     },
     "es": {
       "title": "Yuzu shio ramen — ramen a la sal con yuzu",
-      "description": "El Yuzu Shio Ramen perfuma un caldo claro de pollo con sal y corteza fresca de yuzu. Los fideos se leen aparte y se sirven inmediatamente con pollo, menma, huevo y corteza rallado, evitando dejar la pasta en espera en el líquido. La corteza fresca de yuzu se añade al último: mantiene el perfume cítrico mientras que los fideos se sirven sin esperar.",
+      "description": "Antes de empezar, prepara el pollo ya completamente cocinado y un huevo con clara y yema firmes. Para una yema cremosa, usa solo un huevo pasteurizado etiquetado como apto para comer sin cocción. El Yuzu Shio Ramen perfuma un caldo claro de pollo con sal y corteza fresca de yuzu. Los fideos se leen aparte y se sirven inmediatamente con pollo, menma, huevo y corteza rallado, evitando dejar la pasta en espera en el líquido. La corteza fresca de yuzu se añade al último: mantiene el perfume cítrico mientras que los fideos se sirven sin esperar.",
       "animeContext": "Esta receta está inspirada temáticamente en Ramen Daisuki Koizumi-san, Food Wars!. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "ramen_noodles_sode": {
@@ -255,7 +255,7 @@
           "note": null
         },
         "sale_marino_fino": {
-          "name": "sal marina hasta",
+          "name": "sal marina fina",
           "note": null
         },
         "sake_e_1_cucchiaino_di_olio_di_sesamo_chiaro_1_sake": {
@@ -271,11 +271,11 @@
           "note": null
         },
         "succo_di_yuzu_fresco_2_scorza_grattugiata": {
-          "name": "corteza rallado",
+          "name": "ralladura para el caldo (la ralladura fresca final va aparte como guarnición)",
           "note": "para su incorporación en el caldo; la corteza fresca final sigue siendo un sello separado"
         },
         "guarnizioni_fettine_di_petto_di_pollo_cotto_a_bass": {
-          "name": "pecho de pollo cocido a baja temperatura",
+          "name": "pechuga de pollo ya completamente cocinada",
           "note": null
         },
         "germogli_di_bambu": {
@@ -283,7 +283,7 @@
           "note": null
         },
         "uovo_sodo_barzotto": {
-          "name": "Huevo duro barrote",
+          "name": "huevo duro (para yema cremosa, solo huevo pasteurizado apto)",
           "note": null
         },
         "scorza_di_yuzu_fresca": {
@@ -292,12 +292,12 @@
         }
       },
       "steps": {
-        "step_1": "Prepara con antelación el pollo, el menma, el huevo de yema ligeramente cremosa y la ralladura de yuzu; pon a hervir una olla aparte para los fideos.",
+        "step_1": "Ten listos el pollo ya completamente cocinado, el menma, la ralladura y un huevo con clara y yema firmes. Para una yema cremosa, usa solo un huevo pasteurizado etiquetado como apto sin cocción. Hierve agua en una olla aparte para los fideos.",
         "step_2": "Calienta el caldo de pollo colado con sal y sake hasta que hierva muy suavemente; prueba y ajusta el punto de sal sin tapar el sabor del caldo.",
-        "step_3": "Apaga el fuego e incorpora jugo de yuzu y aceite de sésamo sólo al final, para preservar los aromas cítricos.",
+        "step_3": "Apaga el fuego e incorpora jugo de yuzu y aceite de sésamo sólo al final, para preservar los aromas cítricos. Añade también la ralladura destinada al caldo; reserva la de la guarnición.",
         "step_4": "Cocine los fideos en el agua hirviendo según el espesor, escurrirlos cuando todavía son elásticos; sacuda bien para eliminar el exceso de agua.",
         "step_5": "Reparte los fideos en los cuencos precalentados y vierte el caldo al yuzu.",
-        "step_6": "Añadir pollo, menma y medio huevo dejando una parte de los fideos visible.",
+        "step_6": "Usa solo huevo pasteurizado expresamente apto para servir sin cocción si la yema está cremosa. Con un huevo común, añade únicamente huevo con clara y yema totalmente cuajadas. Añadir pollo, menma y medio huevo dejando una parte de los fideos visible.",
         "step_7": "Completa con corteza de yuzu recién rallado y sirve inmediatamente, antes de que los fideos sigan absorvendo caldo."
       }
     },
@@ -315,7 +315,7 @@
           "note": null
         },
         "sale_marino_fino": {
-          "name": "sel marin jusqu'à",
+          "name": "sel marin fin",
           "note": null
         },
         "sake_e_1_cucchiaino_di_olio_di_sesamo_chiaro_1_sake": {
@@ -331,11 +331,11 @@
           "note": null
         },
         "succo_di_yuzu_fresco_2_scorza_grattugiata": {
-          "name": "zeste râpée",
+          "name": "zeste râpé pour la soupe (le zeste frais de finition sert de garniture)",
           "note": "à incorporer dans le bouillon; le zeste frais final reste un joint séparé"
         },
         "guarnizioni_fettine_di_petto_di_pollo_cotto_a_bass": {
-          "name": "poitrine de poulet cuit à basse température",
+          "name": "blanc de poulet déjà bien cuit",
           "note": null
         },
         "germogli_di_bambu": {
@@ -343,7 +343,7 @@
           "note": null
         },
         "uovo_sodo_barzotto": {
-          "name": "Oeuf dur barzot",
+          "name": "œuf dur (pour un jaune mollet, uniquement un œuf pasteurisé adapté)",
           "note": null
         },
         "scorza_di_yuzu_fresca": {
@@ -352,9 +352,9 @@
         }
       },
       "steps": {
-        "step_1": "Préparez à l'avance le poulet, le menma, l'oeuf barzotto et l'écorce de yuzu; il porte à ébullition une casserole séparée d'eau pour les nouilles.",
+        "step_1": "Préparez le poulet déjà cuit, le menma, le zeste et un œuf dont le blanc et le jaune sont fermes. Pour un jaune mollet, utilisez uniquement un œuf pasteurisé étiqueté pour un usage sans cuisson. Faites bouillir une casserole d’eau séparée pour les nouilles.",
         "step_2": "Chauffez le bouillon de poulet filtré avec du sel et du saké jusqu'à un léger bouillon et goûtez: il doit être limpide, savoureux mais non agressif.",
-        "step_3": "Éteignez le feu et incorporez du jus de yuzu et de l'huile de sésame seulement au dernier, afin de préserver les arômes agrumés.",
+        "step_3": "Éteignez le feu et incorporez du jus de yuzu et de l'huile de sésame seulement au dernier, afin de préserver les arômes agrumés. Ajoutez aussi le zeste réservé au bouillon, en gardant celui de la garniture à part.",
         "step_4": "Faites cuire les nouilles dans l'eau bouillante selon l'épaisseur, en les écoulant quand elles sont encore élastiques; secouez bien pour éliminer l'eau excédentaire.",
         "step_5": "Distribuez les nouilles dans les bols préchauffés et versez le bouillon au yuzu.",
         "step_6": "Ajouter poulet, menma et demi d'oeuf laissant une partie des nouilles visibles.",
@@ -375,7 +375,7 @@
           "note": null
         },
         "sale_marino_fino": {
-          "name": "Meersalz bis",
+          "name": "feines Meersalz",
           "note": null
         },
         "sake_e_1_cucchiaino_di_olio_di_sesamo_chiaro_1_sake": {
@@ -391,11 +391,11 @@
           "note": null
         },
         "succo_di_yuzu_fresco_2_scorza_grattugiata": {
-          "name": "geriebene Schale",
+          "name": "abgeriebene Schale für die Brühe (frische Schale zum Garnieren ist separat)",
           "note": "in die Brühe einzubetten; die frische Endschale bleibt eine separate Dichtung"
         },
         "guarnizioni_fettine_di_petto_di_pollo_cotto_a_bass": {
-          "name": "Hähnchenbrust bei niedriger Temperatur",
+          "name": "bereits vollständig gegarte Hähnchenbrust",
           "note": null
         },
         "germogli_di_bambu": {
@@ -403,18 +403,18 @@
           "note": null
         },
         "uovo_sodo_barzotto": {
-          "name": "festes Ei",
+          "name": "hart gekochtes Ei (für weiches Eigelb nur ein geeignetes pasteurisiertes Ei)",
           "note": null
         },
         "scorza_di_yuzu_fresca": {
-          "name": "frischer Yuzu-Korb",
+          "name": "frische Yuzu-Schale",
           "note": null
         }
       },
       "steps": {
-        "step_1": "Hähnchen, Menma, wachsweiches Ei und Yuzu-Schale vorbereiten. Einen separaten Topf Wasser für die Nudeln zum Kochen bringen.",
+        "step_1": "Vollständig gegartes Hähnchen, Menma, Yuzu-Schale und ein Ei mit festem Eigelb und Eiweiß bereitstellen. Für ein weiches Eigelb nur ein pasteurisiertes, laut Packung ohne Garen geeignetes Ei verwenden. In einem separaten Topf Wasser für die Nudeln aufkochen.",
         "step_2": "Die klare Hühnerbrühe mit Salz und Sake erhitzen, bis sie nur leicht köchelt, und abschmecken: Sie soll klar und herzhaft, aber nicht überwürzt sein.",
-        "step_3": "Den Herd ausschalten und Yuzu-Saft und Sesamöl erst ganz zum Schluss einrühren, damit die Zitrusaromen erhalten bleiben.",
+        "step_3": "Den Herd ausschalten und Yuzu-Saft und Sesamöl erst ganz zum Schluss einrühren, damit die Zitrusaromen erhalten bleiben. Auch die für die Brühe vorgesehene abgeriebene Schale einrühren; die Schale zum Garnieren getrennt halten.",
         "step_4": "Kochen Sie die Nudeln im kochenden Wasser nach der Dicke, gießen Sie sie, wenn sie noch elastisch sind; schütteln Sie gut, um überschüssiges Wasser zu entfernen.",
         "step_5": "Die Nudeln in vorgewärmte Schalen verteilen und sofort mit der Yuzu-Brühe übergießen.",
         "step_6": "Füge Huhn, Menma und ein halbes Ei hinzu, so dass ein Teil der Nudeln sichtbar ist.",
@@ -423,7 +423,7 @@
     },
     "pt": {
       "title": "Yuzu shio ramen — ramen de sal perfumado com yuzu",
-      "description": "Yuzu Shio Ramen perfuma um caldo de frango leve com sal e zeste de yuzu fresco. Os noodles são fervidos separadamente e servidos imediatamente com frango, menma, ovo e zeste ralado, evitando deixar a massa esperando no líquido. A pele fresca do yuzu é adicionada ao último: mantém o perfume de citrinos enquanto os macarrão são servidos sem esperar.",
+      "description": "Antes de começar, tenha pronto o frango já completamente cozinhado e um ovo com a clara e a gema firmes. Para uma gema cremosa, use apenas um ovo pasteurizado cujo rótulo indique que é adequado para consumo sem cozedura. Yuzu Shio Ramen perfuma um caldo de frango leve com sal e zeste de yuzu fresco. Os noodles são fervidos separadamente e servidos imediatamente com frango, menma, ovo e zeste ralado, evitando deixar a massa esperando no líquido. A pele fresca do yuzu é adicionada ao último: mantém o perfume de citrinos enquanto os macarrão são servidos sem esperar.",
       "animeContext": "Esta receita inspira-se tematicamente em Ramen Daisuki Koizumi-san, Food Wars!. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "ramen_noodles_sode": {
@@ -435,7 +435,7 @@
           "note": null
         },
         "sale_marino_fino": {
-          "name": "sal do mar para cima",
+          "name": "sal marinho fino",
           "note": null
         },
         "sake_e_1_cucchiaino_di_olio_di_sesamo_chiaro_1_sake": {
@@ -451,11 +451,11 @@
           "note": null
         },
         "succo_di_yuzu_fresco_2_scorza_grattugiata": {
-          "name": "zest ralado",
+          "name": "raspa para juntar ao caldo (a raspa fresca da finalização é uma guarnição separada)",
           "note": "a ser incorporada no caldo; a pele fresca final permanece um selo separado"
         },
         "guarnizioni_fettine_di_petto_di_pollo_cotto_a_bass": {
-          "name": "peito de galinha cozido a baixa temperatura",
+          "name": "peito de frango já completamente cozinhado",
           "note": null
         },
         "germogli_di_bambu": {
@@ -463,7 +463,7 @@
           "note": null
         },
         "uovo_sodo_barzotto": {
-          "name": "Ovo duro cozido",
+          "name": "ovo cozido com gema firme (para gema cremosa, apenas ovo pasteurizado adequado)",
           "note": null
         },
         "scorza_di_yuzu_fresca": {
@@ -472,12 +472,12 @@
         }
       },
       "steps": {
-        "step_1": "Prepare antecipadamente o frango, o menma, o ovo mal cozido e a raspa de yuzu; leve à ebulição uma panela de água separada para os noodles.",
+        "step_1": "Tenha à mão o frango já completamente cozinhado, o menma, a raspa e um ovo com clara e gema firmes. Para uma gema cremosa, use apenas um ovo pasteurizado indicado para utilização sem cozedura. Ferva água num tacho separado para a massa.",
         "step_2": "Aqueça o caldo de frango coado com sal e sake até fervilhar suavemente; prove e ajuste o sal, mantendo o sabor equilibrado.",
-        "step_3": "Desligue o fogo e incorpore suco de yuzu e óleo de sésamo apenas até o fim, para preservar os aromas de cítricos.",
+        "step_3": "Desligue o fogo e incorpore suco de yuzu e óleo de sésamo apenas até o fim, para preservar os aromas de cítricos. Adicione também a raspa destinada ao caldo, guardando a da guarnição à parte.",
         "step_4": "Cozinhe os macarrão em água fervente de acordo com a espessura, drenando- os quando ainda estiverem elásticos; agite- os bem para eliminar o excesso de água.",
         "step_5": "Distribuir macarrão em tigelas pré- aquecidas e derramar o caldo de yuzu imediatamente.",
-        "step_6": "Junte o frango, o menma e meio ovo, deixando uma parte dos noodles à vista.",
+        "step_6": "Se a gema estiver cremosa, use apenas ovo pasteurizado expressamente adequado para servir sem cozedura. Com um ovo comum, adicione apenas ovo com clara e gema completamente firmes. Junte o frango, o menma e meio ovo, deixando uma parte dos noodles à vista.",
         "step_7": "Completa com pele de yuzu recém ralado e sirva imediatamente, antes que os macarrãos continuem a absorver o caldo."
       }
     }

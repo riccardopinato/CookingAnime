@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000057",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "status": "published",
   "inspirationTitle": "Gintama",
   "animeReferences": [
@@ -129,7 +129,7 @@
       "animeContext": "This recipe is thematically inspired by Gintama, Samurai Champloo. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "farina_di_riso_glutinoso": {
-          "name": "Gluteny rice flour (Shiratamako or Mochiko)",
+          "name": "glutinous rice flour (Shiratamako or Mochiko)",
           "note": null
         },
         "90ml_di_acqua_tiepida": {
@@ -271,7 +271,7 @@
           "note": null
         },
         "spiedini_di_bambu": {
-          "name": "Pinceles de bambú",
+          "name": "brochetas de bambú",
           "note": null
         }
       },
@@ -294,7 +294,7 @@
       "animeContext": "Cette recette s'inspire librement de Gintama, Samurai Champloo. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "farina_di_riso_glutinoso": {
-          "name": "farine de riz spiritueuse (Shiratamako ou Mochiko)",
+          "name": "farine de riz gluant (Shiratamako ou Mochiko)",
           "note": null
         },
         "90ml_di_acqua_tiepida": {
@@ -349,7 +349,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Gintama, Samurai Champloo inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "farina_di_riso_glutinoso": {
-          "name": "Reismehl, glutinös (Shiratamako oder Mochiko)",
+          "name": "Klebreismehl (Shiratamako oder Mochiko)",
           "note": null
         },
         "90ml_di_acqua_tiepida": {
@@ -404,7 +404,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Gintama, Samurai Champloo. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "farina_di_riso_glutinoso": {
-          "name": "Farinha de arroz de glúten (Shiratamako ou Mochiko)",
+          "name": "farinha de arroz glutinoso (Shiratamako ou Mochiko)",
           "note": null
         },
         "90ml_di_acqua_tiepida": {
@@ -436,7 +436,7 @@
           "note": null
         },
         "spiedini_di_bambu": {
-          "name": "broches de bambu",
+          "name": "espetos de bambu",
           "note": null
         }
       },

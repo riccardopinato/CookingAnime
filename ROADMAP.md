@@ -1,5 +1,10 @@
 # Roadmap
 
+## Quick Launch — source reconciliation 2026-12-15
+
+Factory baseline: `App-Factory-Core@d6b081c3ba374a580bd25248e6e9efe72f5a318f` (v27 ACTIVE / Golden Index v32).
+Observed main `6bc9bd94ff60c6e9385a54c0804c7249822809f8`; app version 0.10.0+10; [Development CI](https://github.com/riccardopinato/CookingAnime/actions/runs/48774507039) succeeded on that source. Product Bible records 162 runtime recipes, 160 original artworks and two fallback visuals. Keep existing stable IDs, catalog and product scope; no new recipes in this tranche. Before release: reconcile outstanding editorial/safety/rights reviews and exact artifact identity, run physical cooking/timer smoke, complete privacy/support/Data Safety/listing and owner Play gate. Monetization: PR #11 requires actual sandbox purchase/restore before merge; native advertising adapter not present in main, remains separate. No runtime, catalog, billing, provider, signing or certification change in this checkpoint. Prior roadmap and review gates remain binding.
+
 ## Maxi-step 1 — guided cooking + intelligent shopping (PR #92)
 
 Authorized user scope 2026-11-27: dedicated guided cooking flow; locally persisted progress/timer tied to stable recipe step IDs; screen-on only while cooking; from-recipe shopping addition with scalable quantities, conservative same-unit aggregation, user-editable categories and retrocompatibility. Six app locales updated. Design-App/RXN native visual adaptation for progress ring, restrained editorial card polish. Source/risks and expected tests: [MAXISTEP1_COOKING_SHOPPING_2026_11_27.md](docs/MAXISTEP1_COOKING_SHOPPING_2026_11_27.md). Exact-head development/emulator gates and verified merge determine implementation status; physical-device acceptance and background notifications are distinct future work.

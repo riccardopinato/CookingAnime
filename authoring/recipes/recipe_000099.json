@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000099",
-  "contentVersion": 6,
+  "contentVersion": 7,
   "status": "published",
   "inspirationTitle": "Samurai Champloo",
   "animeReferences": [
@@ -92,7 +92,7 @@
       "animeContext": "This recipe is thematically inspired by Samurai Champloo, Naruto. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "farina_di_riso_glutinoso": {
-          "name": "Gluteny rice flour (Shiratamako or Mochiko)",
+          "name": "glutinous rice flour (shiratamako or mochiko)",
           "note": null
         },
         "acqua_tiepida": {
@@ -104,18 +104,18 @@
           "note": null
         },
         "farina_di_soia_tostata": {
-          "name": "toasted soya floura (kinako) mixed with 1 teaspoon sugar",
+          "name": "roasted soy flour (kinako), mixed with 1 teaspoon of sugar",
           "note": null
         }
       },
       "steps": {
         "step_1": "Pour the rice flour into a bowl and add the water little at a time, kneading until the mass is smooth and soft, similar to the ear lobe.",
         "step_2": "Divide the dough into 12 equal portions and form compact balls without cracks.",
-        "step_3": "Bring to a boil an abundant pot of water and dive the dangos without overloading it.",
+        "step_3": "Bring plenty of water to a boil in a pot, then add the dango without overcrowding it.",
         "step_4": "When the balls go up to the surface, continue cooking for another 2 minutes to cook well the center.",
         "step_5": "Transfer them immediately into water and ice to stop cooking; drain them and dry them gently.",
-        "step_6": "Throw three dangos for each skewer and distribute over the smooth anko.",
-        "step_7": "Mix kinako and sugar, dust the skewers just before serving and consume them daily to keep them soft."
+        "step_6": "Thread three dango onto each skewer and top with smooth anko.",
+        "step_7": "Mix the kinako and sugar, dust the skewers just before serving and eat them the same day for the softest texture."
       }
     },
     "it": {
@@ -136,7 +136,7 @@
           "note": null
         },
         "farina_di_soia_tostata": {
-          "name": "farina di soia tostataaa (kinako) miscelata con 1 cucchiaino di zucchero",
+          "name": "farina di soia tostata (kinako), miscelata con 1 cucchiaino di zucchero",
           "note": null
         }
       },
@@ -188,7 +188,7 @@
       "animeContext": "Cette recette s'inspire librement de Samurai Champloo, Naruto. Il s'agit de rapprochements éditoriaux, et non d'affirmations sur une apparition dans un épisode ou un chapitre précis.",
       "ingredients": {
         "farina_di_riso_glutinoso": {
-          "name": "farine de riz spiritueuse (Shiratamako ou Mochiko)",
+          "name": "farine de riz gluant (shiratamako ou mochiko)",
           "note": null
         },
         "acqua_tiepida": {
@@ -207,10 +207,10 @@
       "steps": {
         "step_1": "Versez la farine de riz dans un bol et ajoutez de l'eau peu à peu, en pétrissant jusqu'à ce que la masse soit lisse et douce, semblable au lobe de l'oreille.",
         "step_2": "Diviser la pâte en 12 portions égales et forme des boules compactes sans fissures.",
-        "step_3": "Il porte à ébullition une casserole abondante d'eau et plonge les danses sans surcharger.",
+        "step_3": "Portez une grande quantité d’eau à ébullition et plongez-y les dango par petites quantités.",
         "step_4": "Quand les balles montent à flot, continuez la cuisson pendant 2 minutes pour bien cuire le centre.",
         "step_5": "Plonge-les aussitôt dans de l’eau glacée pour stopper la cuisson, puis égoutte-les et sèche-les délicatement.",
-        "step_6": "Mettez trois danses pour chaque brochette et distribuez au-dessus de l'anko lisse.",
+        "step_6": "Enfilez trois dango sur chaque brochette et recouvrez de pâte d’anko lisse.",
         "step_7": "Mélangez le kinako et le sucre, époussetez les brochettes juste avant de servir et consommez-les dans la journée pour les maintenir doux."
       }
     },
@@ -220,7 +220,7 @@
       "animeContext": "Dieses Rezept ist thematisch von Samurai Champloo, Naruto inspiriert. Es handelt sich um redaktionelle Bezüge, nicht um Behauptungen über Auftritte in bestimmten Folgen oder Kapiteln.",
       "ingredients": {
         "farina_di_riso_glutinoso": {
-          "name": "Reismehl, glutinös (Shiratamako oder Mochiko)",
+          "name": "Klebreismehl (Shiratamako oder Mochiko)",
           "note": null
         },
         "acqua_tiepida": {
@@ -252,7 +252,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Samurai Champloo, Naruto. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "farina_di_riso_glutinoso": {
-          "name": "Farinha de arroz de glúten (Shiratamako ou Mochiko)",
+          "name": "farinha de arroz glutinoso (shiratamako ou mochiko)",
           "note": null
         },
         "acqua_tiepida": {

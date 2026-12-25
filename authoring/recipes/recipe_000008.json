@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000008",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "status": "published",
   "inspirationTitle": "K-On!",
   "prepMinutes": 15,
@@ -113,10 +113,10 @@
         }
       },
       "steps": {
-        "cook_rice_filling": "Sauté the chicken and onion in a lightly oiled pan. Add the steamed rice and ketchup, then toss until the rice is evenly coated and hot. Cook the chicken until no raw centre remains before adding the rice. Fry the ketchup briefly against the hot pan before mixing it through so it loses its raw acidity and coats the grains rather than pooling.",
+        "cook_rice_filling": "Sauté the chicken and onion in a lightly oiled pan. Use a food thermometer to confirm at least 74°C (165°F) in the centre of the thickest piece of chicken; keep cooking if needed. Only then fry the ketchup briefly against the hot pan; add the steamed rice and toss until hot and evenly coated.",
         "shape_rice": "Shape the seasoned rice into a neat oval mound on a plate. Shape with a spoon rather than compressing hard; leaving a little air between the grains keeps the centre tender.",
         "beat_eggs": "Beat the eggs with the milk and a little salt and pepper. Strain the beaten eggs if you want an especially smooth omelette and let large bubbles settle for a minute.",
-        "cook_omelette": "Melt the butter in a clean pan over medium-low heat and cook the eggs as a soft, flexible omelette. Use medium-low heat and stop while the upper surface is still slightly glossy; the residual heat will finish it after it leaves the pan.",
+        "cook_omelette": "Melt the butter in a clean pan over medium-low heat and cook a soft, pliable omelette. Do not rely on a glossy surface or carryover heat. Before serving, check with a food thermometer that the centre of the egg dish reaches at least 71.1°C (160°F); keep cooking if needed.",
         "wrap_and_decorate": "Lay the omelette over the rice so it covers the mound, then decorate the top with a heart or short message in ketchup. Drape or wrap the omelette immediately while it is still flexible, then add ketchup decoration only after plating so the egg surface stays clean."
       },
       "description": "Japanese yoshoku comfort food made from ketchup-seasoned chicken rice wrapped in a soft omelette. A moist rice filling and an egg layer that stays flexible enough to drape are more important than trying to brown the omelette.",
@@ -159,10 +159,10 @@
         }
       },
       "steps": {
-        "cook_rice_filling": "Rosola pollo e cipolla in una padella con poco olio. Aggiungi il riso al vapore e il ketchup, quindi salta tutto finché il riso è caldo e condito in modo uniforme. Cuoci il pollo finché non resta parte cruda prima di aggiungere il riso. Fai soffriggere il ketchup per qualche secondo sulla padella calda prima di mescolarlo, così perde l’acidità cruda e avvolge i chicchi senza ristagnare.",
+        "cook_rice_filling": "Rosola pollo e cipolla in una padella con poco olio. Controlla con un termometro da cucina che il centro del boccone di pollo più spesso raggiunga almeno 74 °C; prosegui la cottura se necessario. Solo allora fai soffriggere brevemente il ketchup nella padella; unisci il riso al vapore e salta finché è caldo e ben condito.",
         "shape_rice": "Compatta il riso condito su un piatto dandogli una forma ovale e ordinata. Modella con il cucchiaio senza comprimere troppo: un po’ d’aria tra i chicchi mantiene il centro morbido.",
         "beat_eggs": "Sbatti le uova con il latte e un pizzico di sale e pepe. Se vuoi un’omelette particolarmente liscia filtra l’uovo sbattuto e lascia riposare un minuto perché le bolle grandi scompaiano.",
-        "cook_omelette": "Sciogli il burro in una padella pulita a fuoco medio-basso e cuoci le uova formando un’omelette morbida e flessibile. Usa fuoco medio-basso e fermati quando la superficie è ancora appena lucida: il calore residuo completerà la cottura fuori dalla padella.",
+        "cook_omelette": "Sciogli il burro in una padella pulita a fuoco medio-basso e forma un’omelette morbida e flessibile. Non fermare la cottura solo perché la superficie è lucida. Prima di servire, verifica con un termometro da cucina almeno 71,1 °C al centro della preparazione con le uova; prosegui la cottura se necessario.",
         "wrap_and_decorate": "Adagia l’omelette sul riso in modo da rivestirlo, poi disegna sopra un cuore o un breve messaggio con il ketchup. Adagia o avvolgi l’omelette subito, mentre è ancora flessibile, poi aggiungi la decorazione di ketchup solo sul piatto, così la superficie resta pulita."
       },
       "description": "Un classico comfort food yōshoku giapponese: riso al ketchup con pollo avvolto in un’omelette morbida. Conta più mantenere il ripieno umido e l’uovo flessibile da adagiare sul riso che cercare una forte doratura.",
@@ -205,10 +205,10 @@
         }
       },
       "steps": {
-        "cook_rice_filling": "Saltea el pollo y la cebolla con un poco de aceite. Añade el arroz y el ketchup y mezcla hasta que el arroz quede caliente y bien condimentado. Cocina el pollo por completo y sofríe brevemente el kétchup en la sartén antes de mezclarlo con el arroz.",
+        "cook_rice_filling": "Saltea el pollo y la cebolla con un poco de aceite. Comprueba con un termómetro de cocina que el centro del trozo de pollo más grueso alcance al menos 74 °C; sigue cocinando si hace falta. Solo entonces sofríe brevemente el kétchup en la sartén; añade el arroz al vapor y saltéalo hasta que esté caliente y bien condimentado.",
         "shape_rice": "Forma con el arroz un montículo ovalado y compacto sobre el plato. Da forma con una cuchara sin comprimir demasiado para mantener el arroz tierno.",
         "beat_eggs": "Bate los huevos con la leche y un poco de sal y pimienta. Para una tortilla más lisa, cuela el huevo batido y deja reposar un minuto para eliminar burbujas.",
-        "cook_omelette": "Derrite la mantequilla en una sartén limpia a fuego medio-bajo y prepara una tortilla blanda y flexible. Cocina a fuego medio-bajo y retira con la superficie aún ligeramente brillante; el calor residual termina la cocción.",
+        "cook_omelette": "Derrite la mantequilla en una sartén limpia a fuego medio-bajo y prepara una tortilla suave y flexible. No des por terminada la cocción por el brillo superficial. Antes de servir, comprueba con un termómetro de cocina que el centro de la preparación con huevo alcance al menos 71,1 °C; sigue cocinando si hace falta.",
         "wrap_and_decorate": "Coloca la tortilla sobre el arroz cubriéndolo y dibuja encima un corazón o un mensaje corto con ketchup. Coloca la tortilla mientras aún está flexible y decora con kétchup solo después de emplatar."
       },
       "description": "Comfort food yōshoku japonés con arroz de pollo al kétchup envuelto en una tortilla suave. Importa mantener el relleno húmedo y el huevo flexible.",
@@ -251,10 +251,10 @@
         }
       },
       "steps": {
-        "cook_rice_filling": "Faites revenir le poulet et l’oignon avec un peu d’huile. Ajoutez le riz et le ketchup puis mélangez jusqu’à ce que le riz soit chaud et uniformément assaisonné. Cuisez complètement le poulet et faites revenir brièvement le ketchup dans la poêle avant de l’incorporer au riz.",
+        "cook_rice_filling": "Faites revenir le poulet et l’oignon avec un peu d’huile. Vérifiez au thermomètre de cuisine qu’il fait au moins 74 °C au cœur du morceau de poulet le plus épais ; prolongez la cuisson si nécessaire. Seulement ensuite, faites revenir brièvement le ketchup dans la poêle ; ajoutez le riz cuit à la vapeur et faites sauter le tout jusqu’à ce qu’il soit chaud et uniformément assaisonné.",
         "shape_rice": "Formez un dôme ovale et compact de riz sur l’assiette. Formez à la cuillère sans trop tasser pour garder le riz tendre.",
         "beat_eggs": "Battez les œufs avec le lait, un peu de sel et de poivre. Pour une omelette plus lisse, filtrez les œufs battus et laissez les grosses bulles disparaître une minute.",
-        "cook_omelette": "Faites fondre le beurre dans une poêle propre à feu moyen-doux et cuisez une omelette souple. Cuisez à feu moyen-doux et arrêtez lorsque le dessus reste légèrement brillant; la chaleur résiduelle finira.",
+        "cook_omelette": "Faites fondre le beurre dans une poêle propre à feu moyen-doux et cuisez une omelette souple. Ne vous fiez pas à l’aspect brillant de la surface. Avant de servir, vérifiez à l’aide d’un thermomètre de cuisine que la préparation aux œufs atteint au moins 71,1 °C à cœur ; prolongez la cuisson si nécessaire.",
         "wrap_and_decorate": "Déposez l’omelette sur le riz pour l’envelopper puis dessinez un cœur ou un petit message avec du ketchup. Posez l’omelette encore souple puis décorez au ketchup seulement après dressage."
       },
       "description": "Comfort food yōshoku japonais: riz au poulet et ketchup enveloppé d’une omelette souple. Il faut garder la farce moelleuse et l’œuf flexible.",
@@ -297,10 +297,10 @@
         }
       },
       "steps": {
-        "cook_rice_filling": "Hähnchen und Zwiebel in wenig Öl anbraten. Reis und Ketchup hinzufügen und schwenken, bis alles heiß und gleichmäßig gewürzt ist. Huhn vollständig garen und Ketchup kurz direkt in der heißen Pfanne anrösten, bevor der Reis gemischt wird.",
+        "cook_rice_filling": "Hähnchen und Zwiebel in wenig Öl anbraten. Mit einem Küchenthermometer mindestens 74 °C im dicksten Hähnchenstück prüfen; bei Bedarf weitergaren. Erst dann den Ketchup kurz in der heißen Pfanne anrösten. Den gegarten Reis dazugeben und schwenken, bis er heiß und gleichmäßig gewürzt ist.",
         "shape_rice": "Den gewürzten Reis als kompakten ovalen Hügel auf einem Teller formen. Mit dem Löffel formen, nicht stark zusammendrücken, damit der Reis locker bleibt.",
         "beat_eggs": "Eier mit Milch sowie etwas Salz und Pfeffer verquirlen. Für besonders glattes Omelett die Eier passieren und große Blasen eine Minute setzen lassen.",
-        "cook_omelette": "Butter in einer sauberen Pfanne bei mittlerer bis niedriger Hitze schmelzen und ein weiches, biegsames Omelett garen. Bei mittlerer bis niedriger Hitze garen und abnehmen, wenn die Oberfläche noch leicht glänzt.",
+        "cook_omelette": "Butter in einer sauberen Pfanne bei mittlerer bis niedriger Hitze schmelzen und ein weiches, biegsames Omelett garen. Nicht allein nach dem Glanz der Oberfläche urteilen. Vor dem Servieren mit einem Küchenthermometer mindestens 71,1 °C im Kern der Eierspeise prüfen; bei Bedarf weitergaren.",
         "wrap_and_decorate": "Das Omelett über den Reis legen und oben mit Ketchup ein Herz oder eine kurze Nachricht zeichnen. Omelett noch flexibel auflegen und erst nach dem Anrichten mit Ketchup dekorieren."
       },
       "description": "Japanisches Yōshoku-Comfort-Food aus Ketchup-Hühnerreis in weichem Omelett. Wichtig sind saftiger Reis und eine flexible Eihülle.",
@@ -343,10 +343,10 @@
         }
       },
       "steps": {
-        "cook_rice_filling": "Refogue o frango e a cebola com um pouco de óleo. Junte o arroz e o ketchup e misture até aquecer e temperar por igual. Cozinhe o frango completamente e frite brevemente o ketchup na frigideira antes de misturar com o arroz.",
+        "cook_rice_filling": "Refogue o frango e a cebola com um pouco de óleo. Confirme com um termómetro de cozinha que o centro do pedaço mais grosso de frango atingiu pelo menos 74 °C; prolongue a cozedura se necessário. Só então refogue brevemente o ketchup na frigideira, junte o arroz cozido a vapor e salteie até ficar bem quente e uniformemente temperado.",
         "shape_rice": "Modele o arroz em um montinho oval e compacto no prato. Modele com colher sem comprimir demais para manter o arroz macio.",
         "beat_eggs": "Bata os ovos com o leite, sal e pimenta. Para uma omelete mais lisa, coe os ovos batidos e deixe bolhas grandes assentarem por um minuto.",
-        "cook_omelette": "Derreta a manteiga em uma frigideira limpa em fogo médio-baixo e faça uma omelete macia e flexível. Cozinhe em fogo médio-baixo e retire com a superfície ainda levemente brilhante; o calor residual termina.",
+        "cook_omelette": "Derreta a manteiga numa frigideira limpa em lume médio-brando e faça uma omelete macia e flexível. Não decida a cozedura só pelo brilho à superfície. Antes de servir, confirme com um termómetro de cozinha que o centro da preparação com ovos atingiu pelo menos 71,1 °C; prolongue a cozedura se necessário.",
         "wrap_and_decorate": "Cubra o arroz com a omelete e desenhe por cima um coração ou uma mensagem curta usando ketchup. Coloque a omelete ainda flexível e decore com ketchup somente depois de empratar."
       },
       "description": "Comfort food yōshoku japonês com arroz de frango e ketchup envolvido em omelete macia. O importante é manter o arroz úmido e o ovo flexível.",

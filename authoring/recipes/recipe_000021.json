@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000021",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "status": "published",
   "inspirationTitle": "March Comes in Like a Lion",
   "animeReferences": [
@@ -154,7 +154,7 @@
           "note": null
         },
         "eggs": {
-          "name": "Very fresh eggs, optional for dipping",
+          "name": "Pasteurized eggs suitable for use without cooking (optional for dipping)",
           "note": null
         },
         "soy_sauce": {
@@ -184,7 +184,7 @@
         "sear_beef": "Heat a wide shallow pot over medium-high heat with a small film of neutral oil or beef fat. Sear part of the beef for only 20–30 seconds per side, stopping as soon as the surface changes colour so it does not toughen.",
         "arrange_pot": "Move the beef to one side and arrange tofu, mushrooms, cabbage, scallions and shirataki in separate sections. Keep shirataki away from a large pile of raw beef so the pot heats evenly.",
         "simmer": "Pour in enough warishita to come roughly halfway up the ingredients. Cover loosely and simmer over medium-low heat for 8–10 minutes, adding the remaining beef near the end and cooking it only until just done.",
-        "serve": "Serve directly from the pot while bubbling gently. If using raw egg as the traditional dip, use pasteurized or very fresh eggs and follow local food-safety guidance; the dish is also complete without egg."
+        "serve": "Serve directly from the pot while it simmers gently. For the traditional uncooked dip, use only pasteurized eggs suitable for that use and follow the package directions. If unavailable, serve the sukiyaki without egg."
       }
     },
     "it": {
@@ -221,7 +221,7 @@
           "note": null
         },
         "eggs": {
-          "name": "Uova freschissime, facoltative per l’intingolo",
+          "name": "Uova pastorizzate, idonee al consumo senza cottura (facoltative per l’intingolo)",
           "note": null
         },
         "soy_sauce": {
@@ -251,7 +251,7 @@
         "sear_beef": "Scalda una pentola bassa e larga a fuoco medio-alto con un velo d’olio neutro o grasso di manzo. Scottane una parte per soli 20–30 secondi per lato, fermandoti appena cambia colore per non indurirla.",
         "arrange_pot": "Sposta il manzo da un lato e disponi tofu, funghi, cavolo, cipollotti e shirataki in settori separati. Evita di ammucchiare gli shirataki contro molta carne cruda, così il calore resta uniforme.",
         "simmer": "Versa warishita fino a raggiungere circa metà altezza degli ingredienti. Copri parzialmente e lascia sobbollire a fuoco medio-basso 8–10 minuti; aggiungi il manzo rimasto verso la fine e cuocilo solo finché non è più crudo.",
-        "serve": "Porta la pentola in tavola ancora in leggero fremito. Se scegli l’uovo crudo tradizionale usa uova pastorizzate o freschissime e segui le indicazioni di sicurezza alimentare locali; il sukiyaki è completo anche senza uovo."
+        "serve": "Porta la pentola in tavola ancora in leggero fremito. Se vuoi l’intingolo tradizionale senza cottura, usa solo uova pastorizzate idonee a questo uso e segui le indicazioni in etichetta. Se non le trovi, servi il sukiyaki senza uovo."
       }
     },
     "es": {
@@ -288,7 +288,7 @@
           "note": null
         },
         "eggs": {
-          "name": "Huevos muy frescos, opcionales",
+          "name": "Huevos pasteurizados aptos para consumo sin cocción (opcionales para mojar)",
           "note": null
         },
         "soy_sauce": {
@@ -318,7 +318,7 @@
         "sear_beef": "Calienta una cazuela baja y ancha a fuego medio-alto con una película de aceite o grasa de ternera. Marca parte de la carne 20–30 segundos por lado, solo hasta que cambie de color.",
         "arrange_pot": "Aparta la carne y coloca tofu, setas, col, cebolletas y shirataki en secciones. Distribúyelos sin amontonarlos para que el calor llegue de forma uniforme.",
         "simmer": "Vierte warishita hasta cubrir aproximadamente la mitad de los ingredientes. Tapa parcialmente y cocina 8–10 minutos a fuego medio-bajo; añade el resto de la carne al final y cocínala solo hasta el punto deseado.",
-        "serve": "Sirve directamente de la cazuela. Si utilizas huevo crudo como salsa tradicional, emplea huevos pasteurizados o muy frescos y sigue las recomendaciones locales de seguridad alimentaria."
+        "serve": "Sirve directamente de la cazuela mientras hierve suavemente. Para el acompañamiento tradicional sin cocción, usa solo huevos pasteurizados aptos para ese uso y sigue las instrucciones de la etiqueta. Si no los encuentras, sirve el sukiyaki sin huevo."
       }
     },
     "fr": {
@@ -355,7 +355,7 @@
           "note": null
         },
         "eggs": {
-          "name": "Œufs très frais, facultatifs",
+          "name": "Œufs pasteurisés adaptés à une consommation sans cuisson (facultatifs pour la sauce)",
           "note": null
         },
         "soy_sauce": {
@@ -385,7 +385,7 @@
         "sear_beef": "Chauffez une cocotte basse et large à feu moyen-vif avec un film d’huile ou de graisse de bœuf. Saisissez une partie de la viande 20–30 secondes par face, juste jusqu’au changement de couleur.",
         "arrange_pot": "Repoussez le bœuf sur le côté et rangez tofu, champignons, chou, ciboules et shirataki en zones distinctes afin que la chaleur circule régulièrement.",
         "simmer": "Versez la warishita jusqu’à mi-hauteur environ. Couvrez partiellement et laissez frémir 8–10 minutes à feu moyen-doux; ajoutez le reste du bœuf vers la fin et cuisez-le juste à point.",
-        "serve": "Servez directement dans la cocotte. Si vous utilisez l’œuf cru traditionnel, choisissez des œufs pasteurisés ou très frais et respectez les consignes locales de sécurité alimentaire."
+        "serve": "Servez directement dans la cocotte encore frémissante. Pour la sauce traditionnelle sans cuisson, utilisez uniquement des œufs pasteurisés adaptés à cet usage et suivez les indications de l’emballage. À défaut, servez le sukiyaki sans œuf."
       }
     },
     "de": {
@@ -422,7 +422,7 @@
           "note": null
         },
         "eggs": {
-          "name": "Sehr frische Eier, optional",
+          "name": "Pasteurisierte Eier, zum Verzehr ohne Erhitzen geeignet (optional zum Dippen)",
           "note": null
         },
         "soy_sauce": {
@@ -452,7 +452,7 @@
         "sear_beef": "Einen breiten flachen Topf bei mittelhoher Hitze mit wenig neutralem Öl oder Rinderfett erhitzen. Einen Teil des Fleisches nur 20–30 Sekunden je Seite anbraten, bis es gerade die Farbe ändert.",
         "arrange_pot": "Fleisch zur Seite schieben und Tofu, Pilze, Kohl, Frühlingszwiebeln und Shirataki in getrennten Bereichen anordnen, damit alles gleichmäßig erhitzt.",
         "simmer": "Warishita bis ungefähr zur halben Höhe der Zutaten angießen. Teilweise abdecken und 8–10 Minuten bei mittlerer bis niedriger Hitze köcheln; restliches Fleisch erst gegen Ende kurz garen.",
-        "serve": "Direkt aus dem Topf servieren. Für den traditionellen Dip nur pasteurisierte oder sehr frische rohe Eier verwenden und lokale Lebensmittelsicherheitsregeln beachten."
+        "serve": "Direkt aus dem noch leicht köchelnden Topf servieren. Für den traditionellen ungegarten Dip nur pasteurisierte, dafür geeignete Eier verwenden und die Packungsangaben beachten. Sind keine erhältlich, Sukiyaki ohne Ei servieren."
       }
     },
     "pt": {
@@ -489,7 +489,7 @@
           "note": null
         },
         "eggs": {
-          "name": "Ovos muito frescos, opcionais",
+          "name": "Ovos pasteurizados próprios para consumo sem cozedura (opcionais para o molho)",
           "note": null
         },
         "soy_sauce": {
@@ -519,7 +519,7 @@
         "sear_beef": "Aqueça uma panela larga e baixa em fogo médio-alto com uma película de óleo neutro ou gordura bovina. Sele parte da carne por apenas 20–30 segundos de cada lado, até mudar de cor.",
         "arrange_pot": "Empurre a carne para um lado e distribua tofu, cogumelos, acelga, cebolinha e shirataki em setores separados para aquecer de modo uniforme.",
         "simmer": "Adicione warishita até cerca de metade da altura dos ingredientes. Tampe parcialmente e cozinhe 8–10 minutos em fogo médio-baixo; acrescente o restante da carne no fim e cozinhe apenas até o ponto desejado.",
-        "serve": "Sirva diretamente da panela. Se usar ovo cru como acompanhamento tradicional, prefira ovos pasteurizados ou muito frescos e siga as orientações locais de segurança alimentar."
+        "serve": "Sirva diretamente da panela, ainda em lume brando. Para o molho tradicional sem cozedura, use apenas ovos pasteurizados próprios para esse fim e siga as instruções da embalagem. Se não os encontrar, sirva o sukiyaki sem ovo."
       }
     }
   }

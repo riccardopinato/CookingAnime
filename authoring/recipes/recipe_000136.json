@@ -1,7 +1,7 @@
 {
   "authoringVersion": 1,
   "id": "recipe_000136",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "status": "published",
   "inspirationTitle": "Demon Slayer",
   "animeReferences": [
@@ -102,7 +102,7 @@
       "animeContext": "This recipe is thematically inspired by Demon Slayer, Samurai Champloo. These are editorial associations, not claims of appearances in specific episodes or chapters.",
       "ingredients": {
         "tofu_solido": {
-          "name": "solid tofu (pressed and dried)",
+          "name": "Firm tofu, pressed and patted dry",
           "note": null
         },
         "miso_rosso_o_bianco": {
@@ -127,13 +127,13 @@
         }
       },
       "steps": {
-        "step_1": "Press the tofu to remove excess water, dry it and cut it into thick rectangles enough to be infiltrated without breaking.",
+        "step_1": "Press the tofu to remove excess water, pat it dry and cut it into rectangles thick enough to skewer without breaking.",
         "step_2": "Insert the skewers gently and pat the surface again.",
         "step_3": "Mix miso, sugar, mirin and sake in a saucepan and cook over low heat for about 2 minutes until the glaze is smooth and dense enough to stick.",
         "step_4": "Grill the tofu 2-3 minutes per side on a hot plate, until a slight gilding appears.",
         "step_5": "Brush a first time with miso sauce and let dry for about 30 seconds.",
         "step_6": "Brush on a second layer of miso glaze and place the tofu skewers under the broiler for 1–2 minutes. Watch continuously because the sweet glaze burns easily.",
-        "step_7": "Complete with toasted sesame and hot servi."
+        "step_7": "Sprinkle with toasted sesame seeds and serve hot."
       }
     },
     "it": {
@@ -182,7 +182,7 @@
       "animeContext": "Esta receta está inspirada temáticamente en Demon Slayer, Samurai Champloo. Son asociaciones editoriales, no afirmaciones de apariciones en episodios o capítulos concretos.",
       "ingredients": {
         "tofu_solido": {
-          "name": "tofu sólido (prestado y secado)",
+          "name": "Tofu firme, prensado y bien seco en la superficie",
           "note": null
         },
         "miso_rosso_o_bianco": {
@@ -247,11 +247,11 @@
         }
       },
       "steps": {
-        "step_1": "Pressez le tofu pour éliminer l'excès d'eau, sèchez-le et coupez-le en rectangles suffisamment épais pour pouvoir être infiltrés sans se casser.",
+        "step_1": "Pressez le tofu pour retirer l’excès d’eau, épongez-le puis coupez-le en rectangles assez épais pour les enfiler sur des brochettes sans les casser.",
         "step_2": "Insérez les brochettes délicatement et tamponnez à nouveau la surface.",
         "step_3": "Mélanger miso, sucre, mirin et saké dans une casserole et cuire à feu doux pendant environ 2 minutes, jusqu'à ce que le glaçage soit lisse et assez dense pour adhérer.",
         "step_4": "Grille le tofu 2-3 minutes par côté sur la plaque bien chaude, jusqu'à ce qu'une légère dorure apparaît.",
-        "step_5": "Stylo une première fois avec la sauce miso et laisse sécher pendant environ 30 secondes.",
+        "step_5": "Badigeonnez d’une première couche de sauce au miso et laissez sécher environ 30 secondes.",
         "step_6": "Appliquez une deuxième couche de glaçage au miso sur le tofu et passez les brochettes sous le gril du four pendant 1 à 2 minutes. Surveillez sans interruption, car le glaçage sucré brûle facilement.",
         "step_7": "Complétez avec du sésame grillé et servez chaud."
       }
@@ -302,7 +302,7 @@
       "animeContext": "Esta receita inspira-se tematicamente em Demon Slayer, Samurai Champloo. São associações editoriais, não alegações de aparições em episódios ou capítulos específicos.",
       "ingredients": {
         "tofu_solido": {
-          "name": "tofu sólido (preenchido e seco)",
+          "name": "Tofu firme, prensado e seco com papel",
           "note": null
         },
         "miso_rosso_o_bianco": {
@@ -328,12 +328,12 @@
       },
       "steps": {
         "step_1": "Pressione o tofu para remover o excesso de água, seque-o e corte-o em retângulos suficientemente grossos para espetar sem quebrar.",
-        "step_2": "Insira os broches suavemente e bata novamente na superfície.",
+        "step_2": "Espete os pedaços de tofu com cuidado e volte a secar-lhes a superfície com papel.",
         "step_3": "Misture miso, açúcar, mirin e sake em uma panela e cozinhe a fogo lento por cerca de 2 minutos até que o esmalte seja suave e denso o suficiente para colar.",
         "step_4": "Grelhe o tofu 2–3 minutos de cada lado numa chapa bem quente, até alourar ligeiramente.",
-        "step_5": "Escove uma primeira vez com molho miso e deixe secar por cerca de 30 segundos.",
+        "step_5": "Pincele com uma primeira camada de molho de miso e deixe secar cerca de 30 segundos.",
         "step_6": "Pincele o tofu com uma segunda camada de molho de miso e leve ao grill do forno durante 1–2 minutos, vigiando sempre, pois o açúcar queima facilmente.",
-        "step_7": "Completo com sésamo torrado e servos quentes."
+        "step_7": "Polvilhe com sementes de sésamo tostadas e sirva quente."
       }
     }
   }
