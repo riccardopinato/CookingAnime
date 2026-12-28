@@ -35,7 +35,7 @@ Recipe _recipe(String id, String title, double grams, {String unit = 'g'}) =>
     );
 
 class _TrackedShoppingRepository extends SharedPreferencesShoppingRepository {
-  _TrackedShoppingRepository(SharedPreferences prefs) : super(prefs);
+  _TrackedShoppingRepository(super.prefs);
 
   Future<void>? lastSave;
 
