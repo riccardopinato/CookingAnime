@@ -34,6 +34,16 @@ Recipe _recipe(String id, String title, double grams, {String unit = 'g'}) =>
       steps: const [RecipeStep(id: 'step_one', text: 'Cook the rice.')],
     );
 
+class _TrackedShoppingRepository extends SharedPreferencesShoppingRepository {
+  _TrackedShoppingRepository(super.prefs);
+
+  Future<void>? lastSave;
+
+  @override
+  Future<void> saveItems(List<ShoppingItem> items) =>
+      lastSave = super.saveItems(items);
+}
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
@@ -71,6 +81,67 @@ void main() {
     expect(container.read(shoppingProvider).firstWhere((i) => i.id == rice.id).category, 'pantry');
     notifier.setCategory(rice.id, 'invalid');
     expect(container.read(shoppingProvider).firstWhere((i) => i.id == rice.id).category, 'pantry');
+  });
+
+  test('malformed stored rows do not prevent recovery of valid shopping items',
+      () async {
+    const key = 'shopping_list_items_v1';
+    const rows = [
+      '{"id":"first","name":"Rice","recipeSource":"Manual","isBought":true}',
+      '{"id":7,"name":"Broken","recipeSource":"Manual"}',
+      '{"id":"bad-quantity","name":"Salt","recipeSource":"Manual","quantity":"2"}',
+      '{"id":"bad-bought","name":"Milk","recipeSource":"Manual","isBought":1}',
+      '{"id":"missing-name","recipeSource":"Manual"}',
+      '{"id":"overflow","name":"Sugar","recipeSource":"Import","quantity":1e999}',
+      '[1,2]',
+      '{invalid json',
+      '{invalid json',
+      '{"id":"last","name":"Oil","recipeSource":"Recipe","quantity":2,"unit":"ml","category":"pantry"}',
+    ];
+    SharedPreferences.setMockInitialValues({key: rows});
+    final prefs = await SharedPreferences.getInstance();
+    final repository = _TrackedShoppingRepository(prefs);
+    final container = ProviderContainer(
+      overrides: [shoppingRepositoryProvider.overrideWithValue(repository)],
+    );
+    addTearDown(container.dispose);
+
+    final items = container.read(shoppingProvider);
+    expect(items.map((item) => item.id), ['first', 'last']);
+    expect(items.first.isBought, isTrue);
+    expect(items.last.displayText, '2 ml Oil');
+    expect(items.last.category, 'pantry');
+    // Reading must not silently rewrite the persisted list.
+    expect(prefs.getStringList(key), rows);
+
+    final rejected = rows.sublist(1, rows.length - 1);
+    void expectRejectedPreserved() {
+      final persisted = prefs.getStringList(key)!;
+      expect(persisted.where(rejected.contains), rejected);
+      expect(persisted.length, repository.loadItems().length + rejected.length);
+    }
+
+    final notifier = container.read(shoppingProvider.notifier);
+    notifier.toggle('first');
+    await repository.lastSave!;
+    expect(repository.loadItems().first.isBought, isFalse);
+    expectRejectedPreserved();
+
+    notifier.remove('last');
+    await repository.lastSave!;
+    expect(repository.loadItems().map((item) => item.id), ['first']);
+    expectRejectedPreserved();
+
+    notifier.addManual('Tea', 'Manual');
+    await repository.lastSave!;
+    expect(repository.loadItems().map((item) => item.name), ['Rice', 'Tea']);
+    expectRejectedPreserved();
+
+    // Repeated ordinary writes must not duplicate the rejected raw rows.
+    notifier.toggle('first');
+    await repository.lastSave!;
+    expect(repository.loadItems().first.isBought, isTrue);
+    expectRejectedPreserved();
   });
 
   test('legacy shopping data remains readable without category or quantity', () async {
