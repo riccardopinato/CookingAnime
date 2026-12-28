@@ -31,7 +31,7 @@ Delta: deterministic platform generation + F2 Python authoring gates. Production
 4) Entitlement Contract
 Source: golden/monetization/GOLDEN_ENTITLEMENT_CONTRACT_FLUTTER_v1.txt
 Targets: lib/core/monetization/*
-Boundary: provider-agnostic only; no billing SDK claim.
+Boundary: provider-agnostic UI; F4B QA candidate ports in_app_purchase from PR #11. Reference only: golden/monetization/GOLDEN_PLAY_BILLING_LIFETIME_ENTITLEMENT_FLUTTER_v1_DRAFT.txt (NEEDS_REVIEW / CANDIDATE, no promotion). Debug Android only; receipt-presence QA, isolated qaOverride cache, no production provider verification.
 
 5) Agent Governance / Code Hygiene
 Sources:
@@ -87,7 +87,9 @@ Targets:
 - docs/PRIVACY_STORE_CHECKLIST.md
 Boundary:
 - F4A mounts the fail-closed consent/privacy architecture only;
-- no AdMob SDK, live ad request, production AdMob ID or billing provider is added;
+- F4C QA candidate adds google_mobile_ads 9.1.0/UMP from World-Days@c96cc963f1e1e339bc1fb6012bc16ee10d9919e0; no live ad unit IDs or production commerce;
+- banner_request_epoch.dart reused unchanged (blob 05e04a116aaf8847caae67b047b4c9a0c99389b0); adapter and banner use shared Riverpod consent/ProductLimits, no donor commercial configuration;
+- QA debug Android only, production off, Web no-op;
 - future provider eligibility must resolve per launch and may not be reconstructed from persisted local preference.
 
 PROCESS GUIDANCE APPLIED
@@ -98,8 +100,8 @@ PROCESS GUIDANCE APPLIED
 
 NOT MOUNTED YET
 - Google Auth: no login required.
-- AdMob SDK: planned, not live; F4A consent/privacy gate implemented.
-- Billing provider: planned, not live.
+- AdMob SDK: F4C QA candidate only; provider and physical gates open.
+- Billing provider: F4B debug QA adapter candidate; production verification and actual sandbox evidence pending, not live.
 - Notifications: no current need.
 - Backup/Recovery: later.
 - Offline Content Packs: later.

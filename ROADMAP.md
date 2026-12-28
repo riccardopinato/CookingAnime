@@ -312,7 +312,9 @@ Exit:
 - PASS: tests prove local allow alone cannot reach the ad-request path;
 - PASS: no ad/billing SDK or production identifier added in F4A.
 
-### F4B — Entitlement + one-time purchase seam — NEXT
+### F4B — Entitlement + one-time purchase seam — QA CANDIDATE / NOT VERIFIED
+
+15 December 2026: port of PR #11 onto `cd1cd34c4507e398565bd2828d8b10efac96ab98`, preserving newer catalog, guided cooking and shopping changes. All existing scope and exit gates retained. Sandbox receipt-presence checks are QA-only, not production verification. Both environment flags are disabled outside debug Android; sandbox cache cannot grant production entitlement. Reject unverified receipts without acknowledgement. CI, exact APK identity, actual license tester purchase/restore, production verification/revocation/refund contract and actual F4C AdMob/UMP physical proof remain open. No Store publication or expenditure authorized.
 
 Delivers:
 - keep the existing provider-agnostic entitlement contract as the UI source of truth;
@@ -332,6 +334,8 @@ Exit:
 - UI does not directly depend on a billing SDK.
 
 ### F4C — Safe adaptive browsing ads
+
+2026-12-15 combined candidate: source #105 @ 21ad742b857d9b97e418f4c75186e38ce12e8cbb and #106 @ 766adf817a632e9a13e25747f61f8f779e25d62e, independent exact-head CI/review PASS before integration. Shared ProductLimits, UMP per-launch refresh/form, privacy options, one adaptive Explore slot, no cooking or covered route; QA opt-in only. New combined tests and exact APK required, no inherited provider proof. See docs/MONETIZATION_COMBINED_QA.md. Owner deferred Play Console.
 
 Delivers:
 - adaptive banner placement only on low-interruption browsing surfaces;

@@ -7,6 +7,10 @@ on:
       - 'assets/catalog/**'
       - 'authoring/recipes/**'
       - 'test/**'
+      - 'pubspec.yaml'
+      - 'pubspec.lock'
+      - 'tool/configure_ads_qa.py'
+      - 'tool/bootstrap_platforms.sh'
       - 'tool/android_emulator_acceptance.py'
       - 'tool/android_emulator_acceptance.sh'
       - 'tool/tests/test_android_emulator_acceptance.py'
@@ -43,7 +47,9 @@ jobs:
           java-version: '17'
       - name: Build a separate x86-64 debug APK for emulator only
         run: |
-          ./tool/bootstrap_platforms.sh
+          COOKING_EMULATOR_OFFLINE=1 ./tool/bootstrap_platforms.sh
+          mkdir -p build/emulator-acceptance
+          cp android/app/src/debug/AndroidManifest.xml build/emulator-acceptance/offline-debug-overlay.xml
           flutter pub get
           flutter build apk --debug --target-platform android-x64
           test -s build/app/outputs/flutter-apk/app-debug.apk

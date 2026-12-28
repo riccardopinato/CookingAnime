@@ -11,7 +11,7 @@ Factory baseline: `riccardopinato/App-Factory-Core@24971bfc4913d4d9be399c138185f
 - `.github/workflows/dev-checks.yml`
 
 ## Scope and evidence boundary
-Canonical repository is CookingAnime, replacing the redirecting In-Cucina-con-gli-Anime name. No live ads, billing or auth SDK in scoped Flutter source; future ads/Premium ideas are not active capabilities. Production signing, published privacy, complete privacy inventory, physical QA and Play metadata unverified.
+Canonical repository is CookingAnime, replacing the redirecting In-Cucina-con-gli-Anime name. The historical source-only profile differs from this combined QA preview. Billing and Mobile Ads SDKs are packaged with debug-only opt-in. The FGS gate conservatively stays open because the previous combined APK declared generic FOREGROUND_SERVICE; no running service is inferred. No live ads, purchases or auth are enabled. Production signing, published privacy, complete privacy inventory, physical QA and Play metadata unverified.
 
 The 14 gate states are provisional declarations, not certification. A conditional NOT_APPLICABLE requires source/SDK/merged-manifest confirmation for the exact release. All ten common gates remain NOT_VERIFIED. Links are null rather than fabricated URLs. Repository-relative documents are evidence pointers, not legal/Store attestation. No user data, app implementation, build, signing, distribution or Play settings were changed.
 

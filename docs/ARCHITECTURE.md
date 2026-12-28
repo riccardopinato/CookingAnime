@@ -130,7 +130,7 @@ F4A keeps two privacy gates distinct:
 
 ProductLimits.canRequestAds is true only when the user is not entitled to ad suppression, the local preference explicitly allows ads, and a trusted provider adapter has resolved the current launch as ad-eligible.
 
-Persisted local preference never becomes trusted provider consent by itself. Billing/RevenueCat/Play/StoreKit and AdMob/UMP remain future adapters behind these seams.
+Persisted local preference never becomes trusted provider consent by itself. F4B QA candidate adds PurchaseGateway, PurchaseVerifier and isolated entitlement persistence behind the existing boundary. The native store adapter is debug Android only in environment configuration; Web remains no-op. Receipt presence is not cryptographic or server verification. Fresh sandbox grants are tagged qaOverride and cache reads offlineCache only when both QA flags are active. A verified delivery precedes acknowledgement; unverified events do not acknowledge. F4C adds a conditional native AdMob/UMP adapter and AdsConsentController feeding ephemeral QA consent into the existing provider seam. Banner eligibility depends on ProductLimits, debug opt-in, route visibility and foreground state; epoch invalidation prevents stale loads. Web is no-op for both providers. Production Billing and advertising remain disabled. Combined QA must demonstrate the transition from free to Lifetime with no new ad requests.
 
 ## Presentation
 
