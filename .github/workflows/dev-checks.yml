@@ -55,16 +55,7 @@ jobs:
       - name: Validate materialized recipe catalog
         run: python3 tool/validate_recipe_catalog.py
 
-      - name: Upload materialized recipe content
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: recipe-content-materialized
-          path: |
-            assets/recipe_artwork/
-            assets/catalog/
-          if-no-files-found: error
-          retention-days: 7
-
+      # Reproducible recipe output stays in the job; retain no content archive.
       - name: Check recipe-content materialization drift
         run: git diff --exit-code -- assets/recipe_artwork assets/catalog
 
@@ -336,23 +327,16 @@ jobs:
           } > build/play-internal/BUILD_EVIDENCE.txt
           cat build/play-internal/BUILD_EVIDENCE.txt
 
-      - name: Upload signed Play internal AAB and provenance
+      # Public repository artifacts are not private distribution. Preserve
+      # the explicit signature gate, but retain only its named text evidence.
+      - name: Upload signed Play internal build provenance only
         if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.sign_internal && steps.scope.outputs.full == 'true'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: cooking-anime-play-internal-signed-aab
-          path: build/play-internal/
+          name: cooking-anime-play-internal-signed-aab-evidence
+          path: build/play-internal/BUILD_EVIDENCE.txt
           if-no-files-found: error
           retention-days: 30
-
-      - name: Upload Android ARM64 internal APK
-        if: steps.scope.outputs.full == 'true'
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: in-cucina-con-gli-anime-arm64-${{ steps.android_signing.outputs.mode }}
-          path: build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
-          if-no-files-found: error
-          retention-days: 14
 
       - name: Upload Android identity report
         if: steps.scope.outputs.full == 'true'

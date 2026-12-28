@@ -33,7 +33,13 @@ Required GitHub Actions Secrets:
 
 The workflow restores the private keystore only inside the runner and writes an ignored `android/key.properties` file. The generated Gradle scaffold uses that persistent identity when all four secrets exist.
 
-If none of the secrets exists, development CI falls back to ephemeral debug signing and labels the APK artifact accordingly. A partially configured secret set fails closed.
+If none of the secrets exists, development CI falls back to ephemeral debug signing for the build gate and labels the identity evidence accordingly. A partially configured secret set fails closed.
+
+### Public CI retention boundary
+
+Development checks still materialize and validate the catalog, build the release APK when the full scope is required, and verify its identity and DEX evidence. Ordinary PR/main runs retain only the named technical reports, not the APK, materialized recipe catalog, artwork or Web build. The explicit main-only `sign_internal` dispatch retains signature-verified `BUILD_EVIDENCE.txt` only; no signed APK or AAB is retained as a public repository artifact. The build, signature checks and candidate upload-key fingerprint remain unchanged.
+
+A public GitHub Actions artifact is not a qualified private custody channel. Private delivery of a signed build requires a separately approved and verified channel; building or retaining evidence does not authorize distribution or Play upload. The historical runs and device checks below remain historical evidence, not a current downloadable release or private-custody certification.
 
 ## Version code
 
@@ -41,7 +47,7 @@ The CI Android build passes:
 
 `--build-number="$GITHUB_RUN_NUMBER"`
 
-The Development checks workflow run number is monotonically increasing, so later APK artifacts have a higher Android versionCode than earlier artifacts from the same workflow.
+The Development checks workflow run number is monotonically increasing, so later APK builds have a higher Android versionCode than earlier builds from the same workflow.
 
 ## Verification
 
