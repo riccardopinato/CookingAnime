@@ -29,16 +29,31 @@ class CookingSession {
     if (deadlineEpochMs != null) 'deadlineEpochMs': deadlineEpochMs,
   };
 
+  static int? _nonnegativeInt(Object? value) {
+    if (value is! num || !value.isFinite || value < 0) return null;
+    final integer = value.toInt();
+    return integer >= 0 && integer == value ? integer : null;
+  }
+
   factory CookingSession.fromJson(Map<String, dynamic> json) {
     final completed = json['completedStepIds'];
+    final rawTimerId = json['timerStepId'];
+    final timerId = rawTimerId is String ? rawTimerId : null;
+    final remaining = _nonnegativeInt(json['remainingSeconds']);
+    final rawDeadline = json['deadlineEpochMs'];
+    final deadline = _nonnegativeInt(rawDeadline);
+    // Timer corruption is independent of valid step/completion history.
+    // A malformed deadline must not silently become a paused timer.
+    final validTimer = timerId != null && timerId.isNotEmpty &&
+        remaining != null && (rawDeadline == null || deadline != null);
     return CookingSession(
       stepId: json['stepId'] is String ? json['stepId'] as String : '',
       completedStepIds: completed is List
           ? completed.whereType<String>().toList(growable: false)
           : const [],
-      timerStepId: json['timerStepId'] as String?,
-      remainingSeconds: (json['remainingSeconds'] as num?)?.toInt(),
-      deadlineEpochMs: (json['deadlineEpochMs'] as num?)?.toInt(),
+      timerStepId: validTimer ? timerId : null,
+      remainingSeconds: validTimer ? remaining : null,
+      deadlineEpochMs: validTimer ? deadline : null,
     );
   }
 }
