@@ -32,6 +32,7 @@ class _CookingModeScreenState extends State<CookingModeScreen>
   int? _deadlineEpochMs;
   Timer? _ticker;
   bool _ready = false;
+  bool _preserveUnreadableStoredValue = false;
   bool _timerNoticeShown = false;
 
   String get _storageKey => 'cooking_progress_v1_${widget.recipe.id}';
@@ -60,9 +61,9 @@ class _CookingModeScreenState extends State<CookingModeScreen>
   Future<void> _load() async {
     final prefs = await SharedPreferences.getInstance();
     if (!mounted) return;
-    final saved = prefs.getString(_storageKey);
+    final saved = prefs.get(_storageKey);
     CookingSession? session;
-    if (saved != null) {
+    if (saved is String) {
       try {
         final decoded = jsonDecode(saved);
         if (decoded is Map<String, dynamic>) {
@@ -77,6 +78,9 @@ class _CookingModeScreenState extends State<CookingModeScreen>
     final validIds = widget.recipe.steps.map((s) => s.id).toSet();
     setState(() {
       _prefs = prefs;
+      // Do not replace an entirely unreadable value on a view-only exit.
+      // A deliberate edit still starts a fresh, valid session.
+      _preserveUnreadableStoredValue = saved != null && session == null;
       if (session != null) {
         if (validIds.contains(session.stepId)) {
           _currentStepId = session.stepId;
@@ -100,6 +104,7 @@ class _CookingModeScreenState extends State<CookingModeScreen>
   void _save() {
     final prefs = _prefs;
     if (prefs == null) return;
+    _preserveUnreadableStoredValue = false;
     final payload = CookingSession(
       stepId: _currentStepId ?? widget.recipe.steps.first.id,
       completedStepIds: _completed.toList(growable: false),
@@ -235,7 +240,7 @@ class _CookingModeScreenState extends State<CookingModeScreen>
     WidgetsBinding.instance.removeObserver(this);
     _keepScreenAwake(false);
     _ticker?.cancel();
-    _save();
+    if (!_preserveUnreadableStoredValue) _save();
     super.dispose();
   }
 

@@ -155,6 +155,57 @@ void main() {
         contains('"deadlineEpochMs":$deadline'));
   });
 
+  testWidgets('wrong preference type opens and is preserved until an edit',
+      (tester) async {
+    const key = 'cooking_progress_v1_recipe_ui_resume';
+    SharedPreferences.setMockInitialValues({key: true});
+    await tester.pumpWidget(_app());
+    await tester.pumpAndSettle();
+    expect(find.text('Passaggio 1 / 2'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump();
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.get(key), isTrue);
+
+    await tester.pumpWidget(_app());
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Segna come completato'));
+    await tester.pumpAndSettle();
+    final saved = jsonDecode(prefs.getString(key)!) as Map<String, dynamic>;
+    expect(saved['completedStepIds'], ['wash']);
+    expect(tester.takeException(), isNull);
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump();
+  });
+
+  testWidgets('malformed timer does not erase otherwise valid progress',
+      (tester) async {
+    const key = 'cooking_progress_v1_recipe_ui_resume';
+    SharedPreferences.setMockInitialValues({
+      key: jsonEncode({
+        'stepId': 'cook',
+        'completedStepIds': ['wash'],
+        'timerStepId': 'cook',
+        'remainingSeconds': 30,
+        'deadlineEpochMs': 'invalid',
+      }),
+    });
+    await tester.pumpWidget(_app());
+    await tester.pumpAndSettle();
+    expect(find.text('Passaggio 2 / 2'), findsOneWidget);
+    expect(find.text('1 / 2'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump();
+    final prefs = await SharedPreferences.getInstance();
+    final saved = jsonDecode(prefs.getString(key)!) as Map<String, dynamic>;
+    expect(saved['stepId'], 'cook');
+    expect(saved['completedStepIds'], ['wash']);
+    expect(saved.containsKey('timerStepId'), isFalse);
+    expect(saved.containsKey('deadlineEpochMs'), isFalse);
+  });
+
   testWidgets('stale step ids do not corrupt restored cooking session',
       (tester) async {
     SharedPreferences.setMockInitialValues({

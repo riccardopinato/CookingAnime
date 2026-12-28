@@ -22,6 +22,44 @@ void main() {
     expect(session.remainingAt(90000000), 42);
   });
 
+  test('corrupt timer fields preserve independent step and completion state', () {
+    final valid = <String, dynamic>{
+      'stepId': 'cook',
+      'completedStepIds': ['wash'],
+      'timerStepId': 'cook',
+      'remainingSeconds': 30,
+      'deadlineEpochMs': 100000,
+    };
+    for (final invalid in <Map<String, dynamic>>[
+      {'timerStepId': 7},
+      {'timerStepId': ''},
+      {'remainingSeconds': '30'},
+      {'remainingSeconds': -1},
+      {'remainingSeconds': 1.5},
+      {'remainingSeconds': double.infinity},
+      {'deadlineEpochMs': '100000'},
+      {'deadlineEpochMs': -1},
+      {'deadlineEpochMs': double.nan},
+    ]) {
+      final session = CookingSession.fromJson({...valid, ...invalid});
+      expect(session.stepId, 'cook', reason: '$invalid');
+      expect(session.completedStepIds, ['wash'], reason: '$invalid');
+      expect(session.timerStepId, isNull, reason: '$invalid');
+      expect(session.remainingSeconds, isNull, reason: '$invalid');
+      expect(session.deadlineEpochMs, isNull, reason: '$invalid');
+    }
+  });
+
+  test('whole numeric legacy timer and paused timer remain compatible', () {
+    final session = CookingSession.fromJson({
+      'stepId': 'cook', 'timerStepId': 'cook', 'remainingSeconds': 30.0,
+    });
+    expect(session.timerStepId, 'cook');
+    expect(session.remainingSeconds, 30);
+    expect(session.remainingAt(100000), 30);
+    expect(session.deadlineEpochMs, isNull);
+  });
+
   test('historic/corrupt progress never invents steps', () {
     final session = CookingSession.fromJson({
       'stepId': '', 'completedStepIds': ['step_1', 42, null],
