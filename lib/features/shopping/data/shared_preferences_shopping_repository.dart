@@ -41,7 +41,19 @@ class SharedPreferencesShoppingRepository implements ShoppingRepository {
   @override
   List<ShoppingItem> loadItems() {
     final encoded = _storedRows();
-    return encoded.map(_decodeItem).whereType<ShoppingItem>().toList();
+    final items = encoded.map(_decodeItem).whereType<ShoppingItem>().toList();
+    // Two readable rows with the same legacy ID must remain independently
+    // editable. Reserve all original IDs first, even suffix-looking ones.
+    // Reconcile in memory only; a view-only load never rewrites storage.
+    final occupied = items.map((item) => item.id).toSet();
+    final seen = <String>{};
+    return [
+      for (final item in items)
+        if (seen.add(item.id))
+          item
+        else
+          item.copyWith(id: allocateShoppingItemId(item.id, occupied)),
+    ];
   }
 
   @override
