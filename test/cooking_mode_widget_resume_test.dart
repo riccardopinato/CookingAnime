@@ -115,6 +115,12 @@ void main() {
     await tester.pumpWidget(_app(_timerRecipe));
     await tester.pumpAndSettle();
     expect(find.text('00:00'), findsOneWidget);
+    final prefsAfterExpiry = await SharedPreferences.getInstance();
+    final completed = jsonDecode(prefsAfterExpiry.getString(
+      'cooking_progress_v1_recipe_ui_resume',
+    )!) as Map<String, dynamic>;
+    expect(completed['remainingSeconds'], 0);
+    expect(completed.containsKey('deadlineEpochMs'), isFalse);
     final start = find.text('Avvia');
     await tester.ensureVisible(start);
     await tester.pumpAndSettle();
@@ -124,6 +130,42 @@ void main() {
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getString('cooking_progress_v1_recipe_ui_resume'),
         contains('"remainingSeconds":30'));
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump();
+  });
+
+  testWidgets('restored completed timer does not announce again on resume',
+      (tester) async {
+    const key = 'cooking_progress_v1_recipe_ui_resume';
+    SharedPreferences.setMockInitialValues({
+      key: jsonEncode({
+        'stepId': 'cook',
+        'timerStepId': 'cook',
+        'remainingSeconds': 0,
+      }),
+    });
+    tester.view.physicalSize = const Size(800, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    await tester.pumpWidget(_app(_timerRecipe));
+    await tester.pumpAndSettle();
+    final notice = AppLocalizations.of(
+      tester.element(find.byType(CookingModeScreen)),
+    )!.timerDoneBody;
+    expect(find.text('00:00'), findsOneWidget);
+    expect(find.text(notice), findsNothing);
+
+    tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.paused);
+    tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+    await tester.pump();
+    expect(find.text(notice), findsNothing);
+    expect(find.byType(SnackBar), findsNothing);
+    final prefs = await SharedPreferences.getInstance();
+    final saved = jsonDecode(prefs.getString(key)!) as Map<String, dynamic>;
+    expect(saved['remainingSeconds'], 0);
+    expect(saved.containsKey('deadlineEpochMs'), isFalse);
+    expect(tester.takeException(), isNull);
     await tester.pumpWidget(const SizedBox.shrink());
     await tester.pump();
   });
