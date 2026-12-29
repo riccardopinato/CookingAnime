@@ -11,7 +11,12 @@ class SharedPreferencesFavoritesRepository implements FavoritesRepository {
 
   @override
   Set<String> loadFavoriteIds() {
-    return (_prefs.getStringList(_key) ?? const <String>[]).toSet();
+    // A view-only load must not rewrite a legacy or corrupted key.
+    final raw = _prefs.get(_key);
+    if (raw is! List || raw.any((value) => value is! String)) {
+      return <String>{};
+    }
+    return raw.cast<String>().toSet();
   }
 
   @override

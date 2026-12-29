@@ -28,9 +28,19 @@ class SharedPreferencesShoppingRepository implements ShoppingRepository {
     }
   }
 
+  // A legacy or corrupted key may have a different supported preference type.
+  // Read without a typed cast; only a deliberate edit replaces an unreadable key.
+  List<String> _storedRows() {
+    final raw = _prefs.get(_key);
+    if (raw is! List || raw.any((value) => value is! String)) {
+      return const <String>[];
+    }
+    return raw.cast<String>();
+  }
+
   @override
   List<ShoppingItem> loadItems() {
-    final encoded = _prefs.getStringList(_key) ?? const <String>[];
+    final encoded = _storedRows();
     return encoded.map(_decodeItem).whereType<ShoppingItem>().toList();
   }
 
@@ -40,7 +50,7 @@ class SharedPreferencesShoppingRepository implements ShoppingRepository {
     // readable again after a repair or a future compatible reader. Read them
     // from the existing key each time, so repeated saves do not append another
     // copy of the rejected rows.
-    final previous = _prefs.getStringList(_key) ?? const <String>[];
+    final previous = _storedRows();
     final encoded = [
       ...items.map((item) => jsonEncode(item.toJson())),
       for (final value in previous)
