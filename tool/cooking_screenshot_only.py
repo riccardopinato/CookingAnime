@@ -104,7 +104,12 @@ def nodes(xml):
         l, t, r, b = max(0, l), max(0, t), min(SIZE[0], r), min(SIZE[1], b)
         if l >= r or t >= b:
             continue
-        labels = {canon(line) for k in ("text", "content-desc") for line in n.get(k, "").splitlines() if line.strip()}
+        # Flutter SelectableText may expose a single multiline Android node.
+        # Keep each line for exact button taps AND the joined text of this same
+        # attribute; do not concatenate unrelated nodes into false evidence.
+        text_values = [n.get(k, "") for k in ("text", "content-desc")]
+        labels = {canon(line) for value in text_values for line in value.splitlines() if line.strip()}
+        labels.update(canon(value) for value in text_values if value.strip())
         result.append((labels, ((l+r)//2, (t+b)//2), n.get("clickable") == "true" and n.get("enabled") != "false"))
     return result
 
@@ -128,10 +133,30 @@ def neutral(ns, terms=TERMS):
     return bool(ls) and not any(canon(term) in s for term in terms for s in ls)
 
 
+def cooking_flags(ns, copy, title, first_step, terms=TERMS):
+    # Positive fresh-state signals. The title/progress/step are visible text;
+    # the step prefix is checked within one actual semantic attribute.
+    return {
+        "no_reference": neutral(ns, terms),
+        "mode": seen(ns, copy["cookingModeLaunch"]),
+        "title": seen(ns, title),
+        "progress": seen(ns, copy["cookingProgressLabel"]),
+        "step_one": seen(ns, copy["cookingStepLabel"] + " 1 / 5", True),
+        "first_step": seen(ns, canon(first_step)[:45], True),
+    }
+
+
 def cooking(ns, copy, title, first_step, terms=TERMS):
-    return neutral(ns, terms) and all(seen(ns, s) for s in
-           (copy["cookingModeLaunch"], title, copy["cookingProgressLabel"])) and \
-           seen(ns, copy["cookingStepLabel"] + " 1 / 5", True) and seen(ns, first_step[:45], True)
+    return all(cooking_flags(ns, copy, title, first_step, terms).values())
+
+
+def unobscured_target(ns, term, overlay=None):
+    p = point(ns, term)
+    if p is None:
+        return None
+    if overlay and (seen(ns, overlay, True) or not 100 < p[1] < SIZE[1]-200):
+        return None
+    return p
 
 
 def shopping(ns, copy, title, ingredients, terms=TERMS):
@@ -245,29 +270,57 @@ def capture():
     pid = shell("pidof",PKG)
     require(pid.isdigit(), "unique live process missing")
 
+    fresh_flags={}
     def fresh():
-        if shell("pidof",PKG)!=pid or not focused(shell("dumpsys","window","displays")):
+        # Sanitized flags only: never emit XML, actual UI text or screenshots
+        # when the requested state cannot be demonstrated.
+        fresh_flags.clear()
+        fresh_flags.update({k:False for k in ("same_pid","foreground","unique_dump","xml_read","post_identity","parsed")})
+        fresh_flags["same_pid"]=shell("pidof",PKG)==pid
+        fresh_flags["foreground"]=focused(shell("dumpsys","window","displays"))
+        if not (fresh_flags["same_pid"] and fresh_flags["foreground"]):
             return None
         path = f"/data/local/tmp/cooking-shot-{time.monotonic_ns()}.xml"
         try:
             d = adb("shell","uiautomator","dump",path,timeout=18,check=False)
-            if d.returncode or not re.search(rb"dumped to:\s*"+re.escape(path.encode())+rb"(?=\s|$)",d.stdout+d.stderr):
+            fresh_flags["unique_dump"]=d.returncode==0 and bool(re.search(rb"dumped to:\s*"+re.escape(path.encode())+rb"(?=\s|$)",d.stdout+d.stderr))
+            if not fresh_flags["unique_dump"]:
                 return None
             xml = adb("exec-out","cat",path,check=False)
-            if xml.returncode or not xml.stdout or shell("pidof",PKG)!=pid or not focused(shell("dumpsys","window","displays")):
+            fresh_flags["xml_read"]=xml.returncode==0 and bool(xml.stdout)
+            fresh_flags["post_identity"]=shell("pidof",PKG)==pid and focused(shell("dumpsys","window","displays"))
+            if not (fresh_flags["xml_read"] and fresh_flags["post_identity"]):
                 return None
-            return xml.stdout, nodes(xml.stdout)
+            n=nodes(xml.stdout)
+            fresh_flags["parsed"]=True
+            return xml.stdout,n
         except (ET.ParseError, subprocess.TimeoutExpired):
             return None
         finally:
             adb("shell","rm","-f",path,check=False)
 
-    def wait(stage,predicate,timeout=75):
+    def wait(stage,predicate,timeout=75,diagnostic=None):
         until = time.monotonic()+timeout
+        attempts=0
+        samples=0
+        last={}
+        ever={}
         while time.monotonic()<until:
             s=fresh()
-            if s and predicate(s): return s
+            attempts+=1
+            if s:
+                samples+=1
+                if diagnostic:
+                    last={k:bool(v) for k,v in diagnostic(s[1]).items()}
+                    for k,v in last.items():
+                        ever[k]=ever.get(k,False) or v
+                if predicate(s): return s
             time.sleep(1)
+        if diagnostic:
+            print("COOKING_SCREENSHOT_DIAGNOSTICS",json.dumps({
+                "stage":stage,"attempts":attempts,"fresh_samples":samples,
+                "fresh_last":fresh_flags,"predicates_last":last,"predicates_ever":ever
+            },sort_keys=True),flush=True)
         raise RuntimeError("actual UI state not verified: "+stage)
 
     def tap(s,term):
@@ -282,10 +335,11 @@ def capture():
         shell("input","swipe","540","1500","540","650","550")
         time.sleep(1)
 
-    def find_scroll(stage,term):
+    def find_scroll(stage,term,overlay=None):
         for i in range(8):
-            sample=wait(stage,lambda s: bool(labels(s[1])))
-            if point(sample[1],term): return sample
+            sample=wait(stage,lambda s: bool(labels(s[1])) and
+                        (not overlay or not seen(s[1],overlay,True)))
+            if unobscured_target(sample[1],term,overlay): return sample
             if i<7: scroll()
         raise RuntimeError("actual scroll target not found: "+stage)
 
@@ -320,19 +374,27 @@ def capture():
     else:
         raise RuntimeError("real recipe title and description not verified")
     tap(find_scroll("add recipe to shopping",copy["shoppingAddRecipe"]),copy["shoppingAddRecipe"])
-    time.sleep(1)
-    tap(find_scroll("guided cooking action",copy["cookingModeLaunch"]),copy["cookingModeLaunch"])
+    # The detail source shows a SnackBar after this action. Do not hit the
+    # adjacent cooking CTA while the transient message overlays its region.
+    tap(find_scroll("unobscured guided cooking action",copy["cookingModeLaunch"],
+                    overlay=copy["shoppingAddedFromRecipe"]),copy["cookingModeLaunch"])
 
     shots={}
-    def raw(name,stage,predicate):
-        before=wait(stage,lambda s: predicate(s[1]))
+    def raw(name,stage,predicate,diagnostic=None):
+        before=wait(stage,lambda s: predicate(s[1]),diagnostic=diagnostic)
         data=adb("exec-out","screencap","-p").stdout
         validate_png(data)
         after=fresh()
         require(after and predicate(after[1]) and labels(before[1])==labels(after[1]), "post-capture UI mismatch")
         shots[name]=data
 
-    raw(NAMES[0],"Italian cooking step",lambda n:cooking(n,copy,title,first_step,terms))
+    def cooking_diagnostic(n):
+        flags=cooking_flags(n,copy,title,first_step,terms)
+        flags["reset_marker"]=seen(n,copy["cookingResetProgress"])
+        flags["detail_add_visible"]=point(n,copy["shoppingAddRecipe"]) is not None
+        return flags
+    raw(NAMES[0],"Italian cooking step",lambda n:cooking(n,copy,title,first_step,terms),
+        diagnostic=cooking_diagnostic)
     shell("input","keyevent","4")
     wait("returned detail",lambda s: point(s[1],copy["cookingModeLaunch"]) is not None or present_detail(s, title, copy))
     shell("input","keyevent","4")
@@ -402,6 +464,29 @@ class Tests(unittest.TestCase):
         self.assertEqual(point(n,"ricetta"),(20,30))
         self.assertEqual(labels(n),{"ricetta"})
         self.assertIsNone(point(n+[({"ricetta"},(1,1),True)],"ricetta"))
+
+    def test_multiline_semantics(self):
+        c=dict(cookingModeLaunch="Modalità cucina",cookingProgressLabel="Progresso",cookingStepLabel="Passaggio")
+        title="Uova in padella"
+        step="Scalda una padella in ghisa o dal fondo pesante a fuoco medio"
+        def sample(body):
+            return nodes((f'<hierarchy><node package="{PKG}" bounds="[0,0][100,100]" content-desc="Modalità cucina&#10;Uova in padella&#10;Progresso&#10;Passaggio 1 / 5"/>'
+                          +body+'</hierarchy>').encode())
+        a=sample(f'<node package="{PKG}" bounds="[0,100][100,200]" text="Scalda una padella in ghisa&#10;o dal fondo pesante a fuoco medio"/>')
+        self.assertTrue(cooking(a,c,title,step))
+        b=sample(f'<node package="{PKG}" bounds="[0,100][100,200]" text="Scalda una padella in ghisa"/><node package="{PKG}" bounds="[0,200][100,300]" text="o dal fondo pesante a fuoco medio"/>')
+        self.assertFalse(cooking(b,c,title,step))
+        flags=cooking_flags(b,c,title,step)
+        self.assertFalse(flags["first_step"])
+        self.assertTrue(all(v for k,v in flags.items() if k!="first_step"))
+        denied=sample(f'<node package="{PKG}" bounds="[0,100][100,200]" text="Scalda una padella in ghisa&#10;o dal fondo pesante a fuoco medio&#10;Howl’s&#10;Moving Castle"/>')
+        self.assertFalse(cooking(denied,c,title,step))
+
+    def test_unobscured_target(self):
+        n=[({"modalità cucina"},(540,1200),True)]
+        self.assertEqual(unobscured_target(n,"Modalità cucina","Ingredienti aggiunti"),(540,1200))
+        self.assertIsNone(unobscured_target(n+[({"ingredienti aggiunti"},(540,1800),False)],"Modalità cucina","Ingredienti aggiunti"))
+        self.assertIsNone(unobscured_target([({"modalità cucina"},(540,1850),True)],"Modalità cucina","Ingredienti aggiunti"))
 
     def test_screens(self):
         c=dict(cookingModeLaunch="Modalità cucina",cookingProgressLabel="Progresso",cookingStepLabel="Passaggio",
