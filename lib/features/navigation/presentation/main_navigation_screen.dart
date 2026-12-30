@@ -1,4 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../../../core/monetization/adaptive_banner_slot.dart';
+import '../../../core/monetization/ads_consent_controller.dart';
 
 import '../../../core/widgets/responsive_destination_shell.dart';
 import '../../../l10n/app_localizations.dart';
@@ -7,15 +13,25 @@ import '../../recipes/presentation/screens/recipe_list_screen.dart';
 import '../../settings/presentation/settings_screen.dart';
 import '../../shopping/presentation/shopping_list_screen.dart';
 
-class MainNavigationScreen extends StatefulWidget {
+class MainNavigationScreen extends ConsumerStatefulWidget {
   const MainNavigationScreen({super.key});
 
   @override
-  State<MainNavigationScreen> createState() => _MainNavigationScreenState();
+  ConsumerState<MainNavigationScreen> createState() => _MainNavigationScreenState();
 }
 
-class _MainNavigationScreenState extends State<MainNavigationScreen> {
+class _MainNavigationScreenState extends ConsumerState<MainNavigationScreen> {
   int _selectedIndex = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) {
+        unawaited(ref.read(adsConsentControllerProvider.notifier).refresh());
+      }
+    });
+  }
 
   static const _screens = <Widget>[
     RecipeListScreen(),
@@ -65,9 +81,14 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
           },
         ),
       ],
-      body: IndexedStack(
-        index: _selectedIndex,
-        children: _screens,
+      body: Column(
+        children: [
+          AdaptiveBannerSlot(active: _selectedIndex == 0),
+          Expanded(child: IndexedStack(
+            index: _selectedIndex,
+            children: _screens,
+          )),
+        ],
       ),
     );
   }

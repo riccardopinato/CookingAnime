@@ -38,8 +38,10 @@ premium:
 ads:
   enabled: false
   planned: true
-  provider: none_yet
+  provider: google_mobile_ads_qa_candidate
   consent_foundation: implemented
+  debug_android_opt_in: true
+  production_enabled: false
   runtime_gate: "local preference + trusted provider resolution + entitlement; fail-closed"
   strategy: "safe adaptive banner on browse surfaces; never on active cooking flow"
 
@@ -47,7 +49,7 @@ web_preview:
   enabled: true
   boundary: "shared UI/navigation/content wiring only"
 
-native_capabilities: []
+native_capabilities: [google_mobile_ads_qa]
 
 content:
   imported_recipes: 162

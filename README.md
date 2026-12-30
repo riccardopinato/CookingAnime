@@ -6,7 +6,7 @@ Flutter app for original/adapted editorial recipes inspired by food seen in anim
 
 **Current source: v0.10.0+10 (15 December 2026 source reconciliation).** Product Bible records 162 runtime recipes across six languages, with 160 version-bound original artworks and two deterministic fallbacks (153, 155). Editorial/translation approval remains separate from catalog presence.
 
-F1/F2 remain the runtime/authoring contracts. The historical F3F twenty-recipe milestone is superseded by later catalog work. F4A is a consent/privacy seam, not live advertising: current main has neither AdMob nor billing SDK. F4B purchase/restore is in [PR #11](https://github.com/riccardopinato/CookingAnime/pull/11), not merged or provider-certified. [PR #99](https://github.com/riccardopinato/CookingAnime/pull/99) is source-only editorial QA, not culinary or Store approval. See the Quick Launch checkpoint in ROADMAP.md.
+F1/F2 remain the runtime/authoring contracts. The historical F3F twenty-recipe milestone is superseded by later catalog work. F4A is the consent/privacy seam. This F4C candidate mounts Google Mobile Ads 9.1.0 and UMP for opt-in debug Android test traffic only; production and Web requests remain disabled. Billing is a separate gated PR #105. F4B purchase/restore is in [PR #11](https://github.com/riccardopinato/CookingAnime/pull/11), not merged or provider-certified. [PR #99](https://github.com/riccardopinato/CookingAnime/pull/99) is source-only editorial QA, not culinary or Store approval. See the Quick Launch checkpoint in ROADMAP.md.
 
 ## Stack
 

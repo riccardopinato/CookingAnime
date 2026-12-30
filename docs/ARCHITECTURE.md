@@ -130,7 +130,7 @@ F4A keeps two privacy gates distinct:
 
 ProductLimits.canRequestAds is true only when the user is not entitled to ad suppression, the local preference explicitly allows ads, and a trusted provider adapter has resolved the current launch as ad-eligible.
 
-Persisted local preference never becomes trusted provider consent by itself. Billing/RevenueCat/Play/StoreKit and AdMob/UMP remain future adapters behind these seams.
+Persisted local preference never becomes trusted provider consent by itself. F4C QA candidate introduces a conditional AdMob/UMP platform adapter and AdsConsentController that feeds ephemeral QA consent into the existing provider seam. The banner rechecks ProductLimits, debug opt-in, route visibility and foreground state before load, and invalidates pending requests. Web uses a no-op adapter. Billing remains separate (PR #105); production ad requests are disabled.
 
 ## Presentation
 

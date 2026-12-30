@@ -87,7 +87,9 @@ Targets:
 - docs/PRIVACY_STORE_CHECKLIST.md
 Boundary:
 - F4A mounts the fail-closed consent/privacy architecture only;
-- no AdMob SDK, live ad request, production AdMob ID or billing provider is added;
+- F4C QA candidate adds google_mobile_ads 9.1.0 and UMP using World-Days@c96cc963f1e1e339bc1fb6012bc16ee10d9919e0 as reference; no live ad unit IDs or billing SDK;
+- banner_request_epoch.dart reused unchanged (blob 05e04a116aaf8847caae67b047b4c9a0c99389b0); adapter and banner adapted to existing Riverpod consent/ProductLimits, no donor entitlement or commercial configuration;
+- QA debug Android only, production off, Web no-op;
 - future provider eligibility must resolve per launch and may not be reconstructed from persisted local preference.
 
 PROCESS GUIDANCE APPLIED
@@ -98,7 +100,7 @@ PROCESS GUIDANCE APPLIED
 
 NOT MOUNTED YET
 - Google Auth: no login required.
-- AdMob SDK: planned, not live; F4A consent/privacy gate implemented.
+- AdMob SDK: F4C QA candidate only; production/provider/physical gates open.
 - Billing provider: planned, not live.
 - Notifications: no current need.
 - Backup/Recovery: later.

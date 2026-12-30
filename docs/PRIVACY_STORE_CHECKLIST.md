@@ -33,3 +33,7 @@ This document is intentionally separate from runtime logic.
 - [ ] Add app-ads.txt / provider readiness checks when required.
 - [ ] Re-test privacy-choice revocation on a physical Android device.
 - [ ] Keep production IDs/secrets outside source control.
+
+## F4C QA candidate (not provider certification)
+
+See `ADMOB_QA_CHECKLIST.md`. Native SDK and test adapter are candidate source; production ads remain disabled. Existing unchecked provider/device/store gates remain open until evidence. Do not copy donor publisher IDs, audience settings or privacy declarations.
