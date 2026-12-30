@@ -10,9 +10,12 @@ class CookingTimerWidget extends StatefulWidget {
   const CookingTimerWidget({
     super.key,
     required this.minutes,
+    this.debugElapsed,
   });
 
   final int minutes;
+  // Deterministic elapsed-time seam for widget tests; production uses Stopwatch.
+  final Duration Function()? debugElapsed;
 
   @override
   State<CookingTimerWidget> createState() => _CookingTimerWidgetState();
@@ -28,6 +31,7 @@ class _CookingTimerWidgetState extends State<CookingTimerWidget>
   late final AnimationController _pulseController;
   bool _running = false;
   bool _finishing = false;
+  int _completionRevision = 0;
 
   bool get _reduceMotion =>
       MediaQuery.maybeOf(context)?.disableAnimations ?? false;
@@ -60,6 +64,7 @@ class _CookingTimerWidgetState extends State<CookingTimerWidget>
   }
 
   void _resetValues() {
+    _completionRevision++;
     _intervalClock
       ..stop()
       ..reset();
@@ -71,6 +76,17 @@ class _CookingTimerWidgetState extends State<CookingTimerWidget>
   }
 
   void _syncPulse() {
+    // The countdown has already stopped, but a legitimate completion still
+    // owns the finishing pulse. Pause/dependency changes must not cancel it
+    // unless reduced motion was requested.
+    if (_finishing) {
+      if (_reduceMotion) {
+        _pulseController
+          ..stop()
+          ..value = 0;
+      }
+      return;
+    }
     if (_reduceMotion || !_running) {
       _pulseController
         ..stop()
@@ -99,7 +115,7 @@ class _CookingTimerWidgetState extends State<CookingTimerWidget>
     if (!mounted || !_running) return;
     final remaining = remainingAfterElapsed(
       secondsAtStart: _remainingAtStart,
-      elapsed: _intervalClock.elapsed,
+      elapsed: widget.debugElapsed?.call() ?? _intervalClock.elapsed,
     );
     if (remaining == _remainingSeconds) return;
     if (remaining == 0) {
@@ -136,31 +152,35 @@ class _CookingTimerWidgetState extends State<CookingTimerWidget>
   }
 
   Future<void> _finishTimer() async {
+    final revision = _completionRevision;
     _pulseController.stop();
 
     if (!_reduceMotion && mounted) {
       setState(() => _finishing = true);
       _pulseController.value = 0;
-      await _pulseController.animateTo(
-        1,
-        duration: const Duration(milliseconds: 160),
-        curve: Curves.easeOutBack,
-      );
-      await _pulseController.animateBack(
-        0,
-        duration: const Duration(milliseconds: 180),
-        curve: Curves.easeInOutCubic,
-      );
-      if (mounted) {
-        setState(() => _finishing = false);
+      try {
+        await _pulseController.animateTo(
+          1,
+          duration: const Duration(milliseconds: 160),
+          curve: Curves.easeOutBack,
+        ).orCancel;
+        if (!mounted || revision != _completionRevision) return;
+        if (!_reduceMotion) {
+          await _pulseController.animateBack(
+            0,
+            duration: const Duration(milliseconds: 180),
+            curve: Curves.easeInOutCubic,
+          ).orCancel;
+        }
+      } on TickerCanceled {
+        // Reset, duration change or disposal invalidates the revision;
+        // a reduced-motion change cancels only the animation, not completion.
       }
-    } else {
-      _pulseController.value = 0;
     }
-
-    if (mounted) {
-      await _showFinishedDialog();
-    }
+    if (!mounted || revision != _completionRevision) return;
+    _pulseController.value = 0;
+    if (_finishing) setState(() => _finishing = false);
+    await _showFinishedDialog();
   }
 
   Future<void> _showFinishedDialog() async {
@@ -189,6 +209,7 @@ class _CookingTimerWidgetState extends State<CookingTimerWidget>
 
   @override
   void dispose() {
+    _completionRevision++;
     WidgetsBinding.instance.removeObserver(this);
     _timer?.cancel();
     _intervalClock.stop();
