@@ -68,6 +68,17 @@ class ShoppingItem {
   }
 }
 
+/// Reserves a preferred ID, or a deterministic free suffix on collision.
+/// The caller owns [occupied] and can reuse it for a batch of new rows.
+String allocateShoppingItemId(String preferred, Set<String> occupied) {
+  if (occupied.add(preferred)) return preferred;
+  var suffix = 1;
+  while (!occupied.add('$preferred-$suffix')) {
+    suffix++;
+  }
+  return '$preferred-$suffix';
+}
+
 String shoppingCategoryFromIngredientId(String canonicalId) {
   final id = canonicalId.toLowerCase();
   // Stable Italian canonical ingredient IDs avoid locale-dependent categorisation.

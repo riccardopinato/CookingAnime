@@ -144,6 +144,54 @@ void main() {
     expectRejectedPreserved();
   });
 
+  test('duplicate readable IDs remain independently editable and stable',
+      () async {
+    const key = 'shopping_list_items_v1';
+    const rows = [
+      '{"id":"same","name":"Rice","recipeSource":"Manual"}',
+      '{"id":"same","name":"Tea","recipeSource":"Manual"}',
+      '{"id":"same-1","name":"Oil","recipeSource":"Manual"}',
+      '{"id":"same","name":"Milk","recipeSource":"Manual"}',
+      '{invalid json',
+    ];
+    SharedPreferences.setMockInitialValues({key: rows});
+    final prefs = await SharedPreferences.getInstance();
+    final repository = _TrackedShoppingRepository(prefs);
+    final container = ProviderContainer(
+      overrides: [shoppingRepositoryProvider.overrideWithValue(repository)],
+    );
+    addTearDown(container.dispose);
+
+    List<String> ids() =>
+        repository.loadItems().map((item) => item.id).toList();
+    expect(ids(), ['same', 'same-2', 'same-1', 'same-3']);
+    expect(ids(), ['same', 'same-2', 'same-1', 'same-3']);
+    expect(prefs.getStringList(key), rows);
+
+    final notifier = container.read(shoppingProvider.notifier);
+    notifier.toggle('same-2');
+    await repository.lastSave!;
+    expect(
+      repository.loadItems().where((item) => item.isBought).map((item) => item.name),
+      ['Tea'],
+    );
+    notifier.remove('same');
+    await repository.lastSave!;
+    expect(repository.loadItems().map((item) => item.name), ['Tea', 'Oil', 'Milk']);
+    expect(ids(), ['same-2', 'same-1', 'same-3']);
+    expect(prefs.getStringList(key)!.where((row) => row == '{invalid json'),
+        ['{invalid json']);
+  });
+
+  test('new ID allocation reserves each ID across a batch', () {
+    final occupied = {'stamp', 'stamp-1', 'recipe-stamp-0'};
+    expect(allocateShoppingItemId('stamp', occupied), 'stamp-2');
+    expect(allocateShoppingItemId('stamp', occupied), 'stamp-3');
+    expect(allocateShoppingItemId('recipe-stamp-0', occupied), 'recipe-stamp-0-1');
+    expect(allocateShoppingItemId('new', occupied), 'new');
+    expect(occupied, hasLength(7));
+  });
+
   test('legacy shopping data remains readable without category or quantity', () async {
     SharedPreferences.setMockInitialValues({
       'shopping_list_items_v1': [

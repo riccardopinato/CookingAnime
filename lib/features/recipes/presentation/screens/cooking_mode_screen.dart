@@ -125,7 +125,9 @@ class _CookingModeScreenState extends State<CookingModeScreen>
   }
 
   void _tick() {
-    if (!mounted) return;
+    // Only a live deadline can complete. A restored, already-finished
+    // timer has zero remaining but must not announce completion again on resume.
+    if (!mounted || _deadlineEpochMs == null) return;
     final remaining = _effectiveRemaining;
     setState(() {});
     if (remaining == 0) {

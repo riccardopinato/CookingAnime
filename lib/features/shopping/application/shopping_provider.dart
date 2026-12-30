@@ -24,7 +24,10 @@ class ShoppingNotifier extends Notifier<List<ShoppingItem>> {
     if (trimmed.isEmpty) return;
 
     final item = ShoppingItem(
-      id: DateTime.now().microsecondsSinceEpoch.toString(),
+      id: allocateShoppingItemId(
+        DateTime.now().microsecondsSinceEpoch.toString(),
+        state.map((item) => item.id).toSet(),
+      ),
       name: trimmed,
       recipeSource: sourceLabel,
     );
@@ -39,6 +42,7 @@ class ShoppingNotifier extends Notifier<List<ShoppingItem>> {
     if (servings < 1 || servings > 99 || recipe.servings < 1) return;
     final multiplier = servings / recipe.servings;
     final updated = [...state];
+    final occupied = updated.map((item) => item.id).toSet();
     final stamp = DateTime.now().microsecondsSinceEpoch;
     for (var index = 0; index < recipe.ingredients.length; index++) {
       final ingredient = recipe.ingredients[index];
@@ -68,7 +72,7 @@ class ShoppingNotifier extends Notifier<List<ShoppingItem>> {
         );
       } else {
         updated.add(ShoppingItem(
-          id: 'recipe-$stamp-$index',
+          id: allocateShoppingItemId('recipe-$stamp-$index', occupied),
           name: name,
           unit: unit,
           quantity: amount,
