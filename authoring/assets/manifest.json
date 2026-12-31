@@ -2678,6 +2678,32 @@
       }
     },
     {
+      "id": "recipe_000153_artwork",
+      "path": "assets/recipe_artwork/recipe_000153.jpg",
+      "rights": "original",
+      "recipeId": "recipe_000153",
+      "semanticReview": {
+        "status": "approved",
+        "reviewedContentVersion": 8,
+        "reviewedAt": "2026-12-31",
+        "note": "Independent visual review: four separate wooden skewers with one elongated grilled ground-chicken patty each, amber tare glaze, grill sear, scallion and separate egg yolk. Pasteurization and temperature cannot be verified from an illustration. Original native OpenAI ImageGen artwork, exact SHA256 0ab6306e6284c873dc31fc5e234bfb9c180286c2270828ca96064ea51092d73e. Visual review only; no legal or culinary certification."
+      },
+      "styleReview": {
+        "status": "approved",
+        "guideVersion": "CA-ART-v1",
+        "reviewedContentVersion": 8,
+        "referenceIds": [
+          "recipe_000025",
+          "recipe_000035",
+          "recipe_000045",
+          "recipe_000050"
+        ],
+        "imageSha256": "0ab6306e6284c873dc31fc5e234bfb9c180286c2270828ca96064ea51092d73e",
+        "reviewedAt": "2026-12-31",
+        "note": "Independent CA-ART-v1 review: 025 warm glazed highlights and separated groups; 035 close plate, wood and minimal setting; 045 four defined elongated portions and illustrated textured crust; 050 rich painterly detail and punctate sauce. Warm hand-painted illustration, richer watercolor texture than some anchors; drawn contours and facets, no photograph, 3D, logo, text or franchise. Independent visual review: four separate wooden skewers with one elongated grilled ground-chicken patty each, amber tare glaze, grill sear, scallion and separate egg yolk. Pasteurization and temperature cannot be verified from an illustration. Native OpenAI ImageGen; no claim of commercial rights clearance."
+      }
+    },
+    {
       "id": "recipe_000154_artwork",
       "path": "assets/recipe_artwork/recipe_000154.jpg",
       "rights": "original",
@@ -2700,6 +2726,32 @@
         "imageSha256": "3c464142fdc7ba523b45273aedf28a50484a2df84809976b9f7790cae9a42da8",
         "reviewedAt": "2026-11-27",
         "note": "900x900 individual JPEG, checked visually against actual 001–050 artwork references and exact recipe-specific food facts. Thick udon in vegetarian kombu broth with crumbled tofu, daikon, carrot and shiitake. Text-only continuity from v6: canonical ingredients, preparation, artwork bytes and culinary identity unchanged. No new visual approval."
+      }
+    },
+    {
+      "id": "recipe_000155_artwork",
+      "path": "assets/recipe_artwork/recipe_000155.jpg",
+      "rights": "original",
+      "recipeId": "recipe_000155",
+      "semanticReview": {
+        "status": "approved",
+        "reviewedContentVersion": 8,
+        "reviewedAt": "2026-12-31",
+        "note": "Independent visual review: two thick cooked ivory-beige flaky yellowtail-like fillets with silver-gray skin, no salmon color cue; three thick translucent amber-tinted daikon rounds, ginger slivers and dark braising liquid. Species and cooking cannot be physically certified from an illustration. Original native OpenAI ImageGen artwork, exact SHA256 1c9777de117f75d1be8354a207a66469014bdf79491ccf37da636bbd10020c09. Visual review only; no legal or culinary certification."
+      },
+      "styleReview": {
+        "status": "approved",
+        "guideVersion": "CA-ART-v1",
+        "reviewedContentVersion": 8,
+        "referenceIds": [
+          "recipe_000005",
+          "recipe_000025",
+          "recipe_000035",
+          "recipe_000050"
+        ],
+        "imageSha256": "1c9777de117f75d1be8354a207a66469014bdf79491ccf37da636bbd10020c09",
+        "reviewedAt": "2026-12-31",
+        "note": "Independent CA-ART-v1 review: 005 rendered food texture and neutral vessel; 025 separate ingredients and sauced surfaces; 035 dish-led composition with no busy scenery; 050 layered food and gloss. Warm hand-painted illustration, richer watercolor texture than some anchors; drawn contours and facets, no photograph, 3D, logo, text or franchise. Independent visual review: two thick cooked ivory-beige flaky yellowtail-like fillets with silver-gray skin, no salmon color cue; three thick translucent amber-tinted daikon rounds, ginger slivers and dark braising liquid. Species and cooking cannot be physically certified from an illustration. Native OpenAI ImageGen; no claim of commercial rights clearance."
       }
     },
     {
