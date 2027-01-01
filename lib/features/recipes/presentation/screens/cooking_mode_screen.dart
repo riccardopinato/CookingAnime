@@ -34,6 +34,7 @@ class _CookingModeScreenState extends State<CookingModeScreen>
   bool _ready = false;
   bool _preserveUnreadableStoredValue = false;
   bool _timerNoticeShown = false;
+  bool _resetConfirmationOpen = false;
 
   String get _storageKey => 'cooking_progress_v1_${widget.recipe.id}';
   int get _now => DateTime.now().millisecondsSinceEpoch;
@@ -213,12 +214,36 @@ class _CookingModeScreenState extends State<CookingModeScreen>
   }
 
   Future<void> _resetProgress() async {
-    setState(() {
-      _completed.clear();
-      _currentStepId = widget.recipe.steps.first.id;
-    });
-    _resetTimer();
-    _save();
+    if (!mounted || !_ready || _resetConfirmationOpen) return;
+    _resetConfirmationOpen = true;
+    try {
+      final l10n = AppLocalizations.of(context)!;
+      final confirmed = await showDialog<bool>(
+        context: context,
+        builder: (dialogContext) => AlertDialog(
+          title: Text(l10n.cookingResetProgress),
+          content: Text(l10n.cookingResetProgressConfirm),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.of(dialogContext).pop(false),
+              child: Text(l10n.cancel),
+            ),
+            FilledButton(
+              onPressed: () => Navigator.of(dialogContext).pop(true),
+              child: Text(l10n.cookingResetProgress),
+            ),
+          ],
+        ),
+      );
+      if (!mounted || confirmed != true) return;
+      setState(() {
+        _completed.clear();
+        _currentStepId = widget.recipe.steps.first.id;
+      });
+      _resetTimer();
+    } finally {
+      _resetConfirmationOpen = false;
+    }
   }
 
   void _keepScreenAwake(bool enable) {
