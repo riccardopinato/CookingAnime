@@ -23,7 +23,7 @@ const _recipe = Recipe(
   ],
   steps: [
     RecipeStep(id: 'wash', text: 'Lava il riso.'),
-    RecipeStep(id: 'cook', text: 'Cuoci il riso.'),
+    RecipeStep(id: 'cook', text: 'Cuoci il riso.', timerSeconds: 60),
   ],
 );
 
@@ -62,6 +62,135 @@ void main() {
     SharedPreferences.setMockInitialValues({});
   });
 
+  testWidgets('reset confirmation preserves progress and timer until approved',
+      (tester) async {
+    const key = 'cooking_progress_v1_recipe_ui_resume';
+    final stored = jsonEncode({
+      'stepId': 'cook',
+      'completedStepIds': ['wash'],
+      'timerStepId': 'cook',
+      'remainingSeconds': 30,
+    });
+    SharedPreferences.setMockInitialValues({key: stored});
+    tester.view.physicalSize = const Size(800, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    await tester.pumpWidget(_app());
+    await tester.pumpAndSettle();
+    final prefs = await SharedPreferences.getInstance();
+    final reset = find.byTooltip('Ricomincia la preparazione');
+
+    void expectPreserved() {
+      expect(find.byType(AlertDialog), findsNothing);
+      expect(find.text('Passaggio 2 / 2'), findsOneWidget);
+      expect(find.text('1 / 2'), findsOneWidget);
+      expect(find.text('00:30'), findsOneWidget);
+      expect(prefs.getString(key), stored);
+    }
+
+    expectPreserved();
+    final resetButton = find.byWidgetPredicate(
+      (widget) => widget is IconButton &&
+          widget.tooltip == 'Ricomincia la preparazione',
+    );
+    expect(resetButton, findsOneWidget);
+    final request = tester.widget<IconButton>(resetButton).onPressed!;
+    request();
+    request(); // A second queued invocation must not stack another dialog.
+    await tester.pumpAndSettle();
+    expect(find.byType(AlertDialog), findsOneWidget);
+    expect(find.text('Annulla'), findsOneWidget);
+    await tester.tap(find.text('Annulla'));
+    await tester.pumpAndSettle();
+    expectPreserved();
+
+    await tester.tap(reset);
+    await tester.pumpAndSettle();
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+    expectPreserved();
+
+    await tester.tap(reset);
+    await tester.pumpAndSettle();
+    await tester.tapAt(const Offset(5, 5));
+    await tester.pumpAndSettle();
+    expectPreserved();
+
+    await tester.tap(reset);
+    await tester.pumpAndSettle();
+    expect(prefs.getString(key), stored);
+    await tester.tap(find.widgetWithText(
+      FilledButton, 'Ricomincia la preparazione',
+    ));
+    await tester.pumpAndSettle();
+    expect(find.text('Passaggio 1 / 2'), findsOneWidget);
+    expect(find.text('0 / 2'), findsOneWidget);
+    expect(find.text('00:30'), findsNothing);
+    final saved = jsonDecode(prefs.getString(key)!) as Map<String, dynamic>;
+    expect(saved['completedStepIds'], isEmpty);
+    expect(saved.containsKey('timerStepId'), isFalse);
+    expect(saved.containsKey('remainingSeconds'), isFalse);
+    expect(saved.containsKey('deadlineEpochMs'), isFalse);
+
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump();
+    request(); // Previously captured callback after disposal.
+    await tester.pump();
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('running deadline continues while reset confirmation is open',
+      (tester) async {
+    const key = 'cooking_progress_v1_recipe_ui_resume';
+    final deadline = DateTime.now().millisecondsSinceEpoch + 25000;
+    SharedPreferences.setMockInitialValues({
+      key: jsonEncode({
+        'stepId': 'cook',
+        'completedStepIds': ['wash'],
+        'timerStepId': 'cook',
+        'remainingSeconds': 25,
+        'deadlineEpochMs': deadline,
+      }),
+    });
+    tester.view.physicalSize = const Size(800, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    await tester.pumpWidget(_app());
+    await tester.pumpAndSettle();
+    final prefs = await SharedPreferences.getInstance();
+    final timer = find.byWidgetPredicate(
+      (widget) => widget is Text &&
+          RegExp(r'^\d\d:\d\d$').hasMatch(widget.data ?? ''),
+    );
+    int displayedSeconds() {
+      final values = tester.widget<Text>(timer).data!.split(':');
+      return int.parse(values[0]) * 60 + int.parse(values[1]);
+    }
+
+    final before = displayedSeconds();
+    await tester.tap(find.byTooltip('Ricomincia la preparazione'));
+    await tester.pumpAndSettle();
+    // The timer's absolute deadline uses wall time, not Flutter fake time.
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 1100)),
+    );
+    await tester.pump(const Duration(seconds: 1));
+    expect(find.byType(AlertDialog), findsOneWidget);
+    expect(displayedSeconds(), lessThan(before));
+    expect(displayedSeconds(), greaterThan(0));
+    final saved = jsonDecode(prefs.getString(key)!) as Map<String, dynamic>;
+    expect(saved['deadlineEpochMs'], deadline);
+    await tester.tap(find.text('Annulla'));
+    await tester.pumpAndSettle();
+    expect(displayedSeconds(), lessThan(before));
+    expect(find.text('1 / 2'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump();
+  });
+
   testWidgets('cooking step and completion survive route recreation',
       (tester) async {
     await tester.pumpWidget(_app());
@@ -77,17 +206,28 @@ void main() {
     expect(find.text('Passaggio 2 / 2'), findsOneWidget);
 
     // The ingredients accordion is below the fold on a phone viewport.
+    final cookingScroll = find.descendant(
+      of: find.byType(ListView),
+      matching: find.byType(Scrollable),
+    ).first;
+    final ingredients = find.text('Ingredienti');
     await tester.scrollUntilVisible(
-      find.text('Ingredienti'), 240,
-      scrollable: find.byType(Scrollable).first,
+      ingredients, 240,
+      scrollable: cookingScroll,
     );
-    await tester.tap(find.text('Ingredienti'));
+    // scrollUntilVisible finishes with ensureVisible; paint the new offset
+    // before tapping the previously off-screen tile.
+    await tester.pumpAndSettle();
+    expect(ingredients.hitTestable(), findsOneWidget);
+    await tester.tap(ingredients);
     await tester.pumpAndSettle();
     await tester.scrollUntilVisible(
       find.text('300 g Riso'), 150,
-      scrollable: find.byType(Scrollable).first,
+      scrollable: cookingScroll,
     );
+    await tester.pumpAndSettle();
     expect(find.text('300 g Riso'), findsOneWidget);
+    expect(find.text('300 g Riso').hitTestable(), findsOneWidget);
 
     await tester.pumpWidget(const SizedBox.shrink());
     await tester.pump();

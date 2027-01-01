@@ -86,6 +86,7 @@
   "cookingMarkDone": "Segna come completato",
   "cookingMarkedDone": "Passaggio completato",
   "cookingResetProgress": "Ricomincia la preparazione",
+  "cookingResetProgressConfirm": "Ricominciare cancella i passaggi completati e azzera il timer di questa preparazione. Vuoi continuare?",
   "cookingTimerAlreadyRunning": "C'è già un timer attivo: mettilo in pausa o azzeralo prima di avviarne un altro.",
   "cookingTimerForegroundNotice": "I timer sono visibili nell'app; non inviano notifiche quando l'app è chiusa.",
   "shoppingCategoryProduce": "Frutta e verdura",
