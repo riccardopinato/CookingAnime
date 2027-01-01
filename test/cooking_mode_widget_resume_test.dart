@@ -90,7 +90,12 @@ void main() {
     }
 
     expectPreserved();
-    final request = tester.widget<IconButton>(reset).onPressed!;
+    final resetButton = find.byWidgetPredicate(
+      (widget) => widget is IconButton &&
+          widget.tooltip == 'Ricomincia la preparazione',
+    );
+    expect(resetButton, findsOneWidget);
+    final request = tester.widget<IconButton>(resetButton).onPressed!;
     request();
     request(); // A second queued invocation must not stack another dialog.
     await tester.pumpAndSettle();
@@ -201,17 +206,28 @@ void main() {
     expect(find.text('Passaggio 2 / 2'), findsOneWidget);
 
     // The ingredients accordion is below the fold on a phone viewport.
+    final cookingScroll = find.descendant(
+      of: find.byType(ListView),
+      matching: find.byType(Scrollable),
+    ).first;
+    final ingredients = find.text('Ingredienti');
     await tester.scrollUntilVisible(
-      find.text('Ingredienti'), 240,
-      scrollable: find.byType(Scrollable).first,
+      ingredients, 240,
+      scrollable: cookingScroll,
     );
-    await tester.tap(find.text('Ingredienti'));
+    // scrollUntilVisible finishes with ensureVisible; paint the new offset
+    // before tapping the previously off-screen tile.
+    await tester.pumpAndSettle();
+    expect(ingredients.hitTestable(), findsOneWidget);
+    await tester.tap(ingredients);
     await tester.pumpAndSettle();
     await tester.scrollUntilVisible(
       find.text('300 g Riso'), 150,
-      scrollable: find.byType(Scrollable).first,
+      scrollable: cookingScroll,
     );
+    await tester.pumpAndSettle();
     expect(find.text('300 g Riso'), findsOneWidget);
+    expect(find.text('300 g Riso').hitTestable(), findsOneWidget);
 
     await tester.pumpWidget(const SizedBox.shrink());
     await tester.pump();
