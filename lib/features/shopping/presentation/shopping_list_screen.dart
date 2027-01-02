@@ -33,46 +33,12 @@ class ShoppingListScreen extends ConsumerWidget {
     WidgetRef ref,
   ) async {
     final l10n = AppLocalizations.of(context)!;
-    final controller = TextEditingController();
-
-    await showDialog<void>(
+    final result = await showDialog<String>(
       context: context,
-      builder: (dialogContext) => AlertDialog(
-        title: Text(l10n.addIngredientTitle),
-        content: TextField(
-          controller: controller,
-          autofocus: true,
-          textInputAction: TextInputAction.done,
-          decoration: InputDecoration(hintText: l10n.addIngredientHint),
-          onSubmitted: (value) {
-            if (value.trim().isEmpty) return;
-            ref
-                .read(shoppingProvider.notifier)
-                .addManual(value, l10n.manualItemSource);
-            Navigator.of(dialogContext).pop();
-          },
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(dialogContext).pop(),
-            child: Text(l10n.cancel),
-          ),
-          FilledButton(
-            onPressed: () {
-              final value = controller.text;
-              if (value.trim().isEmpty) return;
-              ref
-                  .read(shoppingProvider.notifier)
-                  .addManual(value, l10n.manualItemSource);
-              Navigator.of(dialogContext).pop();
-            },
-            child: Text(l10n.addItem),
-          ),
-        ],
-      ),
+      builder: (_) => const _AddShoppingItemDialog(),
     );
-
-    controller.dispose();
+    if (!context.mounted || result == null) return;
+    ref.read(shoppingProvider.notifier).addManual(result, l10n.manualItemSource);
   }
 
   @override
@@ -223,6 +189,69 @@ class ShoppingListScreen extends ConsumerWidget {
                 ),
               ],
             ),
+    );
+  }
+}
+
+/// The route owns its input controller and returns at most one result.
+/// showDialog's result can complete before the exit animation disposes
+/// its TextField, so the calling screen must not dispose the controller.
+class _AddShoppingItemDialog extends StatefulWidget {
+  const _AddShoppingItemDialog();
+
+  @override
+  State<_AddShoppingItemDialog> createState() => _AddShoppingItemDialogState();
+}
+
+class _AddShoppingItemDialogState extends State<_AddShoppingItemDialog> {
+  final _controller = TextEditingController();
+  bool _finished = false;
+
+  bool get _canFinish =>
+      mounted && !_finished && ModalRoute.of(context)?.isCurrent == true;
+
+  void _submit(String value) {
+    if (!_canFinish) return;
+    final trimmed = value.trim();
+    if (trimmed.isEmpty) return;
+    // The IME and the button can both deliver a callback before teardown.
+    _finished = true;
+    Navigator.of(context).pop(trimmed);
+  }
+
+  void _cancel() {
+    if (!_canFinish) return;
+    _finished = true;
+    Navigator.of(context).pop();
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    return AlertDialog(
+      title: Text(l10n.addIngredientTitle),
+      content: TextField(
+        controller: _controller,
+        autofocus: true,
+        textInputAction: TextInputAction.done,
+        decoration: InputDecoration(hintText: l10n.addIngredientHint),
+        onSubmitted: _submit,
+      ),
+      actions: [
+        TextButton(onPressed: _cancel, child: Text(l10n.cancel)),
+        FilledButton(
+          onPressed: () {
+            if (_canFinish) _submit(_controller.text);
+          },
+          child: Text(l10n.addItem),
+        ),
+      ],
     );
   }
 }

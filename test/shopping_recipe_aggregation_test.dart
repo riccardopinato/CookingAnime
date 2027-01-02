@@ -2,6 +2,10 @@ import 'package:animekitchen/features/recipes/domain/recipe.dart';
 import 'package:animekitchen/features/shopping/application/shopping_provider.dart';
 import 'package:animekitchen/features/shopping/data/shared_preferences_shopping_repository.dart';
 import 'package:animekitchen/features/shopping/domain/shopping_item.dart';
+import 'package:animekitchen/features/shopping/presentation/shopping_list_screen.dart';
+import 'package:animekitchen/l10n/app_localizations.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -38,10 +42,13 @@ class _TrackedShoppingRepository extends SharedPreferencesShoppingRepository {
   _TrackedShoppingRepository(super.prefs);
 
   Future<void>? lastSave;
+  int saveCalls = 0;
 
   @override
-  Future<void> saveItems(List<ShoppingItem> items) =>
-      lastSave = super.saveItems(items);
+  Future<void> saveItems(List<ShoppingItem> items) {
+    saveCalls++;
+    return lastSave = super.saveItems(items);
+  }
 }
 
 void main() {
@@ -190,6 +197,147 @@ void main() {
     expect(allocateShoppingItemId('recipe-stamp-0', occupied), 'recipe-stamp-0-1');
     expect(allocateShoppingItemId('new', occupied), 'new');
     expect(occupied, hasLength(7));
+  });
+
+  Future<ProviderContainer> mountShoppingDialogTest(
+    WidgetTester tester,
+    SharedPreferencesShoppingRepository repository,
+  ) async {
+    final container = ProviderContainer(
+      overrides: [shoppingRepositoryProvider.overrideWithValue(repository)],
+    );
+    addTearDown(container.dispose);
+    await tester.pumpWidget(
+      UncontrolledProviderScope(
+        container: container,
+        child: MaterialApp(
+          locale: const Locale('en'),
+          localizationsDelegates: const [
+            AppLocalizations.delegate,
+            GlobalMaterialLocalizations.delegate,
+            GlobalWidgetsLocalizations.delegate,
+            GlobalCupertinoLocalizations.delegate,
+          ],
+          supportedLocales: AppLocalizations.supportedLocales,
+          home: Builder(
+            builder: (context) => Scaffold(
+              body: TextButton(
+                onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => const ShoppingListScreen(),
+                  ),
+                ),
+                child: const Text('Open shopping fixture'),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.tap(find.text('Open shopping fixture'));
+    await tester.pumpAndSettle();
+    return container;
+  }
+
+  Future<void> openAddDialog(WidgetTester tester) async {
+    await tester.tap(find.byType(FloatingActionButton));
+    await tester.pumpAndSettle();
+    expect(find.byType(AlertDialog), findsOneWidget);
+  }
+
+  for (final keyboardFirst in [true, false]) {
+    testWidgets('manual add returns once through dialog exit; keyboard=$keyboardFirst',
+        (tester) async {
+      SharedPreferences.setMockInitialValues({
+        'shopping_list_items_v1': [
+          '{"id":"existing","name":"Rice","recipeSource":"Manual"}',
+        ],
+      });
+      final prefs = await SharedPreferences.getInstance();
+      final repository = _TrackedShoppingRepository(prefs);
+      final container = await mountShoppingDialogTest(tester, repository);
+      await openAddDialog(tester);
+      final input = find.byType(TextField);
+      await tester.enterText(input, '  Tea  ');
+      final staleKeyboard = tester.widget<TextField>(input).onSubmitted!;
+      final submit = find.widgetWithText(FilledButton, 'Add item');
+      final staleButton = tester.widget<FilledButton>(submit).onPressed!;
+      final staleCancel = tester.widget<TextButton>(
+        find.widgetWithText(TextButton, 'Cancel'),
+      ).onPressed!;
+
+      if (keyboardFirst) {
+        await tester.testTextInput.receiveAction(TextInputAction.done);
+      } else {
+        await tester.tap(submit);
+      }
+      // These callbacks originated in the same outgoing route. They must
+      // not insert again or pop the still-visible shopping page.
+      staleKeyboard('Duplicate');
+      staleButton();
+      staleCancel();
+      await tester.pump(const Duration(milliseconds: 50));
+      expect(tester.takeException(), isNull);
+      await tester.pumpAndSettle();
+      staleKeyboard('Duplicate after dispose');
+      staleButton();
+      staleCancel();
+      await tester.pumpAndSettle();
+
+      expect(find.byType(AlertDialog), findsNothing);
+      expect(find.byType(ShoppingListScreen), findsOneWidget);
+      expect(find.text('Open shopping fixture'), findsNothing);
+      expect(container.read(shoppingProvider).map((item) => item.name),
+          ['Rice', 'Tea']);
+      expect(repository.saveCalls, 1);
+      await repository.lastSave!;
+      expect(repository.loadItems().map((item) => item.name), ['Rice', 'Tea']);
+      expect(tester.takeException(), isNull);
+    });
+  }
+
+  testWidgets('blank, cancel and back never add a shopping item', (tester) async {
+    SharedPreferences.setMockInitialValues({
+      'shopping_list_items_v1': [
+        '{"id":"existing","name":"Rice","recipeSource":"Manual"}',
+      ],
+    });
+    final prefs = await SharedPreferences.getInstance();
+    final repository = _TrackedShoppingRepository(prefs);
+    final container = await mountShoppingDialogTest(tester, repository);
+    await openAddDialog(tester);
+    final input = find.byType(TextField);
+    await tester.enterText(input, '   ');
+    await tester.testTextInput.receiveAction(TextInputAction.done);
+    await tester.tap(find.widgetWithText(FilledButton, 'Add item'));
+    await tester.pumpAndSettle();
+    expect(find.byType(AlertDialog), findsOneWidget);
+    expect(repository.lastSave, isNull);
+
+    await tester.enterText(input, 'Cancelled');
+    final staleSubmit = tester.widget<FilledButton>(
+      find.widgetWithText(FilledButton, 'Add item'),
+    ).onPressed!;
+    await tester.tap(find.widgetWithText(TextButton, 'Cancel'));
+    staleSubmit();
+    await tester.pumpAndSettle();
+    expect(find.byType(AlertDialog), findsNothing);
+
+    await openAddDialog(tester);
+    await tester.enterText(find.byType(TextField), 'Back');
+    final backSubmit = tester.widget<FilledButton>(
+      find.widgetWithText(FilledButton, 'Add item'),
+    ).onPressed!;
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+    backSubmit();
+    await tester.pumpAndSettle();
+    expect(find.byType(AlertDialog), findsNothing);
+    expect(find.byType(ShoppingListScreen), findsOneWidget);
+    expect(container.read(shoppingProvider).map((item) => item.name), ['Rice']);
+    expect(repository.lastSave, isNull);
+    expect(repository.saveCalls, 0);
+    expect(tester.takeException(), isNull);
   });
 
   test('legacy shopping data remains readable without category or quantity', () async {
