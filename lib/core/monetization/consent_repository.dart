@@ -3,7 +3,11 @@ import 'consent.dart';
 abstract interface class ConsentRepository {
   ConsentState load();
 
-  Future<void> saveLocalPreference(AdPrivacyPreference preference);
+  void addLocalChangeListener(void Function() listener);
 
-  Future<void> clearLocalPreference();
+  void removeLocalChangeListener(void Function() listener);
+
+  Future<ConsentState> saveLocalPreference(AdPrivacyPreference preference);
+
+  Future<ConsentState> clearLocalPreference();
 }

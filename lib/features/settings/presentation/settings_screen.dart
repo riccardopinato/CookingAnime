@@ -57,6 +57,19 @@ class SettingsScreen extends ConsumerWidget {
         ? <AdPrivacyPreference>{consentState.localPreference}
         : <AdPrivacyPreference>{};
 
+    final storageMessage = switch (consentState.localStorageStatus) {
+      LocalConsentStorageStatus.ready => null,
+      LocalConsentStorageStatus.saving => l10n.privacyStorageSaving,
+      LocalConsentStorageStatus.rejected => l10n.privacyStorageRejected,
+      LocalConsentStorageStatus.uncertain => l10n.privacyStorageUncertain,
+      LocalConsentStorageStatus.unreadable => l10n.privacyStorageUnreadable,
+      LocalConsentStorageStatus.recoveredAfterWriteError => l10n.privacyStorageRecovered,
+      LocalConsentStorageStatus.cleanupIncomplete => l10n.privacyStorageCleanup,
+    };
+    final savingPrivacy = consentState.localStorageStatus ==
+        LocalConsentStorageStatus.saving;
+    final cleanupPrivacy = consentState.localStorageStatus ==
+        LocalConsentStorageStatus.cleanupIncomplete;
     return Scaffold(
       appBar: AppBar(title: Text(l10n.settingsTitle)),
       body: ListView(
@@ -158,6 +171,14 @@ class SettingsScreen extends ConsumerWidget {
               _privacyStatusLabel(l10n, consentState.localPreference),
             ),
           ),
+          if (storageMessage != null)
+            Padding(
+              padding: const EdgeInsets.only(bottom: AppSpacing.small),
+              child: Semantics(
+                liveRegion: true,
+                child: Text(storageMessage),
+              ),
+            ),
           SegmentedButton<AdPrivacyPreference>(
             emptySelectionAllowed: true,
             segments: [
@@ -173,18 +194,31 @@ class SettingsScreen extends ConsumerWidget {
               ),
             ],
             selected: selectedPrivacy,
-            onSelectionChanged: (selection) {
+            onSelectionChanged: savingPrivacy || cleanupPrivacy ? null : (selection) {
               if (selection.isEmpty) return;
               ref
                   .read(consentProvider.notifier)
                   .setLocalPreference(selection.single);
             },
           ),
-          if (consentState.hasLocalChoice)
+          if (consentState.hasLocalChoice &&
+              (consentState.localStorageStatus == LocalConsentStorageStatus.recoveredAfterWriteError ||
+               consentState.localStorageStatus == LocalConsentStorageStatus.unreadable))
             Align(
               alignment: Alignment.centerLeft,
               child: TextButton(
-                onPressed: () {
+                onPressed: () => ref.read(consentProvider.notifier)
+                    .setLocalPreference(consentState.localPreference),
+                child: Text(l10n.privacyRetrySave),
+              ),
+            ),
+          if (consentState.hasLocalChoice ||
+              (consentState.localStorageStatus != LocalConsentStorageStatus.ready &&
+               consentState.localStorageStatus != LocalConsentStorageStatus.saving))
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton(
+                onPressed: savingPrivacy ? null : () {
                   ref
                       .read(consentProvider.notifier)
                       .resetLocalPreference();
