@@ -1,5 +1,3 @@
-import 'dart:async';
-
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../persistence/shared_preferences_provider.dart';
@@ -13,39 +11,36 @@ final consentRepositoryProvider = Provider<ConsentRepository>((ref) {
 });
 
 class ConsentNotifier extends Notifier<ConsentState> {
+  int _generation = 0;
+
   @override
   ConsentState build() {
-    return ref.watch(consentRepositoryProvider).load();
-  }
-
-  void setLocalPreference(AdPrivacyPreference preference) {
-    if (preference == AdPrivacyPreference.unresolved) {
-      resetLocalPreference();
-      return;
+    final generation = ++_generation;
+    final repository = ref.watch(consentRepositoryProvider);
+    void onLocalChanged() {
+      if (generation != _generation) return;
+      // Read the latest shared state instead of applying an older completion.
+      state = repository.load().withProvider(state.provider);
     }
-
-    state = ConsentState(
-      localPreference: preference,
-      localUpdatedAt: DateTime.now().toUtc(),
-      provider: state.provider,
-    );
-
-    unawaited(
-      ref.read(consentRepositoryProvider).saveLocalPreference(preference),
-    );
+    repository.addLocalChangeListener(onLocalChanged);
+    ref.onDispose(() {
+      _generation++;
+      repository.removeLocalChangeListener(onLocalChanged);
+    });
+    return repository.load();
   }
 
-  void resetLocalPreference() {
-    state = ConsentState(
-      localPreference: AdPrivacyPreference.unresolved,
-      localUpdatedAt: null,
-      provider: state.provider,
-    );
-
-    unawaited(
-      ref.read(consentRepositoryProvider).clearLocalPreference(),
-    );
+  Future<void> setLocalPreference(AdPrivacyPreference preference) async {
+    final repository = ref.read(consentRepositoryProvider);
+    if (preference == AdPrivacyPreference.unresolved) {
+      await repository.clearLocalPreference();
+    } else {
+      await repository.saveLocalPreference(preference);
+    }
   }
+
+  Future<void> resetLocalPreference() =>
+      setLocalPreference(AdPrivacyPreference.unresolved);
 
   void applyProviderResolution(ProviderConsentSnapshot provider) {
     if (provider.source == ConsentProviderSource.none &&
@@ -54,20 +49,11 @@ class ConsentNotifier extends Notifier<ConsentState> {
         'Resolved consent provider state requires a trusted source.',
       );
     }
-
-    state = ConsentState(
-      localPreference: state.localPreference,
-      localUpdatedAt: state.localUpdatedAt,
-      provider: provider,
-    );
+    state = state.withProvider(provider);
   }
 
   void clearProviderResolution() {
-    state = ConsentState(
-      localPreference: state.localPreference,
-      localUpdatedAt: state.localUpdatedAt,
-      provider: ProviderConsentSnapshot.unresolved,
-    );
+    state = state.withProvider(ProviderConsentSnapshot.unresolved);
   }
 }
 

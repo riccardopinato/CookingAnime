@@ -4,6 +4,16 @@ enum AdPrivacyPreference {
   blockAds,
 }
 
+enum LocalConsentStorageStatus {
+  ready,
+  saving,
+  rejected,
+  uncertain,
+  unreadable,
+  recoveredAfterWriteError,
+  cleanupIncomplete,
+}
+
 enum ConsentProviderStatus {
   unresolved,
   blocked,
@@ -45,16 +55,27 @@ class ConsentState {
     required this.localPreference,
     required this.localUpdatedAt,
     required this.provider,
+    this.localStorageStatus = LocalConsentStorageStatus.ready,
   });
 
   final AdPrivacyPreference localPreference;
   final DateTime? localUpdatedAt;
   final ProviderConsentSnapshot provider;
+  final LocalConsentStorageStatus localStorageStatus;
+
+  ConsentState withStorageStatus(LocalConsentStorageStatus status) =>
+      ConsentState(localPreference: localPreference, localUpdatedAt: localUpdatedAt,
+        provider: provider, localStorageStatus: status);
+
+  ConsentState withProvider(ProviderConsentSnapshot next) =>
+      ConsentState(localPreference: localPreference, localUpdatedAt: localUpdatedAt,
+        provider: next, localStorageStatus: localStorageStatus);
 
   bool get hasLocalChoice =>
       localPreference != AdPrivacyPreference.unresolved;
 
   bool get canRequestAds =>
+      localStorageStatus == LocalConsentStorageStatus.ready &&
       localPreference == AdPrivacyPreference.allowAds &&
       provider.canRequestAds;
 
